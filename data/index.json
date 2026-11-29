@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-11-28T09:00:33+00:00",
+ "atualizado_em": "2026-11-29T08:58:45+00:00",
  "edicoes": [
+  {
+   "data": "2026-11-29",
+   "arquivo": "data/edicoes/2026-11-29.json",
+   "historias": 9,
+   "gerado_em": "2026-11-29T05:58:45-03:00",
+   "manchete": "Valdemar vai se reunir com Lula na terça para pedir indulto aos condenados do 8 de Janeiro"
+  },
   {
    "data": "2026-11-28",
    "arquivo": "data/edicoes/2026-11-28.json",

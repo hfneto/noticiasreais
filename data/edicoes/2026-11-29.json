@@ -1,0 +1,1326 @@
+{
+ "tipo": "edicao",
+ "data": "2026-11-29",
+ "gerado_em": "2026-11-29T05:58:45-03:00",
+ "historias": [
+  {
+   "id": "valdemar-vai-a-lula-pedir-indulto-ao-8-1-com-aval-de-bolsonaro",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Valdemar vai se reunir com Lula na terça para pedir indulto aos condenados do 8 de Janeiro",
+   "lide": "O presidente do PL, Valdemar Costa Neto, disse que se reunirá com Lula na terça-feira (1º), no Planalto, para tratar de um indulto aos condenados pelos ataques de 8 de janeiro de 2023. Segundo ele, Jair Bolsonaro concordou com o encontro.",
+   "fatos": [
+    {
+     "texto": "Valdemar disse que se reunirá com Lula na terça-feira (1º), às 16h, no Palácio do Planalto, em encontro que ele mesmo pediu.",
+     "base": "3 fontes independentes (g1, Estadão, O Antagonista)"
+    },
+    {
+     "texto": "O tema principal, segundo Valdemar, é um indulto aos condenados pelos ataques de 8 de janeiro.",
+     "base": "3 fontes independentes (Folha, Estadão, Gazeta do Povo)"
+    },
+    {
+     "texto": "Valdemar afirmou que Bolsonaro deu aval à reunião.",
+     "base": "3 fontes independentes (Estadão, Metrópoles, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Se Lula aprovar o indulto, o PL não fará 'oposição radical' ao governo.",
+     "quem": "Valdemar Costa Neto, à Folha"
+    },
+    {
+     "texto": "A principal pauta será pedir a soltura de Bolsonaro e de outros presos do 8/1.",
+     "quem": "Valdemar, à coluna do Metrópoles"
+    },
+    {
+     "texto": "A escolha de Trabuco para a Fazenda é um aceno de Lula em busca de governabilidade.",
+     "quem": "Valdemar, à Jovem Pan"
+    },
+    {
+     "texto": "A falta de arrependimento dos condenados e os limites constitucionais do perdão põem em xeque a proposta de pacificação.",
+     "quem": "Brasil 247 (análise)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Presidente do PL diz que vai se reunir com Lula na terça-feira",
+     "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml",
+     "angulo": "Primeira notícia do encontro, com data e hora.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Presidente do PL diz que vai se encontrar com Lula sobre 8/1 e que Bolsonaro concordou com reunião",
+     "url": "https://www.estadao.com.br/politica/presidente-do-pl-diz-que-vai-se-encontrar-com-lula-e-que-bolsonaro-concordou-com-reuniao/",
+     "angulo": "Destaca o aval de Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Bomba: Valdemar Costa Neto vai se reunir com Lula na terça",
+     "url": "https://revistaforum.com.br/politica/valdemar-costa-neto-reuniao-lula/",
+     "angulo": "Notícia do encontro com base no blog do g1.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Valdemar terá reunião com Lula e diz que PL não fará oposição radical se houver indulto por 8/1",
+     "url": "https://www1.folha.uol.com.br/poder/2026/11/valdemar-tera-reuniao-com-lula-e-diz-que-pl-nao-fara-oposicao-radical-se-houver-indulto-por-81.shtml",
+     "angulo": "Revela a condição posta por Valdemar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Valdemar vai se reunir com Lula para discutir indulto aos condenados do 8 de Janeiro",
+     "url": "https://www.gazetadopovo.com.br/republica/reuniao-de-valdemar-com-lula/",
+     "angulo": "Notícia do encontro e da pauta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Perdão sem arrependimento? O debate sobre o indulto ao 8 de Janeiro chega ao Planalto",
+     "url": "https://www.brasil247.com/blog/perdao-sem-arrependimento-o-debate-sobre-o-indulto-ao-8-de-janeiro-chega-ao-planalto/",
+     "angulo": "Discute os limites do indulto proposto.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Valdemar diz que encontrará Lula com aval de Bolsonaro para discutir 8/1",
+     "url": "https://www.metropoles.com/colunas/igor-gadelha/valdemar-diz-que-encontrara-lula-com-aval-de-bolsonaro-para-discutir-8-1",
+     "angulo": "Diz que a pauta inclui a soltura de Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Valdemar confirma encontro com Lula",
+     "url": "https://oantagonista.com.br/brasil/valdemar-confirma-encontro-com-lula/",
+     "angulo": "Confirmação do encontro e do objetivo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Valdemar anuncia reunião com Lula na terça-feira",
+     "url": "https://www.diariodocentrodomundo.com.br/valdemar-lula-indulto-condenados-8-de-janeiro/",
+     "angulo": "Chama os atos de 8 de janeiro de golpistas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Bolsonaro deu aval para reunião com Lula, diz Valdemar Costa Neto",
+     "url": "https://jovempan.com.br/politica/bolsonaro-deu-aval-para-reuniao-com-lula-diz-valdemar-costa-neto/",
+     "angulo": "Aval de Bolsonaro e do entorno.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Lula deve receber Valdemar e deputado do PL na próxima terça",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/11/28/lula-deve-receber-valdemar-e-deputado-do-pl-na-proxima-terca.ghtml",
+     "angulo": "Informa a presença do deputado Altineu Cortes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Valdemar vai se reunir com Lula para discutir indulto do 8 de Janeiro",
+     "url": "https://atarde.com.br/politica/valdemar-vai-se-reunir-com-lula-para-discutir-indulto-do-8-de-janeiro-1411019",
+     "angulo": "Notícia do encontro no Planalto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "alckmin-aceita-seguranca-publica-e-lula-defende-trabuco-em-live",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Alckmin aceita o Ministério da Segurança Pública, e Lula defende Trabuco diante de críticas da esquerda",
+   "lide": "O vice-presidente Geraldo Alckmin aceitou comandar o novo Ministério da Segurança Pública no quarto mandato, segundo aliados de Lula, e já monta a equipe. Em live, Lula disse que 'jamais traria alguém para trabalhar contra o povo pobre' ao defender Luiz Carlos Trabuco na Fazenda.",
+   "continua": {
+    "data": "2026-11-28",
+    "id": "lula-convida-camilo-para-a-casa-civil-e-diz-que-nao-pode-gastar-a-toa",
+    "titulo": "Lula convida Camilo Santana para a Casa Civil e diz que governo 'não pode gastar dinheiro à toa'"
+   },
+   "fatos": [
+    {
+     "texto": "Alckmin aceitou comandar o novo Ministério da Segurança Pública, segundo aliados de Lula; o anúncio deve sair na próxima semana.",
+     "base": "4 fontes independentes (Exame, ICL, DCM, Jovem Pan)"
+    },
+    {
+     "texto": "O promotor Lincoln Gakiya, do MP de São Paulo e investigador do PCC, deve ser convidado para a equipe e disse estar disposto a conversar.",
+     "base": "3 fontes independentes (Exame, Jovem Pan, O Antagonista)"
+    },
+    {
+     "texto": "Em live no sábado (28), Lula disse que 'jamais traria alguém para trabalhar contra o povo pobre' e que as pessoas 'vão ter muito orgulho' do trabalho de Trabuco.",
+     "base": "4 fontes independentes (Folha, Agência Brasil, CartaCapital, Revista Oeste)"
+    },
+    {
+     "texto": "Lula afirmou que não convidaria Joaquim Levy para a Fazenda.",
+     "base": "2 fontes independentes (Jovem Pan, Revista Oeste)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O secretário-executivo da Fazenda, Rogério Ceron, vai liderar a transição com Trabuco a partir da próxima semana.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "A resistência petista a Trabuco pode se somar a uma oposição crescente no Congresso em 2027.",
+     "quem": "Lideranças do PT, segundo a Folha"
+    },
+    {
+     "texto": "Quem critica a escolha deveria ter 'mais humildade', como no caso de José Alencar e Alckmin.",
+     "quem": "Deputado Paulo Pimenta (PT-RS), ao Brasil 247"
+    },
+    {
+     "texto": "O governo avalia transferir a Abin para o Ministério da Justiça.",
+     "quem": "ICL Notícias"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "exame",
+     "titulo": "Alckmin aceita comandar o novo Ministério da Segurança Pública, diz jornal",
+     "url": "https://exame.com/brasil/alckmin-aceita-comandar-o-novo-ministerio-da-seguranca-publica-diz-jornal/",
+     "angulo": "Alckmin monta equipe e quer Gakiya.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Lula defende a escolha de Trabuco para a Fazenda: ‘É um agente de confiança e de muito caráter’",
+     "url": "https://revistaoeste.com/politica/lula-defende-a-escolha-de-trabuco-para-a-fazenda-e-um-agente-de-confianca-e-de-muito-carater/",
+     "angulo": "Fala de Lula na live sobre Trabuco.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Em live com Janones, Lula defende Trabuco: ‘Terão muito orgulho’",
+     "url": "https://www.cartacapital.com.br/politica/em-live-com-janones-lula-defende-trabuco-terao-muito-orgulho/",
+     "angulo": "Lula diz ser 'normal' a desconfiança da esquerda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Lula diz que escolheu Trabuco para gerar confiança e que não vai trabalhar contra o povo pobre",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/11/lula-diz-que-escolheu-trabuco-para-gerar-confianca-e-que-nao-vai-trabalhar-contra-o-povo-pobre.shtml",
+     "angulo": "Lula explica a escolha para gerar confiança.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Alckmin aceita convite de Lula para a Segurança e já articula equipe",
+     "url": "https://www.diariodocentrodomundo.com.br/alckmin-aceita-convite-de-lula-para-a-seguranca-e-ja-articula-equipe/",
+     "angulo": "Alckmin já articula a equipe, segundo O Globo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Após definir Fazenda e Casa Civil, Lula acerta ida de Alckmin para Segurança Pública",
+     "url": "https://jovempan.com.br/politica/apos-definir-fazenda-e-casa-civil-lula-acerta-ida-de-alckmin-para-seguranca-publica/",
+     "angulo": "Prioridade ao combate às facções.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "“Mais humildade”, pede Paulo Pimenta aos que criticam a escolha de Trabuco",
+     "url": "https://www.brasil247.com/economia/mais-humildade-pede-paulo-pimenta-aos-que-criticam-a-escolha-de-trabuco/",
+     "angulo": "Defesa de Trabuco por vice-líder do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Número 2 da Fazenda vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal",
+     "url": "https://www.estadao.com.br/economia/numero-2-da-fazenda-vai-comandar-transicao-com-trabuco-e-discutir-agenda-alem-do-ajuste-fiscal/",
+     "angulo": "Ceron comandará a transição com Trabuco.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Governo avalia transferir Abin para Ministério da Justiça em Lula 4",
+     "url": "https://iclnoticias.com.br/governo-avalia-transferir-abin-para-ministerio-da-justica-em-lula-4/",
+     "angulo": "Possível mudança da Abin no Lula 4.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "“Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco",
+     "angulo": "Fala de Lula na live.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Cúpula do PT aposta em Lula para conter fogo amigo contra Trabuco, mas teme Congresso hostil em 2027",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/11/cupula-do-pt-aposta-em-lula-para-conter-fogo-amigo-contra-trabuco-mas-teme-congresso-hostil-em-2027.shtml",
+     "angulo": "Temor de Congresso hostil em 2027.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Gakiya se coloca à disposição de Alckmin para novo ministério",
+     "url": "https://oantagonista.com.br/brasil/gakiya-se-coloca-a-disposicao-de-alckmin-para-novo-ministerio/",
+     "angulo": "Gakiya disposto a integrar o ministério.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "PF volta a prender Augusto Lima, ex-sócio de Vorcaro no Banco Master",
+   "lide": "A Polícia Federal prendeu preventivamente no sábado (28), em Brasília, o empresário Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master, na 11ª fase da Operação Compliance Zero. A ordem, do presidente do STF, Edson Fachin, cita descumprimento de medidas cautelares.",
+   "fatos": [
+    {
+     "texto": "A PF prendeu Augusto Lima preventivamente no sábado (28), em Brasília, na 11ª fase da Operação Compliance Zero, por ordem do ministro Edson Fachin.",
+     "base": "3 fontes independentes (Folha, Estadão, O Antagonista)"
+    },
+    {
+     "texto": "O motivo foi o descumprimento de medidas cautelares impostas em dezembro de 2025, entre elas a proibição de gerir, dirigir ou administrar empresas.",
+     "base": "3 fontes independentes (O Globo, CartaCapital, Band)"
+    },
+    {
+     "texto": "Lima já havia sido preso na primeira fase da operação, em novembro de 2025.",
+     "base": "2 fontes independentes (A Tarde, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Fachin enviará a decisão ao plenário do STF para referendo, o que é incomum.",
+     "quem": "Valor"
+    },
+    {
+     "texto": "Lima é suspeito de organização criminosa, lavagem de dinheiro e crimes contra o sistema financeiro.",
+     "quem": "CNN Brasil"
+    },
+    {
+     "texto": "Há suspeita de intimidação com uso de policiais militares.",
+     "quem": "Brasil 247, sobre a decisão"
+    },
+    {
+     "texto": "Lima é ligado a petistas da Bahia e comprou uma estatal privatizada pelo governo baiano em 2018.",
+     "quem": "g1 e Poder360"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "PF prende Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml",
+     "angulo": "Notícia da prisão por ordem de Fachin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "PF prende Augusto Lima, ex-sócio de Vorcaro",
+     "url": "https://revistaoeste.com/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/",
+     "angulo": "Prisão na 11ª fase da operação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Caso Master: PF prende Augusto Lima, ex-sócio de Vorcaro",
+     "url": "https://www.cartacapital.com.br/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/",
+     "angulo": "Destaca o descumprimento de cautelares.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Polícia Federal prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/policia-federal-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
+     "angulo": "Notícia da prisão preventiva.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
+     "url": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
+     "angulo": "Explica as ligações de Lima com petistas baianos.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "PF prende Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master",
+     "url": "https://www.brasil247.com/brasil/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master/",
+     "angulo": "Cita suspeita de intimidação com policiais militares.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "PF prende ex-sócio de Vorcaro em nova fase de operação no caso Master",
+     "url": "https://oantagonista.com.br/brasil/pf-prende-ex-socio-de-vorcaro-em-nova-fase-de-operacao-no-caso-master/",
+     "angulo": "Notícia da prisão autorizada por Fachin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Fachin enviará ao plenário decisão que autorizou operação da PF contra Augusto Lima, ex-sócio de Vorcaro",
+     "url": "https://valor.globo.com/politica/noticia/2026/11/28/fachin-enviara-ao-plenario-decisao-que-autorizou-operacao-da-pf-contra-augusto-lima-ex-socio-de-vorcaro.ghtml",
+     "angulo": "Decisão de Fachin de levar a ordem ao plenário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "PF prende ex-sócio de Vorcaro no Banco Master por descumprimento de ordem judicial",
+     "url": "https://www.diariodocentrodomundo.com.br/pf-prende-augusto-lima-ex-socio-vorcaro-banco-master/",
+     "angulo": "Notícia da prisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "PF prende Augusto Lima, ex-CEO do Banco Master, em Brasília",
+     "url": "https://jovempan.com.br/politica/pf-prende-augusto-lima-ex-ceo-do-banco-master-em-brasilia/",
+     "angulo": "Lembra a primeira prisão, em 2025.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Saiba quem é Augusto Lima, ex-sócio de Vorcaro ligado ao PT da Bahia",
+     "url": "https://www.poder360.com.br/poder-economia/saiba-quem-e-augusto-lima-ex-socio-de-vorcaro-ligado-ao-pt-da-bahia/",
+     "angulo": "Perfil e ligação com o PT da Bahia.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Entenda a relação de Augusto Lima com Jaques Wagner e PT da Bahia",
+     "url": "https://www.cnnbrasil.com.br/politica/entenda-a-relacao-de-augusto-lima-com-jaques-wagner-e-pt-da-bahia/",
+     "angulo": "Relação com Jaques Wagner e o PT baiano.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "governo-prorroga-subsidio-de-r-2-12-ao-diesel-por-mais-30-dias",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Governo prorroga subsídio de R$ 2,12 por litro de diesel por mais 30 dias, a custo de até R$ 10,5 bi",
+   "lide": "O Ministério da Fazenda prorrogou por mais 30 dias a subvenção de R$ 2,12 por litro de diesel paga a produtores e importadores. A renovação pode custar até R$ 10,5 bilhões no período, em meio à discussão sobre novo ajuste fiscal.",
+   "fatos": [
+    {
+     "texto": "A Portaria nº 3.522 do Ministério da Fazenda, assinada na sexta-feira (27), prorroga por 30 dias a subvenção de R$ 2,12 por litro de diesel a produtores e importadores.",
+     "base": "portaria da Fazenda; 3 fontes independentes (Valor, Brasil de Fato, A Tarde)"
+    },
+    {
+     "texto": "A prorrogação tem custo potencial de até R$ 10,5 bilhões no período.",
+     "base": "4 fontes independentes (Folha, Valor, Gazeta do Povo, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A alta do petróleo justifica o uso do mecanismo.",
+     "quem": "Governo federal, segundo a Veja"
+    },
+    {
+     "texto": "O subsídio segura o preço nas bombas, evita efeito cascata no frete e mantém o etanol mais vantajoso.",
+     "quem": "Band (análise)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Governo federal renova subvenção ao diesel por mais 30 dias com custo de até R$ 10,5 bi",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/11/governo-federal-renova-subvencao-ao-diesel-por-mais-30-dias-com-custo-de-ate-r-105-bi.shtml",
+     "angulo": "Destaca o custo de até R$ 10,5 bilhões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Governo prorroga subsídio ao diesel por mais 30 dias ao custo de R$ 10,5 bi",
+     "url": "https://www.gazetadopovo.com.br/economia/governo-prorroga-subsidio-diesel-mais-30-dias-custo-10-5-bi/",
+     "angulo": "Enfatiza o custo da medida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por 30 dias",
+     "url": "https://www.brasildefato.com.br/2026/11/28/governo-prorroga-subsidio-de-r-212-ao-diesel-por-30-dias/",
+     "angulo": "Detalha a portaria e os beneficiários.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Governo prorroga subsídio ao diesel por mais 30 dias, com custo potencial de até R$ 10,5 bilhões",
+     "url": "https://valor.globo.com/brasil/noticia/2026/11/28/governo-prorroga-subsdio-ao-diesel-por-mais-30-dias-com-custo-potencial-de-r-105-bilhes.ghtml",
+     "angulo": "Cita o número da portaria e o custo potencial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Governo Lula prorroga subsídio de R$ 2,12 do diesel por mais 30 dias",
+     "url": "https://jovempan.com.br/economia/governo-lula-prorroga-subsidio-de-r-212-do-diesel-por-mais-30-dias/",
+     "angulo": "Notícia da prorrogação e do custo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Governo prorroga subvenção ao diesel por mais 30 dias",
+     "url": "https://g1.globo.com/economia/noticia/2026/11/28/governo-prorroga-subvencao-ao-diesel-por-mais-30-dias.ghtml",
+     "angulo": "Explica o que é a subvenção.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Governo prorroga subvenção do diesel por mais 30 dias",
+     "url": "https://veja.abril.com.br/economia/governo-prorroga-subvencao-do-diesel-por-mais-30-dias/",
+     "angulo": "Traz a justificativa do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Governo prorroga subvenção do diesel por 30 dias; veja como ficam os preços",
+     "url": "https://www.band.com.br/economia/governo-prorroga-subvencao-do-diesel-por-30-dias-veja-como-ficam-os-precos",
+     "angulo": "Efeito nos preços e no frete.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Governo federal renova subvenção ao diesel por mais 30 dias com custo de até R$ 10,5 bi",
+     "url": "https://iclnoticias.com.br/economia/governo-renova-subvencao-diesel/",
+     "angulo": "Republica o texto da Folhapress.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "justica-de-sp-condena-tuta-lider-do-pcc-a-18-anos-de-prisao",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Justiça de SP condena Tuta, apontado como chefe do PCC, a 18 anos e 9 meses de prisão",
+   "lide": "A Justiça de São Paulo condenou Marcos Roberto de Almeida, o Tuta, apontado como sucessor de Marcola no comando do PCC, a 18 anos, 9 meses e 10 dias de prisão por organização criminosa e lavagem de dinheiro. Outros seis réus foram condenados, entre eles parentes dele.",
+   "fatos": [
+    {
+     "texto": "O juiz Antonio Carlos Martins, da 1ª Vara Estadual de Organizações Criminosas, condenou Tuta na sexta-feira (27) a 18 anos, 9 meses e 10 dias de prisão em regime inicial fechado, por organização criminosa e lavagem de dinheiro.",
+     "base": "sentença judicial; 3 fontes independentes (Estadão, g1, CNN Brasil)"
+    },
+    {
+     "texto": "Outros seis réus foram condenados e dois foram absolvidos.",
+     "base": "2 fontes independentes (CNN Brasil, Brasil 247)"
+    },
+    {
+     "texto": "Tuta está preso na Penitenciária 2 de Presidente Venceslau, depois de ter sido capturado na Bolívia.",
+     "base": "2 fontes independentes (O Globo, Estadão)"
+    },
+    {
+     "texto": "A sentença determinou o confisco de imóveis e de um ônibus.",
+     "base": "Brasil 247; Estadão cita lavagem com imóveis"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A esposa e dois cunhados de Tuta também foram condenados, e os filhos foram absolvidos.",
+     "quem": "Terra Brasil Notícias"
+    },
+    {
+     "texto": "O domínio do PCC no centro de São Paulo envolvia violações sistêmicas de direitos humanos, além de tráfico e lavagem.",
+     "quem": "Ministério Público de SP, segundo a Folha"
+    },
+    {
+     "texto": "O PCC faz arranjos comerciais para expandir cracolândias, oferecendo derivados de cocaína conforme o perfil do consumidor.",
+     "quem": "Metrópoles"
+    },
+    {
+     "texto": "A defesa poderá recorrer da decisão.",
+     "quem": "SBT"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Juiz condena Tuta, liderança do PCC, a 18 anos de prisão por lavagem de dinheiro com imóveis",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/juiz-condena-tuta-lideranca-do-pcc-a-18-anos-de-prisao-por-lavagem-de-dinheiro-com-imoveis/",
+     "angulo": "Detalha a pena, o juiz e a lavagem com imóveis.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Tuta, apontado como líder do PCC, recebe pena de quase 19 anos de prisão",
+     "url": "https://www.brasil247.com/sudeste/tuta-apontado-como-lider-do-pcc-recebe-pena-de-quase-19-anos-de-prisao/",
+     "angulo": "Destaca as outras condenações e o confisco de bens.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Justiça condena líder do PCC, Tuta, a 18 anos e nove meses por organização criminosa e lavagem de dinheiro",
+     "url": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/11/28/justica-condena-lider-do-pcc-tuta-a-18-anos-e-nove-meses-por-organizacao-criminosa-e-lavagem-de-dinheiro.ghtml",
+     "angulo": "Informa onde Tuta está preso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Justiça condena Tuta, apontado como chefe do PCC, a quase 19 anos de prisão",
+     "url": "https://terrabrasilnoticias.com/2026/11/justica-condena-tuta-apontado-como-chefe-do-pcc-a-quase-19-anos-de-prisao/",
+     "angulo": "Condenação de parentes e absolvição dos filhos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Justiça de SP condena Tuta, chefe do PCC, a 18 anos de prisão por lavagem de dinheiro e organização criminosa",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/28/justica-de-sp-condena-tuta-chefe-do-pcc-a-18-anos-de-prisao-por-lavagem-de-dinheiro-e-organizacao-criminosa.ghtml",
+     "angulo": "Lembra a captura na Bolívia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Líder do PCC, Tuta é condenado a 18 anos e 9 meses de prisão em SP",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/lider-do-pcc-tuta-e-condenado-a-18-anos-e-9-meses-de-prisao-em-sp/",
+     "angulo": "Apresenta Tuta como sucessor de Marcola.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Domínio do PCC no centro de SP tinha violações sistêmicas de direitos humanos, diz Promotoria",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/11/dominio-do-pcc-no-centro-de-sp-tinha-violacoes-sistemicas-de-direitos-humanos-diz-promotoria.shtml",
+     "angulo": "Promotoria aponta violações de direitos humanos.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "PCC faz arranjos comerciais para expandir cracolândias em São Paulo",
+     "url": "https://www.metropoles.com/sao-paulo/pcc-faz-arranjos-comerciais-para-expandir-cracolandias-em-sao-paulo",
+     "angulo": "Como o PCC expande as cracolândias.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Tuta, líder do PCC, é condenado a 18 anos de prisão em SP",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/tuta-lider-do-pcc-e-condenado-a-18-anos-de-prisao-em-sp",
+     "angulo": "Informa que a defesa pode recorrer.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "netanyahu-oferece-rodizio-a-eisenkot-que-seria-premie-primeiro",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Netanyahu oferece a Eisenkot rodízio no cargo de premiê, com o rival governando primeiro",
+   "lide": "O primeiro-ministro interino de Israel, Benjamin Netanyahu, propôs um governo de união em que Gadi Eisenkot, encarregado de formar o novo governo, assumiria primeiro, num esquema de revezamento. Os dois se reúnem neste domingo; Eisenkot tem até 6 de dezembro para reunir maioria.",
+   "continua": {
+    "data": "2026-11-22",
+    "id": "eisenkot-convida-likud-de-netanyahu-para-negociar-coalizao-em-israel",
+    "titulo": "Eisenkot convida o Likud de Netanyahu para negociar coalizão em Israel"
+   },
+   "fatos": [
+    {
+     "texto": "Netanyahu propôs no sábado (28) um governo de união com rodízio no cargo de primeiro-ministro, em que Eisenkot governaria primeiro.",
+     "base": "4 fontes independentes (AFP, Folha, Bloomberg, O Globo)"
+    },
+    {
+     "texto": "Netanyahu e Eisenkot vão se reunir na manhã de domingo (29) para negociar.",
+     "base": "3 fontes independentes (Le Monde, Euronews, O Globo)"
+    },
+    {
+     "texto": "As eleições de outubro não deram maioria a nenhum dos blocos no Parlamento.",
+     "base": "2 fontes independentes (Le Monde, Gazeta do Povo)"
+    },
+    {
+     "texto": "O prazo para Eisenkot formar governo vence em 6 de dezembro.",
+     "base": "2 fontes independentes (La Nación, El País)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A proposta é a 'manobra de um golpista reincidente'.",
+     "quem": "Yair Lapid, líder centrista, segundo a CartaCapital"
+    },
+    {
+     "texto": "A união é uma 'necessidade imperiosa' diante do crescimento dos partidos árabes.",
+     "quem": "Netanyahu, segundo o Clarín"
+    },
+    {
+     "texto": "Eisenkot já tem acordo preliminar com a esquerda, que rejeita qualquer aliança com o Likud.",
+     "quem": "La Nación"
+    },
+    {
+     "texto": "É uma tentativa de última hora de Netanyahu para não ficar fora da próxima coalizão.",
+     "quem": "Bloomberg"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "afp",
+     "titulo": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership",
+     "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+     "angulo": "Agência: Netanyahu oferece o primeiro turno a Eisenkot.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Netanyahu propõe alternar mandato de premiê com oposicionista para resolver impasse em Israel",
+     "url": "https://www.gazetadopovo.com.br/mundo/netanyahu-propoe-alternar-mandato-premie-oposicionista-resolver-impasse-israel/",
+     "angulo": "Explica o impasse sem maioria no Parlamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Governo rotativo: a inusitada proposta de Netanyahu a Eisenkot para não largar o poder em Israel",
+     "url": "https://www.cartacapital.com.br/mundo/governo-rotativo-a-inusitada-proposta-de-netanyahu-a-eisenkot-para-nao-largar-o-poder-em-israel/",
+     "angulo": "Destaca a reação da oposição a Netanyahu.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Netanyahu diz que aceita abrir mão de ser premiê por acordo com Eisenkot",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/sob-risco-de-perder-o-poder-netanyahu-faz-apelo-de-unidade-ao-rival-eisenkot.shtml",
+     "angulo": "Sinal de que Eisenkot pode estar perto de formar governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Contra reloj, Netanyahu le propuso a su rival Eisenkot una jefatura de gobierno rotativa en Israel",
+     "url": "https://www.clarin.com/mundo/reloj-netanyahu-propuso-rival-eisenkot-jefatura-gobierno-rotativa-israel_0_HC48M9smwq.html",
+     "angulo": "Netanyahu cita o crescimento dos partidos árabes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Israël : le parti de Benyamin Nétanyahou annonce que le premier ministre rencontrera Gadi Eisenkot dimanche matin pour des négociations",
+     "url": "https://www.lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html",
+     "angulo": "Reunião marcada para domingo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Netanyahu Offers to Step Aside in Unity Deal with Eisenkot",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-28/netanyahu-willing-to-let-eisenkot-serve-as-pm-first-in-rotation",
+     "angulo": "Trata a oferta como tentativa de última hora.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "Netanyahu ofrece al líder de la oposición el primer turno al frente de un gobierno de unidad en Israel",
+     "url": "https://www.lanacion.com.ar/el-mundo/netanyahu-ofrece-al-lider-de-la-oposicion-el-primer-turno-al-frente-de-un-gobierno-de-unidad-en-nid28112026/",
+     "angulo": "Prazo de 6 de dezembro e acordo de Eisenkot com a esquerda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+     "angulo": "Notícia da proposta e da reunião.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Rivais, Netanyahu e Eisenkot vão se reunir no domingo para negociar 'governo de união' em Israel",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/11/28/rivais-netanyahu-e-eisenkot-vao-se-reunir-no-domingo-para-negociar-governo-de-uniao-em-israel.ghtml",
+     "angulo": "Reunião de domingo para negociar o governo de união.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Netanyahu propone que Eisenkot sea el próximo primer ministro de Israel en un Ejecutivo rotatorio",
+     "url": "https://elpais.com/internacional/2026-11-28/netanyahu-propone-que-eisenkot-sea-el-proximo-primer-ministro-en-un-ejecutivo-rotatorio.html",
+     "angulo": "Eisenkot quer 'testar a seriedade' da oferta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Netanyahu propõe governo de unidade com rival Eisenkot",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/netanyahu-propoe-governo-de-unidade-com-rival-eisenkot",
+     "angulo": "Notícia da proposta de alternância.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "ataque-israelense-mata-dois-funcionarios-do-msf-em-clinica-em-gaza",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Ataque israelense mata dois funcionários dos Médicos Sem Fronteiras em clínica na Cidade de Gaza",
+   "lide": "Um ataque israelense matou na sexta-feira (27) dois vigias de uma clínica dos Médicos Sem Fronteiras na Cidade de Gaza. O Exército de Israel diz que eram 'terroristas' do Hamas; a ONG afirma que o local estava identificado e que sua localização era conhecida pelos militares.",
+   "continua": {
+    "data": "2026-11-27",
+    "id": "israel-ameaca-deslocar-mais-1-milhao-de-palestinos-em-gaza",
+    "titulo": "Israel ameaça deslocar mais 1 milhão de palestinos em Gaza se o Hamas não entregar as armas"
+   },
+   "fatos": [
+    {
+     "texto": "Um ataque israelense na noite de sexta-feira (27) matou dois vigias de uma clínica dos Médicos Sem Fronteiras na Cidade de Gaza.",
+     "base": "4 fontes independentes (Folha, Al Jazeera, Fórum, Agência Brasil)"
+    },
+    {
+     "texto": "O Exército de Israel assumiu a autoria e disse que os dois eram 'terroristas' do Hamas.",
+     "base": "4 fontes independentes (Folha, O Globo, Estadão, BBC)"
+    },
+    {
+     "texto": "A MSF disse que as instalações estavam claramente identificadas e que a localização havia sido comunicada aos militares israelenses, e exigiu responsabilização.",
+     "base": "3 fontes independentes (Al Jazeera, Agência Brasil, Opera Mundi)"
+    },
+    {
+     "texto": "O diretor-geral da Organização Mundial da Saúde condenou o ataque.",
+     "base": "3 fontes independentes (BBC, The Guardian, AFP)"
+    },
+    {
+     "texto": "Com essas mortes, chega a 17 o número de integrantes da MSF mortos em Gaza.",
+     "base": "2 fontes independentes (CNN Brasil, DCM)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Os dois mortos eram terroristas disfarçados de funcionários humanitários.",
+     "quem": "Exército de Israel"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "As vítimas eram médicos.",
+     "rotulo": "Contraditório",
+     "explicacao": "Um despacho da AFP fala em 'dois médicos', mas a própria AFP, a MSF e os demais veículos dizem que eram vigias ou seguranças da clínica.",
+     "onde_circula": "agências internacionais"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "A direita brasileira quase não cobriu: entre veículos desse campo, só Estadão e Veja, de centro-direita, publicaram. Não encontrado nos feeds nem na busca em Jovem Pan, Gazeta do Povo, Revista Oeste, O Antagonista, Diário do Poder e Fox News. Fica de fora desse lado a versão da ONG e a condenação da OMS.",
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Ataque israelense mata dois vigias ligado ao Médicos Sem Fronteiras em Gaza",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/ataque-israelense-mata-dois-vigias-ligado-ao-medicos-sem-fronteiras-em-gaza.shtml",
+     "angulo": "Notícia do ataque e da versão israelense.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-27"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
+     "angulo": "Destaca que a clínica estava identificada e conhecida pelos militares.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Israel diz ter matado dois integrantes do Médicos Sem Fronteiras em Gaza; ‘terroristas’",
+     "url": "https://www.estadao.com.br/internacional/israel-diz-ter-matado-dois-integrantes-do-medicos-sem-fronteiras-em-gaza-terroristas-npr/",
+     "angulo": "Enfatiza a versão do Exército israelense.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-27"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Ataque israelense mata dois funcionários da Médicos Sem Fronteiras em Gaza; Israel os chama de “terroristas”",
+     "url": "https://revistaforum.com.br/global/medicos-sem-fronteiras-gaza/",
+     "angulo": "Notícia do ataque perto do hospital Al-Shifa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Inclui a condenação da OMS.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Dois funcionários de Médicos Sem Fronteiras morrem em bombardeio israelense em Gaza",
+     "url": "https://veja.abril.com.br/mundo/dois-funcionarios-de-medicos-sem-fronteiras-morrem-em-bombardeio-israelense-em-gaza/",
+     "angulo": "Notícia com as duas versões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Médicos Sem Fronteiras exige que Israel seja responsabilizado após bombardeio matar membros da equipe",
+     "url": "https://operamundi.uol.com.br/guerra-israel-x-palestina/medicos-sem-fronteiras-exige-que-israel-seja-responsabilizado-apos-bombardeio-matar-membros-da-equipe/",
+     "angulo": "Comunicado da MSF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ataque israelense mata dois funcionários da Médicos Sem Fronteiras, diz ONG",
+     "url": "https://www.cnnbrasil.com.br/internacional/ataque-israelense-mata-dois-funcionarios-da-medicos-sem-fronteiras-diz-ong/",
+     "angulo": "Total de 17 membros da MSF mortos em Gaza.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+     "angulo": "Condenação da MSF e da OMS.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+     "angulo": "Reação da ONG ao ataque com drone.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Israel diz ter matado dois \"terroristas\" que trabalhavam para a ONG Médico Sem Fronteiras em Gaza",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/11/27/israel-diz-ter-matado-dois-terroristas-que-trabalhavam-para-a-ong-medico-sem-fronteiras-em-gaza.ghtml",
+     "angulo": "Versão israelense e indignação da ONG.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-27"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+     "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+     "angulo": "Agência: indignação da MSF e versão de Israel.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "tribunal-do-mar-rejeita-pedido-argentino-contra-petroleo-nas-malvinas",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Tribunal do Mar rejeita pedido da Argentina para barrar petróleo britânico nas Malvinas",
+   "lide": "O Tribunal Internacional do Direito do Mar, em Hamburgo, rejeitou por 18 votos a 3 o pedido argentino de medidas cautelares contra o projeto petrolífero Sea Lion, perto das Ilhas Malvinas. Londres comemorou; o governo Milei diz que a disputa continua e destacou o reconhecimento de que há controvérsia sobre a soberania.",
+   "fatos": [
+    {
+     "texto": "O Tribunal Internacional do Direito do Mar rejeitou, por 18 votos a 3, o pedido da Argentina para suspender o projeto petrolífero Sea Lion, autorizado pelo Reino Unido perto das Malvinas.",
+     "base": "3 fontes independentes (Exame, Jovem Pan, La Nación)"
+    },
+    {
+     "texto": "O tribunal considerou que não poderia estabelecer jurisdição porque isso exigiria decidir antes a disputa de soberania sobre as ilhas.",
+     "base": "2 fontes independentes (Página 12, La Nación)"
+    },
+    {
+     "texto": "O Reino Unido disse que a Argentina 'fracassou' e pediu o fim das pressões econômicas.",
+     "base": "2 fontes independentes (Clarín, Exame)"
+    },
+    {
+     "texto": "O governo argentino disse que a decisão não é a última palavra e destacou que o tribunal reconheceu a existência de uma disputa de soberania.",
+     "base": "3 fontes independentes (g1, Exame, Página 12)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Reino Unido se comprometeu a não iniciar as perfurações antes de 21 de março de 2027.",
+     "quem": "Página 12"
+    },
+    {
+     "texto": "A exploração de hidrocarbonetos abre uma frente econômica decisiva no conflito que levou os dois países à guerra em 1982.",
+     "quem": "CartaCapital"
+    },
+    {
+     "texto": "A decisão é um revés para Milei numa disputa que se acirrou.",
+     "quem": "Bloomberg"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "exame",
+     "titulo": "Malvinas: Argentina perde no Tribunal do Mar, Reino Unido comemora e Milei promete reagir",
+     "url": "https://exame.com/mundo/malvinas-argentina-perde-no-tribunal-do-mar-reino-unido-comemora-e-milei-promete-reagir/",
+     "angulo": "Placar, reação britânica e promessa de Milei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petrolera en Malvinas",
+     "url": "https://www.pagina12.com.ar/2026/11/28/el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas/",
+     "angulo": "Fundamento do tribunal e o compromisso britânico sobre as perfurações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Tribunal do Mar rejeita pedido argentino contra exploração britânica nas Malvinas",
+     "url": "https://jovempan.com.br/mundo/tribunal-do-mar-rejeita-pedido-argentino-contra-exploracao-britanica-nas-malvinas/",
+     "angulo": "Placar de 18 a 3.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Argentina Loses Bid to Halt UK Oil Activity Off Falklands",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands",
+     "angulo": "Trata a decisão como revés para Milei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "Los 4 argumentos de la Argentina sobre el reclamo por Malvinas y las razones del Tribunal del Mar para rechazarlos",
+     "url": "https://www.lanacion.com.ar/politica/los-4-argumentos-de-la-argentina-sobre-el-reclamo-por-malvinas-y-las-razones-del-tribunal-del-mar-nid28112026/",
+     "angulo": "Explica os argumentos argentinos e as razões da rejeição.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Tribunal do Mar nega solicitação argentina contra projeto petrolífero britânico nas Malvinas",
+     "url": "https://www.cartacapital.com.br/mundo/tribunal-do-mar-nega-solicitacao-argentina-contra-projeto-petrolifero-britanico-nas-malvinas/",
+     "angulo": "Contexto do conflito de 1982.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Tribunal barra tentativa da Argentina de impedir exploração de petróleo nas Ilhas Malvinas; Milei diz que disputa jurídica continua",
+     "url": "https://g1.globo.com/mundo/noticia/2026/11/28/argentina-perde-tentativa-de-barrar-exploracao-de-petroleo-nas-ilhas-malvinas.ghtml",
+     "angulo": "Notícia da decisão e da reação de Milei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Tras el fallo del Tribunal del Mar, Reino Unido dijo que Argentina \"fracasó\" en su reclamo y le pidió \"terminar con las presiones económicas\"",
+     "url": "https://www.clarin.com/mundo/fallo-tribunal-mar-reino-unido-dijo-argentina-fracaso-reclamo-pidio-terminar-presiones-economicas_0_iSM9tYczS6.html",
+     "angulo": "Comunicado britânico após a decisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+     "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
+     "angulo": "Notícia da decisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "Tras el fallo del Tribunal del Mar, el Gobierno destacó el reconocimiento de la disputa de soberanía de Malvinas",
+     "url": "https://www.pagina12.com.ar/2026/11/28/tras-el-fallo-del-tribunal-del-mar-el-gobierno-destaco-el-reconocimiento-de-la-disputa-de-soberania-de-malvinas/",
+     "angulo": "Governo argentino destaca o reconhecimento da disputa de soberania.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Tribunal rejeita pedido da Argentina para suspender atividades petrolíferas perto das Malvinas",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/11/tribunal-rejeita-pedido-da-argentina-para-suspender-atividades-petroliferas-perto-das-malvinas.shtml",
+     "angulo": "Notícia da decisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Tribunal rejeita pedido da Argentina para interromper atividades petrolíferas do Reino Unido perto das Malvinas",
+     "url": "https://valor.globo.com/mundo/noticia/2026/11/28/tribunal-rejeita-pedido-da-argentina-para-interromper-atividades-petroliferas-do-reino-unido-perto-das-malvinas.ghtml",
+     "angulo": "Revés para Buenos Aires.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "kmt-mantem-taipe-mas-partido-governista-avanca-em-eleicoes-de-taiwan",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Oposição mais próxima da China mantém Taipé, mas partido governista avança nas eleições locais de Taiwan",
+   "lide": "O prefeito de Taipé, Chiang Wan-an, do Kuomintang, foi reeleito numa disputa apertada contra Puma Shen, crítico de Pequim, enquanto o governista Partido Democrático Progressista ganhou cidades importantes. Os eleitores também aprovaram, em referendo, o fim do status de ilha livre de energia nuclear.",
+   "fatos": [
+    {
+     "texto": "Chiang Wan-an, do Kuomintang, foi reeleito prefeito de Taipé no sábado (28) contra Puma Shen, deputado do partido governista e crítico da China.",
+     "base": "4 fontes independentes (AFP, Al Jazeera, Exame, The New York Times)"
+    },
+    {
+     "texto": "O Partido Democrático Progressista, do governo, admitiu a derrota em Taipé, mas obteve ganhos em outras cidades.",
+     "base": "2 fontes independentes (Bloomberg, Valor)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Os eleitores aprovaram em referendo o fim do status 'livre de energia nuclear', reforçando a volta da energia atômica para atender à demanda de eletricidade da indústria de chips.",
+     "quem": "Bloomberg"
+    },
+    {
+     "texto": "O resultado em Taipé deve ser recebido com alívio pela China.",
+     "quem": "The New York Times"
+    },
+    {
+     "texto": "Mesmo derrotado, Puma Shen ganhou projeção nacional e pode ser futuro candidato à Presidência.",
+     "quem": "Bloomberg e Valor"
+    },
+    {
+     "texto": "A eleição é um termômetro do apoio aos partidos antes da eleição presidencial de 2028.",
+     "quem": "CNN Brasil e NPR"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "afp",
+     "titulo": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+     "url": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
+     "angulo": "Reeleição apertada do prefeito de Taipé.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Vitória do partido pró-China em Taipé dá fôlego ao KMT e frustra crítico de Pequim",
+     "url": "https://exame.com/mundo/vitoria-do-partido-pro-china-em-taipe-da-folego-ao-kmt-e-frustra-critico-de-pequim/",
+     "angulo": "Destaca alertas de interferência chinesa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+     "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+     "angulo": "Vê alívio em Pequim com o resultado.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-voters-back-nuclear-revival-in-referendum-to-end-phaseout",
+     "angulo": "Resultado do referendo sobre energia nuclear.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Partido governista de Taiwan obtém ganhos em eleições locais",
+     "url": "https://valor.globo.com/mundo/noticia/2026/11/28/partido-governista-de-taiwan-obtem-ganhos-em-eleicoes-locais.ghtml",
+     "angulo": "Ganhos do governo fora da capital.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Taiwan opposition party wins re-election in Taipei mayoral race",
+     "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+     "angulo": "Notícia da reeleição em Taipé.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Taiwan: Eleições locais e referendo sobre energia nuclear avançam sob tensão com a China",
+     "url": "https://www.estadao.com.br/internacional/taiwan-eleicoes-locais-e-referendo-sobre-energia-nuclear-avancam-sob-tensao-com-a-china/",
+     "angulo": "Apuração sob pressão militar da China.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "npr",
+     "titulo": "Taiwan's local elections could have big impact on geopolitics across the region",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+     "angulo": "Impacto geopolítico do resultado.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Apesar da derrota na eleição em Taipé, Puma Shen surge como estrela do partido governista de Taiwan",
+     "url": "https://valor.globo.com/mundo/noticia/2026/11/28/apesar-da-derrota-na-eleicao-em-taipe-puma-shen-surge-como-estrela-do-partido-governista-de-taiwan.ghtml",
+     "angulo": "Futuro político do candidato derrotado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Taiwan vai às urnas em eleições locais decisivas sob pressão da China",
+     "url": "https://www.cnnbrasil.com.br/internacional/taiwan-vai-as-urnas-em-eleicoes-locais-decisivas-sob-pressao-da-china/",
+     "angulo": "Eleição como termômetro para 2028.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    }
+   ]
+  }
+ ]
+}
