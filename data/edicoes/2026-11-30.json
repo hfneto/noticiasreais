@@ -1,0 +1,1167 @@
+{
+ "tipo": "edicao",
+ "data": "2026-11-30",
+ "gerado_em": "2026-11-30T05:59:38-03:00",
+ "historias": [
+  {
+   "id": "valdemar-cancela-encontro-com-lula-e-diz-que-pl-nao-sera-base",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Valdemar cancela encontro com Lula e diz que nenhum parlamentar do PL será base do governo",
+   "lide": "O presidente do PL desmarcou a reunião de terça (1º) no Planalto e acusou integrantes do PT de distorcerem o objetivo da conversa, que segundo ele trataria só dos condenados pelo 8 de Janeiro. O recuo veio horas depois de o presidente do PT, Edinho Silva, dizer que anistia a quem planejou golpe é inegociável.",
+   "continua": {
+    "data": "2026-11-29",
+    "id": "valdemar-vai-a-lula-pedir-indulto-ao-8-1-com-aval-de-bolsonaro",
+    "titulo": "Valdemar vai se reunir com Lula na terça para pedir indulto aos condenados do 8 de Janeiro"
+   },
+   "fatos": [
+    {
+     "texto": "Valdemar Costa Neto cancelou a reunião com Lula prevista para terça-feira (1º) e disse que integrantes do PT distorceram o propósito do encontro.",
+     "base": "4 fontes independentes (g1, Poder360, Antagonista, Brasil 247)"
+    },
+    {
+     "texto": "Em nota, Valdemar afirmou que nenhum parlamentar do PL integrará a base do governo.",
+     "base": "3 fontes independentes (Folha, O Globo, Veja)"
+    },
+    {
+     "texto": "Edinho Silva, presidente do PT, disse que o partido não aceita anistia a quem planejou golpe e chamou o tema de inegociável.",
+     "base": "4 fontes independentes (Folha, O Globo, Estadão, Band)"
+    },
+    {
+     "texto": "Antes do cancelamento, Valdemar disse ter consultado Bolsonaro, que 'está ciente e deu aval' à reunião.",
+     "base": "3 fontes independentes (O Globo, Fórum, DCM)"
+    },
+    {
+     "texto": "O senador eleito Carlos Bolsonaro reagiu à fala de Edinho dizendo que 'não dá para acreditar em Papai Noel'.",
+     "base": "3 fontes independentes (Poder360, CNN Brasil, Fórum)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Valdemar estaria disposto a levar mais de 30 parlamentares do PL para a base do governo.",
+     "quem": "Edinho Silva (PT), em entrevista ao O Globo"
+    },
+    {
+     "texto": "O encontro caiu por pressão interna dos dois lados depois que as pautas se tornaram públicas.",
+     "quem": "O Globo (bastidores)"
+    },
+    {
+     "texto": "A iniciativa de Valdemar era um pedido de Bolsonaro para sair da prisão.",
+     "quem": "DCM"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Valdemar negociava levar parte da bancada do PL para a base de Lula.",
+     "rotulo": "Contraditório",
+     "explicacao": "Edinho Silva disse ao Globo que Valdemar estava disposto a levar mais de 30 parlamentares; Valdemar negou e disse que a única pauta seria a situação dos condenados pelo 8 de Janeiro.",
+     "onde_circula": "O Globo, declarações de Edinho e Valdemar"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "O PT diz aceitar conversar com qualquer partido que queira apoiar o governo, mas trata a anistia aos condenados por golpe como linha que não será cruzada.",
+    "oposicao": "Valdemar diz que o PT distorceu uma conversa sobre os presos do 8 de Janeiro; deputados bolsonaristas rejeitam qualquer acordo com Lula e dizem que o PL segue na oposição."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
+     "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
+     "angulo": "Anúncio do cancelamento ao blog e a negativa de entrar na base.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Valdemar cancela reunião com Lula depois de exposição das articulações com o PT",
+     "url": "https://revistaoeste.com/politica/valdemar-cancela-reuniao-com-lula-depois-de-exposicao-das-articulacoes-com-o-pt/",
+     "angulo": "Cancelamento após a exposição pública das conversas com o PT.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Não aceitamos anistia a quem planejou golpe, diz presidente do PT antes de reunião de Lula com PL",
+     "url": "https://www1.folha.uol.com.br/poder/2026/11/nao-aceitamos-anistia-a-quem-planejou-golpe-diz-presidente-do-pt-antes-de-reuniao-de-lula-com-pl.shtml",
+     "angulo": "Edinho põe a anistia entre as bandeiras inegociáveis do PT.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Valdemar cancela reunião com Lula e acusa PT de distorcer pauta sobre anistia",
+     "url": "https://www.brasil247.com/brasil/valdemar-cancela-reuniao-com-lula-e-acusa-pt-de-distorcer-pauta-sobre-anistia/",
+     "angulo": "Versão de Valdemar: a pauta era só o 8 de Janeiro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "PT fecha a porta para anistia do 8 de Janeiro antes de reunião entre Lula e Valdemar",
+     "url": "https://www.gazetadopovo.com.br/republica/pt-fecha-a-porta-para-anistia-do-8-de-janeiro-antes-de-reuniao-entre-lula-e-valdemar/",
+     "angulo": "Veto do PT antes da reunião.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Valdemar está disposto a levar mais de 30 parlamentares do PL para a base de Lula, diz Edinho",
+     "url": "https://oglobo.globo.com/opiniao/thais-oyama/coluna/2026/11/valdemar-esta-disposto-a-levar-mais-de-30-parlamentares-do-pl-para-a-base-de-lula-diz-edinho.ghtml",
+     "angulo": "Edinho diz que Valdemar levaria mais de 30 parlamentares.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Bolsonaro usa Valdemar para pedir a Lula que o ajude a sair da prisão",
+     "url": "https://www.diariodocentrodomundo.com.br/bolsonaro-usa-valdemar-para-pedir-a-lula-que-o-ajude-a-sair-da-prisao/",
+     "angulo": "Lê a reunião como manobra de Bolsonaro para sair da prisão.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Sóstenes diz que PL seguirá como oposição a Lula “com toda certeza”",
+     "url": "https://www.cnnbrasil.com.br/politica/sostenes-diz-que-pl-seguira-como-oposicao-a-lula-com-toda-certeza/",
+     "angulo": "Líder do PL na Câmara descarta compor com o governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Presidente do PL nega que parte do partido seria base de Lula e cancela reunião com o petista",
+     "url": "https://veja.abril.com.br/politica/presidente-do-pl-nega-que-parte-do-partido-seria-base-de-lula-e-cancela-reuniao-com-o-petista/",
+     "angulo": "Valdemar acusa o PT de distorcer o objetivo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "‘Não aceitamos anistia’, afirma presidente do PT",
+     "url": "https://www.cartacapital.com.br/politica/nao-aceitamos-anistia-afirma-presidente-do-pt/",
+     "angulo": "Post de Edinho nas redes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Valdemar sugeriu ‘entregar mais’ apoio a Lula no Congresso, diz Edinho",
+     "url": "https://jovempan.com.br/politica/valdemar-sugeriu-entregar-mais-apoio-a-lula-no-congresso-diz-edinho/",
+     "angulo": "Edinho diz que Valdemar ofereceu mais apoio no Congresso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Oposição critica possível acordo entre Valdemar e Lula",
+     "url": "https://oantagonista.com.br/brasil/oposicao-critica-possivel-acordo-entre-valdemar-e-lula/",
+     "angulo": "Reação de parlamentares de oposição nas redes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "pp-vence-na-espanha-e-com-o-vox-tem-maioria-para-encerrar-era-sanchez",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "PP vence na Espanha e, com o Vox, tem maioria para encerrar oito anos de governo Sánchez",
+   "lide": "O Partido Popular, de Alberto Núñez Feijóo, venceu as eleições gerais espanholas e, somado ao Vox, de extrema direita, passa das 176 cadeiras necessárias para a maioria absoluta. Pedro Sánchez reconheceu a derrota; se o Vox entrar no governo, será a primeira vez da extrema direita no poder desde o fim da ditadura de Franco.",
+   "continua": {
+    "data": "2026-11-28",
+    "id": "espanha-vota-no-domingo-com-pp-favorito-e-vox-como-fiel-da-balanca",
+    "titulo": "Espanha vota no domingo com direita favorita e Vox perto de entrar no governo"
+   },
+   "fatos": [
+    {
+     "texto": "O PP foi o partido mais votado e, com o Vox, superou as 176 cadeiras da maioria absoluta no Congresso.",
+     "base": "4 fontes independentes (g1, Le Monde, Band, Jovem Pan)"
+    },
+    {
+     "texto": "Com quase todas as urnas apuradas, o PP tinha cerca de 132 deputados, o PSOE 116 e o Vox 52.",
+     "base": "2 fontes independentes (g1, Le Monde)"
+    },
+    {
+     "texto": "Sánchez telefonou a Feijóo e reconheceu a derrota.",
+     "base": "3 fontes independentes (CNN Brasil, Brasil 247, CartaCapital)"
+    },
+    {
+     "texto": "Macron, Trump e Milei parabenizaram Feijóo; Trump disse que Sánchez fez um 'péssimo trabalho'.",
+     "base": "3 fontes independentes (Folha, CNN Brasil, Jovem Pan)"
+    },
+    {
+     "texto": "O comparecimento foi o maior em pelo menos três décadas, segundo o Ministério do Interior.",
+     "base": "3 fontes independentes (Folha, Estadão, CartaCapital)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A crise de moradia e o custo de vida explicam a derrota de Sánchez.",
+     "quem": "O Globo (análise)"
+    },
+    {
+     "texto": "A vitória da direita espanhola vai repercutir em toda a Europa.",
+     "quem": "The Guardian (análise)"
+    },
+    {
+     "texto": "A vitória do PP pode favorecer redução de impostos, mas traz incertezas sobre a relação com o Mercosul e empresas espanholas no Brasil.",
+     "quem": "Especialistas ouvidos pela Exame"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Número final de cadeiras de cada partido.",
+     "rotulo": "Contraditório",
+     "explicacao": "Os veículos publicaram números diferentes conforme o ponto da apuração: o PP aparece com 132 ou 133 deputados, o Vox com 51 ou 52 e o PSOE com 115 a 117. Em todos os casos, PP e Vox somam mais que a maioria absoluta.",
+     "onde_circula": "imprensa durante a apuração"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "No Brasil, a direita tratou o resultado como derrota de um aliado de Lula (Gazeta do Povo), e a Exame avaliou efeitos sobre o acordo Mercosul-UE e empresas espanholas como Santander, Vivo e Neoenergia.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "PP vence na Espanha, e aliança com o Vox pode levar a extrema direita ao governo pela primeira vez desde Franco",
+     "url": "https://g1.globo.com/mundo/noticia/2026/11/29/vitoria-do-pp-nas-eleicoes-gerais-na-espanha-e-possivel-alianca-com-vox-pode-levar-extrema-direita-ao-governo-pela-primeira-vez-desde-franco.ghtml",
+     "angulo": "Resultado da apuração e o caminho para a extrema direita no governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Direita vence aliado de Lula e voltará a governar Espanha após oito anos",
+     "url": "https://www.gazetadopovo.com.br/mundo/resultado-eleicoes-legislativas-espanha-2026/",
+     "angulo": "Enquadra a eleição como derrota de um aliado de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "PP vence na Espanha e abre caminho para governo com Vox, que juntos conquistam maioria no Congresso",
+     "url": "https://www.brasil247.com/mundo/pp-vence-na-espanha-e-abre-caminho-para-governo-com-vox-que-juntos-conquistam-maioria-no-congresso/",
+     "angulo": "Números da apuração e a aliança com o Vox.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "EN DIRECT, élections en Espagne : la droite remporte les législatives, devançant le Parti socialiste de Pedro Sanchez, et pourrait gouverner avec le soutien de l’extrême droite",
+     "url": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-la-droite-en-tete-en-passe-d-obtenir-la-majorite-absolue-avec-l-extreme-droite-selon-des-premiers-resultats-partiels_6816331_3210.html",
+     "angulo": "Contagem de cadeiras e a maioria de 176.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Espanha: PP, UPN e Vox obtêm maioria no Congresso e abrem caminho para Feijóo ser premiê",
+     "url": "https://jovempan.com.br/mundo/espanha-pp-upn-e-vox-obtem-maioria-no-congresso-e-abrem-caminho-para-feijoo-ser-premie/",
+     "angulo": "Soma de 186 cadeiras com a UPN.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Sánchez reconhece a derrota na Espanha: ‘É uma noite triste para o nosso país’",
+     "url": "https://www.cartacapital.com.br/mundo/sanchez-reconhece-derrota-na-espanha-e-uma-noite-triste-para-o-nosso-pais/",
+     "angulo": "Fala de Sánchez na noite da derrota.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Macron, Trump e Milei parabenizam Feijóo após vitória do Partido Popular na eleição da Espanha",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/macron-milei-e-espriella-parabenizam-feijoo-apos-vitoria-do-partido-popular-na-eleicao-da-espanha.shtml",
+     "angulo": "Repercussão internacional.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Spain’s rightwing parties win majority, ending Sánchez era",
+     "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+     "angulo": "Fim da era Sánchez e efeito na Europa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Direita vence eleições na Espanha: o que muda para o Brasil e para a União Europeia",
+     "url": "https://exame.com/mundo/direita-vence-eleicoes-na-espanha-o-que-muda-para-o-brasil-e-para-a-uniao-europeia/",
+     "angulo": "Impactos para o Brasil e a União Europeia.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Direita vence na Espanha e pode governar com ultradireita após oito anos de Sánchez",
+     "url": "https://operamundi.uol.com.br/europa/direita-vence-na-espanha-e-pode-governar-com-ultradireita-apos-oito-anos-de-sanchez/",
+     "angulo": "Resultado e a dependência do Vox.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "\"España vira a la derecha\", el reflejo de los medios españoles tras la derrota de Pedro Sánchez y la \"mayoría absoluta\" del PP y Vox",
+     "url": "https://www.clarin.com/mundo/diarios-espana-reflejan-derrota-pedro-sanchez-mayoria-absoluta-pp-vox_0_IVCBLOz1L2.html",
+     "angulo": "Como a imprensa espanhola reagiu.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Análise: Por que Pedro Sánchez perdeu a Espanha",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/11/29/analise-por-que-pedro-sanchez-perdeu-a-espanha.ghtml",
+     "angulo": "Análise: moradia e custo de vida.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "fumaca-de-queimadas-leva-santarem-a-decretar-emergencia-de-saude",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Fumaça de queimadas leva Santarém (PA) a decretar emergência de saúde; Amazonas recorre ao STF",
+   "lide": "A prefeitura de Santarém decretou emergência em saúde pública por 180 dias depois de registrar 172 atendimentos por exposição à fumaça. O governo do Amazonas pediu ao STF que obrigue o Pará a intensificar o combate ao fogo, citando a piora do ar em Manaus.",
+   "fatos": [
+    {
+     "texto": "Santarém contabilizou ao menos 172 atendimentos por exposição à fumaça até 28 de novembro e decretou emergência em saúde pública por 180 dias.",
+     "base": "4 fontes independentes (Agência Brasil, O Globo, Poder360, CNN Brasil)"
+    },
+    {
+     "texto": "A qualidade do ar em Santarém foi classificada como 'muito ruim'.",
+     "base": "3 fontes independentes (Poder360, CartaCapital, Estado de Minas)"
+    },
+    {
+     "texto": "O governo do Amazonas pediu ao STF que o Pará intensifique o combate às queimadas, alegando que a fumaça vinda do estado vizinho afeta Manaus.",
+     "base": "2 fontes independentes (Poder360, CNN Brasil)"
+    },
+    {
+     "texto": "A Apib (Articulação dos Povos Indígenas do Brasil) acionou o STF sobre as queimadas.",
+     "base": "Brasil 247 (petição citada pelo veículo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Pará e Amapá caminham para o maior número de queimadas em novembro da década, em meio a um El Niño potencialmente histórico.",
+     "quem": "Folha, com dados de satélite"
+    },
+    {
+     "texto": "A Amazônia registrou quase 18 mil focos em novembro, 42% acima da média histórica.",
+     "quem": "Band"
+    },
+    {
+     "texto": "A concentração de poluentes em Manaus subiu 281%.",
+     "quem": "Governo do Amazonas, na ação ao STF"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Santarém tem 172 casos de intoxicação por fumaça e decreta emergência",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/santarem-tem-172-casos-de-intoxicacao-por-fumaca-e-decreta-emergencia",
+     "angulo": "Números do decreto e qualidade do ar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Amazonas pede ao STF que Pará intensifique combate às queimadas",
+     "url": "https://www.poder360.com.br/poder-justica/amazonas-pede-ao-stf-que-para-intensifique-combate-as-queimadas/",
+     "angulo": "Ação do Amazonas contra o Pará no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Santarém decreta emergência após 172 casos de intoxicação por fumaça (vídeo)",
+     "url": "https://www.brasil247.com/meio-ambiente/santarem-decreta-emergencia-apos-172-casos-de-intoxicacao-por-fumaca-video/",
+     "angulo": "Destaca a ação da Apib no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Pará e Amapá caminham para recorde de queimadas em novembro na década",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/11/para-e-amapa-caminham-para-recorde-de-queimadas-em-novembro-na-decada.shtml",
+     "angulo": "Dados de satélite e o El Niño.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Santarém decreta emergência de saúde pública após 172 atendimentos por intoxicação por fumaça",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/11/29/santarem-decreta-emergencia-de-saude-publica-apos-172-atendimentos-por-intoxicacao-por-fumaca.ghtml",
+     "angulo": "Decreto e índices de poluição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Santarém decreta emergência na saúde por fumaça de queimadas no Pará",
+     "url": "https://www.band.com.br/nacional/pa/santarem-decreta-emergencia-na-saude-por-fumaca-de-queimadas-no-para",
+     "angulo": "Focos na Amazônia acima da média.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Amazonas pede que STF intensifique fiscalização de incêndios no Pará",
+     "url": "https://www.cnnbrasil.com.br/nacional/norte/am/amazonas-pede-que-stf-intensifique-fiscalizacao-de-incendios-no-para/",
+     "angulo": "Pedido amazonense e a reação do STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Santarém (PA) registra casos de intoxicação por fumaça e decreta situação de emergência",
+     "url": "https://revistaoeste.com/brasil/santarem-pa-registra-casos-de-intoxicacao-por-fumaca-e-decreta-situacao-de-emergencia/",
+     "angulo": "Decreto que proíbe o uso do fogo e a resposta do governo do Pará.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Amazonas pede no STF que Pará adote medidas emergenciais contra queimadas",
+     "url": "https://jovempan.com.br/brasil/amazonas-pede-no-stf-que-para-adote-medidas-emergenciais-contra-queimadas/",
+     "angulo": "Ação do Amazonas no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Após previsão de corte de 90% na verba para 2027, governador do AM diz que vai rever orçamento para combate às queimadas",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/apos-previsao-de-corte-de-90percent-na-verba-para-2027-governador-do-am-diz-que-vai-rever-orcamento-para-combate-as-queimadas.ghtml",
+     "angulo": "Governador do AM recua de corte de 90% no orçamento contra queimadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "temporal-poe-juiz-de-fora-em-alerta-maximo-e-matias-barbosa-em-crise",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Temporal põe Juiz de Fora em alerta máximo e Matias Barbosa (MG) em emergência",
+   "lide": "Chuvas fortes na madrugada de domingo provocaram alagamentos e deslizamentos na Zona da Mata mineira e no sul fluminense. O Inmet mantém alertas para 11 estados.",
+   "fatos": [
+    {
+     "texto": "Juiz de Fora entrou no nível mais alto do plano de contingência para deslizamentos.",
+     "base": "2 fontes independentes (Agência Brasil, O Globo)"
+    },
+    {
+     "texto": "Matias Barbosa decretou situação de emergência e suspendeu as aulas.",
+     "base": "4 fontes independentes (O Globo, Agência Brasil, CNN Brasil, Estado de Minas)"
+    },
+    {
+     "texto": "O Inmet emitiu alertas de chuvas intensas e risco de alagamentos para áreas de 11 estados.",
+     "base": "3 fontes independentes (Agência Brasil, InfoMoney, Diário do Poder)"
+    },
+    {
+     "texto": "Até a tarde de domingo, a Folha e a Agência Brasil não registravam mortes ou desabrigados em Minas.",
+     "base": "2 fontes independentes (Folha, Agência Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Uma chuva de 100 mm causou uma morte e interditou rodovias em Engenheiro Paulo de Frontin (RJ).",
+     "quem": "g1"
+    },
+    {
+     "texto": "Dezembro deve ter chuva acima da média no centro-sul.",
+     "quem": "Previsão citada pela CNN Brasil"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Volume de chuva em Juiz de Fora.",
+     "rotulo": "Contraditório",
+     "explicacao": "O Globo informa 117 mm em cerca de três horas; a Agência Brasil fala em 17 mm em três horas. A diferença parece erro de digitação, mas não foi corrigida até a coleta.",
+     "onde_circula": "O Globo, Agência Brasil"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Inundações em Minas: cidades têm estado de alerta e decreto de emergência após temporal; veja imagens",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/11/29/inundacoes-no-sul-de-minas-cidades-tem-estado-de-alerta-e-decreto-de-emergencia-apos-temporal-veja-imagens.ghtml",
+     "angulo": "Nível 5 em Juiz de Fora e emergência em Matias Barbosa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Tempestade coloca Juiz de Fora (MG) em alerta máximo",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tempestade-coloca-juiz-de-fora-mg-em-alerta-maximo",
+     "angulo": "Ocorrências e alerta máximo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Matias Barbosa decreta emergência após chuvas provocarem inundações",
+     "url": "https://www.brasil247.com/sudeste/matias-barbosa-decreta-emergencia-apos-chuvas-provocarem-inundacoes/",
+     "angulo": "Decreto após inundações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Enchentes deixam moradores de JF ilhados e cidade de MG decreta emergência",
+     "url": "https://www.metropoles.com/minas-gerais/enchentes-deixam-moradores-de-jf-ilhados-e-cidade-de-mg-decreta-emergencia",
+     "angulo": "Moradores ilhados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Chuva provoca desabamento de casa, arrasta homem e destrói ponte em Andradas (MG)",
+     "url": "https://terrabrasilnoticias.com/2026/11/chuva-provoca-desabamento-de-casa-arrasta-homem-e-destroi-ponte-em-andradas-mg/",
+     "angulo": "Estragos em Andradas (MG).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Chuvas provocam inundações e deslizamentos em MG",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/11/chuvas-provocam-inundacoes-e-deslizamentos-em-mg.shtml",
+     "angulo": "Sem mortes registradas até a tarde.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Temporal provoca alagamentos e deslizamentos em Juiz de Fora",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/temporal-provoca-alagamentos-e-deslizamentos-em-juiz-de-fora",
+     "angulo": "Imagens dos alagamentos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "VÍDEO: Chuva forte de 100 mm causa morte, alagamentos e interdições de rodovias em Engenheiro Paulo de Frontin",
+     "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/29/chuva-forte-de-100-mm-causa-morte-alagamentos-e-interdicoes-de-rodovias-em-engenheiro-paulo-de-frontin.ghtml",
+     "angulo": "Morte e interdições no sul fluminense.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "estadodeminas",
+     "titulo": "Matias Barbosa decreta situação de emergência após temporal e alagamentos",
+     "url": "https://www.em.com.br/gerais/2026/11/7546268-matias-barbosa-decreta-situacao-de-emergencia-apos-temporal-e-alagamentos.html",
+     "angulo": "Decreto na Zona da Mata.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Municípios da Zona da Mata Mineira são atingidos por fortes chuvas",
+     "url": "https://revistaoeste.com/brasil/municipios-da-zona-da-mata-mineira-sao-atingidos-por-fortes-chuvas/",
+     "angulo": "Panorama das cidades atingidas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Chuva forte coloca 11 estados em alerta; Inmet prevê risco de alagamentos",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/chuva-forte-coloca-11-estados-em-alerta-inmet-preve-risco-de-alagamentos",
+     "angulo": "Alerta do Inmet.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-encerra-conversa-com-netanyahu-sem-acordo-de-governo",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Eisenkot encerra conversa com Netanyahu sem acordo para governo de unidade em Israel",
+   "lide": "Netanyahu e Gadi Eisenkot se reuniram por duas horas e relataram 'divergências profundas'; uma reunião prevista entre as equipes foi cancelada. Eisenkot, encarregado de formar governo, deixou aberta a entrada do Likud numa coalizão.",
+   "continua": {
+    "data": "2026-11-29",
+    "id": "netanyahu-oferece-rodizio-a-eisenkot-que-seria-premie-primeiro",
+    "titulo": "Netanyahu oferece a Eisenkot rodízio no cargo de premiê, com o rival governando primeiro"
+   },
+   "fatos": [
+    {
+     "texto": "Netanyahu e Eisenkot se reuniram no domingo (29) para discutir um governo de unidade e saíram citando 'divergências profundas'.",
+     "base": "3 fontes independentes (O Globo, Estadão, Le Monde)"
+    },
+    {
+     "texto": "Não há novas conversas marcadas; uma reunião entre as equipes de negociação foi cancelada.",
+     "base": "2 fontes independentes (BBC, Le Monde)"
+    },
+    {
+     "texto": "Eisenkot encerrou as conversas sem acordo, mas deixou aberta a possibilidade de o Likud integrar o governo.",
+     "base": "2 fontes independentes (AFP, Washington Post)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Eisenkot está perto de fechar uma coalizão que tire Netanyahu do poder.",
+     "quem": "Washington Post e Fox News"
+    },
+    {
+     "texto": "A proposta de rodízio de Netanyahu foi uma manobra enganosa.",
+     "quem": "Opositores ouvidos pela CartaCapital"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Após reunião, Eisenkot e Netanyahu expressam 'divergências profundas' para formar governo de unidade",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/11/29/primeira-reuniao-de-netanyahu-com-einsenkot-comeca-com-revisao-da-situacao-de-seguranca.ghtml",
+     "angulo": "Divergências após a reunião.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Netanyahu's push for unity government collapses in Israel",
+     "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+     "angulo": "Colapso da oferta de Netanyahu.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Tentativa de formar governo de unidade fracassa em Israel",
+     "url": "https://www.cartacapital.com.br/mundo/reuniao-entre-netanyahu-e-eisenkot-para-formacao-de-governo-de-unidade-em-israel-termina-sem-acordo/",
+     "angulo": "Rodízio visto como manobra pela oposição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "🔴 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+     "angulo": "Porta aberta ao Likud.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Eisenkot esfria perspectiva de governo com Netanyahu após reunião",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/eisenkot-esfria-perspectiva-de-governo-com-netanyahu-apos-reuniao.shtml",
+     "angulo": "Eisenkot minimiza chances de acordo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "Eisenkot calls off talks to form Israeli government with Netanyahu after meeting",
+     "url": "https://www.washingtonpost.com/world/2026/11/29/cusp-forming-new-israeli-government-eisenkot-meets-with-netanyahu/",
+     "angulo": "Eisenkot perto de coalizão sem Netanyahu.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Netanyahu e Eisenkot se reúnem em Israel para discutir formação do novo governo",
+     "url": "https://jovempan.com.br/mundo/netanyahu-e-eisenkot-se-reunem-em-israel-para-discutir-formacao-do-novo-governo/",
+     "angulo": "Contexto do rodízio proposto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "En Israël, de « profondes divergences » persistent entre Benyamin Nétanyahou et Gadi Eisenkot sur un gouvernement d’union",
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-de-profondes-divergences-persistent-entre-benyamin-netanyahou-et-gadi-eisenkot-sur-un-gouvernement-d-union_6816327_3211.html",
+     "angulo": "Cancelamento da reunião das equipes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Sem novas conversas marcadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Morre Eunício Oliveira, ex-presidente do Senado e ex-ministro de Lula, aos 74 anos",
+   "lide": "O deputado federal Eunício Oliveira (MDB-CE) morreu no domingo (29) em Brasília, após meses de tratamento contra leucemia. Ele presidiu o Senado e o Congresso de 2017 a 2019 e foi ministro das Comunicações no primeiro governo Lula.",
+   "fatos": [
+    {
+     "texto": "Eunício Oliveira morreu aos 74 anos em Brasília no domingo (29).",
+     "base": "4 fontes independentes (Folha, O Globo, Estadão, Metrópoles)"
+    },
+    {
+     "texto": "Ele tratava uma leucemia e mielodisplasia havia meses e estava internado no Sírio-Libanês de Brasília.",
+     "base": "3 fontes independentes (Metrópoles, Antagonista, Conexão Política)"
+    },
+    {
+     "texto": "Presidiu o Senado e o Congresso de 2017 a 2019 e foi ministro das Comunicações no primeiro governo Lula.",
+     "base": "3 fontes independentes (Jovem Pan, Estadão, Agência Senado)"
+    },
+    {
+     "texto": "Davi Alcolumbre decretou três dias de luto oficial no Senado e anunciou velório no Salão Negro do Congresso.",
+     "base": "Agência Senado (nota oficial); também Antagonista e SBT"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Morre o deputado Eunício Oliveira, que presidiu o Senado e foi ministro de Lula",
+     "url": "https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml",
+     "angulo": "Trajetória no Senado e no governo Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
+     "url": "https://jovempan.com.br/politica/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos/",
+     "angulo": "Período à frente do Congresso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado",
+     "url": "https://revistaforum.com.br/politica/morre-eunicio-oliveira/",
+     "angulo": "Cargos no MDB e no governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "agenciasenado",
+     "titulo": "Davi lamenta morte de Eunício e anuncia três dias de luto no Senado",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/11/29/davi-lamenta-morte-de-eunicio-e-anuncia-tres-dias-de-luto-no-senado",
+     "angulo": "Nota de Alcolumbre e luto oficial.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Morre o deputado federal Eunício Oliveira, ex-presidente do Senado",
+     "url": "https://www.metropoles.com/brasil/morre-o-deputado-federal-eunicio-oliveira-aos-74-anos",
+     "angulo": "Tratamento contra a leucemia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Eunício Oliveira será velado no Congresso; Alcolumbre decreta três dias de luto oficial",
+     "url": "https://oantagonista.com.br/brasil/eunicio-oliveira-sera-velado-no-congresso-alcolumbre-decreta-tres-dias-de-luto-oficial/",
+     "angulo": "Velório e luto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Morre, aos 74 anos, deputado Eunício Oliveira, ex-presidente do Senado",
+     "url": "https://atarde.com.br/politica/morre-aos-74-anos-deputado-eunicio-oliveira-ex-presidente-do-senado-1411105",
+     "angulo": "Origem no interior do Ceará.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado",
+     "url": "https://www.estadao.com.br/politica/morre-eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado/",
+     "angulo": "Confirmação pelo gabinete.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "paquistao-envia-tropas-a-arabia-saudita-apos-ataques-houthis",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Paquistão envia tropas à Arábia Saudita após ataques houthis; coalizão pede negociação",
+   "lide": "O Paquistão anunciou o envio de soldados para reforçar a defesa saudita, enquanto houthis e a coalizão liderada por Riad trocam ataques a portos no Mar Vermelho. A coalizão disse que a guerra no Iêmen pode acabar 'amanhã' se os houthis aceitarem o plano da ONU.",
+   "fatos": [
+    {
+     "texto": "As Forças Armadas do Paquistão anunciaram o envio de tropas para reforçar a defesa da Arábia Saudita; o número não foi divulgado.",
+     "base": "4 fontes independentes (AFP, NYT, Euronews, Bloomberg)"
+    },
+    {
+     "texto": "A coalizão liderada pela Arábia Saudita confirmou ataque ao porto de Ras Isa, controlado pelos houthis.",
+     "base": "2 fontes independentes (Le Monde, BBC)"
+    },
+    {
+     "texto": "Os houthis disseram ter atacado instalações de gás e o porto de Jeddah; o governo saudita não confirmou.",
+     "base": "2 fontes independentes (BBC, SBT)"
+    },
+    {
+     "texto": "O porta-voz da coalizão, Turki al-Maliki, disse que a guerra 'pode acabar amanhã' se os houthis voltarem às negociações.",
+     "base": "2 fontes independentes (Al Jazeera, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Os houthis avançam sobre Áden, sede provisória do governo e principal centro de ajuda humanitária do Iêmen.",
+     "quem": "Al Jazeera"
+    },
+    {
+     "texto": "Uma proposta de paz foi enviada a Omã para mediação com a Arábia Saudita.",
+     "quem": "Dirigente houthi, segundo a Al Jazeera"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "A escalada ameaça portos e refinarias no Mar Vermelho, com reflexo no preço do petróleo e do frete; a cobertura brasileira foi pequena (CNN Brasil, SBT).",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "nyt",
+     "titulo": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+     "angulo": "Apoio de aliados à Arábia Saudita.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+     "url": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+     "angulo": "Risco para o centro de ajuda humanitária.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Guerra no Iêmen pode acabar “amanhã” se Houthis negociarem, diz porta-voz",
+     "url": "https://www.cnnbrasil.com.br/internacional/guerra-no-iemen-pode-acabar-amanha-se-houthis-negociarem-diz-porta-voz/",
+     "angulo": "Fala do porta-voz da coalizão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+     "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+     "angulo": "Ameaça houthi a portos do Mar Vermelho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
+     "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+     "angulo": "Mudança na segurança regional.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Houthis afirmam ter atacado porto na Arábia Saudita",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/houthis-afirmam-ter-atacado-porto-na-arabia-saudita",
+     "angulo": "Alegação houthi não confirmada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Pakistan Deploys Troops to Saudi Arabia as Houthi Attacks Mount",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/pakistan-deploys-troops-to-saudi-arabia-as-houthi-attacks-mount",
+     "angulo": "Laços entre Paquistão e Riad.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+     "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Ataques cruzados a portos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Au Yémen, la coalition antihouthiste dirigée par Riyad confirme avoir frappé le port de Ras Isa",
+     "url": "https://www.lemonde.fr/international/article/2026/11/29/au-yemen-la-coalition-antihouthiste-dirigee-par-riyad-confirme-avoir-frappe-le-port-de-ras-isa_6816386_3210.html",
+     "angulo": "Confirmação do ataque a Ras Isa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara",
+   "editoria": "Ciência",
+   "escopo": "brasil",
+   "titulo": "Foguete sul-coreano é lançado com sucesso de Alcântara após duas missões frustradas",
+   "lide": "O foguete suborbital SEBIT#2, da empresa sul-coreana Innospace, voou do Centro de Lançamento de Alcântara (MA) em operação comercial coordenada pela FAB. É o primeiro sucesso da empresa na base, que tem nova janela de lançamento até 11 de dezembro.",
+   "fatos": [
+    {
+     "texto": "A FAB concluiu o lançamento do SEBIT#2, da Innospace, no Centro de Lançamento de Alcântara, na tarde de domingo (29).",
+     "base": "4 fontes independentes (Agência Brasil, g1, Folha, CNN Brasil)"
+    },
+    {
+     "texto": "O voo atingiu 28,6 km de altitude, percorreu 90,7 km na horizontal e durou 213 segundos.",
+     "base": "FAB (nota oficial citada pela Agência Brasil)"
+    },
+    {
+     "texto": "O lançamento ocorre depois de duas missões frustradas da empresa em Alcântara; num teste em agosto, o voo foi interrompido por desvio de trajetória.",
+     "base": "2 fontes independentes (g1, SBT)"
+    },
+    {
+     "texto": "A base tem janela disponível para novos lançamentos até 11 de dezembro.",
+     "base": "2 fontes independentes (CNN Brasil, SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O teste validou melhorias nos sistemas de propulsão e controle de voo.",
+     "quem": "FAB e Innospace, segundo a CNN Brasil"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao",
+     "angulo": "Dados do voo divulgados pela FAB.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Foguete sul-coreano é lançado com sucesso em Alcântara",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/foguete-sul-coreano-e-lancado-com-sucesso-em-alcantara",
+     "angulo": "Lembra a falha de agosto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Foguete sul-coreano tem voo de teste bem-sucedido em Alcântara após duas missões frustradas",
+     "url": "https://g1.globo.com/ma/maranhao/noticia/2026/11/29/foguete-sul-coreano-tem-voo-de-teste-bem-sucedido-em-alcantara-apos-duas-missoes-frustradas.ghtml",
+     "angulo": "Sucesso após duas missões frustradas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Foguete sul-coreano é lançado com sucesso em Alcântara; teste validou propulsão e controle de voo; nova operação ocorre em dezembro",
+     "url": "https://www.cnnbrasil.com.br/ciencia/foguete-sul-coreano-e-lancado-com-sucesso-em-alcantara-teste-validou-propulsao-e-controle-de-voo-nova-operacao-ocorre-em-dezembro/",
+     "angulo": "O que foi testado e a nova janela.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Foguete sul-coreano é lançado em teste em Alcântara (MA)",
+     "url": "https://www1.folha.uol.com.br/ciencia/2026/11/foguete-sul-coreano-e-lancado-em-teste-em-alcantara-ma.shtml",
+     "angulo": "Confirmação da FAB.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Teste do SEBIT: base de Alcântara lança novo foguete sul-coreano; saiba como foi",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/11/29/teste-do-sebit-base-de-alcantara-lanca-novo-foguete-sul-coreano-saiba-como-foi.ghtml",
+     "angulo": "Atraso no horário e histórico do modelo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão",
+     "url": "https://www.band.com.br/nacional/ma/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao",
+     "angulo": "Coordenação da FAB com a AEB.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "pluxee-cancela-cartoes-virtuais-apos-acesso-indevido-a-sistemas",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Pluxee cancela cartões virtuais de vale-refeição após acesso indevido a seus sistemas",
+   "lide": "A Pluxee, ex-Sodexo Benefícios, confirmou que um acesso não autorizado em 25 de novembro expôs CPFs e números de cartões de clientes. A empresa cancelou cartões virtuais e depois liberou a emissão de novos.",
+   "fatos": [
+    {
+     "texto": "A Pluxee identificou acesso não autorizado a parte de seus sistemas no Brasil em 25 de novembro.",
+     "base": "3 fontes independentes (Folha, Valor, Agência Brasil)"
+    },
+    {
+     "texto": "A empresa cancelou preventivamente cartões virtuais de usuários.",
+     "base": "4 fontes independentes (O Globo, InfoMoney, Agência Brasil, SBT)"
+    },
+    {
+     "texto": "Foram expostos CPF e número do cartão; senhas e cartões físicos não foram afetados, segundo a empresa.",
+     "base": "2 fontes independentes (Folha, SBT)"
+    },
+    {
+     "texto": "No domingo (29), a Pluxee liberou a criação de novos cartões virtuais.",
+     "base": "Estadão (nota da empresa)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A empresa ainda levanta o número de clientes afetados.",
+     "quem": "Pluxee, segundo o Valor"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Pluxee sofre incidente de segurança envolvendo CPFs e dados de cartões de clientes",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/11/pluxee-sofre-incidente-de-seguranca-envolvendo-cpfs-e-dados-de-cartoes-de-clientes.shtml",
+     "angulo": "CPFs e dados de cartões expostos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Pluxee cancela cartões virtuais após identificar acesso indevido a seus sistemas no Brasil",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/11/29/pluxee-cancela-cartoes-virtuais-apos-identificar-acesso-indevido-a-seus-sistemas-no-brasil.ghtml",
+     "angulo": "Suspensão de operações online.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Pluxee cancela cartões virtuais após acesso indevido a seus sistemas no Brasil",
+     "url": "https://www.infomoney.com.br/minhas-financas/pluxee-cancela-cartoes-virtuais-apos-acesso-indevido-a-seus-sistemas-no-brasil/",
+     "angulo": "Relatos de usuários sem o cartão digital.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
+     "angulo": "Comunicado da empresa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Pluxee cancela cartões virtuais após invasão em sistemas",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/pluxee-cancela-cartoes-virtuais-apos-invasao-em-sistemas",
+     "angulo": "O que foi e o que não foi afetado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Pluxee libera criação de novos cartões virtuais após cancelamentos por invasão de sistema",
+     "url": "https://www.estadao.com.br/economia/pluxee-libera-criacao-de-novos-cartoes-virtuais-apos-cancelamentos-por-invasao-de-sistema/",
+     "angulo": "Volta da emissão de cartões virtuais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-29"
+    }
+   ]
+  }
+ ]
+}
