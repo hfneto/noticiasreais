@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-11-30T08:59:38+00:00",
+ "atualizado_em": "2026-12-01T09:00:27+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-01",
+   "arquivo": "data/edicoes/2026-12-01.json",
+   "historias": 9,
+   "gerado_em": "2026-12-01T06:00:27-03:00",
+   "manchete": "Lula anuncia Alckmin como ministro da Segurança Pública, pasta que ainda será criada"
+  },
   {
    "data": "2026-11-30",
    "arquivo": "data/edicoes/2026-11-30.json",

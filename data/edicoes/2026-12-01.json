@@ -1,0 +1,1373 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-01",
+ "gerado_em": "2026-12-01T06:00:27-03:00",
+ "historias": [
+  {
+   "id": "lula-anuncia-alckmin-como-ministro-da-seguranca-publica",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Lula anuncia Alckmin como ministro da Segurança Pública, pasta que ainda será criada",
+   "lide": "O Planalto oficializou o vice-presidente Geraldo Alckmin (PSB) no comando do Ministério da Segurança Pública do quarto mandato de Lula, com foco em crime organizado, facções e milícias. A pasta depende da promulgação da PEC da Segurança.",
+   "continua": {
+    "data": "2026-11-29",
+    "id": "alckmin-aceita-seguranca-publica-e-lula-defende-trabuco-em-live",
+    "titulo": "Alckmin aceita o Ministério da Segurança Pública, e Lula defende Trabuco diante de críticas da esquerda"
+   },
+   "fatos": [
+    {
+     "texto": "Lula anunciou na segunda-feira (30) que Alckmin comandará o Ministério da Segurança Pública no próximo mandato.",
+     "base": "4 fontes independentes (Folha, g1, Agência Brasil, CNN Brasil)"
+    },
+    {
+     "texto": "O ministério ainda será criado, após a promulgação da PEC da Segurança aprovada pelo Congresso.",
+     "base": "3 fontes independentes (Folha, CNN Brasil, DW Brasil)"
+    },
+    {
+     "texto": "O presidente do PL, Valdemar Costa Neto, elogiou a escolha e chamou Alckmin de 'homem sério'.",
+     "base": "3 fontes independentes (Estadão, Jovem Pan, SBT)"
+    },
+    {
+     "texto": "Davi Alcolumbre, presidente do Senado, cumprimentou Alckmin e disse que o Congresso estará à disposição.",
+     "base": "3 fontes independentes (Agência Senado, g1, Metrópoles)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A nomeação fortalece Alckmin para disputar a sucessão de Lula em 2030.",
+     "quem": "O Globo e Jovem Pan"
+    },
+    {
+     "texto": "Lula fez uma jogada de alto risco ao entregar a Segurança ao vice.",
+     "quem": "Bolsonaristas ouvidos pela Folha"
+    },
+    {
+     "texto": "Os governos de Alckmin em São Paulo foram marcados pelo avanço do PCC e pelo aumento da letalidade policial.",
+     "quem": "Nexo (análise)"
+    },
+    {
+     "texto": "Os homicídios caíram em São Paulo nos 14 anos em que Alckmin governou o estado.",
+     "quem": "g1, com dados do período"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Lula cumpre a promessa de campanha de criar o ministério e põe um nome experiente para integrar polícias e enfrentar facções.",
+    "oposicao": "Bolsonaristas lembram a expansão do PCC nos governos de Alckmin e veem risco político; Valdemar, porém, elogiou a escolha."
+   },
+   "visao_de_fora": "A Bloomberg tratou a nomeação como aposta de Lula num aliado próximo para cumprir a promessa de endurecer o combate ao crime organizado.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula anuncia Alckmin como ministro da Segurança Pública",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/11/lula-anuncia-alckmin-como-ministro-da-seguranca-publica.shtml",
+     "angulo": "Anúncio e a condição da PEC.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Lula confirma Alckmin como ministro da Segurança Pública",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-confirma-alckmin-como-ministro-da-seguranca-publica/",
+     "angulo": "Confirmação para 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "nexo",
+     "titulo": "Alckmin: o histórico e as projeções na segurança pública",
+     "url": "https://www.nexojornal.com.br/expresso/2026/11/30/geraldo-alckmin-ministro-seguranca-publica-governo-lula",
+     "angulo": "PCC e letalidade policial nos governos de Alckmin.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula oficializa Alckmin como ministro da Segurança Pública",
+     "url": "https://jovempan.com.br/politica/lula-oficializa-alckmin-como-ministro-da-seguranca-publica/",
+     "angulo": "Estratégia contra o crime e visibilidade para 2030.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Lula confirma Alckmin no comando do Ministério da Segurança e dá força para vice se cacifar na disputa pela sucessão em 2030",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/11/30/lula-confirma-alckmin-no-ministerio-da-seguranca.ghtml",
+     "angulo": "Efeito na sucessão de 2030.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Alckmin na Segurança: mais um acerto do governo Lula 4",
+     "url": "https://www.brasil247.com/blog/alckmin-na-seguranca-mais-um-acerto-do-governo-lula-4/",
+     "angulo": "Coluna que elogia a escolha.",
+     "tipo": "opiniao",
+     "enquadramento": "pro_governo",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Bolsonaristas veem governo Lula correndo risco com nomeação de Alckmin para Segurança",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/11/bolsonaristas-veem-governo-lula-correndo-risco-com-nomeacao-de-alckmin-para-seguranca.shtml",
+     "angulo": "Leitura da oposição sobre o risco.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Em 14 anos à frente do governo de SP, Alckmin lidou com facções criminosas; homicídios caíram no período",
+     "url": "https://g1.globo.com/politica/noticia/2026/11/30/no-governo-de-sp-por-14-anos-alckmin-combateu-acoes-de-faccoes-criminosas-e-reduziu-indices-de-homicidios-no-estado.ghtml",
+     "angulo": "Histórico de Alckmin com facções e homicídios.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Presidente do PL elogia Trabuco na Fazenda e Alckmin na Segurança e diz querer conversar com Lula",
+     "url": "https://www.estadao.com.br/politica/presidente-do-pl-elogia-trabuco-na-fazenda-e-alckmin-na-seguranca-e-diz-querer-conversar-com-lula/",
+     "angulo": "Valdemar elogia Alckmin e Trabuco.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Lula confirma Geraldo Alckmin como ministro da Segurança Pública",
+     "url": "https://www.cartacapital.com.br/politica/lula-confirma-geraldo-alckmin-como-ministro-da-seguranca-publica/",
+     "angulo": "Convite formalizado no Planalto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Lula Picks His Vice President to Lead Crime-Fighting Push",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/lula-picks-his-vice-president-to-lead-crime-fighting-push",
+     "angulo": "Visão estrangeira da nomeação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Alckmin vai comandar o Ministério da Segurança Pública",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica",
+     "angulo": "Detalhes do novo mandato.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "trabuco-inicia-transicao-na-fazenda-com-divida-em-83-7-do-pib",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Trabuco inicia transição na Fazenda com dívida bruta em 83,7% do PIB, maior em cinco anos",
+   "lide": "O futuro ministro Luiz Carlos Trabuco conversou com Dario Durigan e com o líder do PT na Câmara, onde parte da bancada resiste a um novo ajuste fiscal. No mesmo dia, o Banco Central informou que a dívida bruta chegou a 83,7% do PIB em outubro.",
+   "continua": {
+    "data": "2026-11-27",
+    "id": "trabuco-aceita-a-fazenda-e-bolsa-sobe-6-mas-bancada-do-pt-resiste",
+    "titulo": "Trabuco aceita comandar a Fazenda no Lula 4; Bolsa sobe 6% e bancada do PT resiste"
+   },
+   "fatos": [
+    {
+     "texto": "Trabuco e o atual ministro, Dario Durigan, conversaram por telefone no fim de semana e começaram a transição da pasta.",
+     "base": "2 fontes independentes (Folha, O Globo)"
+    },
+    {
+     "texto": "Os dois devem se encontrar em São Paulo nesta terça (1º), em almoço da Febraban.",
+     "base": "2 fontes independentes (Estadão, Fórum)"
+    },
+    {
+     "texto": "O líder do PT na Câmara, Pedro Uczai, conversou com Trabuco em meio à insatisfação de parte da bancada com o ajuste fiscal.",
+     "base": "3 fontes independentes (Folha, Estadão, Brasil 247)"
+    },
+    {
+     "texto": "A dívida bruta do setor público foi a 83,7% do PIB (R$ 11,3 trilhões) em outubro, ante 82,9% em setembro.",
+     "base": "Banco Central (dado oficial divulgado pelo g1)"
+    },
+    {
+     "texto": "A dívida pública federal cresceu R$ 117,6 bilhões em outubro e chegou a R$ 9,5 trilhões.",
+     "base": "Tesouro Nacional (dado oficial citado por g1 e SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A escolha de Trabuco foi 'um golpe de mestre'.",
+     "quem": "Roberto Campos Neto, ex-presidente do BC, ao O Globo"
+    },
+    {
+     "texto": "A indicação repete o erro de Dilma ao chamar Joaquim Levy em 2015.",
+     "quem": "Deputado Lindbergh Farias (PT-RJ), segundo a CNN Brasil"
+    },
+    {
+     "texto": "Trabuco vai ajudar a baixar os juros sem cortar direitos sociais.",
+     "quem": "Guido Mantega, ao Brasil 247"
+    },
+    {
+     "texto": "Trabuco terá de negociar o ajuste com um Congresso adverso.",
+     "quem": "Gazeta do Povo (análise)"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Trabuco virou réu por corrupção no caso Carf.",
+     "rotulo": "Falta contexto",
+     "explicacao": "A ação penal citada nas postagens foi arquivada por falta de provas, o que os vídeos omitem.",
+     "onde_circula": "redes sociais",
+     "checagem": [
+      {
+       "nome": "Estadão Verifica",
+       "url": "https://www.estadao.com.br/estadao-verifica/postagem-omite-que-acao-penal-contra-trabuco-foi-arquivada-por-falta-de-provas/"
+      }
+     ]
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Ministros e aliados dizem que Trabuco dá credibilidade para reduzir juros sem corte social e comparam a escolha à de Meirelles no primeiro governo Lula.",
+    "oposicao": "Caiado elogiou a escolha, mas questionou se Trabuco terá autonomia; a direita destaca a dívida em alta e o Congresso pouco disposto a aprovar o ajuste."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Trabuco conversa com líder do PT na Câmara em meio a críticas a ajuste fiscal",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/11/trabuco-conversa-com-lider-do-pt-na-camara-em-meio-a-criticas-a-ajuste-fiscal.shtml",
+     "angulo": "Resistência da bancada petista ao ajuste.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Trabuco terá de dialogar com um Congresso adverso para aprovar plano de ajuste fiscal",
+     "url": "https://www.gazetadopovo.com.br/republica/trabuco-tera-de-dialogar-com-um-congresso-adverso-para-aprovar-plano-de-ajuste-fiscal/",
+     "angulo": "Dificuldade de aprovar o ajuste no Congresso.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Dívida pública avança e vai a 83,7% do PIB em outubro; o maior valor em cinco anos",
+     "url": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml",
+     "angulo": "Dado do BC sobre a dívida bruta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Guido Mantega: “Trabuco vai ajudar a baixar os juros mais rapidamente”",
+     "url": "https://www.brasil247.com/entrevistas/guido-mantega-trabuco-vai-ajudar-a-baixar-os-juros-mais-rapidamente/",
+     "angulo": "Mantega diz que Trabuco ajuda a baixar juros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Trabuco na Fazenda foi 'golpe de mestre', diz Campos Neto, ex-presidente do Banco Central",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/11/30/trabuco-na-fazenda-foi-golpe-de-mestre-diz-campos-neto.ghtml",
+     "angulo": "Campos Neto elogia a escolha.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Análise: Lindbergh Farias dobra aposta contra ajuste fiscal",
+     "url": "https://www.cnnbrasil.com.br/politica/analise-lindbergh-farias-dobra-aposta-contra-ajuste-fiscal/",
+     "angulo": "Crítica interna no PT ao ajuste.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Trabuco e Durigan se encontram em São Paulo nesta terça e devem discutir PEC de contenção de gastos",
+     "url": "https://www.estadao.com.br/economia/trabuco-e-durigan-se-encontram-em-sao-paulo-nesta-terca-e-devem-discutir-pec-de-contencao-de-gastos/",
+     "angulo": "Encontro deve tratar da PEC de contenção de gastos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "estadaoverifica",
+     "titulo": "Postagem omite que ação penal contra Trabuco foi arquivada por falta de provas",
+     "url": "https://www.estadao.com.br/estadao-verifica/postagem-omite-que-acao-penal-contra-trabuco-foi-arquivada-por-falta-de-provas/",
+     "angulo": "Checagem de postagem sobre o caso Carf.",
+     "tipo": "checagem",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Caiado elogia Trabuco na Fazenda, mas questiona autonomia",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/caiado-elogia-trabuco-para-a-fazenda-mas-questiona-autonomia",
+     "angulo": "Caiado questiona a autonomia do futuro ministro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
+     "url": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Comparação com Levy em 2015.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Com Trabuco na Fazenda, PT resiste a ceder ministérios ao Centrão",
+     "url": "https://revistaoeste.com/politica/com-trabuco-na-fazenda-pt-resiste-a-ceder-ministerios-ao-centrao/",
+     "angulo": "Disputa por cargos com o Centrão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Após euforia do mercado, Trabuco terá desafios com juros, emprego e Previdência",
+     "url": "https://iclnoticias.com.br/economia/apos-euforia-do-mercado-trabuco-tera/",
+     "angulo": "Desafios com juros, emprego e Previdência.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "brasil-cria-3-mil-vagas-formais-em-outubro-pior-resultado-desde-2020",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Brasil cria só 3,3 mil vagas formais em outubro, pior resultado para o mês desde 2020",
+   "lide": "O Novo Caged registrou saldo de 3.271 empregos com carteira assinada em outubro, queda de 96% sobre o mesmo mês de 2025. O ministro do Trabalho culpou os juros altos, e o mercado passou a apostar em cortes mais rápidos da Selic.",
+   "fatos": [
+    {
+     "texto": "O saldo de empregos formais em outubro foi de 3.271 vagas, o pior resultado para o mês desde o início do Novo Caged, em 2020.",
+     "base": "Ministério do Trabalho (Novo Caged); também Folha, O Globo e Gazeta do Povo"
+    },
+    {
+     "texto": "O resultado é 96% menor que o de outubro de 2025.",
+     "base": "2 fontes independentes (Folha, Oeste)"
+    },
+    {
+     "texto": "De janeiro a outubro de 2026 foram criadas cerca de 1,26 milhão de vagas formais.",
+     "base": "Ministério do Trabalho (Novo Caged), citado por Brasil 247"
+    },
+    {
+     "texto": "O ministro Luiz Marinho atribuiu a desaceleração aos juros elevados.",
+     "base": "3 fontes independentes (Folha, CNN Brasil, Gazeta do Povo)"
+    },
+    {
+     "texto": "Os juros futuros caíram depois da divulgação, com apostas de cortes da Selic.",
+     "base": "2 fontes independentes (Valor, Band)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O dado expõe uma diferença entre o Caged e a PNAD, que mostra desemprego na mínima histórica.",
+     "quem": "O Globo (análise)"
+    },
+    {
+     "texto": "O mercado de trabalho formal pode piorar nos próximos meses.",
+     "quem": "Economistas ouvidos pela Folha"
+    },
+    {
+     "texto": "Parte dos desligamentos foi de pedidos voluntários antes do fim do ano.",
+     "quem": "Subsecretária do Ministério do Trabalho, segundo a Veja"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quanto o mercado esperava para outubro.",
+     "rotulo": "Contraditório",
+     "explicacao": "O SBT cita expectativa de 77,5 mil vagas; a Band fala em 70 mil. As medianas vêm de levantamentos diferentes, mas ambas ficam muito acima do resultado.",
+     "onde_circula": "SBT, Band"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "O governo atribui a freada aos juros do Banco Central e destaca o saldo de 1,26 milhão de vagas no ano.",
+    "oposicao": "Veículos de oposição enfatizam o pior outubro da série e a desaceleração da economia no fim do mandato."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Brasil tem pior outubro para emprego formal; ministro culpa juros e economistas veem risco de piora",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/11/brasil-registra-3271-novos-empregos-em-outubro-e-tem-pior-mes-em-serie-iniciada-em-2020.shtml",
+     "angulo": "Saldo, culpa nos juros e risco de piora.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Brasil cria 3,2 mil vagas em outubro, pior resultado desde 2020; ministro culpa juros",
+     "url": "https://www.gazetadopovo.com.br/economia/brasil-cria-32-mil-empregos-em-outubro-pior-resultado-desde-2020-ministro-culpa-juros/",
+     "angulo": "Pior resultado desde 2020 e a explicação de Marinho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Brasil abre 1,26 milhão de vagas formais nos primeiros dez meses de 2026",
+     "url": "https://www.brasil247.com/economia/brasil-abre-126-milhao-de-vagas-formais-nos-primeiros-dez-meses-de-2026/",
+     "angulo": "Destaca o acumulado do ano, não o saldo de outubro.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Caged cria apenas 3 mil vagas em outubro e expõe diferença em relação aos dados da PNAD. Entenda",
+     "url": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/11/caged-cria-apenas-3-mil-vagas-em-outubro-e-expoe-diferenca-em-relacao-aos-dados-da-pnad-entenda.ghtml",
+     "angulo": "Contraste com a PNAD.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Brasil tem o pior outubro na criação de empregos com carteira assinada desde 2020",
+     "url": "https://revistaoeste.com/economia/empregos-com-carteira-assinada-outubro-2026/",
+     "angulo": "Queda de 96% sobre 2025.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Caged: criação de empregos despenca para 3 mil em outubro",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/caged-criacao-de-empregos-despenca-para-3-mil-em-outubro",
+     "angulo": "Admissões, desligamentos e expectativa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Juros futuros têm queda firme após Caged reforçar perspectiva de cortes da Selic",
+     "url": "https://valor.globo.com/financas/noticia/2026/11/30/juros-futuros-tem-queda-firme-apos-caged-reforcar-perspectiva-de-cortes-da-selic.ghtml",
+     "angulo": "Efeito do dado nos juros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Outubro teve ‘número imenso de demissões’, afirma Luiz Marinho",
+     "url": "https://veja.abril.com.br/politica/outubro-teve-numero-imenso-de-demissoes-afirma-luiz-marinho/",
+     "angulo": "Marinho e os pedidos de demissão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Marinho atribui desaceleração na geração de empregos aos juros elevados",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/marinho-atribui-desaceleracao-na-geracao-de-empregos-aos-juros-elevados/",
+     "angulo": "Marinho culpa a Selic.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Criação de empregos em outubro é a menor para o mês desde 2020",
+     "url": "https://www.band.com.br/colunistas/juliana-rosa/criacao-de-empregos-em-outubro-e-a-menor-para-o-mes-desde-2020",
+     "angulo": "Resultado abaixo da previsão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "pf-indicia-vorcaro-e-mais-13-no-inquerito-sobre-a-turma",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "PF indicia Vorcaro e mais 13 por grupo que espionava e intimidava desafetos do Master",
+   "lide": "A Polícia Federal indiciou o dono do Banco Master, Daniel Vorcaro, o pai e o cunhado no inquérito sobre 'A Turma', grupo suspeito de acessar sistemas sigilosos e intimidar críticos do banco. Fachin disse que o plenário do STF decide ainda este ano quem fica com a relatoria do caso.",
+   "continua": {
+    "data": "2026-11-29",
+    "id": "pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master",
+    "titulo": "PF volta a prender Augusto Lima, ex-sócio de Vorcaro no Banco Master"
+   },
+   "fatos": [
+    {
+     "texto": "A PF indiciou Daniel Vorcaro, o pai, Henrique Vorcaro, e o cunhado, Fabiano Zettel, no inquérito sobre 'A Turma'; ao todo são 14 indiciados.",
+     "base": "4 fontes independentes (Folha, g1, Estadão, Jovem Pan)"
+    },
+    {
+     "texto": "Vorcaro foi indiciado por organização criminosa, uso de documento falso, invasão de dispositivo informático e corrupção ativa.",
+     "base": "Estadão (relatório da PF)"
+    },
+    {
+     "texto": "Segundo o relatório da PF, Vorcaro recebia dados de sistema interno da corporação; cinco policiais federais estão entre os indiciados.",
+     "base": "2 fontes independentes (CNN Brasil, Jovem Pan)"
+    },
+    {
+     "texto": "Fachin disse que o plenário do STF decidirá ainda em 2026 a relatoria do caso, hoje temporariamente com a presidência depois do afastamento de André Mendonça.",
+     "base": "4 fontes independentes (Folha, O Globo, Estadão, CartaCapital)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Vorcaro era o mandante e principal beneficiário do monitoramento ilegal.",
+     "quem": "Relatório da PF, segundo a CNN Brasil"
+    },
+    {
+     "texto": "Vorcaro pagou R$ 42,5 milhões à empresa de Luiz Philippi Mourão, o 'Sicário', elo com os grupos 'A Turma' e 'Os Meninos'.",
+     "quem": "PF, segundo o Valor"
+    },
+    {
+     "texto": "O plenário pode afastar Mendonça da relatoria de forma definitiva.",
+     "quem": "Edson Fachin, ao O Globo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "PF indicia Daniel Vorcaro e pai em inquérito sobre 'A Turma', núcleo para pressionar adversários",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/11/pf-indicia-daniel-vorcaro-e-seu-pai-em-inquerito-sobre-milicia-contratada-a-turma.shtml",
+     "angulo": "Indiciamento da família e o papel do grupo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "PF indicia Vorcaro e outras 13 pessoas por atuação de grupo de espionagem do Master",
+     "url": "https://jovempan.com.br/politica/pf-indicia-vorcaro-e-outras-13-pessoas-por-atuacao-de-grupo-de-espionagem-do-master/",
+     "angulo": "Policiais federais entre os indiciados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "PF indicia Vorcaro, pai e cunhado por perseguir quem criticava o Banco Master",
+     "url": "https://www.jota.info/stf/do-supremo/pf-indicia-vorcaro-pai-e-cunhado-por-perseguir-quem-criticava-o-banco-master",
+     "angulo": "Grupo mirava críticos do banco.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Vorcaro era o “mandante” do monitoramento ilegal do grupo “A Turma”, diz PF",
+     "url": "https://www.cnnbrasil.com.br/politica/vorcaro-era-o-mandante-do-monitoramento-ilegal-do-grupo-a-turma-diz-pf/",
+     "angulo": "PF aponta Vorcaro como mandante.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "PF indicia Vorcaro, pai, cunhado e mais 11 em inquérito sobre ‘A Turma’",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-vorcaro-por-organizacao-criminosa-e-corrupcao-ativa-em-inquerito-sobre-a-turma/",
+     "angulo": "Crimes atribuídos a Vorcaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "PF diz que Vorcaro pagou R$ 42,5 milhões a empresa de 'Sicário'",
+     "url": "https://valor.globo.com/financas/noticia/2026/11/30/pf-diz-que-vorcaro-pagou-r-425-milhes-a-empresa-de-sicrio.ghtml",
+     "angulo": "Pagamentos ao 'Sicário'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "PF indicia Vorcaro e outras 13 pessoas no inquérito da 'Turma'",
+     "url": "https://g1.globo.com/politica/noticia/2026/11/30/pf-indicia-vorcaro-e-outras-13-pessoas-no-inquerito-da-turma.ghtml",
+     "angulo": "Resumo do inquérito.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "STF deve decidir ainda em 2026 se relatoria do caso Master fica com Mendonça, diz Fachin",
+     "url": "https://www.cartacapital.com.br/justica/stf-deve-decidir-ainda-em-2026-se-relatoria-do-caso-master-fica-com-mendonca-diz-fachin/",
+     "angulo": "Fachin e o futuro da relatoria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Fachin afirma que plenário do STF pode decidir por retirar Mendonça da relatoria do caso Master de forma definitiva",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/11/30/fachin-afirma-que-plenario-do-stf-pode-decidir-por-retirar-mendonca-da-relatoria-do-caso-master-de-forma-definitiva.ghtml",
+     "angulo": "Possível afastamento definitivo de Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "PF aponta Vorcaro como mandante de monitoramento ilegal do grupo “A Turma”",
+     "url": "https://www.diariodocentrodomundo.com.br/pf-aponta-vorcaro-mandante-monitoramento-ilegal-a-turma/",
+     "angulo": "Relatório final da Compliance Zero.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Fachin espera definição sobre relatoria do caso Master até o fim de 2026",
+     "url": "https://www.brasil247.com/nordeste/fachin-espera-definicao-sobre-relatoria-do-caso-master-ate-o-fim-de-2026/",
+     "angulo": "Prazo para definir a relatoria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "stf-mantem-por-unanimidade-passaportes-de-flavio-bolsonaro-cancelados",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "STF mantém por unanimidade passaportes de Flávio Bolsonaro cancelados",
+   "lide": "A Primeira Turma do STF rejeitou, por 4 a 0, o recurso do senador contra as medidas impostas por Alexandre de Moraes, que incluem o cancelamento dos passaportes e a proibição de deixar o país. Flávio, derrotado no segundo turno, viajou aos Estados Unidos dias depois da eleição.",
+   "contexto": "Moraes é relator de um inquérito que investiga o senador e o advogado Willer Tomaz por suspeita de lavagem de dinheiro e evasão de divisas ligadas ao mercado de apostas, segundo o Valor. A proibição de contato com Tomaz também foi mantida, segundo O Globo e Valor.",
+   "continua": {
+    "data": "2026-11-28",
+    "id": "dino-suspende-emendas-de-flavio-e-cobra-senado-sobre-mandato-nos-eua",
+    "titulo": "Dino suspende R$ 79 milhões em emendas de Flávio Bolsonaro e cobra explicações do Senado"
+   },
+   "fatos": [
+    {
+     "texto": "A Primeira Turma do STF manteve, por unanimidade, o cancelamento dos passaportes de Flávio Bolsonaro, inclusive os diplomáticos.",
+     "base": "4 fontes independentes (O Globo, Oeste, Valor, Estadão)"
+    },
+    {
+     "texto": "Também ficou mantida a proibição de deixar o país.",
+     "base": "2 fontes independentes (O Globo, DCM)"
+    },
+    {
+     "texto": "Cristiano Zanin, Cármen Lúcia e Flávio Dino acompanharam o voto do relator, Alexandre de Moraes, em sessão virtual iniciada em 20 de novembro.",
+     "base": "3 fontes independentes (Estadão, Brasil 247, Oeste)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A decisão é perseguição política contra o senador.",
+     "quem": "Flávio Bolsonaro, segundo o Diário do Poder"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Capa de O Globo mostra Flávio Bolsonaro fugindo do país vestido de mulher.",
+     "rotulo": "Falso",
+     "explicacao": "A imagem foi gerada por inteligência artificial; O Globo não publicou essa capa.",
+     "onde_circula": "redes sociais",
+     "checagem": [
+      {
+       "nome": "Lupa",
+       "url": "https://www.agencialupa.org/verificacao/2026/11/30/e-falsa-a-capa-de-o-globo-sobre-fuga-de-flavio-bolsonaro-usando-vestido-imagem-foi-criada-por-ia/"
+      }
+     ]
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Aliados do governo tratam a decisão como mais um revés da defesa de Flávio, que deixou o país após a derrota.",
+    "oposicao": "Flávio e aliados dizem ser alvo de perseguição do STF e de Moraes."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "STF tem unanimidade para manter passaportes de Flávio Bolsonaro cancelados e proibição de contato com Willer Tomaz",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/11/30/stf-tem-maioria-para-manter-passaportes-de-flavio-bolsonaro-cancelados-e-proibicao-de-contato-com-willer-tomaz.ghtml",
+     "angulo": "Placar e todas as medidas mantidas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "STF mantém cancelamento dos passaportes de Flávio",
+     "url": "https://revistaoeste.com/politica/flavio-bolsonaro-stf-cancelamento-passaportes/",
+     "angulo": "Destaca os passaportes diplomáticos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Primeira Turma do STF mantém suspensão de passaporte de Flávio Bolsonaro",
+     "url": "https://www1.folha.uol.com.br/poder/2026/11/primeira-turma-do-stf-mantem-suspensao-de-passaporte-de-flavio-bolsonaro.shtml",
+     "angulo": "Decisão e origem da medida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "STF mantém retenção de passaportes de Flávio Bolsonaro",
+     "url": "https://www.brasil247.com/brasil/stf-mantem-retencao-de-passaportes-de-flavio-bolsonaro/",
+     "angulo": "Votos dos ministros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Dino vota para manter passaportes cancelados de Flávio, que denuncia perseguição",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/dino-vota-para-manter-passaportes-cancelados-de-flavio-que-denuncia-perseguicao",
+     "angulo": "Voto de Dino e a reação de Flávio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Primeira Turma do STF tem maioria para manter medidas cautelares impostas a Flávio Bolsonaro",
+     "url": "https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml",
+     "angulo": "Lembra a viagem de Flávio aos EUA após a eleição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Por unanimidade, 1ª Turma do STF mantém passaportes de Flávio Bolsonaro cancelados",
+     "url": "https://valor.globo.com/politica/noticia/2026/11/30/por-unanimidade-1a-turma-do-stf-mantem-passaportes-de-flavio-bolsonaro-cancelados.ghtml",
+     "angulo": "Objeto do inquérito, ligado a bets.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Por unanimidade, STF mantém passaportes de Flávio Bolsonaro cancelados",
+     "url": "https://www.gazetadopovo.com.br/republica/stf-tem-maioria-para-manter-passaportes-de-flavio-bolsonaro-cancelados/",
+     "angulo": "Confirmação da liminar de Moraes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "STF forma maioria para manter passaportes de Flávio Bolsonaro cancelados",
+     "url": "https://revistaforum.com.br/politica/stf-maioria-passaportes-flavio-cancelados/",
+     "angulo": "Novo revés da defesa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Primeira Turma do STF rejeita pedido de Flávio e mantém suspensão de passaportes",
+     "url": "https://www.estadao.com.br/politica/primeira-turma-do-stf-rejeita-pedido-de-flavio-e-mantem-suspensao-de-passaportes-nprp/",
+     "angulo": "Agravo regimental rejeitado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "STF forma maioria para manter passaportes de Flávio Bolsonaro retidos",
+     "url": "https://www.diariodocentrodomundo.com.br/stf-maioria-passaportes-flavio-bolsonaro-proibicao-viagem/",
+     "angulo": "Recurso negado e proibição de deixar o Brasil.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "dino-manda-uniao-reforcar-combate-a-incendios-e-mpf-ve-acao-criminosa",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Dino manda União reforçar combate a incêndios no Pará, e MPF diz que maioria é criminosa",
+   "lide": "O ministro Flávio Dino deu cinco dias para a União reforçar ações contra o fogo no Pará e no Maranhão e apontou omissão do governo paraense. O MPF processou União, estado e 28 municípios e atribuiu a maior parte dos focos à grilagem; uma comitiva de ministros vai a Santarém nesta terça.",
+   "continua": {
+    "data": "2026-11-30",
+    "id": "fumaca-de-queimadas-leva-santarem-a-decretar-emergencia-de-saude",
+    "titulo": "Fumaça de queimadas leva Santarém (PA) a decretar emergência de saúde; Amazonas recorre ao STF"
+   },
+   "fatos": [
+    {
+     "texto": "Flávio Dino determinou que a União reforce em até cinco dias o combate aos incêndios no Pará e no Maranhão e cobrou os governos estaduais.",
+     "base": "3 fontes independentes (Valor, SBT, JOTA)"
+    },
+    {
+     "texto": "O MPF entrou com ação contra a União, o Pará e 28 municípios, afirma que a maioria dos incêndios é criminosa e ligada à grilagem e pede ao menos R$ 200 milhões em indenização.",
+     "base": "4 fontes independentes (O Globo, Valor, SBT, Brasil 247)"
+    },
+    {
+     "texto": "Lula editou medida provisória que permite prorrogar por até dois anos contratos temporários de brigadistas.",
+     "base": "Diário Oficial (MP 1.401/2026, citada por Agência Brasil e O Globo)"
+    },
+    {
+     "texto": "Uma comitiva interministerial vai a Santarém nesta terça (1º), com sobrevoo das áreas atingidas.",
+     "base": "3 fontes independentes (Agência Brasil, CartaCapital, Poder360)"
+    },
+    {
+     "texto": "O Pará teve quase 14 mil focos em novembro, o segundo pior novembro da série histórica, atrás de 2004.",
+     "base": "2 fontes independentes (g1, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O governo do Pará foi omisso e inerte no enfrentamento ao fogo.",
+     "quem": "Flávio Dino, na decisão (SBT, ICL)"
+    },
+    {
+     "texto": "As queimadas atingem sobretudo áreas de floresta e comprometem a biodiversidade.",
+     "quem": "Pesquisadora ouvida pelo Brasil de Fato"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O governo federal diz ter uma sala de situação com mais de 600 profissionais desde outubro e responde com MP dos brigadistas e envio de ministros.",
+    "oposicao": "Veículos de direita destacam a suspeita de origem criminosa dos focos e questionam a atuação do governo Lula diante da crise."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": "Direita cobriu pouco as decisões de Dino e do MPF de segunda-feira: não encontrado nos feeds nem na busca em Gazeta do Povo, Jovem Pan e Diário do Poder; Oeste e Veja trataram do tema pelo ângulo da suspeita de crime e da atuação do governo.",
+   "materias": [
+    {
+     "fonte": "valor",
+     "titulo": "Dino manda União reforçar ações de combate a incêndios no Pará e Maranhão e cobra Estados",
+     "url": "https://valor.globo.com/brasil/noticia/2026/11/30/dino-manda-unio-reforar-aes-de-combate-a-incndios-no-par-e-maranho-e-cobra-estados.ghtml",
+     "angulo": "Prazo de cinco dias e cobrança aos estados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Maioria dos incêndios no Pará são criminosos, diz MPF; Dino cobra ações do governo estadual e a presença da Força Nacional",
+     "url": "https://www.brasildefato.com.br/2026/11/30/maioria-dos-incendios-no-para-sao-criminosos-diz-mpf-dino-cobra-acoes-do-governo-estadual-e-a-presenca-da-forca-nacional/",
+     "angulo": "MPF, grilagem e a cobrança de Dino.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "A atitude do governo Lula em meio aos incêndios florestais no Pará",
+     "url": "https://veja.abril.com.br/brasil/a-atitude-do-governo-lula-em-meio-aos-incendios-florestais-no-para/",
+     "angulo": "Como o governo reagiu à cobrança do STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Em ação contra estado do Pará e União por queimadas, MPF pede envio de brigadistas e ações contra grileiros",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/11/30/em-acao-contra-estado-do-para-e-uniao-por-queimadas-mpf-pede-envio-de-brigadistas-e-acoes-contra-grileiros.ghtml",
+     "angulo": "Pedidos da ação do MPF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Operação mapeia queimadas no Pará e suspeita de ação criminosa",
+     "url": "https://revistaoeste.com/brasil/operacao-mapeia-queimadas-no-para-e-suspeita-de-acao-criminosa/",
+     "angulo": "Inspeção aérea e suspeita de focos criminosos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Dino aponta grave omissão do Pará e manda mobilizar Forças Armadas contra queimadas",
+     "url": "https://iclnoticias.com.br/dino-cobra-acao-do-para-contra-queimadas/",
+     "angulo": "Dino aponta omissão do governo de Hana Ghassan.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Incêndios no Pará crescem e registram segundo pior novembro da história",
+     "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/incendios-no-para-crescem-e-registram-segundo-pior-novembro-da-historia/",
+     "angulo": "Recorde de focos em novembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Governo autoriza prorrogação de contratos temporários de brigadistas",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/governo-autoriza-prorrogacao-de-contratos-temporarios-de-brigadistas",
+     "angulo": "MP dos brigadistas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Quase todos os incêndios no Pará são criminosos, diz MPF",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/quase-todos-os-incendios-no-para-sao-criminosos-diz-mpf",
+     "angulo": "Ação do MPF e indenização.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Comitiva de ministros vai ao Pará reforçar combate a incêndios",
+     "url": "https://www.poder360.com.br/poder-governo/comitiva-de-ministros-vai-ao-para-reforcar-combate-a-incendios/",
+     "angulo": "Agenda dos ministros em Santarém.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Dino exige ações de estados e União para conter queimadas na Amazônia e Pantanal",
+     "url": "https://www.jota.info/stf/do-supremo/dino-exige-acoes-de-estados-e-uniao-para-conter-queimadas-na-amazonia-e-pantanal",
+     "angulo": "Proteção a terras indígenas e El Niño.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "kim-jong-un-chega-a-pequim-para-primeira-visita-de-estado-a-china",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Kim Jong-un chega a Pequim para primeira visita de Estado de um líder norte-coreano desde 1982",
+   "lide": "O líder norte-coreano viajou de trem blindado a convite de Xi Jinping, no segundo encontro dos dois em pouco mais de um mês. A visita ocorre depois de Trump tentar, sem sucesso, uma reunião com Kim durante cúpula na China em novembro.",
+   "fatos": [
+    {
+     "texto": "Kim Jong-un chegou a Pequim para uma visita de Estado a convite de Xi Jinping.",
+     "base": "4 fontes independentes (AFP, Bloomberg, NPR, Al Jazeera)"
+    },
+    {
+     "texto": "É a primeira visita de Estado de um líder norte-coreano à China em mais de quatro décadas.",
+     "base": "2 fontes independentes (Poder360, El País)"
+    },
+    {
+     "texto": "Kim viajou de trem com uma delegação que inclui a chanceler Choe Son Hui.",
+     "base": "2 fontes independentes (Opera Mundi, g1)"
+    },
+    {
+     "texto": "É o segundo encontro de Kim com Xi em pouco mais de um mês.",
+     "base": "2 fontes independentes (Bloomberg, Clarín)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A China surge como possível intermediária entre Kim e Trump, depois que Trump não conseguiu se reunir com Kim em novembro.",
+     "quem": "AFP"
+    },
+    {
+     "texto": "A relação entre China e Coreia do Norte entrou numa 'nova fase histórica'.",
+     "quem": "Governo chinês, segundo o Opera Mundi"
+    },
+    {
+     "texto": "Kim rejeitou a possibilidade de um encontro com Trump antes de viajar.",
+     "quem": "Terra Brasil Notícias"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "A visita acontece às vésperas do G20 e mexe no tabuleiro entre EUA, China e Rússia; a imprensa brasileira tratou o tema pelo ângulo da possível retomada do diálogo com Trump.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "afp",
+     "titulo": "North Korea's Kim Jong-un arrives in China for first state visit with Xi Jinping",
+     "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping",
+     "angulo": "China como possível intermediária com Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Ditador da Coreia do Norte fará visita à China após convite de Xi Jinping",
+     "url": "https://www.gazetadopovo.com.br/mundo/ditador-da-coreia-do-norte-fara-visita-a-china-apos-convite-de-xi-jinping/",
+     "angulo": "Convite de Xi e as tentativas de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "China diz que relação com Coreia do Norte entrou em ‘nova fase histórica’",
+     "url": "https://operamundi.uol.com.br/asia/china-diz-que-relacao-com-coreia-do-norte-entrou-em-nova-fase-historica/",
+     "angulo": "Leitura chinesa da visita.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Kim Jong Un Arrives in China on First State Visit at Xi’s Invite",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation",
+     "angulo": "Segunda viagem em pouco mais de um mês.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Kim Jong-un fará visita de Estado à China antes de possível retomada de diálogo com Trump",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/kim-jong-un-fara-visita-de-estado-a-china-antes-de-possivel-retomada-de-dialogo-com-trump.shtml",
+     "angulo": "Possível retomada do diálogo com Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Kim Jong-un fará visita de Estado à China a convite de Xi Jinping",
+     "url": "https://www.brasildefato.com.br/2026/11/30/kim-jong-un-fara-visita-de-estado-a-china-a-convite-de-xi-jinping/",
+     "angulo": "Anúncio do Partido Comunista Chinês.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Kim Jong-un viaja à China em visita a Xi às vésperas do G20",
+     "url": "https://www.poder360.com.br/poder-internacional/kim-jong-un-viaja-a-china-em-visita-a-xi-as-vesperas-do-g20/",
+     "angulo": "Primeira visita de Estado desde 1982.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "npr",
+     "titulo": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+     "angulo": "Kim tinha voltado a política externa para a Rússia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Kim Jong-un visita China após rejeitar possibilidade de encontro com Trump",
+     "url": "https://terrabrasilnoticias.com/2026/11/kim-jong-un-visita-china-apos-rejeitar-possibilidade-de-encontro-com-trump/",
+     "angulo": "Kim rejeitou encontro com Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Kim Jong-un embarca para China com trem blindado em rara viagem internacional; veja como é",
+     "url": "https://g1.globo.com/mundo/noticia/2026/11/30/kim-jong-un-embarca-para-china-em-rara-viagem-internacional-veja-como-e-o-trem-usado.ghtml",
+     "angulo": "O trem blindado de Kim.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Will Kim Jong Un's visit to China set up Trump meeting?",
+     "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+     "angulo": "O que a visita significa para EUA e Coreia do Norte.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "huang-vai-ao-congresso-dos-eua-apos-nvidia-anunciar-novos-controles",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Jensen Huang depõe no Congresso dos EUA após Nvidia anunciar controles contra desvio de chips",
+   "lide": "O presidente da Nvidia enfrenta nesta terça perguntas de deputados sobre a relação com uma mulher suspeita de espionar para a China e sobre a exportação de chips. Na véspera, a empresa anunciou um diretor de conformidade e rastreamento de chips vendidos no exterior.",
+   "continua": {
+    "data": "2026-11-24",
+    "id": "nvidia-recontrata-jensen-huang-apos-pressao-de-trump",
+    "titulo": "Nvidia recontrata Jensen Huang como CEO após pressão de Trump; ações sobem 31%"
+   },
+   "fatos": [
+    {
+     "texto": "A Nvidia anunciou que vai contratar um diretor de conformidade e exigir que compradores no exterior usem software que rastreia a localização dos chips.",
+     "base": "3 fontes independentes (Folha, FT, Poder360)"
+    },
+    {
+     "texto": "O novo diretor de conformidade se reportará diretamente a Huang e ao conselho, e não mais a um comitê.",
+     "base": "comunicado da Nvidia (citado por Valor e g1)"
+    },
+    {
+     "texto": "Republicanos tiraram o Comitê de Inteligência da Câmara da sessão fechada com Huang, o que irritou deputados democratas.",
+     "base": "3 fontes independentes (Axios, Bloomberg, Breitbart)"
+    },
+    {
+     "texto": "O governo Trump emitiu alerta às empresas americanas sobre a 'deterioração significativa' do ambiente de negócios na China.",
+     "base": "2 fontes independentes (Guardian, Bloomberg)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Chips restritos da Nvidia encontrados num data center em Xangai ligado à suposta espiã saíram de um embarque para a Malásia.",
+     "quem": "Gigabyte, segundo o Breitbart"
+    },
+    {
+     "texto": "Huang não deveria ter sido reconduzido ao comando da Nvidia.",
+     "quem": "Deputado Glenn Ivey (democrata), à Bloomberg"
+    },
+    {
+     "texto": "O escândalo reacende o debate sobre se os EUA fazem o suficiente para barrar chips avançados na China.",
+     "quem": "Valor (análise)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "No Brasil, o caso aparece sobretudo pelo efeito nas bolsas e pela disputa tecnológica entre EUA e China.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Nvidia anuncia novas medidas de conformidade em meio a pressão do Congresso dos EUA",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/11/nvidia-anuncia-novas-medidas-de-conformidade-em-meio-a-pressao-do-congresso-dos-eua.shtml",
+     "angulo": "Diretor de conformidade e rastreamento de chips.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Nvidia AI Chips Found in Chinese Data Center Tied to Alleged Spy Alice Huang Were Smuggled from Malaysia",
+     "url": "https://www.breitbart.com/tech/2026/11/30/nvidia-ai-chips-found-in-chinese-data-center-tied-to-alleged-spy-alice-huang-were-smuggled-from-malaysia/",
+     "angulo": "Rastro dos chips até a Malásia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Trump officials warn US companies of China risks amid Nvidia scandal",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+     "angulo": "Alerta do governo às empresas na China.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing",
+     "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
+     "angulo": "Comitê de Inteligência fora da sessão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Nvidia coloca novo diretor de conformidade sob supervisão de Huang",
+     "url": "https://valor.globo.com/empresas/noticia/2026/11/30/nvidia-coloca-novo-diretor-de-conformidade-sob-superviso-de-huang.ghtml",
+     "angulo": "Diretor responde a Huang.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Nvidia touts new export control as Huang readies for US Congress hearings",
+     "url": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss",
+     "angulo": "Medidas antes das audiências.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "lefigaro",
+     "titulo": "Affaire Nvidia : le Congrès américain s’apprête à mettre Jensen Huang sur le gril",
+     "url": "https://www.lefigaro.fr/societes/affaire-nvidia-le-congres-americain-s-apprete-a-mettre-jensen-huang-sur-le-gril-20261130",
+     "angulo": "Quatro comissões vão ouvir Huang.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Rep. Ivey: Huang Shouldn't Have Been Reinstated at Nvidia",
+     "url": "https://www.bloomberg.com/news/videos/2026-11-30/rep-ivey-wrong-choice-to-reinstate-huang-at-nvidia-video",
+     "angulo": "Democrata critica a recondução.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Nvidia launches new measures to better comply with US export controls",
+     "url": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1",
+     "angulo": "Novos cargos para melhorar a imagem em Washington.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Nvidia coloca direção de conformidade sob Huang em meio a pressão com supostos envios de chips à China",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/11/30/nvidia-diretor-conformidade-jensen-huang.ghtml",
+     "angulo": "Mudança no plano anterior.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Antes de dar explicaciones en el Congreso, Jensen Huang anunció que Nvidia endurece controles para evitar el desvío de chips a China",
+     "url": "https://www.clarin.com/mundo/dar-explicaciones-congreso-jensen-huang-anuncio-nvidia-endurece-controles-evitar-desvio-chips-china_0_Nrnfryr7fD.html",
+     "angulo": "Huang endurece controles antes do depoimento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "justica-francesa-mantem-pena-de-cinco-anos-de-prisao-para-sarkozy",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Justiça francesa mantém pena de cinco anos de prisão para Sarkozy por dinheiro líbio",
+   "lide": "A Corte de Apelação de Paris confirmou a condenação do ex-presidente Nicolas Sarkozy por associação criminosa para obter financiamento do regime de Muammar Gaddafi na campanha de 2007. Ele segue em liberdade enquanto recorre à mais alta corte da França.",
+   "fatos": [
+    {
+     "texto": "A Corte de Apelação de Paris manteve a condenação de Sarkozy a cinco anos de prisão por associação criminosa no caso do financiamento líbio da campanha de 2007.",
+     "base": "4 fontes independentes (Folha, g1, AFP, BBC)"
+    },
+    {
+     "texto": "Os juízes não determinaram a prisão imediata; Sarkozy fica livre até o julgamento do último recurso.",
+     "base": "3 fontes independentes (AFP, Clarín, El País)"
+    },
+    {
+     "texto": "A defesa anunciou recurso à mais alta instância da Justiça francesa.",
+     "base": "3 fontes independentes (NYT, DW Brasil, g1)"
+    },
+    {
+     "texto": "Sarkozy havia sido condenado em primeira instância em setembro de 2025.",
+     "base": "El País (registro do processo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Sarkozy não demonstrou remorso.",
+     "quem": "Presidente da associação das vítimas do voo UTA 772, à AFP"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "No Brasil, o caso chegou como notícia de agência, sem paralelos com processos de ex-presidentes brasileiros.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Justiça da França mantém condenação de 5 anos de prisão para Sarkozy",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/justica-da-franca-mantem-condenacao-de-5-anos-de-prisao-para-sarkozy.shtml",
+     "angulo": "Pena confirmada e o esquema com Gaddafi.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Francia: declaran culpable a Nicolás Sarkozy de asociación ilícita, pero no volverá a prisión",
+     "url": "https://www.clarin.com/mundo/francia-declaran-culpable-nicolas-sarkozy-conspiracion-criminal-volvera-prision-ahora_0_yfFy1i1hHT.html",
+     "angulo": "Sarkozy não volta à prisão por ora.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court",
+     "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court",
+     "angulo": "Recurso à corte superior.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Former President of France Loses Appeal in Graft Case",
+     "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
+     "angulo": "Defesa promete novo recurso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Tribunal francês confirma sentença de 5 anos de prisão de Sarkozy em caso de financiamento ilegal líbio",
+     "url": "https://g1.globo.com/mundo/noticia/2026/11/30/justica-franca-rejeita-recurso-sarkozy-prisao.ghtml",
+     "angulo": "Resumo do caso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Court rejects Sarkozy appeal in Libya campaign financing case",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Recurso rejeitado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Nicolas Sarkozy, condenado a cinco años de cárcel por asociación ilícita para obtener financiación del régimen libio de Gadafi",
+     "url": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
+     "angulo": "Histórico da condenação de 2025.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "Tribunal em Paris nega recurso a Sarkozy e mantém pena de cinco anos de prisão",
+     "url": "https://www.dw.com/pt-br/tribunal-em-paris-nega-recurso-a-sarkozy-e-mantém-pena-de-cinco-anos-de-prisão/a-80101009?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Recurso à mais alta instância.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Justiça francesa mantém condenação de ex-presidente Sarkozy",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/justica-francesa-mantem-condenacao-de-ex-presidente-sarkozy",
+     "angulo": "Acordo por milhões de euros da Líbia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+     "url": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says",
+     "angulo": "Reação das vítimas do voo UTA 772.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    }
+   ]
+  }
+ ]
+}
