@@ -1,0 +1,1325 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-02",
+ "gerado_em": "2026-12-02T05:58:03-03:00",
+ "historias": [
+  {
+   "id": "paulo-guedes-e-investigado-pela-pf-em-suspeita-de-piramide-com-cripto",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Paulo Guedes tem sigilo quebrado em investigação da PF sobre pirâmide com criptomoedas",
+   "lide": "A Justiça autorizou a quebra dos sigilos do ex-ministro da Economia numa investigação sobre a OnilX, grupo suspeito de captar investidores sem autorização e lavar dinheiro. A PF diz que a consultoria de Guedes recebeu R$ 10,8 milhões do grupo; a defesa nega irregularidades.",
+   "fatos": [
+    {
+     "texto": "A PF fez operação contra um grupo suspeito de fraudes com criptoativos, captação irregular de recursos e lavagem de dinheiro, com dezenas de mandados de busca e um de prisão preventiva.",
+     "base": "3 fontes independentes (Folha, Estadão, g1)"
+    },
+    {
+     "texto": "A Justiça autorizou a quebra do sigilo telefônico e telemático de Paulo Guedes, mas negou o pedido de busca e apreensão contra ele.",
+     "base": "3 fontes independentes (g1, CartaCapital, Brasil 247)"
+    },
+    {
+     "texto": "Segundo a decisão judicial, a OnilX pagou ao menos R$ 10,8 milhões à consultoria de Guedes.",
+     "base": "3 fontes independentes (Estadão, Brasil 247, DCM)"
+    },
+    {
+     "texto": "A defesa de Guedes diz que a empresa dele atuou com 'rigorosos critérios de compliance' e nega irregularidades.",
+     "base": "2 fontes independentes (g1, Diário do Poder)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Há 'indícios concretos da participação e coautoria' de Guedes na oferta irregular de criptoativos.",
+     "quem": "Delegado Filipe Hille Pace, da PF, ao g1"
+    },
+    {
+     "texto": "Guedes atuou como 'garoto-propaganda' do esquema.",
+     "quem": "PF, segundo A Tarde e ICL"
+    },
+    {
+     "texto": "O grupo teve trânsito financeiro com suspeitos de ligação com o PCC.",
+     "quem": "PF, segundo o Estadão"
+    },
+    {
+     "texto": "A OnilX já havia sido denunciada às autoridades em junho de 2022, quando Guedes era ministro.",
+     "quem": "ICL"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Aliados do governo destacam que um ex-ministro de Bolsonaro serviu de vitrine para um esquema bilionário e que o grupo já tinha sido denunciado em 2022.",
+    "oposicao": "Guedes nega irregularidades; veículos de direita registram a investigação e a negativa da defesa, com ênfase na recusa da Justiça em autorizar buscas."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "PF faz operação sobre suspeitas de fraudes em criptomoedas, e Paulo Guedes é investigado",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/pf-faz-operacao-sobre-suspeitas-de-fraudes-em-criptomoedas-e-paulo-guedes-e-investigado.shtml",
+     "angulo": "Operação e o ex-ministro entre os investigados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "PF aponta participação de Paulo Guedes em suposta fraude bilionária com criptomoedas",
+     "url": "https://www.gazetadopovo.com.br/brasil/pf-participacao-paulo-guedes-suposta-fraude-criptomoedas/",
+     "angulo": "Suspeita de ajuda na captação de investidores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "PF pediu buscas contra Paulo Guedes em investigação sobre pirâmide financeira",
+     "url": "https://www.brasil247.com/brasil/pf-pediu-buscas-contra-paulo-guedes-em-investigacao-sobre-piramide-financeira/",
+     "angulo": "Pedido de busca negado pela Justiça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Juíza quebra sigilo de Guedes; ex-ministro teria recebido R$ 10,8 mi de empresa acusada de pirâmide",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/juiza-quebra-sigilo-de-guedes-ex-ministro-teria-recebido-r-108-mi-de-empresa-acusada-de-piramide/",
+     "angulo": "Pagamento de R$ 10,8 milhões à consultoria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Guedes nega irregularidades em serviços prestados a empresa investigada pela PF",
+     "url": "https://diariodopoder.com.br/justica/ttc-justica/guedes-nega-irregularidades-em-servicos-prestados-a-empresa-investigada-pela-pf",
+     "angulo": "Versão da defesa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "O papel de Paulo Guedes na fintech que fraudava criptomoedas",
+     "url": "https://www.diariodocentrodomundo.com.br/o-papel-de-paulo-guedes-na-fintech-que-fraudava-criptomoedas/",
+     "angulo": "Relação de Guedes com a OnilX.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Delegado diz que há 'indícios concretos da participação e coautoria' de Paulo Guedes na oferta irregular de criptoativos em esquema bilionário",
+     "url": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/delegado-diz-que-ha-indicios-concretos-da-participacao-e-coautoria-de-paulo-guedes-na-oferta-irregular-de-criptoativos-em-esquema-bilionario.ghtml",
+     "angulo": "Fala do delegado da PF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Justiça autoriza quebra de sigilos de Paulo Guedes em investigação sobre possível esquema de pirâmide",
+     "url": "https://www.cartacapital.com.br/politica/justica-autoriza-quebra-de-sigilos-de-paulo-guedes-em-investigacao-sobre-possivel-esquema-de-piramide/",
+     "angulo": "Quebra de sigilo e busca negada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Qual é a ligação de Paulo Guedes com a OnilX? Entenda a investigação",
+     "url": "https://www.band.com.br/politica/qual-e-a-ligacao-de-paulo-guedes-com-a-onilx-entenda-a-investigacao",
+     "angulo": "Explica a investigação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "PF aponta que grupo propagandeado por Guedes tem ‘trânsito financeiro’ com suspeitos de elo com PCC",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-aponta-que-grupo-propagandeado-por-guedes-tem-transito-financeiro-com-suspeitos-de-elo-com-pcc/",
+     "angulo": "Suspeita de ligação com o PCC.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Empresa suspeita de pirâmide foi denunciada quando Paulo Guedes ainda era ministro",
+     "url": "https://iclnoticias.com.br/empresa-piramide-denunciada-guedes-ministro/",
+     "angulo": "Denúncia de 2022.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "PF confirma que Guedes é investigado por lavagem de dinheiro",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/pf-confirma-que-guedes-e-investigado-por-lavagem-de-dinheiro",
+     "angulo": "Confirmação da investigação por lavagem.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "trabuco-diz-que-responsabilidade-fiscal-nao-e-escolha-de-ocasiao",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Em primeiro discurso, Trabuco diz que responsabilidade fiscal 'não é escolha de ocasião'",
+   "lide": "No almoço da Febraban, o futuro ministro da Fazenda prometeu cumprir as metas fiscais, estabilizar a dívida e manter as políticas sociais, e disse que não vai 'começar do zero'. Galípolo chamou a escolha de sinal de pragmatismo de Lula.",
+   "continua": {
+    "data": "2026-12-01",
+    "id": "trabuco-inicia-transicao-na-fazenda-com-divida-em-83-7-do-pib",
+    "titulo": "Trabuco inicia transição na Fazenda com dívida bruta em 83,7% do PIB, maior em cinco anos"
+   },
+   "fatos": [
+    {
+     "texto": "Trabuco disse que 'responsabilidade fiscal não é uma escolha de ocasião', mas condição para crescimento sustentável.",
+     "base": "4 fontes independentes (Folha, O Globo, Estadão, Brasil 247)"
+    },
+    {
+     "texto": "Ele listou como prioridades cumprir as metas fiscais, estabilizar a dívida pública e manter as políticas sociais.",
+     "base": "3 fontes independentes (CartaCapital, Congresso em Foco, Brasil 247)"
+    },
+    {
+     "texto": "Trabuco prometeu continuidade do trabalho de Haddad e Durigan e harmonia com o Banco Central.",
+     "base": "2 fontes independentes (Exame, CNN Brasil)"
+    },
+    {
+     "texto": "Galípolo disse que a escolha de Trabuco é sinal de pragmatismo de Lula.",
+     "base": "3 fontes independentes (CNN Brasil, SBT, Band)"
+    },
+    {
+     "texto": "Banqueiros presentes defenderam a recuperação do grau de investimento como meta da nova equipe.",
+     "base": "Folha (relato do almoço)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O estímulo ao consumo se esgotou e o crescimento agora precisa vir do investimento e da produtividade.",
+     "quem": "Gabriel Galípolo, presidente do BC"
+    },
+    {
+     "texto": "Com Trabuco, o mercado já discute quando os juros vão cair.",
+     "quem": "Rafaela Vitória, economista-chefe do Inter, ao Estadão"
+    },
+    {
+     "texto": "A escolha de Trabuco é um 'estelionato eleitoral do bem' de Lula.",
+     "quem": "Gazeta do Povo (opinião)"
+    },
+    {
+     "texto": "Entregar a economia a um banqueiro de um oligopólio é um lance ousado e arriscado.",
+     "quem": "Fórum (opinião)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O governo apresenta Trabuco como garantia de continuidade da gestão Haddad-Durigan, com equilíbrio fiscal sem corte de políticas sociais.",
+    "oposicao": "A oposição vê na escolha uma guinada que contradiz o discurso da campanha e duvida que Trabuco terá apoio do PT para cortar despesas."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Responsabilidade fiscal não é escolha de ocasião, é condição para crescimento sustentável, diz Trabuco",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/seremos-capazes-de-transformar-energia-produtiva-do-brasil-em-pib-e-crescimento-diz-trabuco.shtml",
+     "angulo": "Frase central do discurso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "A escolha de Trabuco e o estelionato eleitoral “do bem” de Lula",
+     "url": "https://www.gazetadopovo.com.br/vozes/jose-fucs/a-escolha-de-trabuco-e-o-estelionato-eleitoral-do-bem-de-lula/",
+     "angulo": "Coluna que vê contradição com a campanha.",
+     "tipo": "opiniao",
+     "enquadramento": "oposicao",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Trabuco promete cumprir metas fiscais, conter despesas e preservar políticas sociais",
+     "url": "https://www.cartacapital.com.br/politica/trabuco-promete-cumprir-metas-fiscais-conter-despesas-e-preservar-politicas-sociais/",
+     "angulo": "Metas, despesas e políticas sociais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Em 1ª fala, Trabuco promete continuidade de Haddad e equilíbrio fiscal: 'Não vamos começar do zero'",
+     "url": "https://exame.com/economia/em-1a-fala-trabuco-promete-continuidade-de-haddad-e-equilibrio-fiscal-nao-vamos-comecar-do-zero/",
+     "angulo": "Promessa de continuidade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "“Responsabilidade fiscal não é uma escolha de ocasião”, afirma Trabuco",
+     "url": "https://www.brasil247.com/economia/responsabilidade-fiscal-nao-e-uma-escolha-de-ocasiao-afirma-trabuco/",
+     "angulo": "Prioridades do futuro ministro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Galípolo diz que escolha de Trabuco sinaliza pragmatismo e faz alerta",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/galipolo-diz-que-escolha-de-trabuco-sinaliza-pragmatismo-e-faz-alerta/",
+     "angulo": "Galípolo e o esgotamento do consumo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Banqueiros defendem recuperar grau de investimento como meta de Trabuco no Lula 4",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-conselho-da-febraban-defende-recuperar-grau-de-investimento-como-meta-do-lula-4.shtml",
+     "angulo": "Pauta dos bancos para Trabuco.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Trabuco, o rei da fazenda",
+     "url": "https://revistaforum.com.br/opiniao/trabuco-o-rei-da-fazenda/",
+     "angulo": "Coluna crítica à escolha de um banqueiro.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Com Trabuco na Fazenda, mercado já discute quando juros vão cair, diz economista-chefe do Inter",
+     "url": "https://www.estadao.com.br/economia/entrevista-rafaela-vitoria-inter-trabuco-fazenda-mercado-juros/",
+     "angulo": "Expectativa de queda de juros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "'Responsabilidade fiscal não é uma escolha de ocasião', diz Trabuco em primeiro discurso público após indicação para a Fazenda",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/01/apos-indicacao-para-a-fazenda-trabuco-participa-de-primeiro-evento-publico-com-banqueiros-em-sao-paulo.ghtml",
+     "angulo": "Harmonia entre política fiscal e monetária.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Galípolo vê “pragmatismo” de Lula na escolha de Trabuco",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/galipolo-ve-pragmatismo-de-lula-na-escolha-de-trabuco",
+     "angulo": "Leitura do presidente do BC.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Precisamos de condições objetivas e perenes para redução de taxa de juros, diz presidente da Febraban",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/01/precisamos-de-condicoes-objetivas-e-perenes-para-reducao-de-taxa-de-juros-diz-presidente-da-febraban.ghtml",
+     "angulo": "Febraban pede previsibilidade para juros caírem.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "boulos-deixa-o-psol-e-vai-para-o-pt-a-convite-de-lula",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Boulos deixa o PSOL e se filia ao PT a convite de Lula; aliados devem acompanhá-lo",
+   "lide": "O ministro da Secretaria-Geral da Presidência anunciou a troca de partido e deve levar parte de sua corrente, incluindo a deputada eleita Natália Boulos. O PSOL diz que não pedirá os mandatos de quem sair e que continua apoiando Lula.",
+   "fatos": [
+    {
+     "texto": "Guilherme Boulos decidiu deixar o PSOL e se filiar ao PT a convite de Lula.",
+     "base": "4 fontes independentes (Folha, Estadão, Valor, Jovem Pan)"
+    },
+    {
+     "texto": "O PSOL confirmou a saída de Boulos e da deputada eleita Natália Boulos.",
+     "base": "2 fontes independentes (g1, Congresso em Foco)"
+    },
+    {
+     "texto": "A presidente do PSOL, Paula Coradi, disse que o partido não pedirá os mandatos de quem migrar e seguirá com Lula.",
+     "base": "g1 (entrevista)"
+    },
+    {
+     "texto": "Outros parlamentares do PSOL, como Erika Hilton, negociam migrar para o PT.",
+     "base": "3 fontes independentes (Poder360, Oeste, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Lula decidiu manter Boulos na Secretaria-Geral no quarto mandato.",
+     "quem": "Aliados ouvidos pelo O Globo"
+    },
+    {
+     "texto": "A filiação ao PT mantém Boulos na disputa pela sucessão presidencial de 2030.",
+     "quem": "Jovem Pan"
+    },
+    {
+     "texto": "A saída foi acelerada por divergências com a direção do PSOL sobre a aproximação com o governo.",
+     "quem": "A Tarde, Congresso em Foco e DCM (coluna de Moisés Mendes)"
+    },
+    {
+     "texto": "Ao atrair lideranças do PSOL, o PT isola a esquerda que defende romper com o governo.",
+     "quem": "Brasil 247 (análise)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O PT apresenta a chegada de Boulos como fortalecimento da esquerda governista e renovação de quadros para depois de Lula.",
+    "oposicao": "A oposição trata a migração como acomodação de aliados no governo e sinal de concentração de poder no PT."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Boulos sacramenta saída do PSOL para o PT a convite de Lula",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/boulos-sacramenta-saida-do-psol-para-o-pt-a-convite-de-lula.shtml",
+     "angulo": "Convite de Lula e conversas com Edinho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "5 deputados do Psol devem migrar para o PT",
+     "url": "https://revistaoeste.com/politica/5-deputados-do-psol-devem-migrar-para-o-pt/",
+     "angulo": "Migração de cinco parlamentares.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Olhando para o futuro, Lula leva Boulos e parte da ‘Revolução Solidária’ do Psol para o PT",
+     "url": "https://www.brasildefato.com.br/2026/12/01/olhando-para-o-futuro-lula-leva-boulos-e-parte-da-revolucao-solidaria-do-psol-para-o-pt/",
+     "angulo": "Corrente de Boulos vai junto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Boulos decide deixar o PSOL e se filiar ao PT após convite de Lula",
+     "url": "https://jovempan.com.br/politica/boulos-decide-deixar-o-psol-e-se-filiar-ao-pt-apos-convite-de-lula/",
+     "angulo": "Filiação e a disputa de 2030.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "PSOL confirma saída de Guilherme Boulos e da deputada eleita Natália Boulos",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/01/psol-confirma-saida-de-guilherme-boulos-e-da-deputada-eleita-natalia-boulos.ghtml",
+     "angulo": "Confirmação do partido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Lula convida Boulos a permanecer na Secretaria-Geral, dizem aliados",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/01/lula-convida-boulos-a-permanecer-na-secretaria-geral-dizem-aliados.ghtml",
+     "angulo": "Permanência na Secretaria-Geral.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Boulos salta do barco de Jones Manoel. Por Moisés Mendes",
+     "url": "https://www.diariodocentrodomundo.com.br/boulos-salta-do-barco-de-jones-manoel-por-moises-mendes/",
+     "angulo": "Disputa interna no PSOL.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "De saída do PSOL, Boulos vai para o PT e deve continuar no coração do governo em Lula 4",
+     "url": "https://www.estadao.com.br/politica/de-saida-do-psol-boulos-vai-para-o-pt-e-deve-continuar-no-coracao-do-governo-em-lula-4/",
+     "angulo": "Papel no governo Lula 4.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "‘Chegada de Guilherme Boulos ao PT causa impacto positivo e negativo’, diz cientista político",
+     "url": "https://veja.abril.com.br/politica/chegada-de-guilherme-boulos-ao-pt-causa-impacto-positivo-e-negativo-diz-cientista-politico/",
+     "angulo": "Análise de cientista político.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Ao atrair nomes como Guilherme Boulos, Nat Boulos, Erika Hilton e Rick Azevedo, PT e Lula isolam a esquerda dita radical",
+     "url": "https://www.brasil247.com/poder/ao-atrair-nomes-como-guilherme-boulos-nat-boulos-erika-hilton-e-rick-azevedo-pt-e-lula-isolam-a-esquerda-dita-radical/",
+     "angulo": "Efeito sobre a esquerda.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Boulos decide deixar o Psol e prepara filiação ao PT",
+     "url": "https://www.poder360.com.br/poder-partidos-politicos/boulos-decide-deixar-o-psol-e-prepara-filiacao-ao-pt/",
+     "angulo": "Erika Hilton e outros eleitos negociam.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Presidente do PSOL diz que sigla não pedirá mandatos de deputados que forem pro PT e seguirá com Lula",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/01/presidente-do-psol-diz-que-sigla-nao-pedira-mandatos-de-deputados-que-forem-pro-pt-e-seguira-com-lula.ghtml",
+     "angulo": "PSOL segue com Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "chacina-deixa-oito-mortos-em-natal-e-policia-aponta-guerra-de-faccoes",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Chacina deixa oito mortos em Natal, e polícia aponta guerra entre facções",
+   "lide": "Homens armados atiraram contra um grupo numa loja de conveniência no bairro de Felipe Camarão, na zona oeste de Natal, matando oito pessoas e ferindo duas. A polícia identificou o suspeito de articular o ataque e diz que a ordem pode ter partido do Rio.",
+   "fatos": [
+    {
+     "texto": "Oito pessoas morreram e duas ficaram feridas num ataque a tiros numa conveniência no bairro de Felipe Camarão, em Natal, na madrugada de terça (1º).",
+     "base": "4 fontes independentes (SBT, A Tarde, Agência Brasil, Band)"
+    },
+    {
+     "texto": "A Secretaria de Segurança do Rio Grande do Norte disse que a principal linha de investigação é uma guerra entre facções.",
+     "base": "3 fontes independentes (Antagonista, Agência Brasil, CNN Brasil)"
+    },
+    {
+     "texto": "A Polícia Civil identificou o homem apontado como principal articulador do crime.",
+     "base": "3 fontes independentes (CNN Brasil, SBT, O Globo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A ordem para a chacina partiu de um suspeito que está numa comunidade do Rio de Janeiro.",
+     "quem": "Delegado Marcio Lemos, ao O Globo"
+    },
+    {
+     "texto": "O bairro recebeu no ano passado um projeto-piloto federal de retomada de territórios do crime organizado.",
+     "quem": "O Globo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "sbt",
+     "titulo": "Chacina em Natal: o que se sabe sobre o ataque que matou 8",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/chacina-em-natal-o-que-se-sabe-sobre-o-ataque-que-matou-8",
+     "angulo": "Articulador identificado e vítimas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Investigação sobre chacina no RN aponta para “guerra de facções”",
+     "url": "https://oantagonista.com.br/brasil/investigacao-sobre-chacina-no-rn-aponta-para-guerra-de-faccoes/",
+     "angulo": "Linha de investigação da Sesed.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Polícia do RN tem suspeito e linha para chacina que deixou 8 mortos em Natal",
+     "url": "https://revistaforum.com.br/brasil/policia-rn-suspeito-linha-chacina-8-mortos-natal/",
+     "angulo": "Suspeito e linha de investigação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Delegado acredita que ordem para chacina em Natal partiu de suspeito em comunidade no Rio",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/01/delegado-acredita-que-ordem-para-chacina-em-natal-partiu-de-suspeito-em-comunidade-no-rio.ghtml",
+     "angulo": "Ordem teria vindo do Rio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Chacina em Natal pode estar ligada a guerra entre facções criminosas",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chacina-em-natal-pode-estar-ligada-guerra-entre-faccoes-criminosas",
+     "angulo": "Hipótese de guerra entre facções.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Chacina deixa oito mortos em Natal; articulador de facção é identificado",
+     "url": "https://www.cnnbrasil.com.br/nacional/nordeste/rn/chacina-deixa-oito-mortos-em-natal-articulador-de-faccao-e-identificado/",
+     "angulo": "Suspeito identificado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Ataque a tiros deixa pelo menos 8 mortos e dois feridos em via pública",
+     "url": "https://atarde.com.br/brasil/ataque-a-tiros-deixa-pelo-menos-8-mortos-e-dois-feridos-em-via-publica-1411294",
+     "angulo": "Relato do ataque.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Ataque a tiros deixa oito mortos e dois feridos em conveniência em Natal",
+     "url": "https://www.band.com.br/nacional/rn/ataque-a-tiros-deixa-oito-mortos-e-dois-feridos-em-conveniencia-em-natal",
+     "angulo": "Facção rival como hipótese.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Com guerra de facções, bairro onde ocorreu chacina no RN teve operação do governo federal para retomada de territórios",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/02/com-guerra-de-faccoes-bairro-onde-ocorreu-chacina-no-rn-teve-operacao-do-governo-federal-para-retomada-de-territorios.ghtml",
+     "angulo": "Programa federal no bairro.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "amazonia-tem-o-pior-novembro-de-queimadas-em-22-anos",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Amazônia tem o pior novembro de queimadas em 22 anos, com seca agravada pelo El Niño",
+   "lide": "O Inpe registrou 21.638 focos de fogo na Amazônia em novembro, o maior número para o mês desde 2004, e a fumaça voltou a cobrir cidades do oeste do Pará. O governo prepara operação contra incêndios em três rodovias da região.",
+   "continua": {
+    "data": "2026-12-01",
+    "id": "dino-manda-uniao-reforcar-combate-a-incendios-e-mpf-ve-acao-criminosa",
+    "titulo": "Dino manda União reforçar combate a incêndios no Pará, e MPF diz que maioria é criminosa"
+   },
+   "fatos": [
+    {
+     "texto": "A Amazônia teve 21.638 focos de queimada em novembro, o maior número para o mês em 22 anos.",
+     "base": "Inpe (dado oficial citado por Agência Brasil e Jovem Pan)"
+    },
+    {
+     "texto": "Mais de 1,1 mil focos foram detectados em 48 horas no oeste do Pará, e cidades voltaram a ficar cobertas de fumaça.",
+     "base": "Inpe (plataforma Queimadas, citada pela Agência Brasil)"
+    },
+    {
+     "texto": "O governo federal prepara operação de prevenção e combate a incêndios em três corredores rodoviários da Amazônia diante do El Niño.",
+     "base": "Folha (plano do governo)"
+    },
+    {
+     "texto": "Chuvas fortes deixaram dois mortos e dois desaparecidos no interior de São Paulo, com mais de 350 desalojados.",
+     "base": "Defesa Civil de SP (balanço citado pela CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O El Niño pode causar impacto de R$ 143 bilhões na economia brasileira.",
+     "quem": "Firjan, segundo o SBT"
+    },
+    {
+     "texto": "O fenômeno aumenta o risco de dengue com pico entre novembro e janeiro.",
+     "quem": "O Globo, com projeções do Inmet"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Queimadas: Amazônia tem o pior mês de novembro em 22 anos",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-amazonia-tem-o-pior-mes-de-novembro-em-22-anos",
+     "angulo": "Dado do Inpe sobre novembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Amazônia brasileira registrou o novembro com maior número de incêndios desde 2004",
+     "url": "https://jovempan.com.br/brasil/amazonia-brasileira-registrou-o-novembro-com-maior-numero-de-incendios-desde-2004/",
+     "angulo": "Seca associada ao El Niño.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Com El Niño, governo faz plano contra incêndios em 3 rodovias da amazônia",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/com-el-nino-governo-faz-plano-contra-incendios-em-3-rodovias-da-amazonia.shtml",
+     "angulo": "Operação nos corredores rodoviários.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "nexo",
+     "titulo": "Amazônia: o que há de humano e de climático nas queimadas",
+     "url": "https://www.nexojornal.com.br/expresso/2026/12/01/queimada-em-manaus-qualidade-do-ar-amazonia-queimadas-salve-a-amazonia",
+     "angulo": "Causas humanas e climáticas.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Focos de incêndio voltam a deixar cidades cobertas de fumaça no Pará",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/focos-de-incendio-voltam-deixar-cidades-cobertas-de-fumaca-no-para",
+     "angulo": "Fumaça no oeste do Pará.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "El Niño pode causar impacto de R$ 143 bilhões, estima Firjan",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/el-nino-pode-causar-impacto-de-r-143-bilhoes-estima-firjan",
+     "angulo": "Estimativa da Firjan.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Chuva forte deixa dois mortos e dois desaparecidos no interior de SP",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-forte-deixa-dois-mortos-e-dois-desaparecidos-no-interior-de-sp/",
+     "angulo": "Chuvas no interior de SP.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "El Niño acende alerta para dengue no Brasil",
+     "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/01/el-nino-acende-alerta-para-dengue-no-brasil-1.ghtml",
+     "angulo": "Risco de dengue com o El Niño.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "morre-warren-buffett-aos-96-anos",
+   "editoria": "Economia",
+   "escopo": "mundo",
+   "titulo": "Morre Warren Buffett, o 'Oráculo de Omaha', aos 96 anos",
+   "lide": "O investidor que transformou a Berkshire Hathaway de uma fabricante têxtil em conglomerado de mais de US$ 1 trilhão morreu na terça (1º), informou a empresa. Buffett havia se comprometido a doar mais de 99% da fortuna, estimada em cerca de US$ 160 bilhões.",
+   "fatos": [
+    {
+     "texto": "A Berkshire Hathaway informou a morte de Warren Buffett, aos 96 anos; a causa não foi divulgada.",
+     "base": "4 fontes independentes (Folha, AFP, CartaCapital, CNN Brasil)"
+    },
+    {
+     "texto": "Buffett transformou a Berkshire de uma fabricante têxtil em conglomerado avaliado em mais de US$ 1 trilhão.",
+     "base": "3 fontes independentes (AFP, Band, g1)"
+    },
+    {
+     "texto": "Ele havia deixado o conselho da Berkshire em setembro.",
+     "base": "CNN Brasil (registro da empresa)"
+    },
+    {
+     "texto": "Buffett prometeu em 2010 destinar mais de 99% da fortuna à filantropia.",
+     "base": "2 fontes independentes (New York Post, InfoMoney)"
+    },
+    {
+     "texto": "O CEO Greg Abel chamou Buffett de 'o maior investidor de todos os tempos' em carta.",
+     "base": "2 fontes independentes (Folha, Exame)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Berkshire foi deixada pronta para a sucessão.",
+     "quem": "Gestor ouvido pela Exame"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Tamanho da fortuna de Buffett.",
+     "rotulo": "Contraditório",
+     "explicacao": "A Band fala em cerca de US$ 160 bilhões; o DCM, citando a Forbes, em US$ 157,5 bilhões. As estimativas variam conforme a data e a fonte.",
+     "onde_circula": "Band, DCM, New York Post"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "No Brasil, a cobertura se concentrou nas lições de investimento e no legado filantrópico; Buffett tinha poucos investimentos diretos no país.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Morre Warren Buffett, investidor cultuado no mercado e proeminente filantropo, aos 96 anos",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/morre-warren-buffett-investidor-cultuado-no-mercado-e-proeminente-filantropo.shtml",
+     "angulo": "Trajetória e filantropia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Morre Warren Buffett, um dos maiores investidores da história",
+     "url": "https://www.gazetadopovo.com.br/mundo/morre-warren-buffett-um-dos-maiores-investidores-da-historia/",
+     "angulo": "Legado no mercado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Megainvestidor Warren Buffett morre aos 96 anos",
+     "url": "https://www.cartacapital.com.br/mundo/megainvestidor-warren-buffett-morre-aos-96-anos/",
+     "angulo": "Causa da morte não informada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96",
+     "url": "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96",
+     "angulo": "Da têxtil ao conglomerado de US$ 1,1 trilhão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Warren Buffett leaves behind $160B fortune — where it all goes next",
+     "url": "https://nypost.com/2026/12/01/us-news/warren-buffett-leaves-behind-160b-fortune-where-it-all-goes-next/",
+     "angulo": "Destino da fortuna.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Morre Warren Buffett, investidor lendário, aos 96 anos",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/morre-warren-buffett-investidor-lendario-aos-96-anos/",
+     "angulo": "Saída do conselho em setembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Morre Warren Buffett, megainvestidor e dono de fortuna de R$ 880 bilhões",
+     "url": "https://www.diariodocentrodomundo.com.br/morre-warren-buffett-megainvestidor-e-dono-de-fortuna-de-r-880-bilhoes/",
+     "angulo": "Fortuna segundo a Forbes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Ícone do mercado financeiro, Warren Buffett morre aos 96 anos",
+     "url": "https://jovempan.com.br/mundo/icone-do-mercado-financeiro-warren-buffett-morre-aos-96-anos/",
+     "angulo": "Repercussão no mercado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Warren Buffett, 'sábio' dos investimentos e magnata de hábitos modestos, morre aos 96 anos",
+     "url": "https://www.bbc.com/portuguese/articles/cr1ew469x1pyo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Perfil e hábitos de Buffett.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Buffett foi o maior investidor de todos os tempos, diz sucessor como CEO em carta; leia a íntegra",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/buffett-foi-o-maior-investidor-de-todos-os-tempos-diz-sucessor-como-ceo-em-carta-leia-a-integra.shtml",
+     "angulo": "Carta de Greg Abel.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Morre Warren Buffett, empresário com fortuna estimada em US$ 160 bilhões",
+     "url": "https://www.band.com.br/economia/morre-warren-buffett-empresario-com-fortuna-estimada-em-us-160-bilhoes",
+     "angulo": "Fortuna e império.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Morre Warren Buffett, megainvestidor e líder da Berkshire Hathaway, aos 96 anos",
+     "url": "https://www.brasil247.com/economia/morre-warren-buffett-megainvestidor-e-lider-da-berkshire-hathaway-aos-96-anos/",
+     "angulo": "Notícia da morte.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-fecha-acordos-e-se-aproxima-de-governo-sem-netanyahu",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Eisenkot fecha acordos com aliados e se aproxima de governo sem Netanyahu em Israel",
+   "lide": "O líder do Yashar fechou acordo com o partido de Naftali Bennett e reúne 48 das 120 cadeiras, ainda sem maioria. Ele também conversou com Trump, que disse estar 'na mesma sintonia' com Eisenkot sobre o Irã.",
+   "continua": {
+    "data": "2026-11-30",
+    "id": "eisenkot-encerra-conversa-com-netanyahu-sem-acordo-de-governo",
+    "titulo": "Eisenkot encerra conversa com Netanyahu sem acordo para governo de unidade em Israel"
+   },
+   "fatos": [
+    {
+     "texto": "Gadi Eisenkot anunciou acordos de coalizão com partidos aliados, entre eles o de Naftali Bennett.",
+     "base": "4 fontes independentes (Folha, AFP, Opera Mundi, Estadão)"
+    },
+    {
+     "texto": "O bloco de Eisenkot soma 48 das 120 cadeiras do Knesset, abaixo da maioria.",
+     "base": "2 fontes independentes (Fox News, Clarín)"
+    },
+    {
+     "texto": "O presidente Isaac Herzog deu a Eisenkot prazo até domingo para formar governo, prorrogável por 14 dias.",
+     "base": "Euronews (prazo oficial)"
+    },
+    {
+     "texto": "Trump conversou por telefone com Eisenkot e disse estar 'na mesma sintonia' com ele sobre o Irã.",
+     "base": "3 fontes independentes (Estadão, CNN Brasil, Axios)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Netanyahu tenta promover um novo ataque ao Irã antes de ser tirado do poder.",
+     "quem": "New York Times (análise)"
+    },
+    {
+     "texto": "Eisenkot pode formar um governo minoritário com apoio de partidos árabes ou ultraortodoxos.",
+     "quem": "Fox News e AFP"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Eisenkot anuncia acordo e diz que está próximo de formar novo governo em Israel",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/eisenkot-anuncia-acordo-e-diz-que-esta-proximo-de-formar-novo-governo-em-israel.shtml",
+     "angulo": "Acordos e proximidade de novo governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Battle for Israel’s leadership takes new turn as Netanyahu rival strikes deals, talks with Trump",
+     "url": "https://www.foxnews.com/world/battle-israels-leadership-takes-new-turn-netanyahu-rival-strikes-deals-talks-trump",
+     "angulo": "48 cadeiras e busca por partidos árabes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Eisenkot anuncia acordo com oposição e avança para formar governo em Israel",
+     "url": "https://operamundi.uol.com.br/israel/eisenkot-anuncia-acordo-com-oposicao-e-avanca-para-formar-governo-em-israel/",
+     "angulo": "Acordo com o partido de Bennett.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Oposição anuncia acordo para formar governo em Israel sem Netanyahu",
+     "url": "https://www.gazetadopovo.com.br/mundo/oposicao-anuncia-acordo-formar-governo-israel-sem-netanyahu/",
+     "angulo": "Governo sem maioria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Israel's Eisenkot agrees coalition deal in key step to ousting Netanyahu",
+     "url": "https://www.france24.com/en/video/20261201-israel-s-eisenkot-agrees-coalition-deal-in-key-step-to-ousting-netanyahu",
+     "angulo": "Ainda faltam votos para a confiança.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Trump diz que está ‘na mesma sintonia’ de Eisenkot em relação à guerra no Irã",
+     "url": "https://www.estadao.com.br/internacional/trump-diz-que-esta-na-mesma-sintonia-de-eisenkot-em-relacao-a-guerra-no-ira-npr/",
+     "angulo": "Trump e Eisenkot sobre o Irã.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+     "angulo": "Corrida entre coalizão e ataque ao Irã.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Gari Eisenkot alcanza otro acuerdo de coalición y se acerca a formar gobierno en Israel sin Netanyahu: ¿Qué le falta?",
+     "url": "https://www.clarin.com/mundo/gari-eisenkot-alcanza-acuerdo-coalicion-acerca-formar-gobierno-israel-netanyahu-falta_0_PkUSwSdsQl.html",
+     "angulo": "Faltam 13 votos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Israel's Gadi Eisenkot agrees coalition deal with key partners, his Yashar party says",
+     "url": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
+     "angulo": "Prazo de Herzog.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Líder israelense conversa com Trump sobre Irã e Hamas",
+     "url": "https://revistaoeste.com/mundo/lider-israelense-conversa-com-trump-sobre-ira-e-hamas/",
+     "angulo": "Irã e Hamas na conversa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot",
+     "url": "https://www.axios.com/2026/12/01/eisenkot-trump-call-israel-netanyahu",
+     "angulo": "Trump elogia a conversa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "huang-diz-ao-congresso-que-nao-passou-dados-sigilosos-a-suposta-espia",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Huang diz ao Congresso dos EUA que não passou dados sigilosos a suposta espiã chinesa",
+   "lide": "Em depoimento fechado a duas comissões da Câmara, o presidente da Nvidia disse não saber que Alice Huang era espiã e negou venda de chips sob embargo à China. Trump elogiou o depoimento e pediu que ele seja liberado para 'voltar aos negócios'.",
+   "continua": {
+    "data": "2026-12-01",
+    "id": "huang-vai-ao-congresso-dos-eua-apos-nvidia-anunciar-novos-controles",
+    "titulo": "Jensen Huang depõe no Congresso dos EUA após Nvidia anunciar controles contra desvio de chips"
+   },
+   "fatos": [
+    {
+     "texto": "Jensen Huang disse a parlamentares que acredita não ter compartilhado informações sensíveis com Alice Huang, com quem teve um caso.",
+     "base": "4 fontes independentes (Folha, g1, Bloomberg, Jovem Pan)"
+    },
+    {
+     "texto": "Huang negou que a Nvidia tenha vendido chips sob embargo à China.",
+     "base": "2 fontes independentes (Jovem Pan, CartaCapital)"
+    },
+    {
+     "texto": "A Casa Branca não orientou Huang a invocar sigilo executivo no depoimento.",
+     "base": "2 fontes independentes (Bloomberg, Exame)"
+    },
+    {
+     "texto": "Trump elogiou o depoimento e disse que, se tudo estiver bem, Huang deve ser liberado para voltar ao trabalho.",
+     "base": "Bloomberg (declaração de Trump a jornalistas)"
+    },
+    {
+     "texto": "As ações da Nvidia caíram 25% em novembro, o pior mês desde 2022.",
+     "base": "CNN Brasil (dados de mercado)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Trump pôs a Bolsa e a própria fortuna acima da segurança nacional ao defender a volta de Huang.",
+     "quem": "Robert Reich, ex-secretário do Trabalho, no Le Monde (opinião)"
+    },
+    {
+     "texto": "Os negócios da Nvidia seguem 'completamente intactos'.",
+     "quem": "Diretora financeira da Nvidia, à CNN Brasil"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "No Brasil, o caso aparece pela queda das ações da Nvidia e pela disputa entre EUA e China por chips de IA.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Jensen Huang diz ao Congresso dos EUA que não sabia que Alice Huang era espiã chinesa",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-diz-que-nao-passou-informacoes-sigilosas-a-suposta-espia-chinesa.shtml",
+     "angulo": "Huang diz não saber da espionagem.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Huang diz acreditar que não revelou informações sigilosas a amante suspeita de espionagem",
+     "url": "https://jovempan.com.br/mundo/huang-diz-acreditar-que-nao-revelou-informacoes-sigilosas-a-amante-suspeita-de-espionagem/",
+     "angulo": "Negativa sobre chips sob embargo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Huang, da Nvidia, presta depoimento no Congresso dos EUA e nega irregularidades",
+     "url": "https://www.cartacapital.com.br/tecnologia/huang-da-nvidia-presta-depoimento-no-congresso-dos-eua-e-nega-irregularidades/",
+     "angulo": "Huang nega irregularidades.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Trump Says Nvidia's Huang Should Be Allowed to Get Back to Business",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-01/trump-says-huang-gave-very-truthful-statement-video",
+     "angulo": "Trump quer Huang de volta ao trabalho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Nvidia CEO Jensen Huang faces Congress over affair with alleged Chinese spy",
+     "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy?traffic_source=rss",
+     "angulo": "Contexto do caso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Robert Reich : « Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",
+     "angulo": "Crítica a Trump.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "CEO da Nvidia diz não ter fornecido informações sensíveis a amante, em depoimento ao Congresso dos EUA",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/01/jensen-huang-chega-ao-congresso-dos-eua-para-depor-em-investigacao-sobre-espionagem-e-desvio-de-chips.ghtml",
+     "angulo": "Resumo do depoimento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Casa Branca não orienta CEO da Nvidia a invocar sigilo no Congresso",
+     "url": "https://exame.com/inteligencia-artificial/casa-branca-nao-orienta-ceo-da-nvidia-a-invocar-sigilo-no-congresso/",
+     "angulo": "Sem sigilo executivo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ações da Nvidia caem 25% em novembro, pior mês desde 2022",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-da-nvidia-caem-25-em-novembro-pior-mes-desde-2022/",
+     "angulo": "Efeito nas ações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Huang says he did not give sensitive information to suspected Chinese spy",
+     "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+     "angulo": "Huang não via a mulher como espiã.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Meet Tim Teter: Jensen Huang’s $14M legal ‘pit bull’ facing scrutiny over his own DC dealings",
+     "url": "https://nypost.com/2026/12/01/business/who-is-jensen-huangs-top-nvidia-lawyer-tim-teter/",
+     "angulo": "Advogado de Huang sob escrutínio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "xi-promete-apoio-inabalavel-a-kim-em-encontro-em-pequim",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Xi promete 'apoio inabalável' a Kim, que põe a China como prioridade da Coreia do Norte",
+   "lide": "Xi Jinping e Kim Jong-un se reuniram por duas horas em Pequim no primeiro dia da visita de Estado. Kim disse que a China será a prioridade 'número um' da política externa norte-coreana, num momento em que Pyongyang vinha se voltando para a Rússia.",
+   "continua": {
+    "data": "2026-12-01",
+    "id": "kim-jong-un-chega-a-pequim-para-primeira-visita-de-estado-a-china",
+    "titulo": "Kim Jong-un chega a Pequim para primeira visita de Estado de um líder norte-coreano desde 1982"
+   },
+   "fatos": [
+    {
+     "texto": "Xi recebeu Kim com cerimônia oficial em Pequim e reafirmou 'apoio firme' à liderança norte-coreana.",
+     "base": "4 fontes independentes (Estadão, BBC, AFP, Jovem Pan)"
+    },
+    {
+     "texto": "Os dois se reuniram por cerca de duas horas.",
+     "base": "Estadão (relato da reunião)"
+    },
+    {
+     "texto": "Kim disse que a China será a prioridade 'número um' da diplomacia norte-coreana.",
+     "base": "Brasil de Fato (declaração de Kim)"
+    },
+    {
+     "texto": "É a primeira visita de Estado de um líder norte-coreano à China em 44 anos.",
+     "base": "3 fontes independentes (Euronews, El País, SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O valor estratégico de Kim para China e Rússia aumentou, e o objetivo dele segue o mesmo: ser aceito como potência nuclear.",
+     "quem": "New York Times (análise)"
+    },
+    {
+     "texto": "Ao estreitar laços com Xi, Kim provoca Trump, que tentou sem sucesso um encontro em novembro.",
+     "quem": "Le Figaro"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quando foi o encontro anterior entre Xi e Kim.",
+     "rotulo": "Contraditório",
+     "explicacao": "Bloomberg e Clarín dizem que é a segunda viagem de Kim à China em pouco mais de um mês; a BBC diz que o encontro anterior foi a visita de Xi a Pyongyang em junho.",
+     "onde_circula": "Bloomberg, Clarín, BBC"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Xi Jinping se reúne com Kim Jong-un por 2 horas em Pequim e garante ‘apoio inabalável’",
+     "url": "https://www.estadao.com.br/internacional/em-sua-primeira-visita-de-estado-a-china-kim-jong-un-se-reune-com-xi-jinping-apoio-inabalavel-npr/",
+     "angulo": "Duas horas de reunião.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Xi reafirma apoio à liderança de Kim Jong-un durante encontro em Pequim",
+     "url": "https://jovempan.com.br/mundo/xi-reafirma-apoio-a-lideranca-de-kim-jong-un-durante-encontro-em-pequim/",
+     "angulo": "Cooperação diante da instabilidade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "China será prioridade ‘número um’ da política externa da Coreia do Norte, diz Kim Jong-un na primeira visita de Estado ao país em 44 anos",
+     "url": "https://www.brasildefato.com.br/2026/12/01/china-sera-prioridade-numero-um-da-politica-externa-da-coreia-do-norte-diz-kim-jong-un-na-primeira-visita-de-estado-ao-pais-em-44-anos/",
+     "angulo": "Kim põe a China no centro da diplomacia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "What Did North Korea’s Kim Jong-un Get in Beijing?",
+     "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+     "angulo": "O que Kim ganhou em Pequim.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Encontro anterior em junho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-11-30"
+    },
+    {
+     "fonte": "lefigaro",
+     "titulo": "En Chine, Kim Jong-un serre les rangs avec Xi Jinping, narguant Donald Trump",
+     "url": "https://www.lefigaro.fr/international/kim-jong-un-arrive-en-chine-narguant-donald-trump-20261201",
+     "angulo": "Kim e o recado a Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Red carpet rolled out for North Korea's Kim on first China state visit",
+     "url": "https://www.france24.com/en/video/20261201-red-carpet-rolled-out-for-north-korea-s-kim-on-first-china-state-visit",
+     "angulo": "Recepção e promessa de laços econômicos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+     "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+     "angulo": "Temas de interesse comum.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Kim Jong-un encontra Xi Jinping em reaproximação histórica",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/kim-jong-un-encontra-xi-jinping-em-reaproximacao-historica",
+     "angulo": "Primeira visita em 44 anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Kim Jong-un chega à China para primeira visita de Estado em 44 anos",
+     "url": "https://operamundi.uol.com.br/asia/kim-jong-un-chega-a-china-para-primeira-visita-de-estado-em-44-anos/",
+     "angulo": "Agenda diplomática.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-01"
+    }
+   ]
+  }
+ ]
+}

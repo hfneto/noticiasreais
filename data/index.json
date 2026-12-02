@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-01T09:00:27+00:00",
+ "atualizado_em": "2026-12-02T08:58:04+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-02",
+   "arquivo": "data/edicoes/2026-12-02.json",
+   "historias": 9,
+   "gerado_em": "2026-12-02T05:58:03-03:00",
+   "manchete": "Paulo Guedes tem sigilo quebrado em investigação da PF sobre pirâmide com criptomoedas"
+  },
   {
    "data": "2026-12-01",
    "arquivo": "data/edicoes/2026-12-01.json",
