@@ -1,0 +1,1270 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-03",
+ "gerado_em": "2026-12-03T05:57:30-03:00",
+ "historias": [
+  {
+   "id": "pib-cai-0-4-no-terceiro-trimestre-primeira-queda-desde-2021",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "PIB cai 0,4% no terceiro trimestre, primeira queda desde 2021, puxado por serviços",
+   "lide": "O IBGE informou que a economia recuou 0,4% entre julho e setembro, interrompendo 20 trimestres seguidos de alta. Serviços, consumo das famílias e investimentos caíram; o governo culpou os juros, e a ala do PT contra o ajuste fiscal usou o dado para pressionar Trabuco.",
+   "continua": {
+    "data": "2026-12-02",
+    "id": "trabuco-diz-que-responsabilidade-fiscal-nao-e-escolha-de-ocasiao",
+    "titulo": "Em primeiro discurso, Trabuco diz que responsabilidade fiscal 'não é escolha de ocasião'"
+   },
+   "fatos": [
+    {
+     "texto": "O PIB recuou 0,4% no terceiro trimestre em relação ao segundo, a primeira queda trimestral desde 2021.",
+     "base": "IBGE (dado oficial); também Folha, g1, Estadão e Jovem Pan"
+    },
+    {
+     "texto": "O resultado interrompe uma sequência de 20 trimestres seguidos de crescimento.",
+     "base": "2 fontes independentes (g1, Jovem Pan)"
+    },
+    {
+     "texto": "O setor de serviços caiu 0,4%, a primeira queda desde 2020, e o consumo das famílias voltou a recuar.",
+     "base": "3 fontes independentes (Folha, SBT, Congresso em Foco)"
+    },
+    {
+     "texto": "O IBGE revisou o crescimento de 2025 de 2,3% para 2,5%.",
+     "base": "IBGE (dado oficial citado por Agência Brasil, Valor e SBT)"
+    },
+    {
+     "texto": "O dólar subiu e a Bolsa caiu após a divulgação.",
+     "base": "3 fontes independentes (Folha, CNN Brasil, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Juros acima de 10% há quase cinco anos derrubaram a economia.",
+     "quem": "Estadão (análise); o ministro também culpou os juros, segundo a Folha"
+    },
+    {
+     "texto": "A queda já era esperada por Lula e pesou na escolha de Trabuco para a Fazenda.",
+     "quem": "g1 (bastidores)"
+    },
+    {
+     "texto": "'Não é hora de falar em ajuste fiscal.'",
+     "quem": "Deputado Lindbergh Farias (PT), segundo O Antagonista"
+    },
+    {
+     "texto": "A indicação de Trabuco reduz o risco de recessão e deixa economistas mais otimistas para os próximos trimestres.",
+     "quem": "Economistas ouvidos pela BBC Brasil e Silvia Matos (FGV), ao O Globo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quanto o mercado esperava para o PIB do trimestre.",
+     "rotulo": "Contraditório",
+     "explicacao": "A Folha cita projeção de queda de 0,3%; O Globo, com dados do Valor Data, fala em mediana de queda de 0,2%. Em ambos os casos o resultado veio pior que o esperado.",
+     "onde_circula": "Folha, O Globo"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "O governo atribui a queda aos juros altos do Banco Central e destaca que o ano ainda acumula crescimento.",
+    "oposicao": "A oposição vê na queda o fim do ciclo de crescimento puxado por estímulo ao consumo e cobra ajuste fiscal."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "PIB do Brasil tem queda de 0,4% no terceiro trimestre, a primeira desde 2021",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/pib-do-brasil-tem-queda-de-04-no-terceiro-trimestre.shtml",
+     "angulo": "Dado do IBGE e comparação com 2021.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "PIB cai 0,4% no 3º trimestre e registra primeira queda desde 2021",
+     "url": "https://jovempan.com.br/economia/pib-cai-04-no-3o-trimestre-e-registra-primeira-queda-desde-2021/",
+     "angulo": "Fim de 20 trimestres de alta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "PIB tem leve queda no terceiro trimestre, mas acumula alta de 1,9% no ano, diz IBGE",
+     "url": "https://revistaforum.com.br/economia/pib-tem-leve-queda-no-terceiro-trimestre-mas-acumula-alta-de-19-no-ano-diz-ibge/",
+     "angulo": "Destaca o acumulado do ano.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "PIB negativo: taxa de juros acima de 10% há quase cinco anos derruba a economia",
+     "url": "https://www.estadao.com.br/economia/pib-negativo-taxa-de-juros-analise/",
+     "angulo": "Juros altos como causa.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Bolsa cai e dólar opera estável após primeira queda do PIB em cinco anos",
+     "url": "https://www.gazetadopovo.com.br/economia/bolsa-cai-dolar-opera-estavel-primeira-queda-pib-cinco-anos/",
+     "angulo": "Reação do mercado e risco de recessão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "PIB recua 0,4% no terceiro trimestre e registra primeira queda em cinco anos",
+     "url": "https://www.cartacapital.com.br/economia/pib-recua-04-no-terceiro-trimestre-e-registra-primeira-queda-em-cinco-anos/",
+     "angulo": "Serviços puxam a queda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "'Tombo do PIB' já era esperado por Lula e pesou na escolha de Trabuco para Fazenda",
+     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/tombo-do-pib-ja-era-esperado-por-lula-e-levou-a-escolha-de-trabuco-para-fazenda.ghtml",
+     "angulo": "Queda pesou na escolha de Trabuco.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Crusoé: “Não é hora de falar em ajuste fiscal”, diz Lindbergh após queda do PIB",
+     "url": "https://oantagonista.com.br/economia/crusoe-nao-e-hora-de-falar-em-ajuste-fiscal-diz-lindbergh-apos-queda-do-pib/",
+     "angulo": "Lindbergh usa o PIB contra o ajuste.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB",
+     "url": "https://www.bbc.com/portuguese/articles/cv8e09792623o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Economistas mais otimistas apesar da queda.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Serviços têm 1ª queda desde 2020 e puxam PIB para baixo no 3º trimestre; consumo volta a recuar",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/servicos-tem-1a-queda-desde-2020-e-puxam-pib-para-baixo-no-3o-trimestre-consumo-volta-a-recuar.shtml",
+     "angulo": "Serviços e consumo em queda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "IBGE revisa crescimento da economia em 2025 de 2,3% para 2,5%",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-revisa-crescimento-da-economia-em-2025-de-23-para-25",
+     "angulo": "Revisão de 2025.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "PIB 3º tri: 'A foto é pior, mas o filme começa a melhorar', diz Silvia Matos",
+     "url": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/pib-3o-tri-a-foto-e-pior-mas-o-filme-comeca-a-melhorar-diz-silvia-matos.ghtml",
+     "angulo": "Projeções e perspectiva.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "relator-propoe-maioridade-penal-aos-16-anos-para-todos-os-crimes",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Relator propõe maioridade penal aos 16 anos para todos os crimes; votação fica para dia 8",
+   "lide": "O deputado Mendonça Filho (PL-PE) apresentou parecer que reduz a maioridade penal de 18 para 16 anos em qualquer crime, com unidades prisionais separadas. Um pedido de vista adiou a votação na comissão especial; Alcolumbre promete votar no Senado no dia seguinte à aprovação na Câmara.",
+   "fatos": [
+    {
+     "texto": "O relator Mendonça Filho propôs reduzir a maioridade penal para 16 anos para todos os crimes.",
+     "base": "4 fontes independentes (g1, Estadão, SBT, Brasil de Fato)"
+    },
+    {
+     "texto": "O texto prevê unidades separadas para jovens de 16 e 17 anos.",
+     "base": "2 fontes independentes (SBT, Agência Câmara)"
+    },
+    {
+     "texto": "Um pedido de vista adiou a votação na comissão especial, agora prevista para 8 de dezembro.",
+     "base": "3 fontes independentes (g1, Gazeta do Povo, Agência Câmara)"
+    },
+    {
+     "texto": "O líder do PT na Câmara, Pedro Uczai, disse que a bancada votará contra.",
+     "base": "Brasil 247 (declaração)"
+    },
+    {
+     "texto": "Alcolumbre indicou a líderes que o Senado votará a PEC no dia seguinte à aprovação na Câmara.",
+     "base": "2 fontes independentes (O Globo, InfoMoney)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A redução vai gerar mais violência.",
+     "quem": "Advogado ouvido pelo Brasil de Fato"
+    },
+    {
+     "texto": "Com a redução, facções vão recrutar ainda mais adolescentes, e o problema cairá no colo de Alckmin.",
+     "quem": "Leonardo Sakamoto, colunista do UOL, reproduzido pelo DCM"
+    },
+    {
+     "texto": "92% dos brasileiros apoiam a redução.",
+     "quem": "Diário do Poder (sem citar a pesquisa no trecho publicado)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O PT e aliados rejeitam a PEC e defendem ressocialização pelo ECA e combate ao recrutamento por facções.",
+    "oposicao": "A oposição e o centrão defendem a redução como resposta ao crime organizado e citam apoio popular à medida."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Relator na Câmara propõe reduzir a 16 anos maioridade penal para todos os crimes; pedido de vista adia votação",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/02/relator-da-camara-propoe-reduzir-maioridade-penal-para-16-anos-para-todos-os-crimes.ghtml",
+     "angulo": "Parecer e pedido de vista.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Relator propõe reduzir maioridade penal a 16 anos para todos os crimes, como querem 92% dos brasileiros",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/relator-propoe-reduzir-maioridade-penal-a-16-anos-para-todos-os-crimes-como-querem-92-dos-brasileiros",
+     "angulo": "Destaca apoio popular à redução.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Relator propõe redução da maioridade penal para 16 anos em qualquer crime; vai gerar mais violência, avalia advogado",
+     "url": "https://www.brasildefato.com.br/2026/12/02/relator-propoe-reducao-da-maioridade-penal-para-16-anos-em-qualquer-crime-vai-gerar-mais-violencia-avalia-advogado/",
+     "angulo": "Crítica de advogado à proposta.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Relator apresenta parecer da PEC da Maioridade Penal e pedido de vista adia votação; veja o texto",
+     "url": "https://www.estadao.com.br/brasil/relator-apresenta-parecer-da-pec-da-maioridade-penal-veja-o-que-esta-no-texto/",
+     "angulo": "Íntegra do texto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Comissão da Câmara adia votação da PEC que reduz maioridade penal",
+     "url": "https://www.gazetadopovo.com.br/republica/comissao-da-camara-adia-votacao-da-pec-que-reduz-maioridade-penal/",
+     "angulo": "Adiamento na comissão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Uczai: Bancada do PT votará contra redução da maioridade penal",
+     "url": "https://www.brasil247.com/brasil/uczai-bancada-do-pt-votara-contra-reducao-da-maioridade-penal/",
+     "angulo": "PT votará contra.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Alcolumbre diz a líderes que Senado votará redução da maioridade penal no dia seguinte à aprovação na Câmara",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-a-lideres-que-senado-votara-reducao-da-maioridade-penal-no-dia-seguinte-a-aprovacao-na-camara.ghtml",
+     "angulo": "Senado promete votar em seguida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Relator propõe maioridade aos 16 anos com prisões separadas",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/relator-propoe-maioridade-em-16-anos-para-todos-os-crimes",
+     "angulo": "Regime prisional diferenciado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Sakamoto: Com redução da maioridade, ‘PCC Mirim’ irá explodir no colo de Alckmin",
+     "url": "https://www.diariodocentrodomundo.com.br/sakamoto-com-reducao-da-maioridade-pcc-mirim-ira-explodir-no-colo-de-alckmin/",
+     "angulo": "Coluna crítica à redução.",
+     "tipo": "opiniao",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "agenciacamara",
+     "titulo": "Relator propõe reduzir maioridade penal de 18 para 16 anos para todos os crimes; votação será no dia 8",
+     "url": "https://www.camara.leg.br/noticias/1325227-relator-propoe-reduzir-maioridade-penal-de-18-para-16-anos-para-todos-os-crimes-votacao-sera-no-dia-8",
+     "angulo": "Data da votação.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Comissão da Câmara vota redução da maioridade penal nesta quarta",
+     "url": "https://www.cartacapital.com.br/cartaexpressa/comissao-da-camara-vota-reducao-da-maioridade-penal-nesta-quarta/",
+     "angulo": "Pauta da comissão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "lula-deixa-indicacao-ao-stf-para-2027-e-vaga-segue-aberta",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Lula deixa indicação ao STF para 2027, e vaga de Barroso fica aberta por mais de um ano",
+   "lide": "Sem consenso com o Senado e ministros do Supremo, Lula avisou Davi Alcolumbre que só indicará o substituto de Luís Roberto Barroso no ano que vem. Cotado como nome de consenso, o presidente do STJ, Luis Felipe Salomão, virou alvo de reportagens sobre a atuação dos filhos em processos do Banco Master.",
+   "fatos": [
+    {
+     "texto": "Lula avisou Alcolumbre e ministros do STF que deixará para 2027 a indicação para a vaga de Barroso.",
+     "base": "4 fontes independentes (Folha, g1, Brasil 247, Poder360)"
+    },
+    {
+     "texto": "A vaga está aberta desde a aposentadoria de Barroso, em outubro de 2025.",
+     "base": "3 fontes independentes (g1, Poder360, O Globo)"
+    },
+    {
+     "texto": "Jorge Messias, nome preferido de Lula, foi rejeitado pelo Senado.",
+     "base": "2 fontes independentes (Folha, Veja)"
+    },
+    {
+     "texto": "Mensagens no celular de Vorcaro mostram um filho de Salomão chamando o banqueiro de 'liderança'; o escritório dos filhos recebeu R$ 766,9 mil do Master por serviços prestados.",
+     "base": "2 fontes independentes (Terra Brasil Notícias, DCM)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Lula quer refletir melhor sobre um nome de sua própria confiança.",
+     "quem": "Interlocutores ouvidos pela Folha"
+    },
+    {
+     "texto": "Lula reavalia um novo plano para levar Messias ao STF diante da resistência de Alcolumbre.",
+     "quem": "Veja"
+    },
+    {
+     "texto": "Ministros do STF não deveriam tentar indicar nomes para a própria corte.",
+     "quem": "José Dirceu (PT), à Folha"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O Planalto diz que prefere esperar para construir consenso em torno de um nome de confiança de Lula.",
+    "oposicao": "Senadores e oposição pressionaram por uma indicação ainda neste ano e veem o adiamento como sinal de fraqueza do governo no Senado."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula deixa indicação ao STF para 2027 e amplia desfalque recorde na corte",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-avisa-aliados-que-deixara-indicacao-do-stf-para-2027.shtml",
+     "angulo": "Desfalque recorde na corte.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Mensagens mostram filho de Salomão chamando Vorcaro de “liderança”",
+     "url": "https://terrabrasilnoticias.com/2026/12/mensagens-mostram-filho-de-salomao-chamando-vorcaro-de-lideranca/",
+     "angulo": "Mensagens e pagamento do Master.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula comunica Alcolumbre que deixará indicação ao STF para 2027",
+     "url": "https://www.brasil247.com/poder/lula-comunica-a-alcolumbre-que-deixara-indicacao-ao-stf-para-2027/",
+     "angulo": "Comunicado e nomes cotados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "O novo plano de Lula para levar Messias ao STF",
+     "url": "https://veja.abril.com.br/politica/o-novo-plano-de-lula-para-levar-messias-ao-stf/",
+     "angulo": "Messias ainda nos planos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Lula manda avisar Alcolumbre e ministros do STF que deixará indicação para o tribunal para 2027",
+     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml",
+     "angulo": "Aviso a Senado e STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Filhos do presidente do STJ atuam em processos do Master e da família Vorcaro",
+     "url": "https://www.diariodocentrodomundo.com.br/filhos-presidente-stj-processos-master-familia-vorcaro/",
+     "angulo": "Filhos de Salomão em processos do Master.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Resistências no STF travam indicação de Lula para Corte",
+     "url": "https://www.band.com.br/colunistas/monica-bergamo/resistencias-no-stf-travam-indicacao-de-lula-para-corte-2",
+     "angulo": "Resistências ao nome de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Lula só vai indicar nome ao STF em 2027",
+     "url": "https://www.poder360.com.br/poder-governo/lula-so-vai-indicar-nome-ao-stf-em-2027/",
+     "angulo": "Busca de consenso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Uma mulher negra para o STF e a lição da escolha de Trabuco",
+     "url": "https://www.metropoles.com/colunas/matheus-leitao/uma-mulher-negra-para-o-stf-e-a-licao-da-escolha-de-trabuco",
+     "angulo": "Defende indicação inédita.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "A defesa de Salomão no 'bombardeio' por uma vaga no STF",
+     "url": "https://oglobo.globo.com/blogs/bernardo-mello-franco/post/2026/12/a-defesa-de-salomao-no-bombardeio-por-uma-vaga-no-stf.ghtml",
+     "angulo": "Salomão sob ataque na disputa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "senado-adia-projeto-que-facilita-politicos-em-agencias-reguladoras",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Senado adia projeto que reduz quarentena de políticos em agências reguladoras para 90 dias",
+   "lide": "O projeto acaba com a quarentena de 36 meses para que políticos assumam diretorias de agências como Aneel, Anatel e Anvisa; senadores chegaram a acordo para 90 dias, mas travaram na nomeação de parentes. A votação foi remarcada para esta quinta (3).",
+   "fatos": [
+    {
+     "texto": "O Senado adiou para quinta-feira (3) a votação do projeto que flexibiliza as regras de indicação para agências reguladoras.",
+     "base": "4 fontes independentes (Folha, g1, Estadão, Agência Senado)"
+    },
+    {
+     "texto": "Hoje a quarentena para políticos ocuparem esses cargos é de 36 meses; o acordo em discussão a reduz para 90 dias.",
+     "base": "3 fontes independentes (SBT, Veja, Brasil 247)"
+    },
+    {
+     "texto": "O parecer da relatora, senadora Eliziane Gama (PT-MA), abria caminho para parentes de até terceiro grau de parlamentares nas diretorias.",
+     "base": "Estadão (parecer da relatora)"
+    },
+    {
+     "texto": "Os cargos de diretoria em 13 agências federais pagam de R$ 22 mil a quase R$ 32 mil.",
+     "base": "Band (dados das agências)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O projeto é impulsionado pela cúpula do Senado para emplacar quatro senadores no governo.",
+     "quem": "Líderes partidários ouvidos pela Folha"
+    },
+    {
+     "texto": "O fim da quarentena destrói a confiabilidade das agências e afasta investidores.",
+     "quem": "Jurista Carlos Ari Sundfeld, à Folha"
+    },
+    {
+     "texto": "Políticos querem 'liberou geral' para ocupar cargos.",
+     "quem": "William Waack, CNN Brasil (opinião)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Governistas defendem o fim das restrições como forma de permitir indicações de pessoas com experiência política.",
+    "oposicao": "A oposição alerta para o risco de aparelhamento das agências e critica a acomodação de aliados."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Projeto que permite políticos em agências reguladoras mira acomodar quatro senadores",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/projeto-que-permite-politicos-em-agencias-reguladoras-mira-acomodar-quatro-senadores.shtml",
+     "angulo": "Articulação da cúpula do Senado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Senado adia votação de projeto que facilita nomeações políticas em agências reguladoras",
+     "url": "https://www.gazetadopovo.com.br/republica/senado-adia-votacao-de-projeto-que-facilita-nomeacoes-politicas-em-agencias-reguladoras/",
+     "angulo": "Risco de aparelhamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Senado transfere para quinta-feira votação sobre quarentena em agências",
+     "url": "https://www.brasil247.com/brasilia/senado-transfere-para-quinta-feira-votacao-sobre-quarentena-em-agencias/",
+     "angulo": "Acordo de 90 dias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Relatório abre caminho para parentes de políticos no comando de agências reguladoras",
+     "url": "https://www.estadao.com.br/economia/relatorio-abre-caminho-para-parentes-de-politicos-no-comando-de-agencias-reguladoras/",
+     "angulo": "Parecer abria caminho a parentes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Senado adia proposta que encurta quarentena para políticos em agências",
+     "url": "https://www.band.com.br/politica/senado-adia-proposta-que-encurta-quarentena-para-politicos-em-agencias",
+     "angulo": "Salários e crítica da oposição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Waack: Políticos querem liberou geral para ocupação de cargos",
+     "url": "https://www.cnnbrasil.com.br/politica/waack-politicos-querem-liberou-geral-para-ocupacao-de-cargos/",
+     "angulo": "Coluna crítica ao projeto.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "agenciasenado",
+     "titulo": "Mudança na quarentena para agência reguladora será votada nesta quinta",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/mudanca-na-quarentena-para-agencia-reguladora-sera-votada-nesta-quinta",
+     "angulo": "Votação remarcada.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Impasse no Senado adia votação sobre quarentena nas agências",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/impasse-no-senado-adia-votacao-sobre-quarentena-nas-agencias",
+     "angulo": "Impasse sobre nepotismo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Fim da quarentena em agências reguladoras destrói confiabilidade e afasta investidores, diz jurista",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/fim-da-quarentena-em-agencias-reguladoras-destroi-confiabilidade-e-afasta-investidores-diz-jurista.shtml",
+     "angulo": "Alerta do setor produtivo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Senado vota nesta quinta projeto que facilita indicação de políticos em agências reguladoras",
+     "url": "https://veja.abril.com.br/politica/senado-vota-nesta-quinta-projeto-que-facilita-indicacao-de-politicos-em-agencias-reguladoras/",
+     "angulo": "Quarentena pode cair para 90 dias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "primeiro-leilao-de-baterias-contrata-2-1-gw-e-r-14-9-bi-em-projetos",
+   "editoria": "Energia",
+   "escopo": "brasil",
+   "titulo": "Primeiro leilão de baterias do país contrata 2,1 GW e R$ 14,9 bilhões em projetos",
+   "lide": "O leilão de armazenamento de energia em baterias selecionou 69 projetos após quase dez horas de disputa, com uma suspensão por falha de acesso ao sistema. As baterias devem guardar energia solar e eólica para uso em horários de pico.",
+   "fatos": [
+    {
+     "texto": "O leilão contratou 69 projetos, com 2.172 MW de potência e cerca de R$ 14,9 bilhões em investimentos.",
+     "base": "4 fontes independentes (Folha, Estadão, Valor, Brasil 247)"
+    },
+    {
+     "texto": "O certame foi suspenso por cerca de uma hora por dificuldade de acesso dos participantes ao sistema e retomado às 12h15.",
+     "base": "3 fontes independentes (CNN Brasil, O Globo, Valor)"
+    },
+    {
+     "texto": "Neoenergia, CPFL e EDF estão entre os grupos selecionados.",
+     "base": "2 fontes independentes (Folha, NeoFeed)"
+    },
+    {
+     "texto": "O ministro Alexandre Silveira disse que o país vai poder 'literalmente estocar o vento'.",
+     "base": "4 fontes independentes (Folha, CNN Brasil, Brasil 247, Oeste)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O leilão projeta economia superior a R$ 33 bilhões, com deságio de 53,58%.",
+     "quem": "Brasil 247, com dados do governo"
+    },
+    {
+     "texto": "Leilões de baterias não devem resolver o excesso de energia renovável no Brasil.",
+     "quem": "Folha (análise)"
+    },
+    {
+     "texto": "Um relatório na Câmara tenta mudar quem paga a conta das baterias e inclui 'jabutis'.",
+     "quem": "Folha"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quantas empresas venceram o leilão.",
+     "rotulo": "Contraditório",
+     "explicacao": "A Folha fala em 24 empresas; o Brasil 247, em 17. Os 69 projetos e a potência contratada coincidem nos dois veículos.",
+     "onde_circula": "Folha, Brasil 247"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "O governo apresenta o leilão como marco da transição energética e da indústria verde, com conteúdo local.",
+    "oposicao": "Críticos lembram a frase de Dilma sobre 'estocar vento' e questionam quem pagará a conta das baterias."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Leilão de baterias termina 1º dia com R$ 14,9 bi de investimentos contratados",
+     "url": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/leilao-de-baterias-termina-1o-dia-com-r-149-bi-de-investimentos-contratados.shtml",
+     "angulo": "Resultado e empresas selecionadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "‘Vamos poder literalmente estocar o vento’, diz Alexandre Silveira em leilão de baterias",
+     "url": "https://revistaoeste.com/politica/vamos-poder-literalmente-estocar-o-vento-diz-alexandre-silveira-em-leilao-de-baterias/",
+     "angulo": "Fala do ministro e a referência a Dilma.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Leilão inédito de baterias atrai R$ 14,9 bilhões, contrata 2,17 GW e impulsiona indústria verde no Brasil",
+     "url": "https://www.brasil247.com/economia/leilao-inedito-de-baterias-atrai-r-149-bilhoes-contrata-217-gw-e-impulsiona-industria-verde-no-brasil/",
+     "angulo": "Deságio e economia projetada.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Leilão de baterias: disponibilidade de potência contratada soma 2.172 MW",
+     "url": "https://www.estadao.com.br/economia/leilao-de-baterias-disponibilidade-de-potencia-contratada-soma-2172-mw/",
+     "angulo": "Potência e duração da disputa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Leilão de baterias é suspenso após dificuldade de acesso por participantes",
+     "url": "https://www.cnnbrasil.com.br/infra/leilao-de-baterias-e-suspenso-apos-dificuldade-de-acesso-por-participantes/",
+     "angulo": "Suspensão por falha de acesso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "neofeed",
+     "titulo": "Primeira rodada do leilão de baterias vira maratona e soma R$ 14,9 bilhões em projetos",
+     "url": "https://neofeed.com.br/negocios/primeira-rodada-do-leilao-de-baterias-vira-maratona-e-soma-r-149-bilhoes-em-projetos/",
+     "angulo": "Vencedores e maratona.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Leilões de baterias não devem resolver excesso de energia renovável no Brasil",
+     "url": "https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/leiloes-de-baterias-nao-devem-resolver-excesso-de-energia-renovavel-no-brasil.shtml",
+     "angulo": "Limites do leilão.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Leilão de baterias contrata 69 projetos e aportes de R$ 15 bi",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/03/leilao-de-baterias-contrata-69-projetos-e-aportes-de-r-15-bi.ghtml",
+     "angulo": "Prazo de entrega ao ONS.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Primeiro leilão de baterias do país é suspenso temporariamente por problemas de acesso de participantes",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/primeiro-leilao-de-baterias-do-pais-e-suspenso-temporariamente-por-problemas-de-acesso-de-participantes.ghtml",
+     "angulo": "Aneel e CCEE explicam a pausa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "lula-vai-a-cupula-do-mercosul-para-cobrar-negociacoes-em-bloco",
+   "editoria": "Internacional",
+   "escopo": "brasil",
+   "titulo": "Lula vai à cúpula do Mercosul para cobrar negociações em bloco, sob tensão com Milei",
+   "lide": "A 69ª cúpula do Mercosul começa nesta quinta (3) em Montevidéu, com o primeiro encontro do Conselho de Comércio Mercosul-União Europeia. O governo brasileiro quer conter acordos paralelos de Argentina e Uruguai, mas também avalia negociar sozinho com o Canadá.",
+   "fatos": [
+    {
+     "texto": "A 69ª Cúpula do Mercosul acontece em Montevidéu nesta quinta (3) e sexta (4), com a presença de Lula.",
+     "base": "3 fontes independentes (Opera Mundi, Folha, g1)"
+    },
+    {
+     "texto": "O encontro terá a primeira reunião do Conselho de Comércio Mercosul-União Europeia.",
+     "base": "2 fontes independentes (CNN Brasil, Metrópoles)"
+    },
+    {
+     "texto": "O governo brasileiro pretende cobrar dos parceiros o compromisso de negociar acordos comerciais em bloco.",
+     "base": "3 fontes independentes (Folha, g1, Brasil 247)"
+    },
+    {
+     "texto": "Milei disse que não tem 'nada a dizer' ao ser perguntado se parabenizaria Lula pela vitória eleitoral.",
+     "base": "Terra Brasil Notícias (vídeo da declaração)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Brasil avalia negociar um acordo comercial direto com o Canadá, fora do Mercosul.",
+     "quem": "IstoÉ"
+    },
+    {
+     "texto": "A postura de Milei pode prejudicar novos negócios do bloco.",
+     "quem": "Senador Nelsinho Trad, presidente da Comissão de Relações Exteriores, ao SBT"
+    },
+    {
+     "texto": "O Mercosul vive uma crise de identidade entre manter a negociação em bloco e liberar acordos bilaterais.",
+     "quem": "Estadão (análise)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O governo defende a tarifa externa comum e a negociação conjunta como forma de fortalecer o bloco.",
+    "oposicao": "Críticos dizem que a rixa de Lula com Milei e a rigidez do bloco travam acordos e apontam a própria negociação com o Canadá como contradição."
+   },
+   "visao_de_fora": "Argentina e Uruguai negociam acordos comerciais fora do bloco, o que pressiona as regras comuns do Mercosul.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula quer cobrar coesão do Mercosul diante de negociações de países paralelas ao bloco",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-quer-cobrar-coesao-do-mercosul-diante-de-negociacoes-de-paises-paralelas-ao-bloco.shtml",
+     "angulo": "Insatisfação com negociações paralelas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Milei descarta parabenizar Lula pela vitórias nas eleições: “Não tenho nada a dizer”; VEJA VÍDEO",
+     "url": "https://terrabrasilnoticias.com/2026/12/milei-descarta-parabenizar-lula-pela-vitorias-nas-eleicoes-nao-tenho-nada-a-dizer-veja-video/",
+     "angulo": "Milei não parabeniza Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Lula vai reforçar atuação conjunta no Mercosul e se reunirá com o novo presidente do Paraguai",
+     "url": "https://www.brasildefato.com.br/2026/12/02/lula-vai-reforcar-atuacao-conjunta-no-mercosul-e-se-reunira-com-o-novo-presidente-do-paraguai/",
+     "angulo": "Defesa da tarifa externa comum.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Brasil avalia acordo com Canadá fora do Mercosul em meio a impasse no bloco",
+     "url": "https://istoe.com.br/brasil-acordo-canada-fora-mercosul-impasse",
+     "angulo": "Brasil avalia acordo próprio com o Canadá.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Em cúpula, Mercosul vai discutir como ampliar utilização do acordo com UE",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/em-cupula-mercosul-vai-discutir-como-ampliar-utilizacao-do-acordo-com-ue/",
+     "angulo": "Conselho Mercosul-UE.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Líderes do Mercosul tentarão definir futuro do bloco em meio à tensão entre Lula e Milei",
+     "url": "https://www.estadao.com.br/internacional/lideres-do-mercosul-tentarao-definir-futuro-do-bloco-em-meio-a-tensao-entre-lula-e-milei/",
+     "angulo": "Crise de identidade do bloco.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Lula vai ao Uruguai para cúpula do Mercosul em meio a crises na Argentina e Paraguai",
+     "url": "https://operamundi.uol.com.br/america-latina/lula-vai-ao-uruguai-para-cupula-do-mercosul-em-meio-a-crises-na-argentina-e-paraguai/",
+     "angulo": "Crises na Argentina e no Paraguai.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Trad teme que postura de Milei prejudique o Mercosul",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/trad-teme-que-postura-de-milei-prejudique-o-mercosul",
+     "angulo": "Risco da postura de Milei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Em Cúpula do Mercosul, Brasil deve cobrar de parceiros compromisso com negociações em bloco",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/03/em-cupula-do-mercosul-brasil-deve-cobrar-de-parceiros-compromisso-com-negociacoes-em-bloco.ghtml",
+     "angulo": "Agenda brasileira na cúpula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Lula vai à cúpula do Mercosul sob tensão com Milei e impasses para resolver",
+     "url": "https://www.metropoles.com/brasil/lula-vai-a-cupula-do-mercosul-sob-tensao-com-milei-e-impasses-para-resolver",
+     "angulo": "Impasses a resolver.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "rubio-alerta-que-guerra-na-ucrania-pode-se-espalhar-pela-europa",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Rubio alerta na Otan que guerra na Ucrânia pode se espalhar para outros países",
+   "lide": "Em reunião de chanceleres da Otan em Bruxelas, o secretário de Estado dos EUA disse que a guerra ameaça se transformar num conflito mais amplo, com perigos 'quase inimagináveis'. A Polônia pediu que a aliança derrube drones e mísseis russos antes que atinjam a Europa; em Kharkiv, um ataque russo matou seis pessoas.",
+   "fatos": [
+    {
+     "texto": "Marco Rubio disse em reunião da Otan que a guerra na Ucrânia corre o risco de 'se espalhar' para outros países.",
+     "base": "4 fontes independentes (g1, Bloomberg, FT, Guardian)"
+    },
+    {
+     "texto": "Ele afirmou que um conflito mais amplo traria perigos 'quase inimagináveis'.",
+     "base": "2 fontes independentes (Valor, Al Jazeera)"
+    },
+    {
+     "texto": "A Polônia pediu que a Otan considere destruir drones e mísseis russos antes que atinjam território europeu.",
+     "base": "Estadão (relato da reunião)"
+    },
+    {
+     "texto": "Um ataque russo a um terminal de ônibus em Kharkiv matou seis pessoas.",
+     "base": "2 fontes independentes (CNN Brasil, g1)"
+    },
+    {
+     "texto": "O Reino Unido anunciou sanções ao sistema de satélites russo apresentado como resposta ao Starlink.",
+     "base": "BBC (anúncio do governo britânico)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A guerra empurra a Rússia para empréstimos caros: Moscou gastará mais com juros da dívida no próximo ano do que com saúde e educação somadas.",
+     "quem": "Financial Times"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Número de feridos no ataque a Kharkiv.",
+     "rotulo": "Contraditório",
+     "explicacao": "A CNN Brasil fala em 12 feridos, citando o prefeito; o g1, em 13, citando autoridades ucranianas. Os balanços iniciais costumam mudar.",
+     "onde_circula": "CNN Brasil, g1"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "O Brasil, que defende negociação de paz e não aderiu a sanções contra a Rússia, acompanha a escalada sem papel direto na reunião da Otan.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "EUA veem risco alarmante de que guerra na Ucrânia se espalhe para outros países",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/02/ha-risco-guerra-ucrania-se-espalhar-para-outros-paises-dizem-eua.ghtml",
+     "angulo": "Alerta de Rubio na Otan.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Russia’s war against Ukraine could spread across the globe, US warns",
+     "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+     "angulo": "Risco de o conflito 'metastatizar'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Rubio alerta para risco de guerra na Ucrânia se espalhar para outros países",
+     "url": "https://terrabrasilnoticias.com/2026/12/rubio-alerta-para-risco-de-guerra-na-ucrania-se-espalhar-para-outros-paises/",
+     "angulo": "Declaração antes da reunião.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Polônia pede que Otan destrua drones russos; Rubio alerta para expansão da guerra",
+     "url": "https://www.estadao.com.br/internacional/polonia-pede-que-otan-destrua-drones-russos-rubio-alerta-para-expansao-da-guerra-npr/",
+     "angulo": "Pedido polonês.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "OTAN busca consenso sobre Ucrânia em meio a temores dos EUA de expansão da guerra",
+     "url": "https://operamundi.uol.com.br/guerra-na-ucrania/otan-busca-consenso-sobre-ucrania-temores-eua-expansao-guerra/",
+     "angulo": "Divergências na aliança.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "US Warns Russia’s War in Ukraine Is at Risk of Expanding",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/us-warns-russia-s-war-in-ukraine-is-at-risk-of-expanding",
+     "angulo": "Pressão de Rubio sobre aliados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Rubio alerta para ‘perigos inimagináveis’ de expansão da guerra na Ucrânia",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/02/rubio-alerta-para-perigos-inimaginveis-de-expanso-da-guerra-na-ucrnia.ghtml",
+     "angulo": "Fala de Rubio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ataque russo a terminal de ônibus na Ucrânia deixa 6 mortos, diz prefeito",
+     "url": "https://www.cnnbrasil.com.br/internacional/ataque-russo-a-terminal-de-onibus-na-ucrania-deixa-mortos-diz-prefeito/",
+     "angulo": "Ataque em Kharkiv.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Putin’s war with Ukraine pushes Russia into expensive borrowing",
+     "url": "https://www.ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
+     "angulo": "Custo da guerra para a Rússia.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "UK to sanction 'Russia's answer' to Starlink satellite system",
+     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Sanções britânicas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "bennett-rejeita-governo-com-apoio-arabe-e-trava-plano-de-eisenkot",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Bennett rejeita governo com apoio de partido árabe e complica plano de Eisenkot em Israel",
+   "lide": "Aliado-chave de Gadi Eisenkot, Naftali Bennett descartou apoiar um governo minoritário que dependa do maior partido árabe. Eisenkot negocia com ultraortodoxos para chegar à maioria antes do prazo de domingo, enquanto Netanyahu convocou protestos contra a coalizão.",
+   "continua": {
+    "data": "2026-12-02",
+    "id": "eisenkot-fecha-acordos-e-se-aproxima-de-governo-sem-netanyahu",
+    "titulo": "Eisenkot fecha acordos com aliados e se aproxima de governo sem Netanyahu em Israel"
+   },
+   "fatos": [
+    {
+     "texto": "Naftali Bennett descartou apoiar um governo minoritário de Eisenkot que dependa do maior partido árabe.",
+     "base": "2 fontes independentes (AFP, Al Jazeera)"
+    },
+    {
+     "texto": "Eisenkot negocia com partidos ultraortodoxos, entre eles o Judaísmo Unido da Torá, para formar maioria.",
+     "base": "3 fontes independentes (AFP, Washington Post, New York Times)"
+    },
+    {
+     "texto": "O bloco de Eisenkot tem 48 cadeiras; o prazo para formar governo vence no domingo.",
+     "base": "2 fontes independentes (La Nación, AFP)"
+    },
+    {
+     "texto": "Netanyahu convocou protestos contra a coalizão de Eisenkot.",
+     "base": "Al Jazeera (convocação pública)"
+    },
+    {
+     "texto": "Eisenkot disse estar determinado a formar o governo mesmo com divisões no bloco.",
+     "base": "g1 (declaração)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A capacidade de Eisenkot de tirar Netanyahu pode depender da decisão de dois rabinos que orientam sete deputados ultraortodoxos.",
+     "quem": "New York Times e La Nación"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "afp",
+     "titulo": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
+     "url": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support",
+     "angulo": "Ultimato de Bennett.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "What’s behind Netanyahu’s call for protests against Eisenkot’s coalition?",
+     "url": "https://www.aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition?traffic_source=rss",
+     "angulo": "Netanyahu convoca protestos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+     "angulo": "Apoio ultraortodoxo decisivo.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Israel: rival de Netanyahu diz estar determinado a formar um novo governo, mesmo com divisões",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/02/israel-rival-de-netanyahu-diz-estar-determinado-a-formar-um-novo-governo-mesmo-com-divisoes.ghtml",
+     "angulo": "Eisenkot mantém a aposta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "Israel’s Eisenkot racing to stitch coalition together as deadline nears",
+     "url": "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
+     "angulo": "Corrida contra o prazo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Israel’s Bennett rejects an Eisenkot government backed by Arab parties",
+     "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+     "angulo": "Recusa de Bennett.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "La oposición israelí se acerca a los votos que necesita para gobernar sin Netanyahu, pero aún negocia con los ultraortodoxos",
+     "url": "https://www.lanacion.com.ar/el-mundo/la-oposicion-israeli-se-acerca-a-los-votos-que-necesita-para-gobernar-sin-netanyahu-pero-aun-negocia-nid02122026/",
+     "angulo": "48 cadeiras e os rabinos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Israel's Eisenkot courts ultra-Orthodox parties before new govt announcement",
+     "url": "https://www.france24.com/en/video/20261202-israel-s-eisenkot-courts-ultra-orthodox-parties-before-new-govt-announcement",
+     "angulo": "Negociação com ultraortodoxos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "huang-admite-sob-juramento-que-chips-da-nvidia-foram-desviados-a-china",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Huang admite sob juramento que chips da Nvidia foram desviados para a China",
+   "lide": "No depoimento de cerca de 12 horas ao Congresso dos EUA, o presidente da Nvidia reconheceu que chips de IA da empresa chegaram à China, revertendo anos de negativas. Republicanos o acusaram de 'cegueira deliberada', e Marco Rubio pediu responsabilização.",
+   "continua": {
+    "data": "2026-12-02",
+    "id": "huang-diz-ao-congresso-que-nao-passou-dados-sigilosos-a-suposta-espia",
+    "titulo": "Huang diz ao Congresso dos EUA que não passou dados sigilosos a suposta espiã chinesa"
+   },
+   "fatos": [
+    {
+     "texto": "Jensen Huang reconheceu sob juramento que chips de IA da Nvidia foram desviados para a China.",
+     "base": "2 fontes independentes (Bloomberg, O Globo)"
+    },
+    {
+     "texto": "O depoimento de terça durou cerca de 12 horas, e Huang voltou ao Congresso na quarta.",
+     "base": "2 fontes independentes (BBC, CNN Brasil)"
+    },
+    {
+     "texto": "O diretor jurídico da Nvidia, Tim Teter, também foi ouvido a portas fechadas sobre o cumprimento das restrições de exportação.",
+     "base": "2 fontes independentes (O Globo, Bloomberg)"
+    },
+    {
+     "texto": "Marco Rubio disse que deve haver 'responsabilização' se os chips foram desviados.",
+     "base": "2 fontes independentes (O Globo, SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Huang foi evasivo e teve 'cegueira deliberada' no caso de espionagem.",
+     "quem": "Deputados republicanos, segundo a BBC"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Huang negou que a Nvidia tenha vendido chips sob embargo à China.",
+     "rotulo": "Contraditório",
+     "explicacao": "Jovem Pan e CartaCapital relataram a negativa no primeiro dia; Bloomberg e O Globo dizem que, no mesmo depoimento, ele reconheceu que chips foram desviados para a China. As versões podem tratar de coisas diferentes (venda direta e desvio por terceiros), mas o teor exato do depoimento fechado não foi divulgado.",
+     "onde_circula": "Jovem Pan, CartaCapital, Bloomberg, O Globo"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "bloomberg",
+     "titulo": "Nvidia's Huang Acknowledges Chips Diverted to China",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/nvidia-s-huang-acknowledges-chips-diverted-to-china-video",
+     "angulo": "Huang admite desvio de chips.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+     "angulo": "Críticas republicanas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Diretor jurídico da Nvidia enfrenta interrogatório nos EUA sobre cumprimento das restrições às exportações de chips",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/diretor-juridico-da-nvidia-enfrenta-interrogatorio-nos-eua-sobre-cumprimento-das-restricoes-as-exportacoes-de-chips.ghtml",
+     "angulo": "Depoimento do diretor jurídico.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Huang retorna ao Congresso dos EUA um dia após depoimento de 12 horas",
+     "url": "https://www.cnnbrasil.com.br/internacional/huang-retorna-ao-congresso-dos-eua-um-dia-apos-depoimento-de-12-horas/",
+     "angulo": "Segundo dia de depoimento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "The race for AI: Nvidia under pressure over AI chip smuggling to China",
+     "url": "https://www.france24.com/en/video/20261202-the-race-for-ai-nvidia-under-pressure-over-ai-chip-smuggling-to-china",
+     "angulo": "Contrabando de chips para a China.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Rubio pede 'responsabilização' caso chips da Nvidia tenham sido desviados para a China",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/rubio-pede-responsabilizacao-caso-chips-da-nvidia-tenham-sido-desviados-para-a-china.ghtml",
+     "angulo": "Rubio cobra responsabilização.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Nvidia vai cooperar com investigações, afirma Rubio",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/nvidia-vai-cooperar-com-investigacoes-afirma-rubio",
+     "angulo": "Rubio diz que Nvidia vai cooperar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Lutnick reschedules Senate testimony, which now will be behind closed doors",
+     "url": "https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia",
+     "angulo": "Depoimento de Lutnick a portas fechadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Nvidia CEO Jensen Huang makes surprise appearance at Washington conference",
+     "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference",
+     "angulo": "Huang em conferência em Washington.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    }
+   ]
+  }
+ ]
+}

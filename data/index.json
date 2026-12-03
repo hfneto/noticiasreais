@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-02T08:58:04+00:00",
+ "atualizado_em": "2026-12-03T08:57:30+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-03",
+   "arquivo": "data/edicoes/2026-12-03.json",
+   "historias": 9,
+   "gerado_em": "2026-12-03T05:57:30-03:00",
+   "manchete": "PIB cai 0,4% no terceiro trimestre, primeira queda desde 2021, puxado por serviços"
+  },
   {
    "data": "2026-12-02",
    "arquivo": "data/edicoes/2026-12-02.json",
