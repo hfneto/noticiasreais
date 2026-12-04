@@ -1,0 +1,1300 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-04",
+ "gerado_em": "2026-12-04T05:58:13-03:00",
+ "historias": [
+  {
+   "id": "congresso-promulga-pec-da-seguranca-e-lula-cria-ministerio-por-mp",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Congresso promulga PEC da Segurança, e Lula cria por MP ministério que será de Alckmin",
+   "lide": "A Emenda Constitucional 142 cria um novo pacto entre União, estados e municípios contra o crime organizado e endurece regras para chefes de facções. Logo depois, Lula assinou a medida provisória que recria o Ministério da Segurança Pública, com a Polícia Federal sob a nova pasta.",
+   "continua": {
+    "data": "2026-12-01",
+    "id": "lula-anuncia-alckmin-como-ministro-da-seguranca-publica",
+    "titulo": "Lula anuncia Alckmin como ministro da Segurança Pública, pasta que ainda será criada"
+   },
+   "fatos": [
+    {
+     "texto": "O Congresso promulgou a Emenda Constitucional 142, a PEC da Segurança Pública, em sessão com Lula, Alcolumbre, Motta e Fachin.",
+     "base": "4 fontes independentes (Folha, Agência Brasil, SBT, Jovem Pan)"
+    },
+    {
+     "texto": "A emenda cria um novo pacto federativo para o combate ao crime organizado e endurece regras para chefes de facções e milícias.",
+     "base": "Emenda Constitucional 142 (texto promulgado, citado pela Agência Brasil)"
+    },
+    {
+     "texto": "Lula assinou medida provisória que recria o Ministério da Segurança Pública, separado da Justiça.",
+     "base": "4 fontes independentes (Agência Brasil, g1, CNN Brasil, A Tarde)"
+    },
+    {
+     "texto": "A MP transfere para a nova pasta a Polícia Federal, a Senasp e a Senappen.",
+     "base": "Folha (texto da MP)"
+    },
+    {
+     "texto": "Alckmin discursou defendendo bloquear o financiamento das facções.",
+     "base": "3 fontes independentes (Antagonista, Conexão Política, Folha)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O que se espera da PEC não vai se realizar; o texto endurece a lei penal e concentra atribuições sem debate suficiente.",
+     "quem": "Criminalista Bruno Moura, à Veja"
+    },
+    {
+     "texto": "A escolha de Alckmin foi um 'grande acerto'.",
+     "quem": "Davi Alcolumbre, presidente do Senado"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O governo celebra a aprovação de uma promessa de campanha e a criação de um ministério para coordenar estados no combate a facções.",
+    "oposicao": "A oposição apoiou a PEC no Congresso, mas críticos questionam se a centralização federal vai reduzir a violência e lembram o histórico de Alckmin com o PCC."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Congresso promulga PEC da Segurança Pública, e Lula cria ministério chefiado por Alckmin",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-promulga-pec-da-seguranca-e-abre-caminho-para-lula-criar-ministerio-de-alckmin.shtml",
+     "angulo": "Promulgação e criação do ministério.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Congresso promulga PEC da Segurança e Lula recria ministério para Alckmin",
+     "url": "https://www.gazetadopovo.com.br/republica/congresso-promulga-pec-seguranca-lula-recria-ministerio-alckmin/",
+     "angulo": "Ampliação do papel federal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Congresso promulga Emenda com novo pacto federativo para a segurança",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca",
+     "angulo": "O que muda na Constituição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Na promulgação da PEC da Segurança, Alckmin promete sufocar financeiramente facções",
+     "url": "https://oantagonista.com.br/brasil/na-promulgacao-da-pec-da-seguranca-alckmin-promete-sufocar-financeiramente-faccoes/",
+     "angulo": "Discurso de Alckmin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Alcolumbre elogia Lula pela PEC da Segurança e diz que escolha de Alckmin é um “grande acerto”",
+     "url": "https://www.brasil247.com/brasil/alcolumbre-elogia-lula-pela-pec-da-seguranca-e-diz-que-escolha-de-alckmin-e-um-grande-acerto/",
+     "angulo": "Alcolumbre elogia Lula e Alckmin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "‘O que se espera da PEC da Segurança não vai se realizar’: as três críticas do advogado Bruno Moura",
+     "url": "https://veja.abril.com.br/politica/o-que-se-espera-da-pec-da-seguranca-nao-vai-se-realizar-as-tres-criticas-do-advogado-bruno-moura/",
+     "angulo": "Críticas de criminalista à PEC.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Lula transfere Polícia Federal e políticas penitenciárias para ministério de Alckmin",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/lula-transfere-policia-federal-e-politicas-penitenciarias-para-ministerio-de-alckmin.shtml",
+     "angulo": "Estrutura do novo ministério.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Com Lula e Alckmin, Congresso promulga PEC da Segurança",
+     "url": "https://jovempan.com.br/politica/com-lula-e-alckmin-congressp-promulga-pec-da-seguranca/",
+     "angulo": "Cerimônia com os Três Poderes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "O novo xerife",
+     "url": "https://www.cartacapital.com.br/politica/o-novo-xerife/",
+     "angulo": "Perfil do futuro ministro.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Congresso promulga PEC, e Lula assina medida que recria o Ministério da Segurança Pública",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-condicao-colocada-por-lula-para-recriacao-de-ministerio.ghtml",
+     "angulo": "Promulgação e MP.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "PEC da Segurança: veja o que muda com a promulgação",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/pec-da-seguranca-veja-o-que-muda-com-a-promulgacao",
+     "angulo": "Mudanças com a promulgação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "conexaopolitica",
+     "titulo": "Alckmin estreia na Segurança falando em asfixiar financeiramente facções",
+     "url": "https://www.conexaopolitica.com.br/politica/alckmin-estreia-na-seguranca-falando-em-asfixiar-financeiramente-faccoes/",
+     "angulo": "Estratégia contra facções.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "lula-barra-mudanca-em-pisos-de-saude-e-educacao-e-anuncia-ajuste-sexta",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Lula barra mudança nos pisos de saúde e educação e anuncia novo pacote fiscal nesta sexta",
+   "lide": "Depois de impasse na equipe econômica, Lula derrubou a proposta de conter o crescimento dos gastos com saúde e educação na nova PEC do ajuste. Ele acertou com Alcolumbre e Motta a apresentação do pacote nesta sexta (4), que deve incluir tributação de big techs; o dólar subiu 1,7%.",
+   "continua": {
+    "data": "2026-12-03",
+    "id": "pib-cai-0-4-no-terceiro-trimestre-primeira-queda-desde-2021",
+    "titulo": "PIB cai 0,4% no terceiro trimestre, primeira queda desde 2021, puxado por serviços"
+   },
+   "fatos": [
+    {
+     "texto": "Lula barrou a mudança nos pisos constitucionais de saúde e educação na nova PEC de ajuste fiscal.",
+     "base": "2 fontes independentes (Folha, Estadão)"
+    },
+    {
+     "texto": "Lula acertou com Alcolumbre e Motta que o governo apresentará o novo pacote fiscal nesta sexta-feira (4).",
+     "base": "4 fontes independentes (g1, Estadão, Valor, Jovem Pan)"
+    },
+    {
+     "texto": "O relator do plano Moretti disse que a tributação de big techs será incluída nas medidas de ajuste.",
+     "base": "2 fontes independentes (Folha, CNN Brasil)"
+    },
+    {
+     "texto": "O dólar fechou em alta de 1,71%, a R$ 5,68, em meio a dúvidas sobre o ajuste.",
+     "base": "2 fontes independentes (Folha, Valor)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A votação da segunda etapa do ajuste vai testar as negociações de Lula com o centrão e a Frente Ampla.",
+     "quem": "g1 (análise)"
+    },
+    {
+     "texto": "Uma ala da equipe econômica queria incluir os pisos no ajuste para torná-lo crível.",
+     "quem": "Folha (bastidores)"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Lula aceitou frear os gastos com saúde e educação.",
+     "rotulo": "Contraditório",
+     "explicacao": "O Estado de Minas publicou que Lula 'cede e aceita freio' nesses gastos; Estadão e Folha, no mesmo dia, informaram que ele barrou a mudança nos pisos. O Estado de Minas só publicou o título no feed, sem detalhar a medida.",
+     "onde_circula": "Estado de Minas, Folha, Estadão"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "O governo diz que o ajuste vai conter despesas sem atingir saúde, educação e programas sociais.",
+    "oposicao": "A oposição e o mercado veem recuo e duvidam que o pacote seja suficiente para estabilizar a dívida."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula barra mudança em pisos de saúde e educação após impasse na equipe econômica sobre PEC",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-barra-mudanca-em-pisos-de-saude-e-educacao-apos-impasse-na-equipe-economica-sobre-pec.shtml",
+     "angulo": "Impasse na equipe econômica.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Governo Lula prepara novo pacote de ajuste fiscal para sexta",
+     "url": "https://oantagonista.com.br/economia/governo-lula-prepara-novo-pacote-de-ajuste-fiscal-para-sexta/",
+     "angulo": "Pacote por PEC e projeto de lei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Governo pode enviar segunda etapa do ajuste fiscal ao Congresso nesta quinta, diz Paulo Pimenta",
+     "url": "https://www.brasil247.com/brasilia/governo-pode-enviar-segunda-etapa-do-ajuste-fiscal-ao-congresso-nesta-quinta-diz-paulo-pimenta/",
+     "angulo": "Fala de Paulo Pimenta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Lula recua, derruba discussão de ajuste na saúde e educação e PEC já é chamada de ‘Plano Moretti 2’",
+     "url": "https://www.estadao.com.br/economia/lula-discute-limitar-alta-dos-gastos-com-saude-e-educacao-e-equipe-economica-faz-ajustes-na-pec/",
+     "angulo": "Lula derruba ajuste em saúde e educação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula acerta com Alcolumbre e Motta envio da segunda etapa do ajuste fiscal nesta sexta",
+     "url": "https://jovempan.com.br/politica/lula-acerta-com-alcolumbre-e-motta-envio-da-segunda-etapa-do-ajuste-fiscal-nesta-sexta/",
+     "angulo": "Acordo para envio na sexta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "estadodeminas",
+     "titulo": "Lula cede e aceita freio em gastos com saúde e educação; veja o plano",
+     "url": "https://www.em.com.br/politica/2026/12/7548539-lula-cede-e-aceita-freio-em-gastos-com-saude-e-educacao-veja-o-plano.html",
+     "angulo": "Primeira versão sobre saúde e educação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Ajuste fiscal: nova votação no Congresso vai testar negociações de Lula com Centrão e Frente Ampla",
+     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/03/ajuste-fiscal-nova-votacao-no-congresso-vai-testar-negociacoes-de-lula-com-centrao-e-frente-ampla.ghtml",
+     "angulo": "Teste com centrão e Frente Ampla.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Governo Lula incluirá tributação de big techs em novo ajuste, diz relator do plano Moretti",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-incluira-tributacao-de-big-techs-em-novo-ajuste-diz-relator-do-plano-moretti.shtml",
+     "angulo": "Tributação de big techs no ajuste.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Lula diz a Motta e Alcolumbre que anunciará ajuste fiscal nesta sexta",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/03/governo-pode-encaminhar-pec-com-segunda-etapa-do-ajuste-fiscal-nesta-quinta-feira-diz-lider-na-camara.ghtml",
+     "angulo": "Data do anúncio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Deputados propõem blindar incentivos sociais e culturais de cortes",
+     "url": "https://www.congressoemfoco.com.br/noticia/132146/deputados-propoem-blindar-incentivos-sociais-e-culturais-de-cortes",
+     "angulo": "Deputados querem exceções ao ajuste.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "camara-aprova-pl-dos-mercados-digitais-que-amplia-poder-do-cade",
+   "editoria": "Tecnologia",
+   "escopo": "brasil",
+   "titulo": "Câmara aprova por 311 a 160 projeto que dá ao Cade poder para regular big techs",
+   "lide": "O PL dos Mercados Digitais, do governo, permite ao Cade impor obrigações a plataformas de 'relevância sistêmica' para garantir concorrência; o texto não trata de moderação de conteúdo. Bancadas do agro, da segurança e evangélica votaram contra, e o projeto segue para o Senado.",
+   "fatos": [
+    {
+     "texto": "A Câmara aprovou o PL dos Mercados Digitais por 311 votos a 160.",
+     "base": "3 fontes independentes (Brasil de Fato, DCM, Diário do Poder)"
+    },
+    {
+     "texto": "O texto amplia os poderes do Cade para fiscalizar e impor obrigações às grandes plataformas digitais.",
+     "base": "4 fontes independentes (Folha, Estadão, g1, Gazeta do Povo)"
+    },
+    {
+     "texto": "O projeto não inclui regras de moderação de conteúdo.",
+     "base": "3 fontes independentes (g1, SBT, Exame)"
+    },
+    {
+     "texto": "O projeto segue para o Senado.",
+     "base": "g1 (tramitação)"
+    },
+    {
+     "texto": "Lula elogiou o parecer do relator Aliel Machado (PV-PR) durante a promulgação da PEC da Segurança.",
+     "base": "2 fontes independentes (Folha, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O projeto ameaça a liberdade de expressão.",
+     "quem": "Gazeta do Povo (programa de opinião)"
+    },
+    {
+     "texto": "O substitutivo ainda permite interpretações que poderiam interferir no alcance de publicações.",
+     "quem": "Instituto citado pelo Congresso em Foco"
+    },
+    {
+     "texto": "A lei pode servir de modelo para outros países.",
+     "quem": "Especialistas ouvidos pela Folha"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "O PL das Big Techs permite censura nas redes.",
+     "rotulo": "Falta contexto",
+     "explicacao": "O texto aprovado trata de concorrência econômica e não inclui moderação de conteúdo; críticos argumentam que obrigações impostas pelo Cade poderiam afetar indiretamente o alcance de publicações.",
+     "onde_circula": "deputados de oposição, Gazeta do Povo, redes sociais"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "O governo defende o projeto como regra de concorrência para impedir que gigantes da tecnologia abusem do poder de mercado.",
+    "oposicao": "A oposição diz que o texto amplia o poder estatal sobre as plataformas e abre brecha para interferir na liberdade de expressão."
+   },
+   "visao_de_fora": "Especialistas veem o projeto como possível modelo para outros países, o que preocupa as big techs.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Câmara aprova projeto dos mercados digitais para regular big techs",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/camara-aprova-projeto-dos-mercados-digitais-para-regular-big-techs.shtml",
+     "angulo": "Poderes do Cade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Câmara aprova regulação econômica das big techs",
+     "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/camara-aprova-regulacao-economica-das-big-techs/",
+     "angulo": "Amplia poder estatal sobre as plataformas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Câmara aprova projeto para regular concorrência em mercados digitais",
+     "url": "https://www.brasildefato.com.br/2026/12/03/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais/",
+     "angulo": "Placar e regras.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Câmara aprova regulamentação econômica das big techs sem moderação de conteúdo",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/03/camara-regulamentacao-economica-das-big-techs.ghtml",
+     "angulo": "Projeto sem moderação de conteúdo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "PL das Big Techs opõe relator e deputados em debate sobre censura",
+     "url": "https://oantagonista.com.br/brasil/pl-das-big-techs-opoe-relator-e-deputados-em-debate-sobre-censura/",
+     "angulo": "Divergência sobre censura.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Por 311 a 160, Câmara aprova projeto que regula a concorrência entre big techs",
+     "url": "https://www.diariodocentrodomundo.com.br/por-311-a-160-camara-aprova-projeto-que-regula-a-concorrencia-entre-big-techs/",
+     "angulo": "Placar da votação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "O alinhamento das bancadas do agro, segurança pública e evangélicos contra PL dos Mercados Digitais",
+     "url": "https://veja.abril.com.br/brasil/o-alinhamento-das-bancadas-do-agro-seguranca-publica-e-evangelicos-contra-pl-dos-mercados-digitais/",
+     "angulo": "Bancadas contra o projeto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "PL das Big Techs é aprovado e ameaça liberdade de expressão",
+     "url": "https://www.gazetadopovo.com.br/ultima-analise/pl-das-big-techs-e-aprovado-e-ameaca-liberdade-de-expressao/",
+     "angulo": "Programa crítico ao projeto.",
+     "tipo": "opiniao",
+     "enquadramento": "oposicao",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Câmara aprova projeto de mercados digitais que amplia poderes do Cade sobre big techs",
+     "url": "https://www.estadao.com.br/economia/camara-aprova-texto-base-do-projeto-de-mercados-digitais-que-amplia-poderes-do-cade-sobre-big-techs/",
+     "angulo": "Intervenção do Cade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Como votou cada deputado no projeto que prevê regulamentação econômica das big techs",
+     "url": "https://www.cartacapital.com.br/politica/como-votou-cada-deputado-no-projeto-que-preve-regulamentacao-economica-das-big-techs/",
+     "angulo": "Votos por deputado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "PL das big techs pode servir de modelo para outros países, dizem especialistas",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/pl-das-big-techs-pode-servir-de-modelo-para-outros-paises-dizem-especialistas.shtml",
+     "angulo": "Efeito internacional.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Instituto aponta insegurança na regulação prevista no PL das Big Techs",
+     "url": "https://www.congressoemfoco.com.br/noticia/132139/instituto-aponta-inseguranca-na-regulacao-prevista-no-pl-das-big-techs",
+     "angulo": "Crítica de instituto ao texto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "stf-comeca-a-julgar-lei-da-dosimetria-que-pode-reduzir-penas-do-8-1",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "STF começa a julgar Lei da Dosimetria, que pode reduzir pena de Bolsonaro e de condenados do 8/1",
+   "lide": "O plenário virtual analisa de 4 a 15 de dezembro quatro ações contra a lei, suspensa há seis meses por Alexandre de Moraes. A tendência relatada é validar a norma, mas com critérios que podem restringir seu alcance; Moraes negou pedido do PSOL-Rede para julgamento presencial.",
+   "continua": {
+    "data": "2026-11-20",
+    "id": "moraes-marca-para-4-de-dezembro-julgamento-da-lei-da-dosimetria",
+    "titulo": "Moraes libera ações e STF julga a Lei da Dosimetria, que pode reduzir pena de Bolsonaro, a partir de 4 de dezembro"
+   },
+   "fatos": [
+    {
+     "texto": "O STF começa nesta sexta (4) a julgar, no plenário virtual, quatro ações sobre a Lei da Dosimetria; o julgamento vai até 15 de dezembro.",
+     "base": "3 fontes independentes (Folha, g1, InfoMoney)"
+    },
+    {
+     "texto": "Moraes negou pedido da federação PSOL-Rede para levar o caso ao plenário presencial.",
+     "base": "4 fontes independentes (Estadão, SBT, Jovem Pan, Congresso em Foco)"
+    },
+    {
+     "texto": "A lei, suspensa por Moraes há seis meses, muda o cálculo das penas por golpe de Estado e abolição violenta do Estado democrático.",
+     "base": "3 fontes independentes (g1, CartaCapital, Metrópoles)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O STF deve validar a lei, mas pode restringir seu alcance.",
+     "quem": "Folha e CNN Brasil (bastidores)"
+    },
+    {
+     "texto": "A pena de Bolsonaro pode cair cerca de 24%, para perto de 19 anos.",
+     "quem": "Relator do projeto, segundo Metrópoles e Brasil 247"
+    },
+    {
+     "texto": "A lei pode beneficiar 455 condenados, com revisão caso a caso.",
+     "quem": "Brasil 247"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Governistas e a esquerda criticam a lei como benefício a golpistas e defendiam julgamento presencial.",
+    "oposicao": "A oposição defende a lei como correção de penas desproporcionais aos condenados do 8 de Janeiro."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "STF deve validar regra para redução de penas do 8/1 e pode ao mesmo tempo restringir alcance da norma",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/stf-deve-validar-regra-para-reducao-de-penas-do-81-e-pode-ao-mesmo-tempo-restringir-alcance-da-norma.shtml",
+     "angulo": "Validação com possível restrição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Moraes nega pedido da federação PSOL-Rede e mantém o julgamento virtual da Lei da Dosimetria",
+     "url": "https://jovempan.com.br/politica/moraes-nega-pedido-da-federacao-psol-rede-e-mantem-o-julgamento-virtual-da-lei-da-dosimetria/",
+     "angulo": "Julgamento segue virtual.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "STF começa a julgar hoje Lei da Dosimetria e pode reduzir pena de Bolsonaro para 19 anos",
+     "url": "https://www.brasil247.com/brasil/stf-comeca-a-julgar-hoje-lei-da-dosimetria-e-pode-reduzir-pena-de-bolsonaro-para-19-anos/",
+     "angulo": "Projeção de pena de Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Lei da Dosimetria: quatro pontos sobre o julgamento que pode beneficiar Bolsonaro",
+     "url": "https://www.gazetadopovo.com.br/cafe-com-a-gazeta/lei-da-dosimetria-quatro-pontos-sobre-o-julgamento-que-pode-beneficiar-bolsonaro/",
+     "angulo": "Pontos do julgamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Suspensa há seis meses, Lei da Dosimetria começa a ser julgada pelo STF",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml",
+     "angulo": "Contexto da suspensão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "STF começa a julgar redução da pena de Bolsonaro nesta sexta-feira",
+     "url": "https://www.cartacapital.com.br/justica/stf-comeca-a-julgar-reducao-da-pena-de-bolsonaro-nesta-sexta-feira/",
+     "angulo": "Mudança no cálculo das penas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "STF julga dosimetria que pode reduzir pena de Bolsonaro e condenados do 8/1",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-julga-dosimetria-que-pode-reduzir-pena-de-bolsonaro-e-condenados-do-8-1",
+     "angulo": "Redução de cerca de 24%.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "STF começa a julgar hoje Lei da Dosimetria, que pode beneficiar Bolsonaro",
+     "url": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
+     "angulo": "Tendência dos ministros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "STF julga Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+     "url": "https://www.dw.com/pt-br/stf-julga-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Impacto para centenas de condenados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Moraes nega pedido da federação PSOL-Rede e mantém o julgamento virtual da Lei da Dosimetria",
+     "url": "https://www.estadao.com.br/politica/moraes-nega-pedido-da-federacao-psol-rede-e-mantem-o-julgamento-da-dosimetria-em-formato-virtual-nprp/",
+     "angulo": "Decisão de Moraes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "racha-no-mercosul-brasil-defende-negociar-em-bloco-e-milei-assume",
+   "editoria": "Internacional",
+   "escopo": "brasil",
+   "titulo": "Racha no Mercosul: Brasil defende negociar em bloco, e Milei assume a presidência do grupo",
+   "lide": "A reunião de chanceleres em Montevidéu expôs a divisão: Brasil e Paraguai querem negociar acordos em bloco, Argentina e Uruguai pedem flexibilidade. Não houve acordo sobre as cotas no tratado com a União Europeia, e a Argentina assume a presidência rotativa na cúpula desta sexta (4).",
+   "continua": {
+    "data": "2026-12-03",
+    "id": "lula-vai-a-cupula-do-mercosul-para-cobrar-negociacoes-em-bloco",
+    "titulo": "Lula vai à cúpula do Mercosul para cobrar negociações em bloco, sob tensão com Milei"
+   },
+   "fatos": [
+    {
+     "texto": "Na reunião de chanceleres, Brasil e Paraguai defenderam negociar acordos comerciais em bloco, enquanto Argentina e Uruguai pediram flexibilidade para acordos individuais.",
+     "base": "2 fontes independentes (g1, ICL)"
+    },
+    {
+     "texto": "Os chanceleres não chegaram a acordo sobre a divisão das cotas de exportação no acordo com a União Europeia.",
+     "base": "Folha (relato da reunião)"
+    },
+    {
+     "texto": "A Argentina assume a presidência rotativa do Mercosul na cúpula desta sexta (4).",
+     "base": "4 fontes independentes (SBT, Jovem Pan, Gazeta do Povo, Exame)"
+    },
+    {
+     "texto": "A Bolívia apresentou plano de trabalho para aderir plenamente ao bloco.",
+     "base": "Jovem Pan (relato da reunião)"
+    },
+    {
+     "texto": "O Mercosul divulgou uma foto oficial editada por IA em que o chanceler Mauro Vieira aparecia com bigode; o bloco reconheceu o erro.",
+     "base": "4 fontes independentes (Estadão, CNN Brasil, SBT, InfoMoney)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Lula vai defender a sobrevivência do Mercosul ou o Brasil fará acordos sozinho.",
+     "quem": "Fontes ouvidas pelo Brasil 247"
+    },
+    {
+     "texto": "Milei chega à presidência do bloco com proposta de flexibilização comercial.",
+     "quem": "Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O governo alerta para o risco de fragmentação da região e defende que o bloco só tem força negociando junto.",
+    "oposicao": "Críticos veem o Brasil isolado e defendem a flexibilização proposta por Argentina e Uruguai para fechar mais acordos."
+   },
+   "visao_de_fora": "O impasse acontece no momento em que o acordo Mercosul-União Europeia entra na fase de aplicação, com cotas ainda em disputa.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Racha no Mercosul: Brasil e Paraguai defendem negociar em bloco; Argentina e Uruguai, flexibilidade para acordos individuais",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/03/racha-no-mercosul-brasil-e-paraguai-defendem-negociar-em-bloco-argentina-e-uruguai-flexibilidade-para-acordos-individuais.ghtml",
+     "angulo": "Divisão entre os sócios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Em meio a tensões com Lula, Milei assume comando do Mercosul com proposta de flexibilização comercial",
+     "url": "https://www.gazetadopovo.com.br/mundo/em-meio-a-tensoes-com-lula-milei-assume-comando-do-mercosul-com-proposta-de-flexibilizacao-comercial/",
+     "angulo": "Milei e a flexibilização.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Com Mercosul sob tensão, Brasil alerta para risco de fragmentação da região",
+     "url": "https://iclnoticias.com.br/com-mercosul-sob-tensao-brasil-alerta-para-risco-de-fragmentacao-da-regiao/",
+     "angulo": "Alerta brasileiro na reunião fechada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Chanceleres do Mercosul não chegam a acordo sobre divisão de cotas em acordo com União Europeia",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/chanceleres-do-mercosul-nao-chegam-a-acordo-sobre-divisao-de-cotas-em-acordo-com-uniao-europeia.shtml",
+     "angulo": "Impasse nas cotas com a UE.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Bolívia apresenta plano de trabalho para se juntar ao Mercosul",
+     "url": "https://jovempan.com.br/mundo/bolivia-apresenta-plano-de-trabalho-para-incorporacao-ao-mercosul/",
+     "angulo": "Adesão da Bolívia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Em Montevidéu, Lula defenderá sobrevivência do Mercosul ou Brasil fará acordos sozinho, dizem fontes ao Brasil 247",
+     "url": "https://www.brasil247.com/blog/em-montevideu-lula-defendera-sobrevivencia-do-mercosul-ou-brasil-fara-acordos-sozinho-dizem-fontes-ao-brasil-247/",
+     "angulo": "Posição de Lula segundo fontes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Com erro de IA, Mercosul divulga foto oficial em que Mauro Vieira aparece com bigode",
+     "url": "https://www.estadao.com.br/internacional/com-erro-de-ia-mercosul-divulga-foto-oficial-em-que-mauro-vieira-aparece-com-bigode-npr/",
+     "angulo": "Foto alterada por IA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Lula viaja ao Uruguai para participar da Cúpula do Mercosul",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-viaja-ao-uruguai-para-participar-da-cupula-do-mercosul",
+     "angulo": "Primeiro encontro com Milei após a crise.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Mercosul erra a mão na IA, inventa bigode para Vieira e clareia pele de chanceleres",
+     "url": "https://diariodopoder.com.br/exteriores/e01-internacional/mercosul-erra-a-mao-na-ia-inventa-bigode-para-vieira-e-clareia-pele-de-chanceleres",
+     "angulo": "Foto também clareou a pele de chanceleres.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Mercosul lamenta foto de chanceler brasileiro com bigode feito por IA",
+     "url": "https://www.cnnbrasil.com.br/internacional/mercosul-lamenta-foto-de-chanceler-brasileiro-com-bigode-feito-por-ia/",
+     "angulo": "Nota do bloco sobre o erro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "alerta-sobre-criptografia-e-ia-derruba-bitcoin-ao-menor-valor-em-2anos",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Alerta dos EUA sobre criptografia e IA leva big techs a pedir mudança, e bitcoin despenca",
+   "lide": "Depois de um alerta da Agência de Segurança Nacional dos EUA, Amazon, Anthropic, Apple, Google, Microsoft, OpenAI e outras pediram migração urgente para criptografia pós-quântica. O bitcoin caiu ao menor valor em mais de dois anos; o governo americano diz que não há ameaça imediata e generalizada.",
+   "fatos": [
+    {
+     "texto": "Grandes empresas de tecnologia, entre elas Amazon, Anthropic, Apple, Google, Microsoft e OpenAI, pediram em comunicado conjunto a adoção urgente de criptografia pós-quântica.",
+     "base": "4 fontes independentes (Al Jazeera, Guardian, CNN Brasil, Brazil Journal)"
+    },
+    {
+     "texto": "O comunicado veio depois de um alerta da Agência de Segurança Nacional (NSA) dos EUA.",
+     "base": "3 fontes independentes (Al Jazeera, Guardian, CNN Brasil)"
+    },
+    {
+     "texto": "O bitcoin caiu ao menor valor desde agosto de 2024, na casa de US$ 50 mil a 52 mil.",
+     "base": "2 fontes independentes (Folha, Valor)"
+    },
+    {
+     "texto": "A Anthropic afirmou em 30 de novembro que seus modelos de IA desenvolveram formas avançadas de abordar a matemática de alguns sistemas criptográficos.",
+     "base": "Folha (anúncio da empresa)"
+    },
+    {
+     "texto": "O governo dos EUA avalia que os avanços recentes 'não representam uma ameaça imediata e generalizada'.",
+     "base": "Jovem Pan (posição do governo americano)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Especialistas recomendam evitar pânico, mas pedem ação.",
+     "quem": "Especialistas ouvidos pela Folha"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Tamanho da queda do bitcoin.",
+     "rotulo": "Contraditório",
+     "explicacao": "A Folha registrou queda de 14,2% pela manhã; o Valor, à tarde, 12,6%. A diferença reflete horários distintos de medição.",
+     "onde_circula": "Folha, Valor"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "No Brasil, a queda das criptomoedas pesou junto com a alta do dólar, e bancos e empresas também terão de migrar para novos padrões de criptografia.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "aljazeera",
+     "titulo": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning?traffic_source=rss",
+     "angulo": "Comunicado após alerta da NSA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "conexaopolitica",
+     "titulo": "Google, Apple, Microsoft e outras gigantes da tecnologia pedem migração urgente para criptografia pós-quântica",
+     "url": "https://www.conexaopolitica.com.br/internacional/google-apple-microsoft-e-outras-gigantes-da-tecnologia-pedem-migracao-urgente-para-criptografia-pos-quantica/",
+     "angulo": "Gigantes pedem criptografia pós-quântica.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+     "angulo": "Chamado urgente das empresas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Bitcoin desaba mais de 14% e cai para menor valor em mais de dois anos",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/bitcoin-desaba-mais-de-11-e-cai-para-menor-valor-em-mais-de-dois-anos.shtml",
+     "angulo": "Menor valor em dois anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Em comunicado, big techs defendem adoção de algoritmos de criptografia contra IA",
+     "url": "https://jovempan.com.br/mundo/em-comunicado-big-techs-defendem-adocao-de-algoritmos-de-criptografia-contra-ia/",
+     "angulo": "Governo dos EUA descarta ameaça imediata.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Criptomoedas desabam após apelo dos EUA por criptografia avançada",
+     "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/criptomoedas-desabam-apos-apelo-dos-eua-por-criptografia-avancada/",
+     "angulo": "Queda generalizada das criptomoedas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Criptografia corre risco com a recente descoberta da Anthropic?",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/criptografia-corre-risco-com-a-recente-descoberta-da-anthropic.shtml",
+     "angulo": "O que a Anthropic anunciou.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Criptomoedas despencam após alerta sobre criptografia e bitcoin cai 12,6%",
+     "url": "https://valor.globo.com/financas/criptomoedas/noticia/2026/12/03/criptomoedas-despencam-apos-alerta-sobre-criptografia-e-bitcoin-cai-126percent.ghtml",
+     "angulo": "Queda medida à tarde.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "braziljournal",
+     "titulo": "Mundo tem que migrar para criptografia pós-quântica, dizem as Big Techs",
+     "url": "https://braziljournal.com/mundo-tem-que-migrar-para-criptografia-pos-quantica-dizem-as-big-techs",
+     "angulo": "Lista das empresas signatárias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Empresas de tecnologia pedem medidas urgentes para reforçar a segurança diante da ameaça da IA",
+     "url": "https://www.bbc.com/portuguese/articles/cm5y12d2y90yo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Pedido de medidas de segurança.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "edmundo-gonzalez-volta-a-venezuela-apos-mais-de-dois-anos-de-exilio",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Edmundo González volta à Venezuela após mais de dois anos de exílio na Espanha",
+   "lide": "O opositor, reconhecido por vários países como vencedor da eleição de 2024 contestada por Nicolás Maduro, chegou a Caracas na noite de quinta (3) e foi recebido por apoiadores. Autoridades chavistas, que antes ameaçavam prendê-lo, suavizaram o tom.",
+   "fatos": [
+    {
+     "texto": "Edmundo González chegou a Caracas na noite de quinta (3), depois de mais de dois anos de exílio na Espanha.",
+     "base": "4 fontes independentes (Folha, Bloomberg, NPR, CNN Brasil)"
+    },
+    {
+     "texto": "Ele deixou a Venezuela em 2024 após disputar a eleição presidencial contra Maduro, cuja vitória contestou.",
+     "base": "3 fontes independentes (Valor, Estadão, g1)"
+    },
+    {
+     "texto": "O ministro do Interior venezuelano disse 'deixem-no vir', em tom mais brando que as ameaças de prisão anteriores.",
+     "base": "Euronews (declaração)"
+    },
+    {
+     "texto": "Apoiadores receberam González com festa em Caracas.",
+     "base": "2 fontes independentes (Al Jazeera, NPR)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O retorno anuncia novos tempos na construção de uma transição democrática.",
+     "quem": "El País (análise)"
+    },
+    {
+     "texto": "González é o 'real vencedor' da eleição de 2024.",
+     "quem": "Gazeta do Povo e Breitbart"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Tempo de exílio de González.",
+     "rotulo": "Contraditório",
+     "explicacao": "O Breitbart fala em 'mais de um ano' no exílio; a maioria dos veículos informa mais de dois anos, desde setembro de 2024.",
+     "onde_circula": "Breitbart"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "O Brasil, que não reconheceu a vitória de Maduro em 2024 nem a de González, retoma o diálogo com o novo governo venezuelano após a queda de Maduro.",
+   "ponto_cego": "Esquerda cobriu pouco o retorno: não encontrado nos feeds nem na busca em Brasil 247, CartaCapital, Fórum, Brasil de Fato, Opera Mundi e DCM. A direita trata González como 'real vencedor' da eleição de 2024.",
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Edmundo González, ex-candidato à Presidência da Venezuela, retorna do exílio após mais de dois anos",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/edmundo-gonzalez-ex-candidato-a-presidencia-da-venezuela-retorna-do-exilio-apos-mais-de-dois-anos.shtml",
+     "angulo": "Retorno após dois anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Venezuela's Exiled True President, Edmundo Gonzalez, Announces Return to Venezuela",
+     "url": "https://www.breitbart.com/national-security/2026/12/03/venezuelas-exiled-true-president-edmundo-gonzalez-announces-return-to-venezuela/",
+     "angulo": "Trata González como presidente legítimo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Venezuela Opposition Leader González Returns After Two Years",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/venezuela-opposition-leader-gonzalez-ends-exile-to-return-home",
+     "angulo": "Chegada a Caracas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Real vencedor da eleição de 2024 na Venezuela anuncia retorno",
+     "url": "https://www.gazetadopovo.com.br/mundo/real-vencedor-da-eleicao-de-2024-na-venezuela-anuncia-retorno-ao-pais/",
+     "angulo": "Anúncio da volta e reorganização da oposição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "npr",
+     "titulo": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+     "angulo": "Visto como vencedor da última eleição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Edmundo González retorna à Venezuela após exílio de dois anos na Espanha",
+     "url": "https://www.estadao.com.br/internacional/edmundo-gonzalez-retorna-venezuela-apos-exilio-dois-anos-espanha-npr/",
+     "angulo": "Perseguição no governo Maduro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Rapturous scenes as Venezuela opposition leader returns from exile",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss",
+     "angulo": "Festa na chegada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Venezuela's interior minister says 'let him come' as opposition leader González prepares to return from exile",
+     "url": "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r",
+     "angulo": "Chavismo suaviza o tom.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "¿Qué cambia en Venezuela con el retorno de Edmundo González Urrutia?",
+     "url": "https://elpais.com/america/2026-12-04/que-cambia-en-venezuela-con-el-retorno-de-edmundo-gonzalez-urrutia.html",
+     "angulo": "Transição democrática.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
+     "url": "https://www.cnnbrasil.com.br/internacional/edmundo-gonzalez-figura-da-oposicao-que-desafiou-maduro-volta-a-venezuela/",
+     "angulo": "Reconhecimento internacional.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "chuvas-inundam-tendas-e-hospitais-em-gaza-e-crianca-morre-afogada",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Chuvas inundam tendas e hospitais em Gaza, e menino de cinco anos morre afogado",
+   "lide": "Pela segunda vez em um mês, temporais alagaram milhares de abrigos de deslocados e alas de hospitais na Faixa de Gaza. A força internacional de estabilização prevê enviar até 500 soldados a Rafah em 60 dias, e a UNRWA demitiu 70 funcionários por temer que fossem alvo de Israel.",
+   "fatos": [
+    {
+     "texto": "Um menino de cinco anos morreu afogado no sul de Gaza após fortes chuvas.",
+     "base": "3 fontes independentes (Opera Mundi, BBC, Al Jazeera)"
+    },
+    {
+     "texto": "As chuvas inundaram tendas de deslocados e alas de hospitais.",
+     "base": "3 fontes independentes (AFP, Al Jazeera, El País)"
+    },
+    {
+     "texto": "A Força Internacional de Estabilização prevê enviar até 500 soldados a Gaza nos próximos 60 dias, com tropas de Marrocos, Kosovo e Albânia.",
+     "base": "2 fontes independentes (g1, CNN Brasil)"
+    },
+    {
+     "texto": "O chefe interino da UNRWA disse ter demitido 70 funcionários em Gaza por temer que estivessem numa lista de alvos de Israel.",
+     "base": "2 fontes independentes (Guardian, Al Jazeera)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Mais de 20 mil tendas foram inundadas.",
+     "quem": "El País, com dados locais"
+    },
+    {
+     "texto": "As restrições de Israel à entrada de ajuda agravam a tragédia.",
+     "quem": "Al Jazeera"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "O Brasil defende a entrada de ajuda humanitária e acompanha a montagem da força internacional sem participar dela.",
+   "ponto_cego": "Direita cobriu pouco as inundações: não encontrado nos feeds nem na busca em Gazeta do Povo, Oeste, Jovem Pan, Fox News e Breitbart. A cobertura veio de agências, da imprensa internacional e de veículos de esquerda.",
+   "materias": [
+    {
+     "fonte": "operamundi",
+     "titulo": "Menino de cinco anos morre afogado após chuvas e inundações em Gaza",
+     "url": "https://operamundi.uol.com.br/palestina/menino-de-cinco-anos-morre-afogado-apos-chuvas-e-inundacoes-em-gaza/",
+     "angulo": "Morte da criança.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+     "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+     "angulo": "Segunda enchente em um mês.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Força internacional para Gaza prevê enviar até 500 soldados ao território nos próximos 60 dias",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/03/forca-internacional-para-gaza-preve-destacar-ate-500-soldados-nos-proximos-60-dias.ghtml",
+     "angulo": "Força internacional em Gaza.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
+     "angulo": "Ajuda bloqueada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Un nuevo temporal de lluvias agrava la penuria de los miles de palestinos desplazados en Gaza",
+     "url": "https://elpais.com/internacional/2026-12-03/un-nuevo-temporal-de-lluvias-agrava-la-penuria-de-los-miles-de-palestinos-desplazados-en-gaza.html",
+     "angulo": "20 mil tendas inundadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+     "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+     "angulo": "Demissões na UNRWA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-02"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Heavy rain floods tents, schools, hospitals in war-battered Gaza",
+     "url": "https://www.france24.com/en/video/20261203-heavy-rain-floods-tents-schools-hospitals-in-war-battered-gaza",
+     "angulo": "Escolas e hospitais alagados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Conselho da Paz de Trump planeja enviar 500 soldados para Gaza",
+     "url": "https://www.cnnbrasil.com.br/internacional/conselho-da-paz-de-trump-planeja-enviar-500-soldados-para-gaza/",
+     "angulo": "Tropas de três países.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
+     "url": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza?traffic_source=rss",
+     "angulo": "Deputados britânicos pedem ajuda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "huang-diz-ao-senado-que-chips-chegaram-a-china-por-vazamentos",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Huang diz ao Senado que chips chegaram à China por 'vazamentos', e advogado expõe contradições",
+   "lide": "Em sua primeira audiência pública, o presidente da Nvidia admitiu que chips restritos chegaram à China por 'vazamentos' na cadeia de fornecimento. Um dia antes, o diretor jurídico da empresa disse a deputados que Alice Huang pediu um cargo na Nvidia, o que contradiz parte do relato do CEO.",
+   "continua": {
+    "data": "2026-12-03",
+    "id": "huang-admite-sob-juramento-que-chips-da-nvidia-foram-desviados-a-china",
+    "titulo": "Huang admite sob juramento que chips da Nvidia foram desviados para a China"
+   },
+   "fatos": [
+    {
+     "texto": "No Comitê Bancário do Senado, Huang disse acreditar que alguns chips restritos chegaram à China por 'vazamentos' na cadeia de fornecimento.",
+     "base": "2 fontes independentes (DW, New York Post)"
+    },
+    {
+     "texto": "O diretor jurídico da Nvidia, Tim Teter, disse a deputados que Alice Huang pediu um cargo na equipe de relações governamentais voltada para a China.",
+     "base": "3 fontes independentes (Folha, CNN Brasil, g1)"
+    },
+    {
+     "texto": "Parlamentares disseram que o depoimento de Teter contradiz o de Huang.",
+     "base": "3 fontes independentes (Folha, Opera Mundi, Breitbart)"
+    },
+    {
+     "texto": "As ações da Nvidia caíram durante a audiência.",
+     "base": "2 fontes independentes (Valor, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Nvidia está 'na cama com a China comunista', e o conselho errou ao reconduzir Huang.",
+     "quem": "Senador Tom Cotton (republicano), ao New York Post via Breitbart"
+    },
+    {
+     "texto": "A audiência expôs uma fissura entre republicanos e Trump, que defende Huang.",
+     "quem": "Bloomberg (análise)"
+    },
+    {
+     "texto": "Huang mudou pontos-chave de sua versão entre o depoimento na Câmara e a audiência no Senado.",
+     "quem": "New York Post"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "dw",
+     "titulo": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+     "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-xml-mrss",
+     "angulo": "Huang fala em vazamentos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Jensen Huang changes his story at Senate hearing — dropping hedge on Chinese lover, conceding chip smuggling",
+     "url": "https://nypost.com/2026/12/03/us-news/jensen-huang-changes-his-story-at-senate-hearing-concedes-nvidia-chip-smuggling/",
+     "angulo": "Mudanças na versão de Huang.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Advogado da Nvidia diz que amante de Huang pediu emprego na empresa e expõe contradições",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/advogado-de-nvidia-diz-que-amante-de-huang-pediu-emprego-na-empresa-e-expoe-contradicoes.shtml",
+     "angulo": "Advogado contradiz o CEO.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Parlamentares dos EUA apontam contradições em depoimentos de executivos da Nvidia",
+     "url": "https://operamundi.uol.com.br/estados-unidos/ceo-e-diretor-juridico-da-nvidia-se-contradizem-em-depoimento-ao-congresso-dos-eua/",
+     "angulo": "Contradições entre executivos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Sen. Cotton Accuses Nvidia of Being ‘In Bed with Communist China’ Ahead of Jensen Huang’s Senate Testimony",
+     "url": "https://www.breitbart.com/tech/2026/12/03/sen-cotton-accuses-nvidia-of-being-in-bed-with-communist-china-ahead-of-jensen-huangs-senate-testimony/",
+     "angulo": "Cotton ataca a Nvidia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Huang’s Bruising Testimony Exposes GOP Fissure With Trump",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown",
+     "angulo": "Fissura entre republicanos e Trump.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Suposta espiã chinesa pediu cargo na Nvidia a CEO, diz advogado da empresa",
+     "url": "https://www.cnnbrasil.com.br/internacional/suposta-espia-chinesa-pediu-cargo-na-nvidia-a-ceo-diz-advogado-da-empresa/",
+     "angulo": "Pedido de emprego de Alice Huang.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "Where in the world is Alice Huang?",
+     "url": "https://www.washingtonpost.com/world/2026/12/03/where-world-is-alice-huang/",
+     "angulo": "Paradeiro de Alice Huang.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Bolsas de NY recuperam parte das perdas e Nasdaq vira para alta, apesar de queda da Nvidia",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/03/bolsas-em-ny-caem-em-meio-a-preocupacoes-com-ciberseguranca-e-jensen-huang-em-foco.ghtml",
+     "angulo": "Efeito nas ações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Amante de Jensen Huang acusada de ser espiã chinesa pediu a ele um cargo na Nvidia, diz congressista dos EUA",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/03/alice-huang-amante-jensen-huang-espia-chinesa-pediu-cargo-nvidia.ghtml",
+     "angulo": "Relato de congressista.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-03"
+    }
+   ]
+  }
+ ]
+}

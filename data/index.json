@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-03T08:57:30+00:00",
+ "atualizado_em": "2026-12-04T08:58:13+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-04",
+   "arquivo": "data/edicoes/2026-12-04.json",
+   "historias": 9,
+   "gerado_em": "2026-12-04T05:58:13-03:00",
+   "manchete": "Congresso promulga PEC da Segurança, e Lula cria por MP ministério que será de Alckmin"
+  },
   {
    "data": "2026-12-03",
    "arquivo": "data/edicoes/2026-12-03.json",
