@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-04T08:58:13+00:00",
+ "atualizado_em": "2026-12-05T08:59:38+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-05",
+   "arquivo": "data/edicoes/2026-12-05.json",
+   "historias": 8,
+   "gerado_em": "2026-12-05T05:59:38-03:00",
+   "manchete": "Lula dá ultimato no Mercosul e diz que Brasil também vai negociar acordos fora do bloco"
+  },
   {
    "data": "2026-12-04",
    "arquivo": "data/edicoes/2026-12-04.json",

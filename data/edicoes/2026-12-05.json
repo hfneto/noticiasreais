@@ -1,0 +1,1223 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-05",
+ "gerado_em": "2026-12-05T05:59:38-03:00",
+ "historias": [
+  {
+   "id": "lula-da-ultimato-no-mercosul-e-diz-que-brasil-negociara-sozinho",
+   "editoria": "Internacional",
+   "escopo": "brasil",
+   "titulo": "Lula dá ultimato no Mercosul e diz que Brasil também vai negociar acordos fora do bloco",
+   "lide": "Em discurso duro em Montevidéu, Lula acusou sócios de cruzar uma 'linha vermelha' ao negociar acordos individuais e ameaçou rever regras do bloco. Milei foi o único presidente a não cumprimentá-lo; no mesmo dia, Trump disse gostar de Lula, mas voltou a chamar a eleição brasileira de injusta, sem provas.",
+   "continua": {
+    "data": "2026-12-04",
+    "id": "racha-no-mercosul-brasil-defende-negociar-em-bloco-e-milei-assume",
+    "titulo": "Racha no Mercosul: Brasil defende negociar em bloco, e Milei assume a presidência do grupo"
+   },
+   "fatos": [
+    {
+     "texto": "Lula disse na 69ª Cúpula do Mercosul que o Brasil também fará negociações comerciais por fora do bloco, como outros sócios.",
+     "base": "4 fontes independentes (Folha, Estadão, g1, Congresso em Foco)"
+    },
+    {
+     "texto": "Ele afirmou que uma 'linha vermelha está sendo cruzada' e ameaçou revisar regras da união aduaneira.",
+     "base": "2 fontes independentes (Agência Brasil, CartaCapital)"
+    },
+    {
+     "texto": "Milei foi o único líder do Mercosul a não parabenizar Lula pela reeleição e disse que uma 'fantasia socialista' atrasa o bloco.",
+     "base": "2 fontes independentes (g1, Gazeta do Povo)"
+    },
+    {
+     "texto": "Lula disse ter ficado feliz com as derrotas de Trump e de Netanyahu.",
+     "base": "3 fontes independentes (CNN Brasil, g1, SBT)"
+    },
+    {
+     "texto": "Trump disse gostar de Lula, mas que a eleição brasileira não foi justa, sem apresentar provas.",
+     "base": "4 fontes independentes (Folha, g1, CNN Brasil, CartaCapital)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Europa difama a carne do Mercosul para mascarar sua baixa competitividade.",
+     "quem": "Lula, no discurso"
+    },
+    {
+     "texto": "O Mercosul deveria servir de anteparo contra o tarifaço dos EUA.",
+     "quem": "Lula, no discurso"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A eleição presidencial brasileira de 2026 não foi justa.",
+     "rotulo": "Sem evidência",
+     "explicacao": "Trump não indicou quais seriam os problemas e não apresentou provas; os veículos registram que a afirmação foi feita sem evidências.",
+     "onde_circula": "declaração de Donald Trump"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "O governo diz que defende a união do bloco e só negociará sozinho porque sócios já fazem acordos por fora.",
+    "oposicao": "A oposição vê Lula isolado na região, em atrito com Milei e Trump, e o acusa de ideologizar a política externa."
+   },
+   "visao_de_fora": "Argentina e Uruguai defendem flexibilizar o bloco; Milei pediu apoio do Mercosul na disputa com o Reino Unido pelo petróleo das Malvinas.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula dá ultimato ao Mercosul e diz que Brasil também vai negociar por fora do bloco",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-da-ultimato-ao-mercosul-e-diz-que-brasil-tambem-vai-negociar-por-fora-do-bloco.shtml",
+     "angulo": "Ultimato e negociação por fora.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Lula e Milei não se cumprimentam no Mercosul e argentino diz que “fantasia socialista” atrasa bloco",
+     "url": "https://www.gazetadopovo.com.br/mundo/lula-milei-discurso-cupula-mercosul-uruguai/",
+     "angulo": "Milei e Lula não se cumprimentam.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Lula bate na mesa, ameaça rever regras do Mercosul e diz que região não pode esperar ajuda de potências",
+     "url": "https://www.cartacapital.com.br/politica/lula-bate-na-mesa-ameaca-rever-regras-do-mercosul-e-diz-que-regiao-nao-pode-esperar-ajuda-de-potencias/",
+     "angulo": "Crítica a Milei e Trump e regras do bloco.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Em discurso duro no Mercosul, Lula diz que vai prosseguir sozinho em negociações com outros países",
+     "url": "https://www.estadao.com.br/internacional/lula-defende-integracao-no-mercosul-e-critica-paises-membros/",
+     "angulo": "Brasil vai negociar sozinho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Durante cúpula do Mercosul, Milei é o único líder a não parabenizar Lula por reeleição",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/04/com-excecao-de-milei-lideres-do-mercosul-parabenizam-lula-por-reeleicao.ghtml",
+     "angulo": "Milei não parabeniza Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Lula ataca Milei e Trump, e diz que sócios abriram mão de união",
+     "url": "https://iclnoticias.com.br/lula-ataca-milei-e-trump-e-ameaca-controlar-fronteiras/",
+     "angulo": "Ataques a Milei e Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "No Mercosul, Lula diz que ficou feliz com derrotas de Trump e Netanyahu",
+     "url": "https://www.cnnbrasil.com.br/internacional/no-mercosul-lula-diz-que-ficou-feliz-com-derrotas-de-trump-e-netanyahu/",
+     "angulo": "Lula celebra derrotas de Trump e Netanyahu.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Trump diz gostar de Lula, mas afirma que eleições brasileiras não foram justas",
+     "url": "https://terrabrasilnoticias.com/2026/12/trump-diz-gostar-de-lula-mas-afirma-que-eleicoes-brasileiras-nao-foram-justas/",
+     "angulo": "Trump questiona a eleição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras",
+     "angulo": "Acusação de violação do acordo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Trump volta a contestar resultado da eleição no Brasil",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/trump-volta-a-contestar-resultado-da-eleicao-no-brasil",
+     "angulo": "Trump fala de Flávio e Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Lula critica sócios do Mercosul e anuncia que Brasil negociará sozinho",
+     "url": "https://www.congressoemfoco.com.br/noticia/132188/lula-critica-socios-do-mercosul-e-anuncia-que-brasil-negociara-sozinho",
+     "angulo": "Reciprocidade e regras comerciais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Mercosul: todos os presidentes pediram reunião com Lula, exceto Milei",
+     "url": "https://operamundi.uol.com.br/brasil/mercosul-todos-os-presidentes-pediram-reuniao-com-lula-exceto-milei/",
+     "angulo": "Bilaterais pedidas, menos Milei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "moraes-vota-por-validar-lei-da-dosimetria-e-stf-forma-placar-favoravel",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Moraes vota por validar Lei da Dosimetria, e STF abre placar a favor da redução de penas",
+   "lide": "Relator das ações, Alexandre de Moraes considerou a lei constitucional e foi acompanhado por Toffoli e Gilmar Mendes no plenário virtual, que vai até 15 de dezembro. A norma pode reduzir a pena de Bolsonaro e de condenados pelo 8 de Janeiro; Moraes ressalvou que anistia a golpistas seria inconstitucional.",
+   "continua": {
+    "data": "2026-12-04",
+    "id": "stf-comeca-a-julgar-lei-da-dosimetria-que-pode-reduzir-penas-do-8-1",
+    "titulo": "STF começa a julgar Lei da Dosimetria, que pode reduzir pena de Bolsonaro e de condenados do 8/1"
+   },
+   "fatos": [
+    {
+     "texto": "Alexandre de Moraes votou pela constitucionalidade integral da Lei da Dosimetria, sem propor alterações nas regras aprovadas pelo Congresso.",
+     "base": "4 fontes independentes (Congresso em Foco, Folha, Valor, CNN Brasil)"
+    },
+    {
+     "texto": "Toffoli e Gilmar Mendes acompanharam o relator.",
+     "base": "Congresso em Foco (votos registrados no plenário virtual)"
+    },
+    {
+     "texto": "No voto, Moraes afirmou que uma anistia para golpistas seria inconstitucional.",
+     "base": "CartaCapital (íntegra do voto)"
+    },
+    {
+     "texto": "O julgamento ocorre no plenário virtual até 15 de dezembro.",
+     "base": "3 fontes independentes (CartaCapital, SBT, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O julgamento coloca em risco o processo democrático.",
+     "quem": "Pacto pela Democracia, coalizão de entidades, segundo a Agência Brasil"
+    },
+    {
+     "texto": "A lei é inconstitucional por vício na tramitação.",
+     "quem": "Artigo de opinião na Folha"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Placar do julgamento na sexta-feira.",
+     "rotulo": "Contraditório",
+     "explicacao": "A Folha noticiou cinco votos para validar a lei; Estadão, Valor, SBT e Jovem Pan registravam quatro a zero no mesmo dia. Os placares mudaram ao longo do dia no plenário virtual.",
+     "onde_circula": "Folha, Estadão, Valor, SBT, Jovem Pan"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Governistas e entidades da sociedade civil veem a lei como benefício a golpistas e risco à democracia.",
+    "oposicao": "A oposição comemora a validação como correção de penas excessivas e um passo para reduzir a pena de Bolsonaro."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "STF tem cinco votos para validar dosimetria e abrir caminho para pena menor a Bolsonaro",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-vota-para-validar-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro.shtml",
+     "angulo": "Cinco votos segundo a Folha.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "STF tem 4 a 0 para manter a Lei da Dosimetria, que pode beneficiar Bolsonaro",
+     "url": "https://jovempan.com.br/politica/moraes-vota-a-favor-da-lei-da-dosimetria-e-stf-tem-placar-de-1-a-0/",
+     "angulo": "Voto de 155 páginas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Moraes valida a Lei da Dosimetria, mas diz que anistia para golpistas é inconstitucional",
+     "url": "https://www.cartacapital.com.br/politica/moraes-valida-a-lei-da-dosimetria-mas-diz-que-anistia-para-golpistas-e-inconstitucional/",
+     "angulo": "Ressalva de Moraes sobre anistia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Moraes vota a favor da Lei da Dosimetria que beneficia Bolsonaro",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/e07-brasil/moraes-vota-a-favor-da-lei-da-dosimetria-que-beneficia-bolsonaro",
+     "angulo": "Voto do relator.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Moraes vota pela constitucionalidade integral da Lei da Dosimetria",
+     "url": "https://www.congressoemfoco.com.br/noticia/132181/moraes-vota-pela-constitucionalidade-integral-da-lei-da-dosimetria",
+     "angulo": "Tramitação considerada válida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Entidades veem risco à democracia em julgamento da Lei da Dosimetria",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/entidades-veem-risco-democracia-em-julgamento-da-lei-da-dosimetria",
+     "angulo": "Pacto pela Democracia critica julgamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "STF tem quatro votos para validar Lei da Dosimetria, que beneficia Jair Bolsonaro",
+     "url": "https://www.estadao.com.br/politica/moraes-vota-para-validar-lei-da-dosimetria-que-beneficia-jair-bolsonaro/",
+     "angulo": "Placar de quatro votos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Dosimetria: Moraes vota para validar lei que pode reduzir pena de Bolsonaro",
+     "url": "https://www.diariodocentrodomundo.com.br/dosimetria-moraes-vota-para-validar-lei-que-pode-reduzir-pena-de-bolsonaro/",
+     "angulo": "Voto e efeito para Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "STF tem 4 votos para validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/04/moraes-vota-para-validar-lei-que-pode-reduzir-pena-de-bolsonaro.ghtml",
+     "angulo": "Validação sem mudanças.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "O STF deve derrubar a lei que reduz as penas dos condenados pelo 8 de Janeiro? SIM",
+     "url": "https://www1.folha.uol.com.br/opiniao/2026/12/o-stf-deve-derrubar-a-lei-que-reduz-as-penas-dos-condenados-pelo-8-de-janeiro-sim.shtml",
+     "angulo": "Artigo pela derrubada da lei.",
+     "tipo": "opiniao",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "conexaopolitica",
+     "titulo": "STF começa a julgar Lei da Dosimetria que pode reduzir penas de condenados pelo 8 de Janeiro",
+     "url": "https://www.conexaopolitica.com.br/judiciario/stf-comeca-a-julgar-lei-da-dosimetria-que-pode-reduzir-penas-de-condenados-pelo-8-de-janeiro/",
+     "angulo": "Início do julgamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "pobreza-cai-a-24-8-e-atinge-menor-nivel-desde-2012-diz-ibge",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Pobreza cai a 24,8% e atinge menor nível desde 2012, mas ainda afeta 52,8 milhões, diz IBGE",
+   "lide": "A taxa de pobreza caiu pelo quarto ano seguido, de 26,5% em 2024 para 24,8% em 2025, e 3,4 milhões de pessoas deixaram essa condição. A extrema pobreza ficou estável em 4,6%; sem benefícios sociais, chegaria a 11%, segundo o IBGE.",
+   "fatos": [
+    {
+     "texto": "A proporção de pobres caiu de 26,5% em 2024 para 24,8% em 2025, o menor nível da série iniciada em 2012.",
+     "base": "IBGE (Síntese de Indicadores Sociais); também Folha, Agência Brasil e SBT"
+    },
+    {
+     "texto": "O país tinha 52,8 milhões de pessoas na pobreza em 2025, 3,4 milhões a menos que no ano anterior.",
+     "base": "IBGE (Síntese de Indicadores Sociais, citada por Agência Brasil e A Tarde)"
+    },
+    {
+     "texto": "A extrema pobreza ficou em 4,6%, sem queda estatisticamente relevante.",
+     "base": "IBGE (citado por DCM e Brasil 247)"
+    },
+    {
+     "texto": "Sem os benefícios sociais, a extrema pobreza passaria de 4,6% para 11%.",
+     "base": "IBGE (simulação citada pelo Brasil 247)"
+    },
+    {
+     "texto": "Cerca de 13 milhões de trabalhadores ainda vivem na pobreza.",
+     "base": "IBGE (citado por g1 e Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A queda foi impulsionada pela melhora do mercado de trabalho.",
+     "quem": "CNN Brasil, com base no IBGE"
+    },
+    {
+     "texto": "A redução é 'efeito Lula'.",
+     "quem": "DCM (título)"
+    },
+    {
+     "texto": "A pobreza caiu em Minas, mas a desigualdade cresceu.",
+     "quem": "Estado de Minas, com dados do IBGE"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O governo atribui a queda à geração de empregos, ao aumento real do salário mínimo e aos programas sociais.",
+    "oposicao": "A oposição destaca que um em cada quatro brasileiros ainda é pobre e que a extrema pobreza não caiu, além da dependência de benefícios."
+   },
+   "visao_de_fora": "No mesmo dia, Milei comparou os índices de pobreza do Brasil e da Argentina, onde estudo da UCA aponta 43,4%, número que o governo argentino contesta.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Pobreza segue em queda e renova mínima, mas ainda afeta 1 em cada 4 brasileiros",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/pobreza-segue-em-queda-e-renova-minima-mas-ainda-afeta-1-em-cada-4-brasileiros.shtml",
+     "angulo": "Quarto ano de queda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Brasil reduz pobreza ao menor patamar em 13 anos, mas 13 mi ainda vivem sem renda suficiente",
+     "url": "https://jovempan.com.br/economia/brasil-reduz-pobreza-ao-menor-patamar-em-13-anos-mas-13-mi-ainda-vivem-sem-renda-suficiente/",
+     "angulo": "13 milhões sem renda suficiente.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Efeito Lula: pobreza cai a 24,8% e atinge menor nível desde 2012, diz IBGE",
+     "url": "https://www.diariodocentrodomundo.com.br/efeito-lula-pobreza-cai-menor-nivel-ibge-2025/",
+     "angulo": "Atribui a queda ao governo.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "IBGE: pobreza atinge menor valor da série histórica",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
+     "angulo": "Números da SIS.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Com renda do trabalho e benefícios sociais, pobreza no Brasil cai ao menor nível histórico",
+     "url": "https://www.brasil247.com/brasil/com-renda-do-trabalho-e-beneficios-sociais-pobreza-no-brasil-cai-ao-menor-nivel-historico/",
+     "angulo": "Papel dos benefícios sociais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml",
+     "angulo": "Pobreza entre trabalhadores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Milei compara índices de pobreza do Brasil e da Argentina",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/milei-compara-indices-de-pobreza-do-brasil-e-da-argentina",
+     "angulo": "Comparação de Milei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "IBGE: Pobreza cai para 24,8% em 2025, menor nível desde 2012",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ibge-pobreza-cai-para-248-em-2025-menor-nivel-desde-2012/",
+     "angulo": "Mercado de trabalho como motor.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "estadodeminas",
+     "titulo": "Pobreza atinge menor nível em Minas, mas desigualdade cresce",
+     "url": "https://www.em.com.br/gerais/2026/12/7549571-pobreza-atinge-menor-nivel-em-minas-mas-desigualdade-cresce.html",
+     "angulo": "Desigualdade em Minas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Pobreza no Brasil diminui, mas ainda atinge 52,8 milhões de pessoas",
+     "url": "https://atarde.com.br/brasil/pobreza-no-brasil-diminui-mas-ainda-atinge-528-milhoes-de-pessoas-1411671",
+     "angulo": "52,8 milhões de pobres.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "El Gobierno activó una campaña para relativizar el informe de pobreza de la UCA por un “error” que no altera el índice",
+     "url": "https://www.lanacion.com.ar/politica/el-gobierno-activo-una-campana-para-relativizar-el-informe-de-pobreza-de-la-uca-por-un-error-que-no-nid04122026/",
+     "angulo": "Governo argentino contesta estudo da UCA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "governo-publica-regras-do-fim-da-escala-6x1-para-regimes-especiais",
+   "editoria": "Trabalho",
+   "escopo": "brasil",
+   "titulo": "Governo publica regras do fim da escala 6x1 para telemarketing, motoristas e outras 10 profissões",
+   "lide": "Portaria do Ministério do Trabalho regulamenta a transição para a escala 5x2 em 12 categorias com regimes especiais, como jornalistas, petroleiros e motoristas de longa distância. A jornada geral deve cair de 44 para 42 horas a partir de 16 de dezembro.",
+   "fatos": [
+    {
+     "texto": "O Ministério do Trabalho publicou portaria com regras de jornada e descanso para 12 categorias com regimes especiais após o fim da escala 6x1.",
+     "base": "Diário Oficial da União (portaria do MTE, citada por Folha, g1 e Brasil de Fato)"
+    },
+    {
+     "texto": "O telemarketing terá jornada reduzida gradualmente até 30 horas semanais a partir de dezembro de 2028.",
+     "base": "Portaria do MTE (citada pelo g1)"
+    },
+    {
+     "texto": "Motoristas em viagens longas poderão acumular folgas e usá-las depois, inclusive no mês seguinte.",
+     "base": "2 fontes independentes (g1, Estadão)"
+    },
+    {
+     "texto": "A jornada geral deve cair de 44 para 42 horas semanais a partir de 16 de dezembro.",
+     "base": "Folha (calendário da emenda constitucional)"
+    },
+    {
+     "texto": "Supermercados do Espírito Santo vão fechar até duas horas mais cedo a partir de janeiro de 2027.",
+     "base": "2 fontes independentes (g1, A Tarde)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O fim da escala 6x1 ameaça elevar custos no campo e reduzir a produção de alimentos.",
+     "quem": "Gazeta do Povo, com produtores rurais"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "O Atacadão instalou caixas de autoatendimento por causa do fim da escala 6x1.",
+     "rotulo": "Falso",
+     "explicacao": "O autoatendimento existe na rede desde 2018, segundo o Grupo Carrefour, antes da aprovação da nova jornada.",
+     "onde_circula": "redes sociais",
+     "checagem": [
+      {
+       "nome": "Lupa",
+       "url": "https://www.agencialupa.org/verificacao/2026/12/04/autoatendimento-no-atacadao-existe-desde-2018/"
+      }
+     ]
+    }
+   ],
+   "enquadramentos": {
+    "governo": "O governo apresenta as regras como transição organizada para garantir dois dias de descanso sem desorganizar setores com jornadas especiais.",
+    "oposicao": "Empresários e a oposição alertam para aumento de custos, preços mais altos e fechamento antecipado do comércio."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Saem regras do fim da escala 6x1 para telemarketing, petroleiros e outros; veja lista de profissões",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-define-regras-para-telemarketing-petroleiros-e-outras-categorias-veja-lista.shtml",
+     "angulo": "Lista de profissões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Fim da jornada de trabalho 6×1 preocupa produtores rurais e ameaça custos do setor",
+     "url": "https://www.gazetadopovo.com.br/agronegocio/fim-da-jornada-de-trabalho-6x1-preocupa-produtores-rurais-e-ameaca-custos-do-setor/",
+     "angulo": "Custos no campo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Fim da escala 6×1: governo publica regras de transição com jornalistas, operadores de telemarketing e motoristas em regime especial",
+     "url": "https://www.brasildefato.com.br/2026/12/04/fim-da-escala-6x1-governo-publica-regras-de-transicao-com-jornalistas-operadores-de-telemarketing-e-motoristas-em-regime-especial/",
+     "angulo": "Portaria e regras de transição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Fim da escala 6x1: Telemarketing terá jornada reduzida para 30 horas semanais a partir de 2028",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/fim-da-escala-6x1-telemarketing-tera-jornada-reduzida.ghtml",
+     "angulo": "Telemarketing a 30 horas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Jornada de trabalho: portaria regulamenta compensação e acúmulo de folgas em regimes especiais",
+     "url": "https://www.estadao.com.br/economia/jornada-de-trabalho-portaria-regulamenta-compensacao-e-acumulo-de-folgas-em-regimes-especiais/",
+     "angulo": "Compensação e acúmulo de folgas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Fim da escala 6×1: saiba como ficam as folgas dos trabalhadores em regimes especiais",
+     "url": "https://revistaforum.com.br/politica/fim-da-escala-6x1-folgas-trabalhadores/",
+     "angulo": "Folgas em regimes especiais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Supermercados vão fechar até 2h mais cedo com fim da escala 6x1",
+     "url": "https://atarde.com.br/economia/supermercados-vao-fechar-ate-2h-mais-cedo-com-fim-da-escala-6x1-1411703",
+     "angulo": "Supermercados no ES.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Fim da escala 6x1: veja quais profissões terão regras especiais",
+     "url": "https://exame.com/brasil/fim-da-escala-6x1-veja-quais-profissoes-terao-regras-especiais/",
+     "angulo": "Profissões com regras especiais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Governo define categorias em regime especial após fim da escala 6×1",
+     "url": "https://www.diariodocentrodomundo.com.br/governo-regras-escala-5x2-jornalistas-artistas-telemarketing/",
+     "angulo": "Escala 5x2 em regimes especiais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "lupa",
+     "titulo": "Autoatendimento no Atacadão existe desde 2018 e não tem relação com fim da escala 6×1",
+     "url": "https://www.agencialupa.org/verificacao/2026/12/04/autoatendimento-no-atacadao-existe-desde-2018/",
+     "angulo": "Checagem sobre autoatendimento.",
+     "tipo": "checagem",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Se nem Deus trabalhou direito, haverá algum outro caminho senão descansar?",
+     "url": "https://www1.folha.uol.com.br/colunas/mariosergioconti/2026/12/se-nem-deus-trabalhou-direito-havera-algum-outro-caminho-senao-descansar.shtml",
+     "angulo": "Crônica sobre descanso.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "operacoes-bloqueiam-r-2-2-bi-de-esquema-de-lavagem-ligado-a-pcc-e-cv",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Operações em SP bloqueiam R$ 2,2 bilhões de esquema de lavagem ligado a PCC e Comando Vermelho",
+   "lide": "Polícias Civil e Militar e o Ministério Público de São Paulo deflagraram as operações Fiat Lux e Registro Fechado contra uma rede que usava empresas de fachada para lavar dinheiro do tráfico. No Rio, a Operação Véu de Ouro mirou outro braço financeiro do CV.",
+   "fatos": [
+    {
+     "texto": "A Justiça de São Paulo determinou o bloqueio de até R$ 2,2 bilhões em bens de investigados nas operações Fiat Lux e Registro Fechado.",
+     "base": "4 fontes independentes (g1, SBT, Gazeta do Povo, Diário do Poder)"
+    },
+    {
+     "texto": "As operações cumpriram mandados em São Paulo e Mato Grosso do Sul, com 25 presos.",
+     "base": "2 fontes independentes (Band, Diário do Poder)"
+    },
+    {
+     "texto": "O esquema usava empresas de fachada e contas de terceiros para lavar dinheiro do tráfico.",
+     "base": "3 fontes independentes (SBT, Gazeta do Povo, CNN Brasil)"
+    },
+    {
+     "texto": "No Rio, a Operação Véu de Ouro mirou um grupo suspeito de lavar dinheiro do CV, e a mulher do empresário conhecido como TH Joias está entre os alvos.",
+     "base": "3 fontes independentes (g1, SBT, Band)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O esquema teria lavado R$ 270 milhões para as duas maiores facções do país.",
+     "quem": "Investigação citada pela CNN Brasil"
+    },
+    {
+     "texto": "Um dos núcleos também aplicava golpes bancários e ameaçava 'laranjas'.",
+     "quem": "Investigação citada pela Folha"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Operações miram esquema de lavagem de dinheiro ligado ao Comando Vermelho em SP; Justiça determina bloqueio de até R$ 2,2 bilhões",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/04/operacoes-miram-esquema-de-lavagem-de-dinheiro-ligado-ao-comando-vermelho-em-sp-justica-determina-bloqueio-de-ate-r-22-bilhoes.ghtml",
+     "angulo": "Força-tarefa e bloqueio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Justiça bloqueia R$ 2,2 bilhões em operações contra PCC e CV em SP",
+     "url": "https://www.gazetadopovo.com.br/brasil/justica-bloqueia-2-2-bilhoes-operacoes-contra-pcc-cv-sp/",
+     "angulo": "Empresas de fachada e contas de terceiros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Operações bloqueiam R$ 2,2 bi de esquema ligado a CV e PCC",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/operacoes-bloqueiam-r-2-2-bi-de-esquema-ligado-a-cv-e-pcc",
+     "angulo": "Fiat Lux e Registro Fechado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Grupo ligado ao CV em SP é suspeito de lavagem de dinheiro, golpes bancários e ameaças contra 'laranja'",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/grupo-ligado-ao-cv-em-sp-e-suspeito-de-lavagem-de-dinehiro-golpes-bancarios-e-ameacas-contra-laranja.shtml",
+     "angulo": "Golpes bancários e ameaças.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Justiça bloqueia R$ 2,2 bi de 127 suspeitos de crimes com PCC e CV",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/csa-brasil/justica-bloqueia-r-22-bi-de-127-suspeitos-de-crimes-com-pcc-e-cv",
+     "angulo": "Prisões e bloqueio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Esquema utilizado por PCC e CV teria lavado R$ 270 milhões; entenda",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/esquema-utilizado-por-pcc-e-cv-teria-lavado-r-270-milhoes-entenda/",
+     "angulo": "Volume lavado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Operação contra o Comando Vermelho prende mulher em Vinhedo",
+     "url": "https://www.band.com.br/nacional/sp/operacao-contra-o-comando-vermelho-prende-mulher-em-vinhedo",
+     "angulo": "Prisões em SP e MS.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Operação contra lavagem de dinheiro do CV mira esposa de ex-deputado no Rio",
+     "url": "https://istoe.com.br/operacao-veu-de-ouro-lavagem-dinheiro-cv-th-joias",
+     "angulo": "Operação Véu de Ouro no Rio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Esposa de TH Joias é alvo de operação contra esquema do CV",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/esposa-de-th-joias-e-alvo-de-operacao-contra-esquema-do-cv",
+     "angulo": "Depósitos em joalheria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "explosao-em-centro-de-armas-nucleares-da-russia-mata-cinco",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Explosão em centro de armas nucleares da Rússia mata cinco; governo diz que não há risco radioativo",
+   "lide": "Um incêndio seguido de explosão na noite de quinta-feira (3) matou ao menos cinco funcionários do Centro Nuclear Federal, em Sarov, onde a Rússia desenvolve ogivas. Autoridades dizem que o acidente ocorreu numa área sem material nuclear e que a radiação está normal.",
+   "fatos": [
+    {
+     "texto": "Ao menos cinco funcionários morreram no incidente no Centro Nuclear Federal Russo (VNIIEF), em Sarov, região de Nijni Novgorod.",
+     "base": "4 fontes independentes (Folha, Al Jazeera, New York Times, Financial Times)"
+    },
+    {
+     "texto": "O Ministério de Situações de Emergência e a Rosatom informaram que os níveis de radiação estão normais e que não há ameaça à população.",
+     "base": "3 fontes independentes (Metrópoles, Al Jazeera, Fox News)"
+    },
+    {
+     "texto": "As autoridades atribuíram o acidente à detonação de propelente numa área do complexo dedicada a armas não nucleares.",
+     "base": "2 fontes independentes (Financial Times, El País)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Um primeiro comunicado falava em emergência com 'graves consequências', antes de Moscou dizer que a situação estava controlada.",
+     "quem": "Clarín"
+    },
+    {
+     "texto": "A Ucrânia já havia feito ataques com drones na região, mas não há indicação de que o incidente tenha relação com eles.",
+     "quem": "g1"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "ft",
+     "titulo": "Explosion at Russia’s secretive nuclear weapons centre kills five",
+     "url": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
+     "angulo": "Propelente detonado; nenhum material físsil afetado (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Incêndio mata 5 no principal centro de armas nucleares da Rússia",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/incendio-mata-cinco-funcionarios-em-centro-de-pesquisa-nuclear-russo.shtml",
+     "angulo": "Versão do Kremlin: nenhum material radioativo atingido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Incêndio em centro de pesquisa nuclear na Rússia deixa cinco mortos",
+     "url": "https://operamundi.uol.com.br/europa/incendio-em-centro-de-pesquisa-nuclear-na-russia-deixa-cinco-mortos/",
+     "angulo": "Relato com base no ministério russo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Five people killed during fire at Russia's main nuclear weapons research center",
+     "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+     "angulo": "Radiação normal, segundo Moscou (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Incêndio em centro secreto de armas nucleares da Rússia deixa cinco mortos; Ucrânia fez ataques na região",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/04/incidente-em-centro-de-pesquisa-de-armas-nucleares-na-russia-deixa-mortos.ghtml",
+     "angulo": "Lembra ataques ucranianos na região.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Five staff killed in fire ‘incident’ at Russian nuclear research centre",
+     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+     "angulo": "Níveis de radiação normais (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+     "angulo": "Explosão no principal centro de armas, segundo autoridades (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Munitions blast kills five at Russian nuclear research centre",
+     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+     "angulo": "Trata como explosão de munição; local produz ogivas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "\"Grave\" incidente en el corazón nuclear de Rusia: hay cinco muertos en la principal planta de armas atómicas en Sarov",
+     "url": "https://www.clarin.com/mundo/grave-incidente-corazon-nuclear-rusia-muertos-planta-investigacion-sarov_0_Dzu51jgKxM.html",
+     "angulo": "Primeiro alerta de 'graves consequências' (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Al menos cinco muertos tras una explosión accidental en un centro de investigación nuclear en Rusia",
+     "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+     "angulo": "Explosão numa área 'de armas não nucleares' (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
+     "url": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
+     "angulo": "Autoridades falam em explosão espontânea (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Cinco pessoas morrem após incêndio em centro nuclear na Rússia",
+     "url": "https://www.metropoles.com/mundo/incendio-em-centro-nuclear-na-russia",
+     "angulo": "Governo nega risco de contaminação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "aviao-lanca-panfletos-sobre-havana-e-diaz-canel-denuncia-provocacao",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Avião lança panfletos por eleições livres sobre Havana e Díaz-Canel denuncia provocação",
+   "lide": "Um piloto canadense sobrevoou a baixa altitude o centro de Havana na sexta-feira (4) e jogou panfletos que pedem eleições livres e liberdades civis em Cuba. O presidente Miguel Díaz-Canel chamou o voo de violação do espaço aéreo e de provocação, em meio à tensão com os EUA.",
+   "fatos": [
+    {
+     "texto": "Uma aeronave sobrevoou Havana na sexta-feira (4) e lançou panfletos que pedem eleições livres e liberdade de expressão, religião e reunião.",
+     "base": "4 fontes independentes (NPR, Folha, Al Jazeera, Gazeta do Povo)"
+    },
+    {
+     "texto": "Díaz-Canel classificou o voo como 'provocação contrarrevolucionária' e violação do espaço aéreo cubano.",
+     "base": "3 fontes independentes (CNN Brasil, Brasil 247, Bloomberg)"
+    },
+    {
+     "texto": "O piloto era o canadense Steve Mylrea, que voava com seu cachorro e voltou à Flórida depois do sobrevoo.",
+     "base": "3 fontes independentes (The Guardian, Washington Post, Clarín)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O episódio se insere num 'cenário de escalada agressiva contra Cuba'.",
+     "quem": "Miguel Díaz-Canel, presidente de Cuba"
+    },
+    {
+     "texto": "O piloto também levava telefones via satélite e carne-seca que planejava jogar sobre a ilha.",
+     "quem": "New York Times"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quantas e quais aeronaves fizeram o sobrevoo",
+     "rotulo": "Contraditório",
+     "explicacao": "A NPR fala em dois aviões pequenos; Fox News, Al Jazeera e g1 descrevem um jato; Folha e Estadão, um avião de pequeno porte. The Guardian fala em hidroavião ultraleve, e o Washington Post, num avião que fez pouso forçado na Flórida.",
+     "onde_circula": "imprensa internacional",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "npr",
+     "titulo": "Planes drop leaflets over Havana calling for free Cuban elections",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+     "angulo": "Fala em dois aviões; panfletos por eleições (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Díaz-Canel denuncia violação do espaço aéreo de Cuba após sobrevoo com panfletos em Havana",
+     "url": "https://www.brasil247.com/america-latina/diaz-canel-denuncia-violacao-do-espaco-aereo-de-cuba-apos-sobrevoo-com-panfletos-em-havana/",
+     "angulo": "Destaca a versão do governo cubano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Avião sobrevoa Havana e lança panfletos contra o regime comunista de Cuba",
+     "url": "https://www.gazetadopovo.com.br/mundo/aviao-sobrevoa-havana-e-lanca-panfletos-contra-o-regime-comunista-de-cuba/",
+     "angulo": "Destaca o conteúdo dos panfletos contra a repressão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Jet drops leaflets over Havana that call for free elections in Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+     "angulo": "Jato; Díaz-Canel fala em agressão (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Avião sobrevoa centro de Havana e lança panfletos contra ditadura em Cuba",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/aviao-sobrevoa-centro-de-havana-e-lanca-panfletos-contra-ditadura-em-cuba.shtml",
+     "angulo": "Panfletos contra a ditadura; episódio incomum.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Cuban Leader Denounces Plane Dropping Leaflets Over Havana",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/cuban-leader-denounces-plane-dropping-leaflets-over-havana",
+     "angulo": "Liga o episódio à tensão com Washington (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Jato sobrevoa Havana e Cuba denuncia violação do espaço aéreo",
+     "url": "https://www.cnnbrasil.com.br/internacional/jato-sobrevoa-havana-denuncia-cuba/",
+     "angulo": "Cita a íntegra da denúncia de Díaz-Canel.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
+     "url": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government",
+     "angulo": "Jato com bandeira cubana na cauda (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "La avioneta denunciada por Cuba por sobrevolar La Habana y tirar panfletos anticastristas aterrizó de emergencia en EE.UU.: la piloteaba un canadiense que iba con su perro",
+     "url": "https://www.clarin.com/mundo/cuba-denuncia-violacion-espacio-aereo-avioneta-sobrevolo-habana-tiro-panfletos-exigen-libertad_0_Yv199jssJ5.html",
+     "angulo": "Piloto canadense e pouso de emergência nos EUA (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida",
+     "url": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/",
+     "angulo": "Piloto queria 'libertar Cuba'; pouso forçado na Flórida (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Jato é visto sobrevoando Cuba, que denuncia violação de seu espaço aéreo",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/04/jato-e-visto-sobrevoando-cuba-que-denuncia-violacao-de-seu-espaco-aereo.ghtml",
+     "angulo": "Vídeo do sobrevoo a baixa altitude.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+     "angulo": "Identifica o piloto e o hidroavião ultraleve (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-adia-balanco-admite-falhas-de-controle-e-trump-defende-huang",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Nvidia adia balanço e admite falhas em controles internos; Trump diz não ver crime na conduta de Huang",
+   "lide": "A Nvidia anunciou que vai atrasar a entrega de seu relatório trimestral à SEC e reconheceu falhas nos controles sobre suas demonstrações financeiras; as ações caíram cerca de 8% na sexta-feira (4). Trump defendeu o CEO Jensen Huang, enquanto senadores republicanos cobram explicações.",
+   "continua": {
+    "data": "2026-12-04",
+    "id": "huang-diz-ao-senado-que-chips-chegaram-a-china-por-vazamentos",
+    "titulo": "Huang diz ao Senado que chips chegaram à China por 'vazamentos', e advogado expõe contradições"
+   },
+   "fatos": [
+    {
+     "texto": "A Nvidia anunciou que vai adiar a entrega do relatório trimestral 10-Q à SEC.",
+     "base": "3 fontes independentes (Exame, InfoMoney, Le Monde)"
+    },
+    {
+     "texto": "A empresa reconheceu falhas importantes nos controles internos sobre suas demonstrações financeiras.",
+     "base": "2 fontes independentes (Exame, Le Monde)"
+    },
+    {
+     "texto": "As ações da Nvidia caíram cerca de 8% na sexta-feira (4).",
+     "base": "2 fontes independentes (Exame, Breitbart)"
+    },
+    {
+     "texto": "Trump disse não ter visto 'nada de criminoso' na conduta de Huang.",
+     "base": "2 fontes independentes (Folha, Financial Times)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A defesa de Trump a Huang faz aliados republicanos temerem, em privado, um processo de impeachment.",
+     "quem": "Axios"
+    },
+    {
+     "texto": "Cresce no Senado a disposição republicana de ajudar democratas a afastar o secretário de Comércio, Howard Lutnick.",
+     "quem": "Axios"
+    },
+    {
+     "texto": "'Nenhum de nós sabe' por que o governo apoia Huang com tanta força.",
+     "quem": "Senador Rick Scott (republicano), à Fox News Radio"
+    },
+    {
+     "texto": "Trump moderou o apoio e disse aos republicanos que 'façam o que tiverem de fazer'.",
+     "quem": "Página/12"
+    },
+    {
+     "texto": "Huang deve ser ouvido de novo em 10 de dezembro, a portas fechadas, pela comissão de inteligência da Câmara.",
+     "quem": "Le Monde"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "O caso pesou nas bolsas: no Brasil, o Ibovespa recuou na sexta-feira junto com a queda das empresas de tecnologia em Nova York, segundo o Valor.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "exame",
+     "titulo": "Nvidia atrasa relatório trimestral em meio a investigação sobre Jensen Huang",
+     "url": "https://exame.com/invest/mercados/nvidia-atrasa-relatorio-trimestral-em-meio-a-investigacao-sobre-jensen-huang/",
+     "angulo": "Falhas nos controles internos e queda das ações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Trump diz não ver 'nada de criminoso' na conduta de Jensen Huang",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/trump-diz-nao-ver-nada-de-criminoso-na-conduta-de-jensen-huang.shtml",
+     "angulo": "Defesa de Trump após o depoimento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Nvidia Shares Plummet 8% on Claim Company Will Delay Earnings Report",
+     "url": "https://www.breitbart.com/tech/2026/12/04/nvidia-shares-plummet-8-on-report-company-will-delay-earnings-report/",
+     "angulo": "Queda de 8% após notícia do atraso (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Caso Nvidia: Senado norte-americano amplia pressão sobre governo Trump",
+     "url": "https://operamundi.uol.com.br/estados-unidos/caso-nvidia-senado-norte-americano-amplia-pressao-sobre-governo-trump/",
+     "angulo": "Nova frente de investigação sobre o governo Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+     "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+     "angulo": "'Fraquezas importantes' e nova audiência em 10/12 (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Trump's Nvidia defense has his GOP allies privately fearing impeachment",
+     "url": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang",
+     "angulo": "Republicanos se afastam de Trump (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "Trump modera su apoyo a Huang y pide a los republicanos “hacer lo que tengan que hacer”",
+     "url": "https://www.pagina12.com.ar/2026/12/04/trump-modera-su-apoyo-a-huang-y-pide-a-los-republicanos-hacer-lo-que-tengan-que-hacer/",
+     "angulo": "Trump pede a republicanos que 'façam o que tiverem de fazer' (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Trump defends Jensen Huang after Senate grilling",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
+     "angulo": "Trump chama Huang de 'Babe Ruth' dos chips (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
+     "url": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/",
+     "angulo": "Anúncio formal do adiamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+     "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Análise: risco político do apoio (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Trump reconhece que Huang estava despreparado durante audiência no Senado",
+     "url": "https://www.cnnbrasil.com.br/internacional/trump-reconhece-que-huang-estava-despreparado-durante-audiencia-no-senado/",
+     "angulo": "Trump admite falhas de Huang na audiência.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+     "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+     "angulo": "Trump defende Huang após audiência (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    }
+   ]
+  }
+ ]
+}
