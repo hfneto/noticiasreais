@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-05T08:59:38+00:00",
+ "atualizado_em": "2026-12-06T08:58:23+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-06",
+   "arquivo": "data/edicoes/2026-12-06.json",
+   "historias": 9,
+   "gerado_em": "2026-12-06T05:58:22-03:00",
+   "manchete": "Lula aprova PEC do ajuste fiscal com gatilhos ligados à dívida; texto chega ao Senado na segunda"
+  },
   {
    "data": "2026-12-05",
    "arquivo": "data/edicoes/2026-12-05.json",

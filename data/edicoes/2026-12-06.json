@@ -1,0 +1,1352 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-06",
+ "gerado_em": "2026-12-06T05:58:22-03:00",
+ "historias": [
+  {
+   "id": "lula-aprova-pec-do-ajuste-fiscal-com-gatilhos-ligados-a-divida",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Lula aprova PEC do ajuste fiscal com gatilhos ligados à dívida; texto chega ao Senado na segunda",
+   "lide": "O presidente fechou o texto da segunda etapa do ajuste das contas públicas, uma PEC que limita o crescimento de despesas quando a dívida sobe e reduz emendas parlamentares. A proposta será apresentada por Jaques Wagner na segunda-feira (7), com relatoria de Camilo Santana, e o governo quer aprová-la até 17 de dezembro.",
+   "continua": {
+    "data": "2026-12-04",
+    "id": "lula-barra-mudanca-em-pisos-de-saude-e-educacao-e-anuncia-ajuste-sexta",
+    "titulo": "Lula barra mudança nos pisos de saúde e educação e anuncia novo pacote fiscal nesta sexta"
+   },
+   "fatos": [
+    {
+     "texto": "Lula aprovou o texto da PEC da segunda etapa do ajuste fiscal, que deve ser apresentada ao Congresso na segunda-feira (7).",
+     "base": "3 fontes independentes (Valor, CNN Brasil, Metrópoles)"
+    },
+    {
+     "texto": "O senador Camilo Santana (PT-CE) será o relator no Senado, e Jaques Wagner (PT-BA) assinará a proposta.",
+     "base": "3 fontes independentes (Folha, O Antagonista, Metrópoles)"
+    },
+    {
+     "texto": "A PEC prevê gatilhos de contenção de despesas acionados quando a dívida pública estiver em alta.",
+     "base": "3 fontes independentes (Valor, Folha, Brasil 247)"
+    },
+    {
+     "texto": "O texto inclui redução de emendas parlamentares.",
+     "base": "3 fontes independentes (CNN Brasil, Brasil 247, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "O governo pretende aprovar a proposta até 17 de dezembro.",
+     "base": "2 fontes independentes (CNN Brasil, Terra Brasil Notícias)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O gatilho manterá a expansão real dos gastos abaixo de 2% ao ano se a dívida estiver subindo.",
+     "quem": "Folha"
+    },
+    {
+     "texto": "O corte em emendas parlamentares e gastos administrativos será de 30%.",
+     "quem": "Brasil 247"
+    },
+    {
+     "texto": "A primeira rodada do ajuste pode melhorar o resultado primário em até R$ 50 bilhões.",
+     "quem": "CNN Brasil"
+    },
+    {
+     "texto": "O mercado sempre pedirá mais um pacote, e a esquerda também deveria poder cobrar o governo.",
+     "quem": "Cleber Lourenço, colunista do ICL"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "valor",
+     "titulo": "Lula bate o martelo sobre PEC com foco em gatilhos de contenção de despesas associados à alta da dívida pública",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml",
+     "angulo": "Antecipa a decisão e os gatilhos atrelados à dívida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula define PEC de ajuste fiscal com foco na redução de despesas",
+     "url": "https://www.brasil247.com/economia/lula-define-pec-de-ajuste-fiscal-com-foco-na-reducao-de-despesas/",
+     "angulo": "Corte de 30% em emendas e gastos administrativos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Camilo Santana será relator de nova PEC de ajuste fiscal no Senado",
+     "url": "https://oantagonista.com.br/brasil/camilo-santana-sera-relator-de-nova-pec-de-ajuste-fiscal-no-senado/",
+     "angulo": "Wagner como autor; Camilo cotado para a Casa Civil.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "PEC do ajuste vai prever expansão real de gastos abaixo de 2% se dívida pública subir",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-vai-prever-expansao-real-de-gastos-abaixo-de-2-se-divida-publica-subir.shtml",
+     "angulo": "Detalha o gatilho de despesas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Lula autoriza PEC que corta emendas parlamentares e busca aprovação rápida antes do PLOA",
+     "url": "https://terrabrasilnoticias.com/2026/12/lula-autoriza-pec-que-corta-emendas-parlamentares-e-busca-aprovacao-rapida-antes-do-ploa/",
+     "angulo": "Destaca o corte de emendas e a pressa antes do Orçamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7)",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
+     "angulo": "Meta de aprovar até 17 de dezembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Lula aprova PEC do ajuste fiscal e texto deve ser protocolado nesta segunda",
+     "url": "https://www.metropoles.com/brasil/lula-aprova-pec-do-ajuste-fiscal-e-texto-deve-ser-protocolado-nesta-segunda",
+     "angulo": "Texto praticamente pronto, protocolo na segunda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Janones diz que Lula fará transmissão ao vivo no domingo (6)",
+     "url": "https://jovempan.com.br/politica/janones-diz-que-lula-fara-transmissao-ao-vivo-no-domingo-6/",
+     "angulo": "Live de Lula na véspera do anúncio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "O mercado nunca está satisfeito com Lula, mas só a esquerda não pode cobrar",
+     "url": "https://iclnoticias.com.br/mercado-nunca-esta-satisfeito-com-lula/",
+     "angulo": "Coluna: mercado sempre pede mais.",
+     "tipo": "opiniao",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Camilo Santana vai relatar nova PEC do ajuste fiscal no Senado",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-vai-relatar-nova-pec-do-ajuste-fiscal-no-senado.shtml",
+     "angulo": "Relator escolhido por Lula para a Casa Civil em 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Governo prepara nova etapa do ajuste fiscal com corte de emendas",
+     "url": "https://www.cnnbrasil.com.br/economia/money/governo-prepara-nova-etapa-do-ajuste-fiscal-com-corte-de-emendas/",
+     "angulo": "Contenção de despesas obrigatórias e emendas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "bolsonaro-recebe-alta-e-volta-a-prisao-domiciliar",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Bolsonaro recebe alta após internação por obstrução intestinal e pneumonia e volta à prisão domiciliar",
+   "lide": "O ex-presidente deixou o Hospital DF Star, em Brasília, no sábado (5), depois de ser internado em 20 de novembro. Ele seguirá com medicação oral e fisioterapia em casa, onde cumpre a pena de 27 anos e 3 meses por tentativa de golpe.",
+   "fatos": [
+    {
+     "texto": "Bolsonaro recebeu alta do Hospital DF Star no sábado (5) e voltou à prisão domiciliar.",
+     "base": "4 fontes independentes (Folha, Gazeta do Povo, Brasil 247, Agência Brasil)"
+    },
+    {
+     "texto": "Ele estava internado desde 20 de novembro, com obstrução intestinal e pneumonia.",
+     "base": "4 fontes independentes (Estadão, Metrópoles, Brasil 247, Exame)"
+    },
+    {
+     "texto": "O médico Brasil Caiado disse que o tratamento seguirá em casa, com medicação oral e fisioterapia quase diária.",
+     "base": "3 fontes independentes (CNN Brasil, Poder360, g1)"
+    },
+    {
+     "texto": "A equipe médica afirmou que foi o quarto episódio de pneumonia do ex-presidente em 15 meses.",
+     "base": "2 fontes independentes (CNN Brasil, Poder360)"
+    },
+    {
+     "texto": "Bolsonaro cumpre pena de 27 anos e 3 meses de prisão pela tentativa de golpe de Estado.",
+     "base": "decisão do STF"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Bolsonaro teria perguntado aos médicos: 'Até quando nesse sofrimento?'",
+     "quem": "Metrópoles"
+    },
+    {
+     "texto": "Foi a internação mais difícil do ex-presidente.",
+     "quem": "Brasil Caiado, médico de Bolsonaro, à Band"
+    },
+    {
+     "texto": "Bolsonaro está preso injustamente, 'por um golpe que nunca aconteceu'.",
+     "quem": "Deputado Nikolas Ferreira (PL-MG)"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Bolsonaro ficou 15 ou 16 dias internado",
+     "rotulo": "Contraditório",
+     "explicacao": "Folha, g1, Agência Brasil e Fórum falam em 16 dias; Estadão, CNN Brasil, Metrópoles e outros, em 15. A diferença vem da contagem: ele foi internado em 20 de novembro e saiu em 5 de dezembro.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Bolsonaro recebe alta do hospital e volta para prisão domiciliar após 16 dias",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.shtml",
+     "angulo": "Alta e retorno à prisão domiciliar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Bolsonaro recebe alta hospitalar após 15 dias de internação",
+     "url": "https://www.gazetadopovo.com.br/republica/bolsonaro-recebe-alta-hospitalar-apos-15-dias-de-internacao/",
+     "angulo": "Relato da alta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Jair Bolsonaro recebe alta após 15 dias internado e volta à prisão domiciliar",
+     "url": "https://www.brasil247.com/poder/jair-bolsonaro-recebe-alta-apos-15-dias-internado-e-volta-a-prisao-domiciliar/",
+     "angulo": "Diagnóstico de pneumonia broncoaspirativa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Bolsonaro deverá fazer fisioterapia intensiva após alta, diz médico",
+     "url": "https://www.cnnbrasil.com.br/politica/bolsonaro-devera-fazer-fisioterapia-intensiva-apos-alta-diz-medico/",
+     "angulo": "Plano de recuperação e quarta pneumonia em 15 meses.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Bolsonaro recebe alta",
+     "url": "https://revistaoeste.com/politica/jair-bolsonaro-recebe-alta-hospitalar-em-brasilia/",
+     "angulo": "Nota do hospital sobre acompanhamento domiciliar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Bolsonaro recebe alta hospitalar e volta a cumprir pena em prisão domiciliar",
+     "url": "https://revistaforum.com.br/politica/bolsonaro-alta-prisao-domiciliar-2/",
+     "angulo": "Lembra a condenação por tentativa de golpe.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Bolsonaro teria questionado os médicos: \"Até quando nesse sofrimento?\"",
+     "url": "https://www.metropoles.com/brasil/bolsonaro-teria-questionado-medicos-ate-quando-ficarei-nesse-sofrimento",
+     "angulo": "Relato do desabafo atribuído a Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Bolsonaro soma cerca de 140 dias internado desde a facada; ex-presidente teve alta neste sábado",
+     "url": "https://jovempan.com.br/politica/bolsonaro-soma-cerca-de-140-dias-internado-desde-a-facada-ex-presidente-teve-alta-neste-sabado/",
+     "angulo": "Histórico de internações desde a facada de 2018.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml",
+     "angulo": "Fala do médico sobre fisioterapia em casa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Bolsonaro questionou médicos sobre sofrimento após oito anos de sequelas da facada",
+     "url": "https://www.diariodocentrodomundo.com.br/bolsonaro-questionou-medicos-sofrimento-sequelas-facada/",
+     "angulo": "Sequelas da facada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Bolsonaro seguirá com medicação oral e fisioterapia em casa",
+     "url": "https://www.poder360.com.br/poder-gente/bolsonaro-seguira-com-medicacao-oral-e-fisioterapia-em-casa/",
+     "angulo": "Necessidade de recuperação pulmonar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Bolsonaro recebe alta após 15 dias internado",
+     "url": "https://www.cartacapital.com.br/carta-capital/bolsonaro-recebe-alta-apos-15-dias-internado/",
+     "angulo": "Tratamento de obstrução intestinal e broncopneumonia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "eua-executam-por-fuzilamento-autor-do-massacre-de-fort-hood",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "EUA executam por fuzilamento autor do massacre de Fort Hood, primeira execução militar desde 1961",
+   "lide": "O Exército americano executou no sábado (5) o ex-major Nidal Hasan, condenado à morte pelo assassinato de 13 pessoas em 2009, na mesma base no Texas onde ocorreu o ataque. A Suprema Corte negou um recurso de última hora, e grupos de direitos humanos criticaram o método.",
+   "fatos": [
+    {
+     "texto": "O Exército dos EUA executou por fuzilamento o ex-major Nidal Hasan no sábado (5), na base de Fort Hood, no Texas.",
+     "base": "4 fontes independentes (g1, Al Jazeera, Estadão, The Guardian)"
+    },
+    {
+     "texto": "Hasan foi condenado à morte em 2013 por matar 13 pessoas e ferir mais de 30 num ataque a tiros na mesma base, em 2009.",
+     "base": "3 fontes independentes (Clarín, The Guardian, Financial Times)"
+    },
+    {
+     "texto": "Foi a primeira execução feita pelas Forças Armadas americanas desde 1961 e o primeiro fuzilamento militar desde 1945.",
+     "base": "3 fontes independentes (Valor, Axios, BBC Brasil)"
+    },
+    {
+     "texto": "A Justiça americana rejeitou um pedido de última hora para adiar a execução.",
+     "base": "3 fontes independentes (Brasil 247, The Guardian, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O governo Trump queria transmitir a execução ao vivo.",
+     "quem": "Folha"
+    },
+    {
+     "texto": "O secretário Pete Hegseth transformou a execução em espetáculo e deixou os americanos menos seguros.",
+     "quem": "Coluna no The Guardian"
+    },
+    {
+     "texto": "A pena de morte por fuzilamento é uma 'barbárie'.",
+     "quem": "Defensores de direitos humanos ouvidos pela DW Brasil"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Os EUA fizeram o primeiro fuzilamento militar desde 1961",
+     "rotulo": "Falta contexto",
+     "explicacao": "Títulos como o da AFP e do SBT juntam dois marcos diferentes: a última execução militar nos EUA foi em 1961, e o último fuzilamento militar, o do soldado Eddie Slovik, foi em 1945.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "EUA executam por fuzilamento ex-major condenado por atentado a base militar",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml",
+     "angulo": "Confirmação do Exército e histórico do crime.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Como foi o primeiro fuzilamento militar nos Estados Unidos em oito décadas",
+     "url": "https://www.gazetadopovo.com.br/mundo/eua-fuzilamento-militar-nidal-hasan-fort-hood/",
+     "angulo": "Reconstitui a execução.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+     "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+     "angulo": "Coluna crítica a Hegseth (em inglês).",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "EUA executam Nidal Hasan, condenado por massacre",
+     "url": "https://oantagonista.com.br/mundo/eua-executam-nidal-hasan-condenado-por-massacre/",
+     "angulo": "Execução no local do massacre.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Com aval de Trump, EUA executam homem por fuzilamento e encerram 65 anos sem execuções militares",
+     "url": "https://revistaforum.com.br/global/trump-eua-homem-fuzilamento/",
+     "angulo": "Destaca o papel de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
+     "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+     "angulo": "Mistura os marcos de 1961 e 1945 no título (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "EUA executam ex-major por massacre no Texas, em primeiro fuzilamento desde a 2ª Guerra",
+     "url": "https://www.estadao.com.br/internacional/pelotao-de-fuzilamento-nos-eua-executa-ex-major-nidal-hasan-em-fort-hood-onde-ele-matou-13-pessoas/",
+     "angulo": "Relato da AP em Fort Hood.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "EUA executam por fuzilamento ex-major Nidal Hasan no Texas",
+     "url": "https://www.brasil247.com/mundo/eua-executam-por-fuzilamento-ex-major-nidal-hasan-no-texas/",
+     "angulo": "Recurso negado pela Suprema Corte.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+     "angulo": "Primeiro fuzilamento militar desde 1945 (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Pelotão de fuzilamento do Exército dos EUA executa autor de ataque contra base militar",
+     "url": "https://jovempan.com.br/mundo/pelotao-de-fuzilamento-do-exercito-dos-eua-executa-autor-de-ataque-contra-base-militar/",
+     "angulo": "Comunicado com a hora da morte.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "EUA fuzilam ex-militar cuja execução governo Trump queria transmitir ao vivo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml",
+     "angulo": "Plano do governo Trump de transmitir a execução.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "U.S. military executes Fort Hood shooter by firing squad",
+     "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
+     "angulo": "Fim de 65 anos sem execuções militares (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-e-openai-confirmam-falhas-em-parte-da-criptografia",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Anthropic e OpenAI confirmam falhas em parte da criptografia da internet; mercado cripto despenca",
+   "lide": "As duas empresas disseram que pesquisadores delas encontraram, com ajuda de IA, fraquezas em parte da criptografia que protege a internet, e que vão acelerar salvaguardas e a migração para padrões pós-quânticos. O bitcoin caiu abaixo de US$ 42 mil, e Google e Mozilla anunciaram o abandono de um padrão criptográfico.",
+   "continua": {
+    "data": "2026-12-04",
+    "id": "alerta-sobre-criptografia-e-ia-derruba-bitcoin-ao-menor-valor-em-2anos",
+    "titulo": "Alerta dos EUA sobre criptografia e IA leva big techs a pedir mudança, e bitcoin despenca"
+   },
+   "fatos": [
+    {
+     "texto": "Anthropic e OpenAI disseram que pesquisadores das empresas encontraram, de forma independente e com uso de IA, falhas em parte da criptografia que protege a internet.",
+     "base": "3 fontes independentes (Folha, Exame, The Guardian)"
+    },
+    {
+     "texto": "As empresas anunciaram que vão acelerar salvaguardas em seus modelos para impedir que sejam usados contra a criptografia.",
+     "base": "3 fontes independentes (Folha, The Guardian, CNN Brasil)"
+    },
+    {
+     "texto": "A NSA afirmou que as descobertas representam ameaça significativa à criptografia, mas não imediata.",
+     "base": "2 fontes independentes (CNN Brasil, InfoMoney)"
+    },
+    {
+     "texto": "Google e Mozilla anunciaram que vão abandonar um padrão criptográfico amplamente usado.",
+     "base": "3 fontes independentes (Folha, InfoMoney, CNN Brasil)"
+    },
+    {
+     "texto": "O bitcoin caiu abaixo de US$ 42 mil na sexta-feira (4).",
+     "base": "3 fontes independentes (Folha, Financial Times, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "As empresas pretendem concluir a migração para criptografia pós-quântica até meados de 2027.",
+     "quem": "Brasil 247 e Terra Brasil Notícias, com base nos comunicados"
+    },
+    {
+     "texto": "O governo americano e os laboratórios de IA coordenaram declarações para conter o pânico: 'o mundo não está acabando'.",
+     "quem": "Axios"
+    },
+    {
+     "texto": "A perda acumulada do bitcoin desde domingo chega a 26%, maior que na semana do colapso da FTX.",
+     "quem": "Brasil 247"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quanto o mercado de criptomoedas perdeu em um dia",
+     "rotulo": "Contraditório",
+     "explicacao": "g1 e ICL falam em US$ 242 bilhões em menos de 24 horas; a CNN Brasil, em mais de US$ 300 bilhões. A queda do bitcoin também varia: mais de 15% (Band) ou até 20% (Brasil 247), conforme o horário medido.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Anthropic e OpenAI confirmam quebra de parte da criptografia que protege a internet",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/anthropic-e-openai-confirmam-quebra-de-parte-da-criptografia-que-protege-a-internet.shtml",
+     "angulo": "Artigo da Anthropic sobre as falhas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "BOMBA: OpenAI e Anthropic confirmam fraquezas em parte da criptografia que protege a internet",
+     "url": "https://terrabrasilnoticias.com/2026/12/bomba-openai-e-anthropic-confirmam-fraquezas-em-parte-da-criptografia-que-protege-a-internet/",
+     "angulo": "Tom alarmista; prazo de migração em 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+     "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+     "angulo": "Salvaguardas nos modelos (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "OpenAI e Anthropic confirmam descoberta de falhas na criptografia da internet",
+     "url": "https://exame.com/inteligencia-artificial/openai-e-anthropic-confirmam-descoberta-de-falhas-na-criptografia-da-internet/",
+     "angulo": "Testes com modelos ainda não lançados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+     "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+     "angulo": "Esforço coordenado para acalmar o mercado (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+     "angulo": "Perda de US$ 242 bilhões em 24 horas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Bitcoin cai até 20% em um dia e acumula perda maior que na semana do colapso da FTX",
+     "url": "https://www.brasil247.com/mundo/bitcoin-cai-ate-20-em-um-dia-e-acumula-perda-maior-que-na-semana-do-colapso-da-ftx/",
+     "angulo": "Compara com o colapso da FTX.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Google e Mozilla vão abandonar padrão de criptografia após alerta de agência",
+     "url": "https://www.infomoney.com.br/mercados/google-mozilla-abandonam-criptografia-p256/",
+     "angulo": "Avisos no Chrome para certificados antigos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Criptomoedas perdem mais de US$ 300 bilhões após alerta sobre segurança",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/criptomoedas-perdem-mais-de-us-300-bilhoes-apos-alerta-sobre-seguranca/",
+     "angulo": "Recomendação da NSA de transição imediata.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+     "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "angulo": "Por que o bitcoin é visto como mais vulnerável (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-04"
+    },
+    {
+     "fonte": "band",
+     "titulo": "O que está por trás da crise que levou a forte queda no mercado de cripto",
+     "url": "https://www.band.com.br/economia/o-que-esta-por-tras-da-crise-que-levou-a-forte-queda-no-mercado-de-cripto",
+     "angulo": "Liquidações de mais de US$ 4 bilhões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Mercado de criptomoedas perde US$ 242 bilhões em um dia após alerta dos EUA",
+     "url": "https://iclnoticias.com.br/economia/mercado-de-criptomoedas-perde-242-bi/",
+     "angulo": "Relato da perda em 24 horas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "lula-retira-lesao-de-pele-do-braco-e-opera-palpebras-em-sp",
+   "editoria": "Saúde",
+   "escopo": "brasil",
+   "titulo": "Lula retira lesão basocelular do braço e faz cirurgia nas pálpebras em São Paulo",
+   "lide": "O presidente, de 81 anos, passou por dois procedimentos no Hospital Sírio-Libanês no sábado (5), sem intercorrências, segundo o boletim médico. Ele deve retomar a agenda na segunda-feira (7), dia em que o governo apresenta a PEC do ajuste fiscal.",
+   "fatos": [
+    {
+     "texto": "Lula retirou uma lesão basocelular do braço direito e fez uma blefaroplastia bilateral inferior no Hospital Sírio-Libanês, em São Paulo.",
+     "base": "boletim médico do Hospital Sírio-Libanês, relatado por 3 fontes independentes (Folha, Valor, Agência Brasil)"
+    },
+    {
+     "texto": "Os procedimentos ocorreram sem intercorrências, e o presidente deve retomar as atividades na segunda-feira (7).",
+     "base": "3 fontes independentes (CNN Brasil, Exame, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A lesão retirada pode indicar câncer de pele.",
+     "quem": "g1"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Lula operou um câncer de pele",
+     "rotulo": "Falta contexto",
+     "explicacao": "O boletim médico fala em 'lesão basocelular', sem usar a palavra câncer. Folha, Estadão e Gazeta do Povo chamaram de câncer no título; o g1 diz que a lesão 'pode indicar' câncer de pele, e o Estadão descreve no texto uma 'lesão de pele suspeita'.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula opera câncer de pele no braço e faz plástica nas pálpebras",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-opera-cancer-de-pele-no-braco-e-faz-plastica-nas-palpebras.shtml",
+     "angulo": "Detalha os dois procedimentos; título fala em câncer.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula passa por procedimentos médicos no Hospital Sírio-Libanês em São Paulo",
+     "url": "https://www.brasil247.com/brasil/lula-passa-por-procedimentos-medicos-no-hospital-sirio-libanes-em-sao-paulo/",
+     "angulo": "Boletim sem intercorrências.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Lula retira lesão de câncer de pele no braço e faz cirurgia nas pálpebras",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-retira-lesao-de-cancer-de-pele-no-braco-e-faz-cirurgia-nas-palpebras/",
+     "angulo": "Idade do presidente e local dos procedimentos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Lesão retirada do braço de Lula pode indicar câncer de pele; entenda procedimentos feitos pelo presidente",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/05/lesao-retirada-do-braco-de-lula-pode-indicar-cancer-de-pele-entenda-os-procedimentos-feitos-pelo-presidente.ghtml",
+     "angulo": "Explica a lesão basocelular e a blefaroplastia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula passa por cirurgia nas pálpebras e retira câncer de pele em São Paulo",
+     "url": "https://jovempan.com.br/politica/lula-passa-por-cirurgia-nas-palpebras-e-retira-cancer-de-pele-em-sao-paulo/",
+     "angulo": "Retorno às atividades na segunda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "O que é a lesão basocelular retirada do braço de Lula, que deve voltar ao trabalho na segunda",
+     "url": "https://revistaforum.com.br/politica/lesao-basocelular-lula/",
+     "angulo": "Explica o tipo de lesão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Lula retira câncer de pele do braço e faz cirurgia plástica nas pálpebras em SP",
+     "url": "https://www.estadao.com.br/politica/lula-passa-por-cirurgia-nas-palpebras-e-retira-lesao-no-braco-em-sao-paulo/",
+     "angulo": "No texto, lesão 'suspeita'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
+     "angulo": "Nomes técnicos dos procedimentos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Lula passa por cirurgia em São Paulo",
+     "url": "https://oantagonista.com.br/brasil/lula-passa-por-cirurgia-em-sao-paulo/",
+     "angulo": "Descreve a lesão como cancerígena.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Lula passa por dois procedimentos cirúrgicos em São Paulo",
+     "url": "https://www.cartacapital.com.br/politica/lula-passa-por-dois-procedimentos-cirurgicos-em-sao-paulo/",
+     "angulo": "Relato do boletim.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp/",
+     "angulo": "Sem intercorrências.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Lula faz cirurgia para retirar lesão no braço e excesso de pele na pálpebra",
+     "url": "https://www.diariodocentrodomundo.com.br/lula-retira-lesao-braco-cirurgia-palpebras-sao-paulo/",
+     "angulo": "Relato do boletim.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "amazonas-nega-omissao-no-stf-e-atribui-fumaca-em-manaus-ao-para",
+   "editoria": "Meio ambiente",
+   "escopo": "brasil",
+   "titulo": "Amazonas nega ao STF omissão nas queimadas e atribui fumaça em Manaus a incêndios no Pará",
+   "lide": "Em resposta ao ministro Flávio Dino, o governo do Amazonas apresentou um balanço de ações e disse que a fumaça que encobre Manaus vem de focos no estado vizinho. Em Santarém (PA), a prefeitura registrou 42 atendimentos por intoxicação em um dia e 434 no ano.",
+   "continua": {
+    "data": "2026-12-01",
+    "id": "dino-manda-uniao-reforcar-combate-a-incendios-e-mpf-ve-acao-criminosa",
+    "titulo": "Dino manda União reforçar combate a incêndios no Pará, e MPF diz que maioria é criminosa"
+   },
+   "fatos": [
+    {
+     "texto": "O governo do Amazonas negou ao STF omissão no combate às queimadas e atribuiu a fumaça em Manaus a incêndios no Pará.",
+     "base": "4 fontes independentes (Folha, CNN Brasil, Agência Brasil, Veja)"
+    },
+    {
+     "texto": "A manifestação foi enviada ao ministro Flávio Dino, que havia questionado o estado sobre as ações contra o fogo.",
+     "base": "2 fontes independentes (Fórum, Agência Brasil)"
+    },
+    {
+     "texto": "A Prefeitura de Santarém (PA) registrou 42 atendimentos por intoxicação por fumaça em 24 horas e 434 em 2026.",
+     "base": "3 fontes independentes (Agência Brasil, g1, Poder360)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A persistência da fumaça não pode ser tomada, isoladamente, como prova de omissão do estado.",
+     "quem": "Procuradoria-Geral do Amazonas, segundo a CNN Brasil"
+    },
+    {
+     "texto": "Focos de incêndio na vegetação subterrânea são a principal dificuldade no combate ao fogo na floresta.",
+     "quem": "Brigadistas do Ibama, segundo reportagem da Folhapress publicada pelo ICL"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Amazonas nega ao STF omissão em combate a poluição por queimadas",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/amazonas-nega-ao-stf-omissao-em-combate-a-poluicao-por-queimadas.shtml",
+     "angulo": "Resposta do governo do Amazonas ao STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Amazonas diz ao STF que não foi omisso e atribui fumaça em Manaus a incêndios no Pará",
+     "url": "https://terrabrasilnoticias.com/2026/12/amazonas-diz-ao-stf-que-nao-foi-omisso-e-atribui-fumaca-em-manaus-a-incendios-no-para/",
+     "angulo": "Balanço de ações e acusação ao Pará.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Com Manaus sufocada pela fumaça, Amazonas aponta queimadas no Pará e nega omissão",
+     "url": "https://revistaforum.com.br/meio-ambiente-e-sustentabilidade/manaus-fumaca-amazonas-para/",
+     "angulo": "Documento enviado a Dino.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Governo do Amazonas nega omissão no STF e aponta Pará por poluição em Manaus",
+     "url": "https://veja.abril.com.br/brasil/governo-do-amazonas-nega-omissao-no-stf-e-aponta-para-por-poluicao-em-manaus/",
+     "angulo": "Aponta o Pará pela poluição em Manaus.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "No STF, Amazonas contesta omissão no combate a incêndios e culpa Pará",
+     "url": "https://www.cnnbrasil.com.br/politica/no-stf-amazonas-contesta-omissao-no-combate-a-incendios-e-culpa-para/",
+     "angulo": "Argumento de que fumaça não prova omissão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Santarém registra 434 casos de intoxicação por fumaça em 2026",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026",
+     "angulo": "Perfil dos atendimentos em Santarém.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Amazonas pede no STF que Pará adote medidas emergenciais contra queimadas",
+     "url": "https://jovempan.com.br/brasil/amazonas-pede-no-stf-que-para-adote-medidas-emergenciais-contra-queimadas/",
+     "angulo": "Pedido anterior do Amazonas contra o Pará no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Fogo subterrâneo dificulta combate a incêndios na floresta amazônica",
+     "url": "https://iclnoticias.com.br/fogo-subterraneo-dificulta-combate-a-incendios/",
+     "angulo": "Dificuldade dos brigadistas na floresta (Folhapress).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Santarém tem 42 casos de intoxicação por fumaça em 1 dia",
+     "url": "https://www.poder360.com.br/poder-brasil/santarem-tem-42-casos-de-intoxicacao-por-fumaca-em-1-dia/",
+     "angulo": "Intoxicações em um dia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Dino cobra governo Lula e estados por agravamento de incêndios florestais",
+     "url": "https://www.gazetadopovo.com.br/republica/dino-cobra-governo-lula-estados-agravamento-incendios-florestais/",
+     "angulo": "Cobrança de Dino ao governo federal e aos estados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Queimadas no Pará: Santarém registra 434 atendimentos por intoxicação pela fumaça",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/queimadas-no-para.ghtml",
+     "angulo": "Intoxicações por fumaça no Pará.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
+     "angulo": "Detalhamento das ações do estado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "comboio-de-maria-corina-machado-e-atacado-com-pedras-na-venezuela",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Comboio de María Corina Machado é atacado com pedras a caminho de santuário na Venezuela",
+   "lide": "Simpatizantes do governo atiraram pedras e garrafas contra a caravana da líder opositora no oeste do país, no sábado (5), sem feridos. Machado e Edmundo González seguiram até Guanare e participaram de uma missa, na primeira grande convocação desde a volta dos dois ao país.",
+   "continua": {
+    "data": "2026-12-04",
+    "id": "edmundo-gonzalez-volta-a-venezuela-apos-mais-de-dois-anos-de-exilio",
+    "titulo": "Edmundo González volta à Venezuela após mais de dois anos de exílio na Espanha"
+   },
+   "fatos": [
+    {
+     "texto": "Pedras e garrafas foram atiradas contra o comboio de María Corina Machado no sábado (5), no oeste da Venezuela.",
+     "base": "4 fontes independentes (g1, Jovem Pan, Al Jazeera, Folha)"
+    },
+    {
+     "texto": "Não houve registro de feridos.",
+     "base": "2 fontes independentes (Valor, Jovem Pan)"
+    },
+    {
+     "texto": "Machado e Edmundo González participaram de uma missa no santuário da Virgem de Coromoto, em Guanare.",
+     "base": "3 fontes independentes (O Antagonista, CNN Brasil, Clarín)"
+    },
+    {
+     "texto": "A Venezuela é governada interinamente por Delcy Rodríguez desde a captura de Nicolás Maduro pelos EUA.",
+     "base": "2 fontes independentes (Bloomberg, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O sindicato de imprensa atribuiu a agressão a simpatizantes chavistas.",
+     "quem": "La Nación"
+    },
+    {
+     "texto": "Foi a primeira ameaça relatada contra a oposição desde a volta de Machado, em outubro.",
+     "quem": "Al Jazeera"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "Não encontrado nos feeds nem na busca em veículos de esquerda brasileiros e latino-americanos (Brasil 247, Opera Mundi, CartaCapital, Página/12, Brasil de Fato, Fórum, DCM). A cobertura vem de veículos de centro e direita e da imprensa internacional de centro-esquerda (Al Jazeera, Le Monde, El País).",
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Comboio da líder da oposição venezuelana María Corina Machado é alvo de pedradas e garrafadas",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/05/comboio-da-lider-da-oposicao-venezuelana-maria-corina-machado-e-alvo-de-pedradas-e-garrafadas.ghtml",
+     "angulo": "Relato do ataque com pedras e garrafas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Comboio de María Corina Machado é atacado com pedras e garrafas na Venezuela",
+     "url": "https://jovempan.com.br/mundo/comboio-de-maria-corina-machado-e-atacado-com-pedras-e-garrafas-na-venezuela/",
+     "angulo": "Sem feridos; destino era um santuário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+     "angulo": "Atribui o ataque a chavistas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "Atacaron la caravana de María Corina Machado en la primera amenaza a su seguridad desde que volvió a Venezuela",
+     "url": "https://www.lanacion.com.ar/el-mundo/atacaron-la-caravana-de-maria-corina-machado-en-la-primera-amenaza-a-su-seguridad-desde-que-volvio-a-nid05122026/",
+     "angulo": "Primeira ameaça desde a volta ao país (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Caravana de María Corina Machado é atacada com pedras em peregrinação a basílica na Venezuela",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/caravana-de-maria-corina-machado-e-atacada-com-pedras-em-peregrinacao-a-basilica-na-venezuela.shtml",
+     "angulo": "Peregrinação com teor político.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González",
+     "url": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
+     "angulo": "Escaramuças também na missa (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Comitiva de María Corina é atacada por simpatizantes do chavismo",
+     "url": "https://oantagonista.com.br/mundo/comitiva-de-maria-corina-e-atacada-por-simpatizantes-do-chavismo/",
+     "angulo": "Missa com Edmundo González.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Machado Leads Venezuela Caravan to Press for New Elections",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/machado-leads-venezuela-caravan-to-press-for-new-elections",
+     "angulo": "Campanha por eleições contra Delcy Rodríguez (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Venezuela: grupos chavistas atacaron a una caravana de Corina Machado que peregrinaba hacia un santuario",
+     "url": "https://www.clarin.com/mundo/venezuela-grupos-chavistas-atacaron-caravana-corina-machado-peregrinaba-santuario_0_oHpqzxPsKB.html",
+     "angulo": "Detalha o trajeto até a basílica (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Venezuela : le convoi de l’opposante Maria Corina Machado, qui prône des élections libres, caillassé",
+     "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html",
+     "angulo": "Convoi apedrejado; defesa de eleições livres (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "María Corina e Edmundo González participam de missa na Venezuela: “Milagre”",
+     "url": "https://www.cnnbrasil.com.br/internacional/maria-corina-e-edmundo-gonzalez-participam-de-missa-na-venezuela-milagre/",
+     "angulo": "Missa descrita como 'milagre' pelos opositores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Venezuelan opposition leader Machado targeted by violent protesters",
+     "url": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c",
+     "angulo": "Projéteis também dentro da igreja (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "israel-diz-ter-matado-chefe-militar-do-hamas-em-gaza",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Israel diz ter matado o chefe do braço militar do Hamas em ataque na Faixa de Gaza",
+   "lide": "O gabinete de Benjamin Netanyahu anunciou neste domingo (6) que o Exército matou Nafez Sabih, comandante das Brigadas Al-Qassam, num ataque durante a madrugada. Segundo Israel, ele é o quinto chefe militar do Hamas morto desde o 7 de Outubro.",
+   "fatos": [
+    {
+     "texto": "Israel anunciou que seu Exército matou Nafez Sabih, comandante do braço militar do Hamas, num ataque noturno na Faixa de Gaza.",
+     "base": "4 fontes independentes (Folha, AFP, BBC, Estadão)"
+    },
+    {
+     "texto": "Segundo o gabinete de Netanyahu, Sabih é o quinto chefe do braço militar do Hamas morto desde o ataque de 7 de outubro de 2023.",
+     "base": "2 fontes independentes (Le Monde, Euronews)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Um parente de Sabih confirmou a morte e disse que haverá cortejo fúnebre.",
+     "quem": "Al Jazeera"
+    },
+    {
+     "texto": "Sabih foi morto 'para remover a ameaça que ele representava'.",
+     "quem": "Forças de Defesa de Israel, segundo a BBC"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "O anúncio saiu na madrugada: até o fechamento, não foi encontrado nos feeds nem na busca em veículos de direita (Fox News, Gazeta do Povo, Breitbart, Jovem Pan, Oeste). A cobertura vem de agências, imprensa de centro e de centro-esquerda.",
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Israel diz ter matado chefe militar do Hamas em ataque na Faixa de Gaza",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/israel-diz-ter-matado-chefe-militar-do-hamas-em-ataque-na-faixa-de-gaza.shtml",
+     "angulo": "Anúncio do governo israelense.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+     "angulo": "Confirmação de um parente (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Israel afirma ter matado chefe militar do Hamas em ataque na Faixa de Gaza",
+     "url": "https://www.estadao.com.br/internacional/israel-afirma-ter-matado-chefe-militar-do-hamas-em-ataque-na-faixa-de-gaza-npr/",
+     "angulo": "Brigadas Al-Qassam e ataque de madrugada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "Israel anunció que atacó al jefe militar de Hamas, Nafez Sabih, en Gaza",
+     "url": "https://www.lanacion.com.ar/el-mundo/israel-anuncio-que-ataco-al-jefe-militar-de-hamas-nafez-sabih-en-gaza-nid06122026/",
+     "angulo": "Netanyahu e Katz confirmam a operação (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "angulo": "Cobertura ao vivo do Oriente Médio (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Israël annonce avoir tué Nafaz Sabih, le chef militaire du Hamas à Gaza",
+     "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
+     "angulo": "Quinto chefe militar morto, segundo Israel (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Hamas military chief killed in overnight Gaza strike, says IDF",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Justificativa das Forças de Defesa (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Israel anuncia que matou chefe militar do Hamas em Gaza",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/06/israel-anuncia-que-matou-chefe-militar-do-hamas-em-gaza.ghtml",
+     "angulo": "Comunicado do Exército.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Israel says its forces killed head of Hamas' military wing in Gaza",
+     "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+     "angulo": "Contexto dos chefes militares mortos desde 2023 (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "cleitinho-promete-ser-pior-que-bukele-e-pt-mineiro-anuncia-oposicao",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Cleitinho promete ser 'pior que Bukele' na segurança de Minas, e PT mineiro anuncia oposição",
+   "lide": "Num vídeo gravado em visita a uma Apac, o governador eleito de Minas Gerais disse que será 'pior que o Bukele' com quem não quer mudar de vida e, ao mesmo tempo, defendeu unidades prisionais voltadas à ressocialização. O diretório estadual do PT aprovou fazer oposição ao futuro governo.",
+   "fatos": [
+    {
+     "texto": "O governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), disse em vídeo que vai 'ser pior que o Bukele' com 'pessoas que não querem mudar de vida' e que quer 'matar o criminoso e ressuscitar o homem'.",
+     "base": "4 fontes independentes (Estadão, Jovem Pan, CNN Brasil, Poder360)"
+    },
+    {
+     "texto": "No mesmo vídeo, gravado numa Apac, Cleitinho defendeu ampliar unidades prisionais humanitárias para presos que queiram se ressocializar.",
+     "base": "3 fontes independentes (Fórum, Poder360, Metrópoles)"
+    },
+    {
+     "texto": "Cleitinho afirmou ter recebido milhares de ameaças vindas do sistema prisional.",
+     "base": "3 fontes independentes (Estadão, Metrópoles, Estado de Minas)"
+    },
+    {
+     "texto": "O diretório do PT de Minas Gerais aprovou por unanimidade fazer oposição ao governo de Cleitinho.",
+     "base": "3 fontes independentes (Brasil 247, CNN Brasil, Diário do Poder)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A oposição será 'programática', com canal aberto para pautas institucionais e para a renegociação da dívida do estado.",
+     "quem": "PT de Minas Gerais, segundo Brasil 247 e CNN Brasil"
+    },
+    {
+     "texto": "Cleitinho e o governador Mateus Simões não se falam diretamente desde a eleição.",
+     "quem": "Metrópoles"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Cleitinho diz que vai ‘ser pior que o Bukele’, ‘matar o criminoso’ e ‘ressuscitar o homem’",
+     "url": "https://www.estadao.com.br/politica/cleitinho-diz-que-vai-ser-pior-que-o-bukele-matar-o-criminoso-e-ressuscitar-o-homem/",
+     "angulo": "Fala sobre ameaças e Bukele.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Cleitinho promete ser “pior que Bukele”, mas abraça preso e prega ressocialização",
+     "url": "https://revistaforum.com.br/revista-forum/cleitinho-bukele-preso/",
+     "angulo": "Contraste entre o discurso duro e a defesa da ressocialização.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Cleitinho promete ser ‘pior que Bukele’, ‘matar criminoso’ e ‘ressuscitar homem’",
+     "url": "https://jovempan.com.br/politica/cleitinho-promete-ser-pior-que-bukele-matar-criminoso-e-ressuscitar-homem/",
+     "angulo": "Contexto sobre a política de Bukele.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "PT de Minas Gerais aprova por unanimidade oposição ao governo Cleitinho",
+     "url": "https://www.brasil247.com/sudeste/pt-de-minas-gerais-aprova-por-unanimidade-oposicao-ao-governo-cleitinho/",
+     "angulo": "Oposição com canal aberto para pautas institucionais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "No mesmo vídeo, Cleitinho promete ser \"pior que Bukele\" e abraça preso",
+     "url": "https://www.metropoles.com/minas-gerais/no-mesmo-video-cleitinho-promete-ser-pior-que-bukele-e-abraca-preso",
+     "angulo": "Visita à Apac no mesmo vídeo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "PT fecha questão contra Cleitinho antes mesmo de governador assumir",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/lsf-brasil/pt-fecha-questao-contra-cleitinho-antes-mesmo-de-governador-assumir",
+     "angulo": "Destaca a oposição antes da posse.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Vou matar o criminoso e ressuscitar o homem, diz Cleitinho sobre segurança",
+     "url": "https://www.cnnbrasil.com.br/politica/vou-matar-o-criminoso-e-ressuscitar-o-homem-diz-cleitinho-sobre-seguranca/",
+     "angulo": "Promessa de não recuar no sistema prisional.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Cleitinho diz que será “pior que Bukele” e vai “matar o criminoso”",
+     "url": "https://www.poder360.com.br/poder-seguranca-publica/cleitinho-diz-que-sera-pior-que-bukele-e-vai-matar-o-criminoso/",
+     "angulo": "Expansão de unidades prisionais humanitárias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "estadodeminas",
+     "titulo": "Cleitinho diz ser alvo de ameaças vindas de penitenciárias",
+     "url": "https://www.em.com.br/politica/2026/12/7549707-cleitinho-diz-ser-alvo-de-ameacas-vindas-de-penitenciarias.html",
+     "angulo": "Ameaças vindas de penitenciárias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "PT de Minas anuncia oposição programática ao governo de Cleitinho",
+     "url": "https://www.cnnbrasil.com.br/politica/pt-de-minas-anuncia-oposicao-programatica-ao-governo-de-cleitinho/",
+     "angulo": "Diálogo mantido com o futuro governador.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-05"
+    }
+   ]
+  }
+ ]
+}
