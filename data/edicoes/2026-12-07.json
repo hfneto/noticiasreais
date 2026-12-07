@@ -1,0 +1,1303 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-07",
+ "gerado_em": "2026-12-07T05:57:36-03:00",
+ "historias": [
+  {
+   "id": "stf-forma-maioria-para-validar-lei-da-dosimetria",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "STF forma maioria de 6 a 0 para validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+   "lide": "Com o voto de Flávio Dino no domingo (6), o Supremo chegou a seis votos pela constitucionalidade da lei que muda o cálculo das penas dos condenados pela trama golpista e pelo 8 de Janeiro. O PT chamou a decisão de retrocesso, e o PL a considerou insuficiente e voltou a cobrar anistia.",
+   "continua": {
+    "data": "2026-12-05",
+    "id": "moraes-vota-por-validar-lei-da-dosimetria-e-stf-forma-placar-favoravel",
+    "titulo": "Moraes vota por validar Lei da Dosimetria, e STF abre placar a favor da redução de penas"
+   },
+   "fatos": [
+    {
+     "texto": "O STF formou maioria de 6 a 0 no plenário virtual para validar a Lei da Dosimetria, com o voto de Flávio Dino no domingo (6).",
+     "base": "4 fontes independentes (g1, Estadão, Fórum, O Antagonista)"
+    },
+    {
+     "texto": "Dino acompanhou o relator, Alexandre de Moraes, mas com ressalvas.",
+     "base": "3 fontes independentes (CNN Brasil, Estadão, Band)"
+    },
+    {
+     "texto": "A lei pode reduzir as penas de Bolsonaro e de outros 454 condenados por atos golpistas.",
+     "base": "2 fontes independentes (g1, A Tarde)"
+    },
+    {
+     "texto": "O PT, autor de uma das ações contra a lei, classificou a maioria como 'retrocesso' em nota do presidente do partido, Edinho Silva.",
+     "base": "3 fontes independentes (CartaCapital, Jovem Pan, Exame)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O julgamento no plenário virtual segue até 15 de dezembro.",
+     "quem": "CartaCapital"
+    },
+    {
+     "texto": "Bolsonaro pode passar ao regime semiaberto em 2028.",
+     "quem": "SBT"
+    },
+    {
+     "texto": "A decisão abre caminho para pedidos de revisão, mas não fixa nova pena para Bolsonaro.",
+     "quem": "Fórum"
+    },
+    {
+     "texto": "A decisão indica deferência do STF ao Congresso.",
+     "quem": "Jurista ouvido pela CNN Brasil"
+    },
+    {
+     "texto": "Juristas divergem: uns elogiam a deferência às instituições, outros apontam imoralidade da lei.",
+     "quem": "Especialistas ouvidos por Folha e Estadão"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O PT vê retrocesso: reduzir penas de quem atentou contra a democracia enfraquece a responsabilização.",
+    "oposicao": "O PL considera a lei satisfatória, mas insuficiente, mantém a pressão sobre Moraes e cobra anistia aos condenados do 8 de Janeiro."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml",
+     "angulo": "Placar e alcance: 454 condenados além de Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Dosimetria: PT reclama; PL cobra anistia",
+     "url": "https://revistaoeste.com/politica/dosimetria-pt-reclama-pl-cobra-anistia/",
+     "angulo": "Reação dos dois campos, com ênfase na cobrança de anistia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "STF forma maioria pela Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+     "url": "https://www.brasil247.com/poder/stf-forma-maioria-pela-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro/",
+     "angulo": "Voto decisivo de Dino no plenário virtual.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Bolsonaristas ainda querem anistia e PT vê ‘retrocesso’ em maioria no STF para validar dosimetria",
+     "url": "https://www.estadao.com.br/politica/bolsonaristas-ainda-querem-anistia-e-pt-ve-retrocesso-em-maioria-no-stf-para-validar-dosimetria/",
+     "angulo": "PT vê retrocesso; PL acha insuficiente.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "A dura reação do PT à maioria no STF pela Dosimetria: “Assassinos não podem ser perdoados”",
+     "url": "https://revistaforum.com.br/politica/reacao-pt-dosimetria-stf/",
+     "angulo": "Destaca a nota do PT contra a lei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "STF forma maioria para validar Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
+     "url": "https://www.gazetadopovo.com.br/republica/stf-maioria-lei-dosimetria-reducao-pena-bolsonaro/",
+     "angulo": "Caminho para reduzir a pena de Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "STF forma maioria para declarar Lei da Dosimetria constitucional",
+     "url": "https://www.cnnbrasil.com.br/politica/stf-forma-maioria-para-declarar-lei-da-dosimetria-constitucional/",
+     "angulo": "Ressalvas de Dino ao voto de Moraes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "PT vê ‘retrocesso’ em maioria no STF para validar Lei da Dosimetria",
+     "url": "https://www.cartacapital.com.br/cartaexpressa/pt-ve-retrocesso-em-maioria-no-stf-para-validar-lei-da-dosimetria-assassinos-nao-podem-ser-perdoados/",
+     "angulo": "Nota de Edinho Silva.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Validada pelo STF, dosimetria desagrada bolsonaristas e petistas",
+     "url": "https://jovempan.com.br/politica/validada-pelo-stf-dosimetria-desagrada-bolsonaristas-e-petistas/",
+     "angulo": "Nenhum dos lados ficou satisfeito.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Especialistas do direito divergem sobre validação da Lei da Dosimetria",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/especialistas-do-direito-divergem-sobre-validacao-da-lei-da-dosimetria.shtml",
+     "angulo": "Divergência entre juristas sobre a validação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "STF forma maioria para validar Lei da Dosimetria",
+     "url": "https://oantagonista.com.br/brasil/stf-forma-maioria-para-validar-lei-da-dosimetria/",
+     "angulo": "Placar de 6 a 0.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Saiba quanto pena de Bolsonaro pode cair com julgamento do STF que formou maioria para validar Lei da Dosimetria",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/06/saiba-quanto-pena-de-bolsonaro-pode-cair-com-julgamento-do-stf-que-formou-maioria-para-validar-lei-da-dosimetria.ghtml",
+     "angulo": "Simulação da redução da pena.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "em-live-lula-diz-estar-livre-de-cancer-e-ataca-lambe-botas-no-mercosul",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Em live, Lula diz estar livre de câncer, promete ministros e ataca 'lambe-botas' no Mercosul; Milei rebate",
+   "lide": "Um dia depois das cirurgias, o presidente apareceu de óculos escuros numa transmissão com André Janones, disse ter retirado cinco manchas de pele e prometeu anunciar ministros nesta semana, sem cortes em saúde e educação no ajuste fiscal. Também voltou a criticar vizinhos do Mercosul, e Javier Milei respondeu com novas acusações.",
+   "continua": {
+    "data": "2026-12-06",
+    "id": "lula-retira-lesao-de-pele-do-braco-e-opera-palpebras-em-sp",
+    "titulo": "Lula retira lesão basocelular do braço e faz cirurgia nas pálpebras em São Paulo"
+   },
+   "fatos": [
+    {
+     "texto": "Em live com o deputado André Janones no domingo (6), Lula disse ter retirado cinco manchas do corpo e estar livre de câncer de pele.",
+     "base": "4 fontes independentes (Estadão, Valor, O Antagonista, Jovem Pan)"
+    },
+    {
+     "texto": "Lula disse que anunciará ministros do novo mandato nesta semana, depois de conversar com partidos aliados.",
+     "base": "3 fontes independentes (g1, Estadão, O Globo)"
+    },
+    {
+     "texto": "O presidente afirmou que não haverá cortes em saúde e educação no novo pacote fiscal.",
+     "base": "3 fontes independentes (Valor, Exame, Brasil 247)"
+    },
+    {
+     "texto": "Lula chamou de 'asneira' uma fala de Emmanuel Macron sobre a carne brasileira e criticou países 'lambe-botas' dos EUA no Mercosul.",
+     "base": "3 fontes independentes (CartaCapital, g1, Folha)"
+    },
+    {
+     "texto": "Javier Milei afirmou que Lula 'abraçou os que puseram duas bombas na Argentina' e chamou a política comercial brasileira de protecionista.",
+     "base": "2 fontes independentes (Folha, Exame)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A teoria de que foi substituído por um clone mostra a necessidade de regular as redes: quem acredita 'ou é ignorante ou é imbecil'.",
+     "quem": "Lula, na live"
+    },
+    {
+     "texto": "O Brasil nunca esteve tão preparado para enfrentar o El Niño.",
+     "quem": "Lula, segundo a Agência Brasil"
+    },
+    {
+     "texto": "Janones usou uma camisa com patrocínio de bets enquanto Lula criticava as apostas.",
+     "quem": "Folha"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Lula teria sido substituído por um clone",
+     "rotulo": "Sem evidência",
+     "explicacao": "A teoria circula em redes bolsonaristas sem nenhuma prova; Lula apareceu ao vivo um dia depois das cirurgias e ironizou o boato.",
+     "onde_circula": "redes sociais",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "A troca de farpas com Milei repercute na imprensa argentina; a Exame lembra que os dois países estão em crise diplomática desde julho.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Lula diz estar ‘livre de câncer de pele’ após remover ‘cinco manchas’ do corpo",
+     "url": "https://www.estadao.com.br/politica/lula-livre-cancer-pele-apos-remover-manchas/",
+     "angulo": "Retirada de manchas para evitar câncer.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Lula debocha de teoria dos clones e provoca bolsonaristas: “Ou é ignorante ou é imbecil”",
+     "url": "https://revistaforum.com.br/politica/lula-debocha-teoria-clones-bolsonaristas/",
+     "angulo": "Destaca a resposta à teoria do clone nas redes bolsonaristas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula diz que procedimento médico removeu 5 manchas do corpo: “estou livre de câncer de pele”",
+     "url": "https://jovempan.com.br/politica/lula-diz-que-procedimento-medico-removeu-5-manchas-do-corpo-estou-livre-de-cancer-de-pele/",
+     "angulo": "Detalhe dos procedimentos nas pálpebras.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Lula chama de ‘asneira’ fala de Macron sobre carne brasileira e critica ‘lambe-botas’ dos EUA no Mercosul",
+     "url": "https://www.cartacapital.com.br/politica/lula-chama-de-asneira-fala-de-macron-sobre-carne-brasileira-e-critica-lambe-botas-dos-eua-no-mercosul/",
+     "angulo": "Críticas a Macron, Trump e 'lambe-botas'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Em provocação, Milei acusa Lula de ter abraçado 'os que puseram duas bombas' na Argentina",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/em-provocacao-milei-acusa-lula-de-ter-abracado-os-que-puseram-duas-bombas-na-argentina.shtml",
+     "angulo": "Nova provocação de Milei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Lula aparece de óculos pós-cirurgia e ironiza: não sou clone",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-aparece-de-oculos-pos-cirurgia-e-ironiza-nao-sou-clone",
+     "angulo": "Ironia sobre o boato e defesa de regular as redes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
+     "angulo": "Críticas a Macron, Milei e vizinhos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula defende regulação das big techs e cobra punição por crimes nas redes",
+     "url": "https://www.brasil247.com/brasil/lula-defende-regulacao-das-big-techs-e-cobra-punicao-por-crimes-nas-redes/",
+     "angulo": "Punição a crimes nas redes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Lula diz estar livre do câncer de pele após retirar manchas",
+     "url": "https://oantagonista.com.br/brasil/lula-diz-estar-livre-do-cancer-de-pele-apos-retirar-manchas/",
+     "angulo": "Lembra o câncer na laringe já tratado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Milei volta a criticar Lula e diz que política do Brasil é protecionista e prejudica Mercosul",
+     "url": "https://exame.com/mundo/milei-volta-a-criticar-lula-e-diz-que-politica-do-brasil-e-protecionista-e-prejudica-mercosul/",
+     "angulo": "Resposta de Milei; crise diplomática desde julho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/06/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados.ghtml",
+     "angulo": "Conversas com partidos aliados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Milei volta a atacar Lula com vídeo de deboche",
+     "url": "https://www.diariodocentrodomundo.com.br/milei-volta-a-atacar-lula-com-video-de-deboche/",
+     "angulo": "Vídeo de deboche de Milei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-anuncia-governo-de-minoria-para-substituir-netanyahu",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Eisenkot anuncia governo de minoria em Israel e leva ao Parlamento plano para tirar Netanyahu",
+   "lide": "O ex-chefe militar Gadi Eisenkot comunicou ao presidente Isaac Herzog, horas antes do prazo, que tem apoio para formar um 'governo de emergência'. Ele ainda precisa de um voto de confiança no Knesset, esperado nesta semana, e pode depender do apoio externo de partidos árabes.",
+   "fatos": [
+    {
+     "texto": "Gadi Eisenkot comunicou ao presidente Isaac Herzog, no domingo (6), que tem apoio suficiente para formar um novo governo.",
+     "base": "4 fontes independentes (Folha, Estadão, NPR, O Globo)"
+    },
+    {
+     "texto": "O novo governo começa com minoria no Parlamento e depende de um voto de confiança no Knesset.",
+     "base": "3 fontes independentes (Exame, Estadão, Bloomberg)"
+    },
+    {
+     "texto": "O anúncio veio horas antes do fim do prazo e mais de um mês depois da eleição que deixou Netanyahu sem maioria.",
+     "base": "2 fontes independentes (Folha, Exame)"
+    },
+    {
+     "texto": "A votação no Knesset é esperada nesta semana.",
+     "base": "2 fontes independentes (Axios, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Eisenkot pode ter de contar com o apoio externo de partidos árabes para governar.",
+     "quem": "Bloomberg e CartaCapital"
+    },
+    {
+     "texto": "O novo bloco pretende adotar o plano de Trump para Gaza e mudar a postura em relação ao Irã e à Cisjordânia.",
+     "quem": "Band"
+    },
+    {
+     "texto": "Eisenkot deve ser o primeiro judeu de origem não europeia a liderar Israel.",
+     "quem": "Folha"
+    },
+    {
+     "texto": "O provável novo premiê enfrentará ceticismo em Washington ao tentar reconstruir a relação com os EUA.",
+     "quem": "The Guardian"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Eisenkot já é o novo primeiro-ministro e a era Netanyahu acabou",
+     "rotulo": "Falta contexto",
+     "explicacao": "Títulos do Brasil 247 tratam a troca como consumada, mas Eisenkot ainda precisa vencer o voto de confiança no Knesset, e Netanyahu segue como premiê interino até lá.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Gadi Eisenkot anuncia novo governo em Israel e sinaliza fim da era Netanyahu",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/gadi-eisenkot-anuncia-novo-governo-em-israel-e-sinaliza-fim-da-era-netanyahu.shtml",
+     "angulo": "Apoio comunicado a Herzog após a eleição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
+     "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition",
+     "angulo": "Fim do domínio de Netanyahu (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Eisenkot anuncia ‘governo de emergência’ e vai ao Parlamento para substituir Netanyahu em Israel",
+     "url": "https://www.cartacapital.com.br/mundo/eisenkot-anuncia-governo-de-emergencia-e-vai-ao-parlamento-para-substituir-netanyahu-em-israel/",
+     "angulo": "Dependência do voto de confiança e de deputados árabes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Eisenkot avisa ao presidente de Israel que conseguiu votos para formar governo e destituir Netanyahu",
+     "url": "https://www.estadao.com.br/internacional/eisenkot-avisa-ao-presidente-de-israel-que-conseguiu-votos-para-formar-governo-e-destituir-netanyahu/",
+     "angulo": "Governo minoritário a ser aprovado pelo Parlamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "npr",
+     "titulo": "Israel's Gadi Eisenkot announces formation of government",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+     "angulo": "Caminho para o 15º premiê (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Israel: Eisenkot anuncia coalizão para formar governo que destituirá Netanyahu",
+     "url": "https://jovempan.com.br/mundo/israel-eisenkot-anuncia-coalizao-para-formar-governo-que-destituira-netanyahu/",
+     "angulo": "Prazo de uma semana para aprovação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Eisenkot anuncia novo governo em Israel e encerra a era Netanyahu",
+     "url": "https://www.brasil247.com/mundo/eisenkot-anuncia-novo-governo-em-israel-para-substituir-netanyahu/",
+     "angulo": "Trata a saída de Netanyahu como consumada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Eisenkot Says He’s Clinched a Coalition to Topple Netanyahu",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/eisenkot-tells-israeli-president-he-has-partners-for-government",
+     "angulo": "Mandato mais fraco e apoio árabe externo (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Opositor de Netanyahu diz ter acordo para formar ‘governo de emergência’ em Israel",
+     "url": "https://veja.abril.com.br/mundo/opositor-de-netanyahu-diz-ter-acordo-para-formar-governo-de-emergencia-em-israel/",
+     "angulo": "Coalizão de minoria às vésperas do prazo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+     "angulo": "Convite ao Likud para a coalizão (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Israel: ¿Quién es Gadi Eisenkot, el líder opositor que está a un paso de ser primer ministro?",
+     "url": "https://www.clarin.com/mundo/israel-gadi-eisenkot-lider-opositor-paso-primer-ministro_0_BoJsHop4lm.html",
+     "angulo": "Perfil do líder do Yashar (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+     "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+     "angulo": "Análise: relação abalada com os EUA (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "gilmar-propoe-regra-que-pode-levar-caso-master-ao-plenario-do-stf",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Gilmar propõe regra que pode levar caso Master da Segunda Turma ao plenário do STF",
+   "lide": "O decano enviou a Edson Fachin uma mudança no regimento: inquéritos e ações penais iriam ao plenário quando dois ou mais ministros de uma turma estivessem impedidos ou suspeitos, inclusive em processos já em andamento. A proposta pode mudar o rumo das investigações sobre o Banco Master, que citam ministros da Corte.",
+   "fatos": [
+    {
+     "texto": "Gilmar Mendes encaminhou a Edson Fachin uma proposta de mudança no regimento do STF para levar ao plenário inquéritos e ações penais das turmas quando dois ou mais ministros estiverem impedidos ou suspeitos.",
+     "base": "4 fontes independentes (Folha, Valor, CartaCapital, Gazeta do Povo)"
+    },
+    {
+     "texto": "A regra alcançaria processos em andamento.",
+     "base": "3 fontes independentes (CartaCapital, Brasil 247, Congresso em Foco)"
+    },
+    {
+     "texto": "A mudança pode tirar da Segunda Turma as investigações do caso Master, da Operação Compliance Zero.",
+     "base": "3 fontes independentes (g1, Valor, Gazeta do Povo)"
+    },
+    {
+     "texto": "Fachin deu dez dias à Polícia Federal para complementar relatórios sobre citações a ministros do STF no caso Master.",
+     "base": "2 fontes independentes (Terra Brasil Notícias, Oeste)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Gilmar quer levar o caso ao plenário antes de uma decisão de Fachin sobre devolvê-lo ao ministro André Mendonça.",
+     "quem": "Terra Brasil Notícias"
+    },
+    {
+     "texto": "Daniel Vorcaro gravou um podcast de 72 minutos em 2025, revisou a edição e vetou a publicação.",
+     "quem": "UOL, segundo Folha, Brasil 247 e O Antagonista"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml",
+     "angulo": "Regra para turmas com dois ou mais ministros impedidos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "URGENTE: Gilmar Mendes quer que caso Master vá para plenário antes de decisão de Fachin para devolvê-lo a Mendonça",
+     "url": "https://terrabrasilnoticias.com/2026/12/urgente-gilmar-mendes-quer-que-caso-master-va-para-plenario-antes-de-decisao-de-fachin-para-devolve-lo-a-mendonca/",
+     "angulo": "Liga a proposta à decisão de Fachin sobre Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Gilmar Mendes propõe nova regra no STF que abre caminho para levar caso Master ao plenário",
+     "url": "https://www.cartacapital.com.br/justica/gilmar-mendes-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario/",
+     "angulo": "Vale para processos em andamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Gilmar propõe mudança nas regras do STF que deve afetar os rumos do caso Master",
+     "url": "https://www.gazetadopovo.com.br/republica/gilmar-mendes-mudanca-regimento-stf-caso-master-plenario/",
+     "angulo": "Efeito sobre os rumos do caso Master.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Gilmar propõe mudança no regimento que pode levar Caso Master ao plenário do STF",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml",
+     "angulo": "Tira casos da Compliance Zero da Segunda Turma.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "STF sob pressão antes da posse do novo Senado",
+     "url": "https://revistaoeste.com/politica/stf-sob-pressao-antes-da-posse-do-novo-senado/",
+     "angulo": "Pressão sobre o STF com dosimetria e caso Master.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Proposta de Gilmar Mendes pode levar caso Master ao plenário do STF",
+     "url": "https://www.brasil247.com/poder/proposta-de-gilmar-mendes-pode-levar-caso-master-ao-plenario-do-stf/",
+     "angulo": "Regra alcançaria casos em curso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Ministro impedido: Gilmar propõe julgamento em plenário",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/ministro-impedido-gilmar-propoe-julgamento-em-plenario",
+     "angulo": "Transferência de processos criminais ao plenário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Gilmar propõe mudança no regimento do STF que pode levar caso Master ao plenário",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/06/gilmar-prope-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenrio.ghtml",
+     "angulo": "Texto encaminhado a Fachin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Proposta de Gilmar sobre Plenário do STF pode afetar caso Master; entenda",
+     "url": "https://www.band.com.br/politica/proposta-de-gilmar-sobre-plenario-do-stf-pode-afetar-caso-master-entenda",
+     "angulo": "Explica a emenda regimental.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Vorcaro vetou entrevista após aprovar perguntas e revisar edição",
+     "url": "https://oantagonista.com.br/brasil/vorcaro-vetou-entrevista-apos-aprovar-perguntas-e-revisar-edicao/",
+     "angulo": "Podcast barrado pelo ex-dono do Master, segundo o UOL.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "O podcast que Vorcaro tentou engavetar após operação contra o PCC",
+     "url": "https://www.diariodocentrodomundo.com.br/o-podcast-que-vorcaro-tentou-engavetar-apos-operacao-contra-o-pcc/",
+     "angulo": "Podcast gravado em 2025 e barrado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "trump-pede-corte-gigante-de-juros-antes-de-reuniao-do-fed",
+   "editoria": "Economia",
+   "escopo": "mundo",
+   "titulo": "Trump pede corte 'gigante' de juros às vésperas de reunião em que o Fed deve subir as taxas",
+   "lide": "O presidente americano voltou a pressionar o banco central na Truth Social, dizendo que os juros estão altos demais. Economistas esperam o contrário na reunião desta quarta-feira: uma alta, diante da inflação persistente.",
+   "fatos": [
+    {
+     "texto": "Trump pediu no domingo (6), na Truth Social, um corte 'gigante' nos juros do Federal Reserve.",
+     "base": "4 fontes independentes (Bloomberg, Valor, Estadão, Al Jazeera)"
+    },
+    {
+     "texto": "O mercado espera que o Fed eleve os juros na reunião desta semana.",
+     "base": "3 fontes independentes (Bloomberg, Exame, O Globo)"
+    },
+    {
+     "texto": "Os juros básicos americanos estão na faixa de 3,75% a 4%.",
+     "base": "Valor, com base no Federal Reserve"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O mercado imobiliário está 'morto' por causa do banco central.",
+     "quem": "Donald Trump, segundo Exame e SBT"
+    },
+    {
+     "texto": "A alta deve levar os juros para a faixa de 4% a 4,25%.",
+     "quem": "Economistas ouvidos por Reuters e Bloomberg, segundo a Exame"
+    },
+    {
+     "texto": "Economistas esperam duas altas seguidas do Fed.",
+     "quem": "Pesquisa do Financial Times"
+    },
+    {
+     "texto": "O Fed deveria manter a firmeza contra a inflação.",
+     "quem": "Editorial do Financial Times"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "No Brasil, o Copom também decide a Selic nesta semana, e a dívida pública cara entra no debate sobre a eficácia dos juros altos (InfoMoney, Estadão).",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "bloomberg",
+     "titulo": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/trump-demands-fed-make-giant-rate-cut-ahead-of-expected-hike",
+     "angulo": "Pressão antes de uma alta esperada (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Trump pede ‘corte gigantesco’ nos juros dos EUA",
+     "url": "https://revistaoeste.com/mundo/trump-pede-corte-gigantesco-nos-juros-dos-eua/",
+     "angulo": "Relato da publicação de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+     "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+     "angulo": "Argumento de Trump e preocupação com inflação (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta",
+     "url": "https://exame.com/invest/mercados/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed-na-quarta/",
+     "angulo": "Faixa esperada de 4% a 4,25%.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Trump critica o Fed às vésperas de provável alta de juros",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/06/trump-critica-o-fed-s-vsperas-de-provvel-alta-de-juros.ghtml",
+     "angulo": "Juros atuais de 3,75% a 4%.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Economists expect back-to-back rate rises from Fed, FT poll shows",
+     "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+     "angulo": "Pesquisa com economistas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Trump volta a disparar contra o FED e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+     "url": "https://www.estadao.com.br/economia/trump-volta-a-disparar-contra-o-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
+     "angulo": "Nova ofensiva contra o banco central.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Trump pede ‘redução gigantesca’ na taxas de juros ao Fed",
+     "url": "https://jovempan.com.br/mundo/trump-pede-reducao-gigantesca-na-taxas-de-juros-ao-fed/",
+     "angulo": "'O tempo é essencial', diz Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Trump: ‘Os EUA não precisam de um pequeno corte de juros, mas de um gigante’",
+     "url": "https://www.infomoney.com.br/mundo/trump-os-eua-nao-precisam-de-um-pequeno-corte-de-juros-mas-de-um-gigante/",
+     "angulo": "Citação de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "The US Fed should hold its nerve on inflation",
+     "url": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+     "angulo": "Editorial: Fed deve resistir (em inglês).",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Trump exige que o Fed promova um corte 'gigantesco' nos juros antes do aumento esperado das taxas",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/06/trump-exige-que-o-fed-promova-um-corte-gigantesco-nos-juros-antes-do-aumento-esperado-das-taxas.ghtml",
+     "angulo": "Campanha de pressão antes da reunião.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Trump pede corte 'gigante' de juros, mas mercado espera alta",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed",
+     "angulo": "Mercado imobiliário 'morto', diz Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "governo-leva-forca-nacional-do-sus-a-86-aldeias-no-para",
+   "editoria": "Meio ambiente",
+   "escopo": "brasil",
+   "titulo": "Governo leva Força Nacional do SUS a 86 aldeias e reforça combate ao fogo no oeste do Pará",
+   "lide": "Sete ministérios se reuniram em Santarém no domingo (6) e definiram reforço de brigadistas, aviões-tanque, atendimento médico a indígenas e investigação de queimadas ilegais. O Pará diz que as frentes de incêndio caíram 88,5% desde o pico da crise.",
+   "continua": {
+    "data": "2026-12-06",
+    "id": "amazonas-nega-omissao-no-stf-e-atribui-fumaca-em-manaus-ao-para",
+    "titulo": "Amazonas nega ao STF omissão nas queimadas e atribui fumaça em Manaus a incêndios no Pará"
+   },
+   "fatos": [
+    {
+     "texto": "O governo federal anunciou o envio da Força Nacional do SUS para atender cerca de 10 mil indígenas em 86 aldeias no Pará.",
+     "base": "2 fontes independentes (Exame, Brasil 247)"
+    },
+    {
+     "texto": "Ministérios se reuniram em Santarém no domingo (6) para definir as próximas etapas do combate às queimadas no Polo Tapajós.",
+     "base": "2 fontes independentes (Exame, Agência Brasil)"
+    },
+    {
+     "texto": "As frentes de incêndio no Pará caíram 88,5% em relação ao pico de 24 de novembro, segundo o Censipam.",
+     "base": "dado oficial do Censipam, relatado pelo O Globo"
+    },
+    {
+     "texto": "Quinze bombeiros do Amazonas chegaram a Juruti (PA) para reforçar o combate ao fogo.",
+     "base": "g1, com base no Corpo de Bombeiros do Amazonas"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A vida em Santarém, cidade de 360 mil habitantes, se tornou 'insuportável' com a fumaça.",
+     "quem": "Moradores ouvidos pela Jovem Pan"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "exame",
+     "titulo": "Governo leva Força Nacional do SUS a 86 aldeias e amplia combate ao fogo no Pará",
+     "url": "https://exame.com/esg/governo-leva-forca-nacional-do-sus-a-86-aldeias-e-amplia-combate-ao-fogo-no-para/",
+     "angulo": "Sete ministérios em Santarém; aviões-tanque e cestas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "‘É insuportável’, moradores relatam a vida em meio à Amazônia em chamas",
+     "url": "https://jovempan.com.br/brasil/e-insuportavel-moradores-relatam-a-vida-em-meio-a-amazonia-em-chamas/",
+     "angulo": "Relatos de moradores de Santarém.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Governo Lula envia Força Nacional e apoio médico para combater incêndios e atender indígenas no Pará",
+     "url": "https://www.brasil247.com/meio-ambiente/governo-federal-envia-forca-nacional-e-apoio-medico-para-conter-incendios-no-para/",
+     "angulo": "Atendimento a quase 10 mil indígenas e investigação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Pará reduz frentes de incêndio em 88,5% e atinge menor número desde pico da crise",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/06/para-reduz-frentes-de-incendio-em-885percent-e-atinge-menor-numero-desde-pico-da-crise.ghtml",
+     "angulo": "Queda de 88,5% desde o pico, segundo o Censipam.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Governo discute neste domingo ações contra queimadas",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-discute-neste-domingo-acoes-contra-queimadas",
+     "angulo": "Foco no Polo Tapajós.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Bombeiros do Amazonas chegam a Juruti para reforçar combate a incêndios florestais",
+     "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/06/bombeiros-do-amazonas-chegam-a-juruti-para-reforcar-combate-a-incendios-florestais.ghtml",
+     "angulo": "Reforço vindo do Amazonas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "PF investiga suspeitos de incêndios que devastaram 65% de terra indígena em MG",
+     "url": "https://revistaforum.com.br/brasil/pf-investiga-incendios-indigena-mg/",
+     "angulo": "Fogo devastou 65% de uma terra indígena em MG.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Santarém registra 434 casos de intoxicação por fumaça em 2026",
+     "url": "https://www.brasildefato.com.br/2026/12/06/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026/",
+     "angulo": "Intoxicações por fumaça no ano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "houthis-atingem-torre-al-faisaliah-em-riad-com-drone",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Houthis atingem com drone a torre Al Faisaliah, em Riad, sem deixar vítimas",
+   "lide": "Um drone lançado pelo grupo iemenita aliado ao Irã atingiu no domingo (6) um dos arranha-céus mais conhecidos da capital saudita. Os houthis disseram que foi uma represália a uma ofensiva da coalizão liderada pela Arábia Saudita contra Sanaa.",
+   "fatos": [
+    {
+     "texto": "A torre Al Faisaliah, em Riad, foi atingida por um drone no domingo (6).",
+     "base": "4 fontes independentes (g1, Financial Times, Le Monde, NPR)"
+    },
+    {
+     "texto": "Os houthis assumiram a autoria e classificaram o ataque como represália a uma ofensiva saudita contra Sanaa.",
+     "base": "3 fontes independentes (Jovem Pan, CNN Brasil, NPR)"
+    },
+    {
+     "texto": "Não houve relatos de mortos ou feridos.",
+     "base": "2 fontes independentes (g1, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O ataque se soma a um ciclo de ataques recíprocos entre o reino e os houthis.",
+     "quem": "Bloomberg"
+    },
+    {
+     "texto": "É a mais recente frente da guerra envolvendo o Irã.",
+     "quem": "NPR"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Houthis fazem ataque com drone em primeiro arranha-céu da Arábia Saudita sem deixar vítimas",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/06/torre-faisaliah-riad-explosao.ghtml",
+     "angulo": "Primeiro arranha-céu da Arábia Saudita; sem vítimas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Houthis assumem autoria do ataque que atingiu a Torre Faisaliah, em Riade",
+     "url": "https://jovempan.com.br/mundo/houthis-assumem-autoria-do-ataque-que-atingiu-a-torre-faisaliah-em-riade/",
+     "angulo": "Represália à ofensiva saudita contra Sanaa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "npr",
+     "titulo": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+     "angulo": "Nova frente da guerra do Irã (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district",
+     "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
+     "angulo": "Primeiro arranha-céu da capital (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Houthis atacam torre de 250 metros na Arábia Saudita após ofensiva no Iêmen",
+     "url": "https://www.cnnbrasil.com.br/internacional/houthis-atacam-torre-de-250-metros-na-arabia-saudita-apos-ofensiva-no-iemen/",
+     "angulo": "Resposta à ofensiva no Iêmen.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "A Riyad, l’emblématique tour Al-Faisaliah touchée par un projectile après avoir été visée par les houthistes",
+     "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/06/a-riyad-l-emblematique-tour-al-faisaliah-visee-par-les-houthistes-et-touchee-par-un-missile_6818840_6325529.html",
+     "angulo": "Testemunhas confirmaram o impacto à AFP (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-backed-houthis-hit-another-tower-in-saudi-arabia-s-capital",
+     "angulo": "Ciclo de ataques recíprocos (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Houthis atingem arranha-céu em Riad após troca de ameaças entre rebeldes e coalizão liderada pela Arábia Saudita",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/06/houthis-atingem-arranha-ceu-em-riad-apos-troca-de-ameacas-entre-rebeldes-e-coalizao-liderada-pela-arabia-saudita.ghtml",
+     "angulo": "Troca de ameaças com a coalizão saudita.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+     "angulo": "Cobertura ao vivo (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "schumer-anuncia-que-nao-disputara-reeleicao-ao-senado-em-2028",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Chuck Schumer anuncia que não disputará reeleição em 2028 e abre corrida pela vaga de Nova York",
+   "lide": "O líder democrata no Senado americano, de 76 anos, disse que deixará o cargo ao fim do mandato, depois de quase meio século no Congresso. Ele comandará a nova maioria democrata nos dois últimos anos de Trump, e a deputada Alexandria Ocasio-Cortez aparece como favorita à sua cadeira.",
+   "fatos": [
+    {
+     "texto": "Chuck Schumer anunciou no domingo (6) que não disputará a reeleição ao Senado em 2028.",
+     "base": "4 fontes independentes (Bloomberg, The Guardian, Valor, Breitbart)"
+    },
+    {
+     "texto": "Schumer foi reconduzido à liderança democrata na semana passada, apesar de um desafio da ala progressista.",
+     "base": "2 fontes independentes (Al Jazeera, The Guardian)"
+    },
+    {
+     "texto": "Ele liderará os democratas no Senado durante os dois últimos anos do mandato de Trump.",
+     "base": "2 fontes independentes (Financial Times, Axios)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Alexandria Ocasio-Cortez tem a preferência para disputar a vaga aberta em Nova York.",
+     "quem": "Politico, com base em mais de uma dúzia de democratas"
+    },
+    {
+     "texto": "Os senadores Elizabeth Warren e Chris Van Hollen apoiaram publicamente uma candidatura de Ocasio-Cortez.",
+     "quem": "Bloomberg"
+    },
+    {
+     "texto": "Trump e Schumer, os dois homens mais poderosos de Washington, chegam a janeiro sem futuro eleitoral.",
+     "quem": "Axios"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "bloomberg",
+     "titulo": "Schumer Vows to Fight Trump in Final Years Before 2028 Exit",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/senator-chuck-schumer-won-t-seek-re-election-in-2028-nyt-says",
+     "angulo": "Promete enfrentar Trump até sair (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Chuck Schumer repeatedly gets choked up after announcing Senate retirement",
+     "url": "https://nypost.com/2026/12/06/us-news/chuck-schumer-repeatedly-gets-choked-up-after-announcing-senate-retirement/",
+     "angulo": "Emoção no anúncio (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+     "angulo": "Saída depois de desafio interno (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Report: Chuck Schumer Will Not Stand for Reelection in 2028",
+     "url": "https://www.breitbart.com/politics/2026/12/06/chuck-schumer-will-not-stand-for-reelection-in-2028/",
+     "angulo": "Anúncio ao New York Times (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "politico",
+     "titulo": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+     "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+     "angulo": "Aposentadoria evita disputa com Ocasio-Cortez (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Líder democrata no Senado vai se aposentar em 2028, abrindo caminho para nova geração no Senado",
+     "url": "https://www.estadao.com.br/internacional/lider-democrata-no-senado-vai-se-aposentar-em-2028-abrindo-caminho-para-nova-geracao-no-senado/",
+     "angulo": "Caminho para nova geração no Senado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "US Senator Chuck Schumer announces his retirement after 2028 election",
+     "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+     "angulo": "Reconduzido líder apesar da ala progressista (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Democratas reagem à notícia de aposentadoria de Chuck Schumer",
+     "url": "https://www.cnnbrasil.com.br/internacional/democratas-reagem-a-noticia-de-aposentadoria-de-chuck-schumer/",
+     "angulo": "Ocasio-Cortez surge como favorita.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
+     "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+     "angulo": "Pressão das bases por renovação (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Senate Democratic leader Schumer to step down in 2028",
+     "url": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
+     "angulo": "45 anos no Congresso (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Líder democrata no Senado dos EUA, Chuck Schumer, se aposentará em 2028",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/06/lder-democrata-no-senado-dos-eua-chuck-schumer-se-aposentar-em-2028.ghtml",
+     "angulo": "Dúvidas sobre novo mandato em Nova York.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Behind the Curtain: Two lame ducks",
+     "url": "https://www.axios.com/2026/12/06/schumer-trump-lame-duck",
+     "angulo": "Trump e Schumer sem futuro eleitoral (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "temporal-no-rs-cancela-formula-truck-e-inmet-alerta-cinco-estados",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Temporal no RS fere cinco e cancela etapa da Fórmula Truck; Inmet alerta para tempestades em cinco estados",
+   "lide": "Rajadas de vento, chuva forte e granizo destruíram estruturas do autódromo de Santa Cruz do Sul no domingo (6). Nesta segunda-feira, o Inmet mantém alerta laranja de tempestade para centenas de municípios, incluindo áreas de São Paulo, Mato Grosso do Sul e Minas Gerais.",
+   "fatos": [
+    {
+     "texto": "Um temporal em Santa Cruz do Sul (RS) no domingo (6) destruiu estruturas do autódromo, cancelou a etapa final da Fórmula Truck e deixou cinco feridos.",
+     "base": "3 fontes independentes (g1, CNN Brasil, Metrópoles)"
+    },
+    {
+     "texto": "O Inmet emitiu alerta laranja de tempestade para 623 municípios de cinco estados nesta segunda-feira (7), incluindo Campo Grande e Uberlândia.",
+     "base": "alerta oficial do Inmet, relatado por Fórum"
+    },
+    {
+     "texto": "O Inmet alertou para ventos de até 100 km/h e granizo em São Paulo.",
+     "base": "2 fontes independentes (Band, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A tempestade de 20 de novembro em Tupanciretã, Jari e Quevedos causou prejuízo estimado em R$ 437,5 milhões no campo.",
+     "quem": "Levantamento citado pelo g1"
+    },
+    {
+     "texto": "Pequenos produtores gaúchos sem seguro arcam sozinhos com as perdas causadas pelo El Niño.",
+     "quem": "Nexo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "'O vento destruiu mais de 50 tendas', relata diretor da Fórmula Truck; evento foi cancelado e 5 ficaram feridos",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/06/temporal-deixa-5-feridos-e-cancela-etapa-da-formula-truck-em-santa-cruz-do-sul.ghtml",
+     "angulo": "Relato do diretor da Fórmula Truck.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Temporal no RS atinge evento de Fórmula Truck e deixa cinco feridos. Vídeo",
+     "url": "https://www.metropoles.com/brasil/temporal-no-rs-atinge-evento-de-formula-truck-e-deixa-cinco-feridos-video",
+     "angulo": "Vídeo e cinco feridos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Etapa da Fórmula Truck é cancelada no RS após tempestade ‘varrer’ autódromo",
+     "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/etapa-da-formula-truck-e-cancelada-no-rs-apos-tempestade-varrer-autodromo/",
+     "angulo": "Alerta da Defesa Civil após o início da etapa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Inmet emite alerta laranja de tempestade para Campo Grande e Uberlândia nesta segunda (7)",
+     "url": "https://revistaforum.com.br/clima/alerta-tempestade-campo-grande-07-12-2026/",
+     "angulo": "Aviso para 623 municípios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "band",
+     "titulo": "SP tem alerta de risco de vento de até 100 km/h e chuva de granizo",
+     "url": "https://www.band.com.br/nacional/sp/sp-tem-alerta-de-risco-de-vento-de-ate-100-km-h-e-chuva-de-granizo-e",
+     "angulo": "Riscos de queda de energia, árvores e alagamentos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Tempestade que devastou três cidades do RS causou prejuízo de R$ 437 milhões no campo, aponta levantamento",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/06/tempestade-devastou-cidades-rs-prejuizo-campo-levantamento.ghtml",
+     "angulo": "Perdas no campo após tempestade de novembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "nexo",
+     "titulo": "As perdas de agricultores gaúchos por causa do El Niño",
+     "url": "https://www.nexojornal.com.br/externo/2026/12/07/el-nino-no-brasil-rio-grande-do-sul-agricultores-gauchos",
+     "angulo": "Pequenos produtores sem seguro.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Inmet emite alerta para tempestade e ventos de até 100 km/h em SP",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/inmet-emite-alerta-para-tempestade-e-ventos-de-ate-100-km-h-em-sp/",
+     "angulo": "Chuva de até 100 mm em SP.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    }
+   ]
+  }
+ ]
+}
