@@ -1,0 +1,1203 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-08",
+ "gerado_em": "2026-12-08T05:58:27-03:00",
+ "historias": [
+  {
+   "id": "governo-apresenta-pacote-fiscal-de-r-100-bi-com-gatilho-de-gastos",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Governo apresenta pacote fiscal de R$ 100 bi com trava de gastos, corte de emendas e mais imposto para bancos",
+   "lide": "A segunda etapa do ajuste limita o crescimento real das despesas a 1,8% ao ano quando a dívida subir, corta 30% das emendas parlamentares e cria ou eleva tributos sobre bancos, big techs, títulos isentos e alta renda do agro. O mercado reagiu com ceticismo, e o Centrão já articula mudanças no Congresso.",
+   "continua": {
+    "data": "2026-12-06",
+    "id": "lula-aprova-pec-do-ajuste-fiscal-com-gatilhos-ligados-a-divida",
+    "titulo": "Lula aprova PEC do ajuste fiscal com gatilhos ligados à dívida; texto chega ao Senado na segunda"
+   },
+   "fatos": [
+    {
+     "texto": "O governo apresentou na segunda-feira (7) a segunda etapa do ajuste fiscal, com impacto estimado em cerca de R$ 100 bilhões em 2027.",
+     "base": "3 fontes independentes (g1, Valor, Folha)"
+    },
+    {
+     "texto": "A PEC cria um gatilho que limita o crescimento real dos gastos a 1,8% ao ano quando a dívida pública estiver subindo.",
+     "base": "3 fontes independentes (SBT, Estadão, Congresso em Foco)"
+    },
+    {
+     "texto": "O pacote propõe corte de 30% nas emendas parlamentares.",
+     "base": "3 fontes independentes (g1, SBT, Exame)"
+    },
+    {
+     "texto": "A CSLL dos bancos subiria de 20% para 25%, e um projeto cria contribuição de 5% sobre a receita bruta de big techs.",
+     "base": "3 fontes independentes (SBT, Valor, Poder360)"
+    },
+    {
+     "texto": "Um decreto prevê cobrança de IOF sobre novas aplicações em LCI e LCA, sem atingir as já existentes.",
+     "base": "3 fontes independentes (Folha, g1, Poder360)"
+    },
+    {
+     "texto": "Somado às medidas já anunciadas, o ajuste chegaria a R$ 645,9 bilhões até 2030, segundo o governo.",
+     "base": "2 fontes independentes (SBT, Exame)"
+    },
+    {
+     "texto": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, disse que as medidas 'não são bala de prata'.",
+     "base": "3 fontes independentes (Folha, CartaCapital, Gazeta do Povo)"
+    },
+    {
+     "texto": "O Ibovespa fechou em queda e o dólar recuou levemente, para cerca de R$ 5,69.",
+     "base": "3 fontes independentes (g1, Agência Brasil, Veja)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Dificilmente o Congresso aprovará o corte de 30% nas emendas.",
+     "quem": "Senador Eduardo Braga (MDB-AM), relator do Orçamento, ao Estadão"
+    },
+    {
+     "texto": "O mercado vê contribuição modesta do Executivo e falta de medidas estruturais.",
+     "quem": "Analistas ouvidos por Gazeta do Povo, Valor e Band"
+    },
+    {
+     "texto": "A taxação de LCA e o IR mínimo para grandes produtores são 'inoportunos' e prejudicam o crédito no campo.",
+     "quem": "Representantes do agronegócio, segundo a CNN Brasil"
+    },
+    {
+     "texto": "O ajuste 'exige sacrifício de todos' e não joga a conta sobre os mais pobres.",
+     "quem": "Senador Renan Calheiros (MDB-AL), ao Brasil 247"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Qual será o limite de crescimento dos gastos",
+     "rotulo": "Contraditório",
+     "explicacao": "Antes do anúncio, g1 e Folha falavam em 2%; o texto apresentado traz gatilho de 1,8%, e o Planejamento estima, segundo o Estadão, que o crescimento efetivo ficará em até 1,5% com a PEC e o projeto complementar.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Equipe econômica e aliados apresentam o pacote como reforço do arcabouço que preserva saúde e educação e cobra mais de bancos, big techs e alta renda.",
+    "oposicao": "Oposição e parte do mercado dizem que o pacote se apoia em aumento de impostos e não corta gastos estruturais; o Centrão quer incluir o Judiciário e resiste à taxação de LCI e LCA."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Governo apresenta pacote de R$ 100 bilhões para limitar gastos, cortar emendas e aumentar impostos em 2027; entenda",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+     "angulo": "Explica as medidas e o impacto em 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Nova lorota: pacote de ‘ajuste’ não corta gastos e se baseia em aumento de impostos",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/nova-lorota-pacote-de-ajuste-fiscal-nao-corta-gastos-e-se-baseia-em-aumento-de-impostos",
+     "angulo": "Diz que o pacote não corta gastos e se baseia em impostos.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Janones defende pacote fiscal de Lula e dispara contra “pureza ideológica”",
+     "url": "https://revistaforum.com.br/politica/janones-lula-contra-pureza-ideologica/",
+     "angulo": "Defesa de aliado contra críticas à esquerda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Teto de 1,8% para alta do gasto, taxação a bancos, agro e big tech: o novo pacote fiscal do governo",
+     "url": "https://www.estadao.com.br/economia/governo-apresenta-2-etapa-de-ajuste-com-pec-com-impacto-de-ate-r-78-bi-em-2027-veja-medidas/",
+     "angulo": "Resumo do gatilho e das novas receitas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Mercado recebe novo ajuste fiscal de Lula com ceticismo e alerta para risco no Congresso",
+     "url": "https://www.gazetadopovo.com.br/economia/mercado-recebe-novo-pacote-fiscal-de-lula-com-ceticismo/",
+     "angulo": "Contribuição modesta do Executivo, segundo o mercado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Ajuste de Lula exige sacrifício de todos e não espeta a conta nos mais pobres, diz Renan Calheiros",
+     "url": "https://www.brasil247.com/economia/ajuste-de-lula-exige-sacrificio-de-todos-e-nao-espeta-a-conta-nos-mais-pobres-diz-renan-calheiros/",
+     "angulo": "Renan defende o pacote.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Com taxação de bancos e big techs, Lula cumpre compromisso de preservar salário mínimo e saúde, avalia cientista político",
+     "url": "https://www.brasildefato.com.br/2026/12/07/com-taxacao-de-bancos-e-big-techs-lula-cumpre-compromisso-de-preservar-salario-minimo-e-saude-avalia-cientista-politico/",
+     "angulo": "Cientista político vê preservação do mínimo e da saúde.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Pacote fiscal de Lula prevê aumento de impostos sobre bancos",
+     "url": "https://www.diariodocentrodomundo.com.br/pacote-fiscal-de-lula-preve-aumento-de-impostos-sobre-bancos/",
+     "angulo": "Destaca a tributação dos bancos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Projeto de lei do ajuste fiscal estabelece alíquota de 5% da Cide sobre receita bruta de big techs",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/07/projeto-de-lei-do-ajuste-fiscal-estabelece-alquota-de-5-pontos-percentuais-da-cide-sobre-receita-bruta-de-big-techs.ghtml",
+     "angulo": "Detalhe da contribuição sobre big techs.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Agro reage à pacote fiscal: “inoportuno” e prejudicial ao crédito no campo",
+     "url": "https://www.cnnbrasil.com.br/agro/agro-reage-a-pacote-fiscal-inoportuno-e-prejudicial-ao-credito-no-campo/",
+     "angulo": "Críticas do agronegócio à taxação de LCA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Novo pacote de ajuste do governo Lula propõe aumento de tributo e trava mais dura para crescimento dos gastos",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-apresenta-pacote-para-economizar-ate-r-78-bi-em-2027-e-preve-alta-de-arrecadacao-de-r-22-bi.shtml",
+     "angulo": "Visão geral do pacote.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Centrão articula incluir Judiciário em novo pacote de ajuste fiscal e resiste à tributação de LCI e LCA",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/centrao-articula-incluir-judiciario-em-novo-pacote-de-ajuste-fiscal-e-resiste-a-tributacao-de-lci-e-lca.shtml",
+     "angulo": "Resistências no Congresso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "anvisa-tira-fiscalizacao-de-diretor-investigado-pela-pf",
+   "editoria": "Saúde",
+   "escopo": "brasil",
+   "titulo": "Anvisa tira fiscalização de diretor investigado pela PF por suspeita de favorecer fabricantes de canetas",
+   "lide": "A diretoria da agência transferiu ao diretor-presidente, Leandro Safatle, a supervisão da área comandada por Daniel Pereira, suspeito de favorecer empresas do mercado de canetas emagrecedoras. No mesmo dia, a Anvisa aprovou novas apresentações de semaglutida produzidas no país.",
+   "fatos": [
+    {
+     "texto": "A Anvisa retirou de Daniel Pereira a supervisão da área de inspeção e fiscalização, que passou ao diretor-presidente Leandro Safatle.",
+     "base": "4 fontes independentes (SBT, IstoÉ, Brasil 247, Oeste)"
+    },
+    {
+     "texto": "Pereira é investigado pela Polícia Federal por suspeita de favorecer empresas do mercado de canetas emagrecedoras.",
+     "base": "3 fontes independentes (Gazeta do Povo, g1, A Tarde)"
+    },
+    {
+     "texto": "Ele mantém o mandato de diretor até julho de 2027.",
+     "base": "3 fontes independentes (Jota, Band, Brasil 247)"
+    },
+    {
+     "texto": "A Anvisa aprovou na segunda-feira (7) novas canetas de semaglutida para obesidade e diabetes tipo 2, entre elas apresentações do Ozivy, da EMS.",
+     "base": "3 fontes independentes (Terra Brasil Notícias, SBT, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A agência criou uma força-tarefa para revisar decisões da área.",
+     "quem": "SBT"
+    },
+    {
+     "texto": "Daniel Pereira nega as acusações.",
+     "quem": "Band"
+    },
+    {
+     "texto": "A EMS mira faturar R$ 3 bilhões com a linha Ozivy em 2027.",
+     "quem": "Exame"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A Anvisa aprovou a primeira caneta emagrecedora nacional",
+     "rotulo": "Falta contexto",
+     "explicacao": "O título do SBT fala em 'primeira'; Brasil 247 e Exame descrevem a aprovação como novas apresentações e doses do Ozivy, linha da EMS que já existia.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Anvisa afasta Daniel Pereira do comando da fiscalização após denúncias de favorecimento a empresas",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml",
+     "angulo": "Afastamento após denúncias reveladas pelo g1.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Anvisa afasta diretor investigado pela Polícia Federal por suspeita de tráfico de influência",
+     "url": "https://www.gazetadopovo.com.br/republica/anvisa-afasta-diretor-investigado-pela-policia-federal-por-suspeita-de-trafico-de-influencia/",
+     "angulo": "Suspeita de tráfico de influência.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Anvisa retira diretor da fiscalização após denúncias de favorecimento",
+     "url": "https://www.brasil247.com/saude/anvisa-retira-diretor-da-fiscalizacao-apos-denuncias-de-favorecimento/",
+     "angulo": "Mandato mantido; Safatle assume a supervisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Anvisa coloca diretor alvo de investigação sob \"supervisão\" da Presidência",
+     "url": "https://sbtnews.sbt.com.br/noticia/saude/anvisa-afasta-diretor-alvo-de-investigacao-envolvendo-canetas-emagrecedoras",
+     "angulo": "Força-tarefa para revisar decisões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Anvisa afasta diretor investigado por suspeita de favorecimento a empresas",
+     "url": "https://revistaoeste.com/politica/anvisa-afasta-diretor-investigado-por-suspeita-de-favorecimento-a-empresas/",
+     "angulo": "Relato do afastamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Anvisa esvazia diretoria de Daniel Pereira após denúncias sobre canetas emagrecedoras",
+     "url": "https://www.jota.info/saude/anvisa-esvazia-diretoria-de-daniel-pereira-apos-denuncias-sobre-canetas-emagrecedoras",
+     "angulo": "Mandato até julho de 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Quem é Daniel Pereira, ex-diretor da Anvisa investigado pela PF",
+     "url": "https://www.band.com.br/saude/quem-e-daniel-pereira-ex-diretor-da-anvisa-investigado-pela-pf",
+     "angulo": "Perfil do diretor, que nega as acusações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Anvisa tira fiscalização de diretor investigado pela PF por suspeita de favorecimento",
+     "url": "https://istoe.com.br/anvisa-diretor-investigado-pf-fiscalizacao-canetas-emagrecedoras",
+     "angulo": "Transferência da supervisão a Safatle.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Anvisa aprova novas canetas de semaglutida para obesidade e diabetes",
+     "url": "https://terrabrasilnoticias.com/2026/12/anvisa-aprova-novas-canetas-de-semaglutida-para-obesidade-e-diabetes/",
+     "angulo": "Dois registros de semaglutida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Anvisa aprova primeira caneta emagrecedora nacional",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/anvisa-aprova-primeira-caneta-emagrecedora-nacional",
+     "angulo": "Ozivy produzido no país.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Anvisa autoriza caneta de semaglutida da EMS para combater a obesidade",
+     "url": "https://www.brasil247.com/saude/anvisa-autoriza-caneta-de-semaglutida-da-ems-para-combater-a-obesidade/",
+     "angulo": "Novas apresentações após pedido do Ministério da Saúde.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Diretor da Anvisa é afastado suspeito de favorecer empresas de canetas emagrecedoras",
+     "url": "https://atarde.com.br/saude/diretor-da-anvisa-e-afastado-suspeito-de-favorecer-empresas-de-canetas-emagrecedoras-1411974",
+     "angulo": "Suspeita de favorecer empresas de canetas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "racha-no-pl-eduardo-ataca-nikolas-e-valdemar-vai-aos-eua",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Racha no PL: Eduardo Bolsonaro diz que Nikolas deveria sair do partido, e Valdemar vai aos EUA conter crise",
+   "lide": "A disputa entre a família Bolsonaro e o deputado Nikolas Ferreira ganhou novos ataques públicos no fim de semana, depois que o presidente do PL, Valdemar Costa Neto, sinalizou aproximação com o governo Lula. Valdemar viaja nesta semana a Miami para se reunir com Eduardo Bolsonaro.",
+   "fatos": [
+    {
+     "texto": "Eduardo Bolsonaro disse que Nikolas Ferreira e aliados 'sairiam do partido' se tivessem dignidade.",
+     "base": "4 fontes independentes (Estadão, Jovem Pan, O Antagonista, Estado de Minas)"
+    },
+    {
+     "texto": "Valdemar Costa Neto viajará aos Estados Unidos nesta semana para se reunir com Eduardo Bolsonaro em Miami.",
+     "base": "4 fontes independentes (Metrópoles, Valor, Folha, Gazeta do Povo)"
+    },
+    {
+     "texto": "A crise se agravou depois que Valdemar sinalizou aproximação com o governo Lula.",
+     "base": "3 fontes independentes (Gazeta do Povo, Fórum, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Eduardo passou a ver Nikolas como ameaça e quer subordiná-lo politicamente.",
+     "quem": "Aliados de Nikolas, segundo o g1"
+    },
+    {
+     "texto": "Nikolas defende 'anistia ampla, geral e irrestrita', mas chama a Lei da Dosimetria de 'grande passo'.",
+     "quem": "Nikolas Ferreira, segundo o Valor"
+    },
+    {
+     "texto": "Nikolas avalia expor publicamente os atritos com Eduardo.",
+     "quem": "Brasil 247 e Fórum"
+    },
+    {
+     "texto": "Eduardo chamou a deputada Ana Campagnolo de 'traíra', e ela respondeu que está 'alforriada'.",
+     "quem": "Congresso em Foco"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Vídeo mostraria Flávio Bolsonaro no Brasil recentemente",
+     "rotulo": "Falta contexto",
+     "explicacao": "O vídeo foi gravado no dia do debate da Globo, não nos últimos dias; Flávio está morando em Miami, segundo o Metrópoles.",
+     "onde_circula": "redes sociais",
+     "checagem": [
+      {
+       "nome": "Aos Fatos",
+       "url": "https://www.aosfatos.org/noticias/video-flavio-brasil-debate-globo/"
+      }
+     ]
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "metropoles",
+     "titulo": "Valdemar viaja aos EUA para encontrar Eduardo",
+     "url": "https://www.metropoles.com/colunas/igor-gadelha/valdemar-viaja-aos-eua-para-encontrar-eduardo",
+     "angulo": "Encontro em Miami, onde mora Flávio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Nikolas Ferreira ameaça expor atritos com Eduardo Bolsonaro",
+     "url": "https://www.brasil247.com/brasil/nikolas-ferreira-ameaca-expor-atritos-com-eduardo-bolsonaro/",
+     "angulo": "Nikolas estuda rebater ataques.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Eduardo Bolsonaro amplia críticas a Nikolas e aliados: ‘Se tivesse dignidade sairiam do partido’",
+     "url": "https://www.estadao.com.br/politica/eduardo-bolsonaro-amplia-criticas-a-nikolas-e-aliados-se-tivesse-dignidade-sairiam-do-partido-nprp/",
+     "angulo": "Fala sobre 'dignidade'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Valdemar vai aos EUA se explicar com Eduardo Bolsonaro sobre encontro com Lula",
+     "url": "https://revistaforum.com.br/politica/valdemar-vai-aos-eua-se-explicar-com-eduardo-bolsonaro-sobre-encontro-com-lula/",
+     "angulo": "Liga a viagem ao encontro com Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Valdemar Costa Neto gera crise no PL ao sinalizar aproximação com Lula",
+     "url": "https://www.gazetadopovo.com.br/republica/valdemar-costa-neto-gera-crise-no-pl-ao-sinalizar-aproximacao-com-lula/",
+     "angulo": "Aceno a Lula provoca crise.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Eduardo Bolsonaro vê Nikolas como ameaça e quer subordiná-lo politicamente, avaliam aliados do deputado",
+     "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/07/eduardo-bolsonaro-nikolas-ferreira-disputa-direita.ghtml",
+     "angulo": "Avaliação de aliados de Nikolas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Eduardo critica Nikolas e aliados: ‘Se tivesse dignidade sairiam do partido’",
+     "url": "https://jovempan.com.br/politica/eduardo-voltar-a-criticar-nikolas-e-aliados-se-tivesse-dignidade-sairiam-do-partido/",
+     "angulo": "Ataque público de Eduardo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Em meio a atrito com Eduardo, Nikolas defende anistia, mas diz que dosimetria 'é um grande passo'",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/07/em-meio-a-atrito-com-eduardo-nikolas-defende-anistia-mas-diz-que-dosimetria-um-grande-passo.ghtml",
+     "angulo": "Posição de Nikolas sobre anistia e dosimetria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Deputado eleito do PL cobra lealdade de Nikolas à família Bolsonaro",
+     "url": "https://oantagonista.com.br/brasil/deputado-eleito-do-pl-cobra-lealdade-de-nikolas-a-familia-bolsonaro/",
+     "angulo": "Cobrança de lealdade à família Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Eduardo cobra saída de Nikolas do PL após críticas de Carlos",
+     "url": "https://www.poder360.com.br/poder-partidos-politicos/eduardo-cobra-saida-de-nikolas-do-pl-apos-criticas-de-carlos/",
+     "angulo": "Críticas de Carlos e Eduardo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Valdemar vai aos EUA se encontrar com Eduardo Bolsonaro em meio a racha no PL",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/valdemar-vai-aos-eua-se-encontrar-com-eduardo-bolsonaro-em-meio-a-racha-no-pl.shtml",
+     "angulo": "Tentativa de estancar o racha.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Eduardo chama Ana Campagnolo de \"traíra\" e cobra hierarquia no PL",
+     "url": "https://www.congressoemfoco.com.br/noticia/132237/eduardo-chama-ana-campagnolo-de-traira-e-cobra-hierarquia-no-pl",
+     "angulo": "Ataque a Ana Campagnolo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "senado-vota-projeto-que-pune-bancos-por-discriminar-politicos",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Senado vota projeto que pune bancos por negar conta a políticos; setor diz que medida protege investigados",
+   "lide": "Davi Alcolumbre pautou para esta terça-feira (8) o projeto, já aprovado pela Câmara, que prevê prisão e multa para instituições financeiras que recusarem crédito ou conta a pessoas politicamente expostas. Entidades do setor afirmam que o texto alcança qualquer investigado e pode enfraquecer o combate ao crime organizado.",
+   "fatos": [
+    {
+     "texto": "O presidente do Senado, Davi Alcolumbre, pautou para terça-feira (8) a votação do projeto que pune a discriminação de bancos contra pessoas politicamente expostas.",
+     "base": "3 fontes independentes (Folha, CartaCapital, O Antagonista)"
+    },
+    {
+     "texto": "O projeto, já aprovado pela Câmara, prevê prisão e multa para a instituição que negar crédito ou abertura e manutenção de conta.",
+     "base": "3 fontes independentes (CNN Brasil, SBT, Estadão)"
+    },
+    {
+     "texto": "Entidades do setor financeiro afirmam que o texto pode enfraquecer o combate ao crime organizado.",
+     "base": "3 fontes independentes (Estadão, g1, SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O texto impediria bancos de encerrar contas de qualquer pessoa investigada, não só de políticos.",
+     "quem": "Entidades do setor financeiro, segundo o g1"
+    },
+    {
+     "texto": "A proposta cria um status privilegiado para pessoas politicamente expostas.",
+     "quem": "Analista ouvido pela CNN Brasil"
+    },
+    {
+     "texto": "O projeto é de autoria da deputada Dani Cunha.",
+     "quem": "SBT"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Bancos criticam projeto que criminaliza restrição a pessoas expostas politicamente",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/bancos-criticam-projeto-que-criminaliza-restricao-a-pessoas-expostas-politicamente.shtml",
+     "angulo": "Reação dos bancos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Senado pode votar projeto para punir discriminação contra políticos",
+     "url": "https://oantagonista.com.br/brasil/senado-pode-votar-projeto-para-punir-discriminacao-contra-politicos/",
+     "angulo": "Projeto na pauta do Senado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Senado vota nesta terça-feira projeto que pune ‘discriminação’ contra políticos",
+     "url": "https://www.cartacapital.com.br/politica/senado-vota-nesta-terca-feira-projeto-que-pune-discriminacao-contra-politicos/",
+     "angulo": "Aspas em 'discriminação' contra políticos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Entidades alertam que projeto criminaliza fechamento de contas de qualquer pessoa investigada, não só de políticos",
+     "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/07/entidades-alertam-que-projeto-criminaliza-fechamento-de-contas-de-qualquer-pessoa-investigada-nao-so-de-politicos.ghtml",
+     "angulo": "Alcance a qualquer investigado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Bancos criticam projeto que protege contas de investigados",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/bancos-criticam-projeto-que-protege-contas-de-investigados",
+     "angulo": "Autoria de Dani Cunha e pena de prisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Senado pode aprovar PL que prevê prisão por “discriminação contra políticos”",
+     "url": "https://revistaforum.com.br/politica/sendo-pl-discriminacao-politicos/",
+     "angulo": "Prisão por 'discriminação contra políticos'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Projeto que pune bancos por discriminação a PEPs pode afetar combate ao crime, diz setor financeiro",
+     "url": "https://www.estadao.com.br/politica/projeto-que-pune-bancos-por-discriminacao-de-pep-pode-afetar-combate-ao-crime-diz-setor-financeiro-nprp/",
+     "angulo": "Argumento do setor financeiro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Alcolumbre pauta projeto que pune “discriminação” de bancos contra políticos",
+     "url": "https://www.diariodocentrodomundo.com.br/alcolumbre-pauta-projeto-que-pune-discriminacao-de-bancos-contra-politicos/",
+     "angulo": "Pauta de Alcolumbre.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-06"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Projeto contra restrições bancárias cria status privilegiado, diz analista",
+     "url": "https://www.cnnbrasil.com.br/politica/pl-contra-restricoes-bancarias-cria-status-privilegiado-aponta-analista/",
+     "angulo": "Análise crítica do projeto.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "grupo-armado-ataca-ocupacao-de-mulheres-no-centro-de-sp",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Grupo armado ataca ocupação de movimento de mulheres no centro de SP; governo paulista fala em 'briga'",
+   "lide": "Homens com barras de ferro e armas atacaram na noite de domingo (6) uma ocupação do Movimento de Mulheres Olga Benario no Bom Retiro, que acolhe vítimas de violência. O movimento diz que cerca de dez militantes ficaram feridas; a Secretaria da Segurança Pública chamou o caso de 'briga'.",
+   "fatos": [
+    {
+     "texto": "Um grupo armado atacou na noite de domingo (6) a ocupação do Movimento de Mulheres Olga Benario no Bom Retiro, centro de São Paulo.",
+     "base": "4 fontes independentes (Fórum, Brasil de Fato, Band, Jovem Pan)"
+    },
+    {
+     "texto": "Segundo o movimento, cerca de dez militantes ficaram feridas.",
+     "base": "3 fontes independentes (Fórum, Brasil de Fato, Jovem Pan)"
+    },
+    {
+     "texto": "Em nota, a Secretaria da Segurança Pública de São Paulo classificou o caso como 'briga'.",
+     "base": "2 fontes independentes (Brasil de Fato, DCM)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O boletim de ocorrência registra uma pessoa gravemente ferida, e a Polícia Civil abriu inquérito; a SSP também apura denúncias de violência policial no mesmo imóvel.",
+     "quem": "SBT"
+    },
+    {
+     "texto": "O ataque foi uma 'tentativa de feminicídio em massa', e a PM foi omissa: 'os agressores foram embora caminhando'.",
+     "quem": "Militantes do movimento, ao Brasil de Fato"
+    },
+    {
+     "texto": "A deputada Erika Hilton acionou o Ministério Público.",
+     "quem": "DCM"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "forum",
+     "titulo": "Grupo armado ataca ocupação do Movimento Olga Benario em SP e fere mulheres",
+     "url": "https://revistaforum.com.br/brasil/ataque-movimento-olga-benario/",
+     "angulo": "Relato do ataque e das feridas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Grupo invade e agride mulheres em ocupação no centro de SP",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/grupo-invade-e-agride-mulheres-em-ocupacao-no-centro-de-sp",
+     "angulo": "Boletim registra uma pessoa gravemente ferida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Governo de SP chama de ‘briga’ ataque de 40 homens com barras de ferro e tiros contra ocupação de mulheres",
+     "url": "https://www.brasildefato.com.br/2026/12/07/governo-de-sp-chama-de-briga-no-bairro-ataque-de-40-homens-com-barras-de-ferro-e-tiros-contra-ocupacao-de-mulheres/",
+     "angulo": "Nota da SSP e números do movimento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Grupo armado ataca ocupação de mulheres no centro de SP e deixa ao menos 10 feridas",
+     "url": "https://jovempan.com.br/brasil/grupo-armado-ataca-ocupacao-de-mulheres-no-centro-de-sp-e-deixa-ao-menos-10-feridas/",
+     "angulo": "Relato do ataque com base no movimento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Grupo armado invade ocupação feminista no Centro de SP e deixa mulheres feridas",
+     "url": "https://www.band.com.br/nacional/sp/grupo-armado-invade-ocupacao-feminista-no-centro-de-sp-e-deixa-mulheres-feridas",
+     "angulo": "Explosões e disparos no prédio de antiga biblioteca.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "midianinja",
+     "titulo": "Grupo armado ataca ocupação de mulheres no centro de São Paulo",
+     "url": "https://midianinja.org/grupo-armado-ataca-ocupacao-de-mulheres-no-centro-de-sao-paulo/",
+     "angulo": "Imagens da violência contra as militantes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Polícia investiga casos de violência em ocupação de mulheres em SP",
+     "url": "https://sbtnews.sbt.com.br/noticia/policia/policia-investiga-casos-de-violencia-em-ocupacao-de-mulheres-em-sp",
+     "angulo": "Inquérito e apuração de violência policial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Erika Hilton aciona MP após ataque a mulheres que governo de Tarcísio chamou de “briga”",
+     "url": "https://www.diariodocentrodomundo.com.br/erika-hilton-aciona-mp-apos-ataque-a-mulheres-que-governo-de-tarcisio-chamou-de-briga/",
+     "angulo": "Cobrança ao governo Tarcísio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Mulheres acusam PM de Tarcísio de omissão durante ataque a ocupação em SP: ‘os agressores foram embora caminhando’",
+     "url": "https://www.brasildefato.com.br/2026/12/07/mulheres-acusam-pm-de-tarcisio-de-omissao-durante-ataque-a-ocupacao-em-sp-os-agressores-foram-embora-caminhando/",
+     "angulo": "Acusação de omissão policial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "reino-unido-promete-misseis-de-longo-alcance-a-ucrania",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Reino Unido promete mísseis de cruzeiro de longo alcance à Ucrânia durante visita de Zelensky",
+   "lide": "O primeiro-ministro Andy Burnham anunciou em Londres um 'pacote significativo' de mísseis a partir do próximo mês, enquanto os estoques de Patriot americanos diminuem. Zelensky disse que a Rússia está em seu momento mais fraco no campo de batalha em anos.",
+   "fatos": [
+    {
+     "texto": "Andy Burnham anunciou na segunda-feira (7) que o Reino Unido fornecerá à Ucrânia um pacote de mísseis de cruzeiro de longo alcance a partir do próximo mês.",
+     "base": "4 fontes independentes (Financial Times, Estadão, Washington Post, AFP)"
+    },
+    {
+     "texto": "O anúncio foi feito durante a visita de Volodimir Zelensky a Londres.",
+     "base": "3 fontes independentes (Financial Times, The Guardian, Washington Post)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Rússia está 'no seu momento mais fraco no campo de batalha em anos'.",
+     "quem": "Volodimir Zelensky, segundo a AFP"
+    },
+    {
+     "texto": "O pacote é uma resposta direta às tentativas de Putin de dividir os aliados de Kiev, e Burnham deve ir ao G20 apesar de Trump ter convidado Putin e excluído a Ucrânia.",
+     "quem": "Wes Streeting, secretário de Defesa britânico, ao Guardian"
+    },
+    {
+     "texto": "A ajuda britânica pode tornar o Reino Unido alvo da Rússia.",
+     "quem": "Zelensky, segundo o Washington Post"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "Em Londres, Zelensky disse que aceitaria se reunir com Putin se Lula articulasse o encontro (Brasil de Fato, ICL, DCM).",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "ft",
+     "titulo": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+     "url": "https://www.ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1",
+     "angulo": "Estoques de Patriot em queda (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Reino Unido fornecerá mais mísseis de longo alcance à Ucrânia",
+     "url": "https://www.estadao.com.br/internacional/reino-unido-fornecera-mais-misseis-de-longo-alcance-a-ucrania-npr/",
+     "angulo": "Pacote a partir do próximo mês.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "Zelensky, in London, wins pledge of missiles to be rushed from Britain",
+     "url": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/",
+     "angulo": "Risco de o Reino Unido virar alvo (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+     "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+     "angulo": "Avaliação de Zelensky (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+     "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
+     "angulo": "Resposta a Putin e polêmica do G20 (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Russia wants to ‘destroy’ Britain’s financial markets, Zelenskyy warns ahead of meeting with Burnham – UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+     "angulo": "Alerta de Zelensky antes do encontro (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Zelensky diz que aceitaria reunião com Putin sob mediação de Lula",
+     "url": "https://www.brasildefato.com.br/2026/12/07/zelensky-diz-que-aceitaria-reuniao-com-putin-sob-mediacao-de-lula/",
+     "angulo": "Zelensky aceita reunião com Putin mediada por Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Zelensky quer Lula organizando encontro com Putin: “Grande influência no mundo”",
+     "url": "https://www.diariodocentrodomundo.com.br/zelensky-encontro-putin-lula-organizar-reuniao/",
+     "angulo": "Zelensky cita a influência de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ong-acusa-maduro-e-esposa-de-rede-de-corrupcao-de-us-36-bi",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "ONG acusa Maduro e a mulher de comandarem rede de corrupção que custou US$ 36 bi à Venezuela",
+   "lide": "Relatório da Transparência Venezuela atribui ao ex-presidente e a Cilia Flores a liderança de uma rede de centenas de empresas usada para desviar recursos públicos. Os dois foram capturados pelos EUA em janeiro e respondem a processo em Nova York.",
+   "fatos": [
+    {
+     "texto": "A ONG Transparência Venezuela afirma que Nicolás Maduro e Cilia Flores lideraram uma rede de centenas de empresas que custou mais de US$ 36 bilhões ao país.",
+     "base": "4 fontes independentes (g1, Folha, Clarín, Le Monde)"
+    },
+    {
+     "texto": "Maduro e Cilia Flores foram capturados por forças americanas em janeiro.",
+     "base": "2 fontes independentes (Le Monde, Oeste)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O relatório foi entregue aos tribunais de Nova York e envolve mais de 860 empresas entre 2013 e 2026, com ramificações em pelo menos 26 países.",
+     "quem": "Clarín"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quantos casos o relatório documenta",
+     "rotulo": "Contraditório",
+     "explicacao": "A Gazeta do Povo fala em 96 casos documentados; o Clarín cita 154 episódios ilícitos. Os números podem medir coisas diferentes, e o relatório não foi publicado na íntegra pelos veículos.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "Não encontrado nos feeds nem na busca em veículos de esquerda brasileiros e latino-americanos (Brasil 247, Opera Mundi, CartaCapital, Página/12, Brasil de Fato, Fórum, DCM). A esquerda deixa de mostrar o conteúdo do relatório da ONG.",
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "ONG Transparência Venezuela denuncia que Maduro e esposa praticaram corrupção bilionária",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/07/ong-transparencia-venezuela-denuncia-maduro-corrupcao-bilionaria.ghtml",
+     "angulo": "Rede de corrupção bilionária.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "ONG estima em mais de R$ 200 bilhões o custo da corrupção de Maduro na Venezuela",
+     "url": "https://www.gazetadopovo.com.br/mundo/ong-estima-em-mais-de-r-200-bilhoes-o-custo-da-corrupcao-de-maduro-na-venezuela/",
+     "angulo": "96 casos documentados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Le couple Maduro accusé par une ONG d’avoir détourné 36 milliards de dollars",
+     "url": "https://www.lemonde.fr/international/article/2026/12/07/l-antenne-venezuelienne-de-transparency-international-accuse-le-couple-maduro-d-avoir-detourne-36-milliards-de-dollars_6819169_3210.html",
+     "angulo": "Rede de corrupção por mais de uma década (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "ONG acusa Maduro e esposa de liderarem rede de corrupção bilionária",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ong-acusa-maduro-e-esposa-de-liderarem-rede-de-corrupcao-bilionaria.shtml",
+     "angulo": "Relatório da ONG.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Rede de corrupção chefiada por Maduro movimentou US$ 36 bilhões",
+     "url": "https://revistaoeste.com/mundo/rede-de-corrupcao-chefiada-por-maduro-movimentou-us-36-bilhoes/",
+     "angulo": "Prejuízo de US$ 36 bilhões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Denuncian que Nicolás Maduro y Cilia Flores lideraron una red de corrupción de más de 36.000 millones de dólares",
+     "url": "https://www.clarin.com/mundo/denuncian-nicolas-maduro-cilia-flores-lideraron-red-corrupcion-36000-millones-dolares_0_gbadxz97cn.html",
+     "angulo": "Documento entregue em Nova York (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Nicolás Maduro coordena rede global que desviou bilhões na Venezuela",
+     "url": "https://www.gazetadopovo.com.br/mundo/nicolas-maduro-coordena-rede-global-que-desviou-bilhoes-na-venezuela/",
+     "angulo": "Detalhes das empresas do esquema.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "tesla-e-spacex-desistem-de-fusao-apos-impasse-sobre-valor",
+   "editoria": "Economia",
+   "escopo": "mundo",
+   "titulo": "Tesla e SpaceX desistem de megafusão após impasse sobre avaliação, e ações da Tesla caem",
+   "lide": "A Tesla informou em documento regulatório que encerrou as negociações com a SpaceX por falta de acordo sobre valores e outros termos, frustrando o plano de Elon Musk de unir as duas empresas. As ações da montadora caíram mais de 10% na segunda-feira (7).",
+   "fatos": [
+    {
+     "texto": "A Tesla informou, em documento regulatório, que encerrou as negociações de fusão com a SpaceX por falta de acordo sobre a avaliação e outros termos.",
+     "base": "4 fontes independentes (Axios, Folha, g1, BBC)"
+    },
+    {
+     "texto": "As ações da Tesla caíram mais de 10% na segunda-feira (7), enquanto os papéis da SpaceX subiram.",
+     "base": "2 fontes independentes (Breitbart, SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A conta de uma fusão de US$ 3,5 trilhões não fechou, mas a união ainda é mais questão de 'quando' do que de 'se'.",
+     "quem": "Coluna do Financial Times"
+    },
+    {
+     "texto": "No mesmo dia, a Blue Origin, de Jeff Bezos, levantou US$ 10 bilhões com avaliação de US$ 140 bilhões.",
+     "quem": "Financial Times e NeoFeed"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "axios",
+     "titulo": "Tesla, SpaceX won't merge after failing to agree to terms",
+     "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
+     "angulo": "Documento regulatório da Tesla (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "SpaceX e Tesla descartam fusão entre as empresas e encerram negociações abruptamente",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/spacex-e-tesla-descartam-fusao-entre-as-empresas.shtml",
+     "angulo": "Golpe nos planos de Musk.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Elon's Empire Stumbles: Tesla and SpaceX Merger Terminated After Boards Clash",
+     "url": "https://www.breitbart.com/tech/2026/12/07/elons-empire-stumbles-tesla-and-spacex-merger-terminated-after-boards-clash/",
+     "angulo": "Queda de mais de 11% da Tesla (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Uma das maiores fusões da história (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Tesla e SpaceX não chegam a acordo sobre fusão e encerram negociações",
+     "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml",
+     "angulo": "Divergência sobre o valor de cada empresa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Tesla encerra negociação de fusão com a SpaceX e ação cai",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/tesla-encerra-negociacao-de-fusao-com-a-space-x-e-acao-cai",
+     "angulo": "Ação da Tesla cai; SpaceX sobe.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’",
+     "url": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
+     "angulo": "Coluna: a fusão ainda pode acontecer (em inglês).",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Negociações para fusão entre SpaceX e Tesla fracassam",
+     "url": "https://www.cartacapital.com.br/mundo/negociacoes-para-fusao-entre-spacex-e-tesla-fracassam/",
+     "angulo": "Fracasso das negociações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Pourquoi la fusion entre Tesla et SpaceX, les deux groupes d’Elon Musk, a échoué",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html",
+     "angulo": "Por que a fusão fracassou (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "neofeed",
+     "titulo": "Na corrida espacial, Blue Origin levanta US$ 10 bilhões e SpaceX cancela megafusão com Tesla",
+     "url": "https://neofeed.com.br/negocios/na-corrida-espacial-blue-origin-levanta-us-10-bilhoes-e-spacex-cancela-megafusao-com-tesla/",
+     "angulo": "Movimentos opostos na corrida espacial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "ataque-hacker-para-fabricas-da-lg-e-onda-atinge-portos-e-nestle",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Ataque hacker para fábricas de baterias da LG em vários países; Nestlé investiga possível invasão",
+   "lide": "A LG Energy Solution, fornecedora de baterias para Tesla e GM, suspendeu a produção global depois de detectar uma invasão no domingo (6) e retomou parte das fábricas na segunda. No mesmo dia, a Nestlé disse investigar um possível incidente, em meio a uma série de ataques a empresas.",
+   "fatos": [
+    {
+     "texto": "A LG Energy Solution suspendeu a produção de suas fábricas depois de identificar uma invasão cibernética no domingo (6).",
+     "base": "3 fontes independentes (Fórum, Veja, Al Jazeera)"
+    },
+    {
+     "texto": "A empresa retomou a produção em parte das unidades na segunda-feira (7).",
+     "base": "2 fontes independentes (Poder360, SBT)"
+    },
+    {
+     "texto": "A Nestlé informou que investiga indícios de um possível incidente de segurança cibernética, sem impacto nas operações até agora.",
+     "base": "3 fontes independentes (g1, CNN Brasil, Terra Brasil Notícias)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Um ataque hacker afetou cinco terminais de contêineres da Transnet, nos portos da África do Sul.",
+     "quem": "Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "forum",
+     "titulo": "Ataque hacker paralisa 15 fábricas de gigante que fornece baterias à Tesla e à GM",
+     "url": "https://revistaforum.com.br/global/ataque-hacker-lg-baterias-tesla/",
+     "angulo": "LG fornece baterias a Tesla, GM e Hyundai.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Ataque hacker faz LG suspender produção global de baterias",
+     "url": "https://veja.abril.com.br/economia/ataque-hacker-faz-lg-suspender-producao-global-de-baterias/",
+     "angulo": "Sistemas retirados do ar preventivamente.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "LG Energy Solution retoma produção em 7 fábricas após ataque hacker",
+     "url": "https://www.poder360.com.br/poder-tech/lg-energy-solution-retoma-producao-em-7-fabricas-apos-ataque-hacker/",
+     "angulo": "Retomada parcial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Ataque hacker afeta operações de portos estratégicos da África do Sul",
+     "url": "https://www.gazetadopovo.com.br/mundo/ataque-hacker-afeta-operacoes-de-portos-estrategicos-da-africa-do-sul/",
+     "angulo": "Ataque à Transnet.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "LG retoma parcialmente a produção após ataque hacker",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/lg-retoma-parcialmente-a-producao-apos-ataque-hacker",
+     "angulo": "Invasão atingiu instalações no mundo todo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Nestlé investiga possível ataque hacker após série de incidentes em empresas pelo mundo",
+     "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/07/nestle-investiga-suspeita-de-ataque-hacker.ghtml",
+     "angulo": "Série de incidentes em empresas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Nestlé investiga possível ataque hacker após onda de incidentes pelo mundo",
+     "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/nestle-investiga-possivel-ataque-hacker-apos-onda-de-incidentes-pelo-mundo/",
+     "angulo": "Especialistas terceirizados apuram o caso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "South Korea’s LG battery plants hit by cyberattack: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
+     "angulo": "O que se sabe sobre o ataque (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-07"
+    }
+   ]
+  }
+ ]
+}

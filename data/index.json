@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-07T08:57:37+00:00",
+ "atualizado_em": "2026-12-08T08:58:27+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-08",
+   "arquivo": "data/edicoes/2026-12-08.json",
+   "historias": 9,
+   "gerado_em": "2026-12-08T05:58:27-03:00",
+   "manchete": "Governo apresenta pacote fiscal de R$ 100 bi com trava de gastos, corte de emendas e mais imposto para bancos"
+  },
   {
    "data": "2026-12-07",
    "arquivo": "data/edicoes/2026-12-07.json",
