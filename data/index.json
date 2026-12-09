@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-08T08:58:27+00:00",
+ "atualizado_em": "2026-12-09T08:57:26+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-09",
+   "arquivo": "data/edicoes/2026-12-09.json",
+   "historias": 9,
+   "gerado_em": "2026-12-09T05:57:25-03:00",
+   "manchete": "Comissão da Câmara aprova por 22 a 7 PEC que reduz maioridade penal para 16 anos em todos os crimes"
+  },
   {
    "data": "2026-12-08",
    "arquivo": "data/edicoes/2026-12-08.json",

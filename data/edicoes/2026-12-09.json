@@ -1,0 +1,1359 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-09",
+ "gerado_em": "2026-12-09T05:57:25-03:00",
+ "historias": [
+  {
+   "id": "comissao-da-camara-aprova-pec-que-reduz-maioridade-penal-para-16",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Comissão da Câmara aprova por 22 a 7 PEC que reduz maioridade penal para 16 anos em todos os crimes",
+   "lide": "O parecer de Mendonça Filho (PL-PE) foi aprovado com votos do PL e do Centrão, contra PT e partidos de esquerda, e segue para o plenário, onde precisa de 308 votos em dois turnos. Adolescentes de 16 e 17 anos condenados cumpririam pena separados dos adultos.",
+   "continua": {
+    "data": "2026-12-03",
+    "id": "relator-propoe-maioridade-penal-aos-16-anos-para-todos-os-crimes",
+    "titulo": "Relator propõe maioridade penal aos 16 anos para todos os crimes; votação fica para dia 8"
+   },
+   "fatos": [
+    {
+     "texto": "A comissão especial da Câmara aprovou na terça-feira (8), por 22 votos a 7, o parecer de Mendonça Filho (PL-PE) que reduz a maioridade penal de 18 para 16 anos para todos os crimes.",
+     "base": "4 fontes independentes (O Antagonista, O Globo, Veja, Fórum)"
+    },
+    {
+     "texto": "A PEC segue para o plenário, onde precisa de pelo menos 308 votos em dois turnos.",
+     "base": "3 fontes independentes (CNN Brasil, Veja, A Tarde)"
+    },
+    {
+     "texto": "O texto prevê que condenados de 16 e 17 anos cumpram pena em estabelecimentos separados dos adultos.",
+     "base": "2 fontes independentes (CartaCapital, SBT)"
+    },
+    {
+     "texto": "PL e partidos do Centrão votaram a favor; PT e siglas de esquerda votaram contra.",
+     "base": "2 fontes independentes (O Globo, Fórum)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Pontos polêmicos do relatório reduzem as chances de a PEC avançar no plenário ainda este ano.",
+     "quem": "Veja"
+    },
+    {
+     "texto": "A proposta é 'criminalização da juventude pobre e negra'.",
+     "quem": "Padre Júlio Lancellotti, segundo a Fórum"
+    },
+    {
+     "texto": "Juristas contestam a redução como resposta ao crime.",
+     "quem": "Especialistas ouvidos pela Folha"
+    },
+    {
+     "texto": "A aprovação é uma derrota para o governo Lula.",
+     "quem": "Conexão Política"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Governistas e a esquerda dizem que a PEC mira a juventude negra e periférica e não reduz o crime.",
+    "oposicao": "PL e Centrão defendem responsabilizar criminalmente adolescentes de 16 anos por qualquer crime e celebram a aprovação como derrota do governo."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Comissão especial aprova PEC que reduz maioridade penal para 16 anos",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/comissao-especial-aprova-pec-que-reduz-maioridade-penal-para-16-anos.shtml",
+     "angulo": "Relatório de Mendonça Filho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "conexaopolitica",
+     "titulo": "Em derrota para o governo Lula, redução da maioridade penal avança e deve ser votada nesta terça-feira",
+     "url": "https://www.conexaopolitica.com.br/legislativo/em-derrota-para-o-governo-lula-reducao-da-maioridade-penal-avanca-e-deve-ser-votada-nesta-terca-feira/",
+     "angulo": "Apresenta o avanço como derrota do governo.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Comissão aprova redução da maioridade penal para 16 anos, PT vota contra",
+     "url": "https://revistaforum.com.br/politica/camara-aprova-reducao-maioridade-penal/",
+     "angulo": "Resistência dos governistas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Voto a voto: PL e Centrão se juntam para aprovar PEC da maioridade penal e isolam siglas de esquerda em comissão da Câmara",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/08/veja-como-votaram-os-deputados-na-pec-da-maioridade-penal-na-comissao-especial-da-camaras.ghtml",
+     "angulo": "PL e Centrão isolam a esquerda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Comissão da Câmara aprova redução da maioridade penal para 16 anos",
+     "url": "https://oantagonista.com.br/brasil/comissao-da-camara-aprova-reducao-da-maioridade-penal-para-16-anos/",
+     "angulo": "Placar de 22 a 7.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Comissão da Câmara aprova texto-base da redução da maioridade penal para 16 anos",
+     "url": "https://www.brasil247.com/brasil/comissao-da-camara-aprova-texto-base-da-reducao-da-maioridade-penal-para-16-anos/",
+     "angulo": "Críticas de entidades médicas e de direitos humanos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Comissão da Câmara aprova PEC que reduz maioridade; texto vai ao plenário",
+     "url": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-pec-que-reduz-maioridade-penal/",
+     "angulo": "Exigência de 308 votos em dois turnos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Comissão da Câmara aprova texto-base da PEC da redução da maioridade penal",
+     "url": "https://jovempan.com.br/politica/camara-aprova-em-primeiro-turno-reducao-da-maioridade-penal/",
+     "angulo": "Redução para todos os crimes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Como votou cada deputado em comissão sobre a redução da maioridade penal",
+     "url": "https://www.cartacapital.com.br/politica/como-votou-cada-deputado-em-comissao-sobre-a-reducao-da-maioridade-penal/",
+     "angulo": "Penas em estabelecimentos separados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Oposição emplaca redução da maioridade penal, mas futuro da PEC pode ser a geladeira",
+     "url": "https://veja.abril.com.br/politica/oposicao-emplaca-reducao-da-maioridade-penal-mas-futuro-da-pec-pode-ser-a-geladeira/",
+     "angulo": "Análise das chances no plenário.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Comissão da Câmara aprova PEC que reduz maioridade penal; roubo e tráfico lideram internações de adolescentes no Brasil",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/08/camara-maioridade-penal-ccj-roubo-trafico.ghtml",
+     "angulo": "Dados sobre internações de adolescentes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+     "angulo": "O que muda com a proposta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "dolar-sobe-apos-pacote-fiscal-frustrar-mercado-copom-e-fed-decidem",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Dólar sobe a R$ 5,72 após pacote fiscal frustrar mercado; Copom e Fed decidem juros nesta quarta",
+   "lide": "A moeda americana chegou perto de R$ 5,80 na terça-feira (8) e a Bolsa caiu, na primeira sessão completa depois do anúncio do ajuste. Nesta quarta, o Copom deve manter a Selic em 13,75%, e o Fed americano anuncia sua decisão, com economistas prevendo alta.",
+   "continua": {
+    "data": "2026-12-08",
+    "id": "governo-apresenta-pacote-fiscal-de-r-100-bi-com-gatilho-de-gastos",
+    "titulo": "Governo apresenta pacote fiscal de R$ 100 bi com trava de gastos, corte de emendas e mais imposto para bancos"
+   },
+   "fatos": [
+    {
+     "texto": "O dólar fechou em alta, a cerca de R$ 5,72, depois de se aproximar de R$ 5,80 durante a terça-feira (8).",
+     "base": "4 fontes independentes (Agência Brasil, g1, Valor, SBT)"
+    },
+    {
+     "texto": "O Ibovespa caiu na sessão.",
+     "base": "3 fontes independentes (g1, Jovem Pan, ICL)"
+    },
+    {
+     "texto": "O Copom começou na terça a reunião que define a Selic, hoje em 13,75%; a decisão sai nesta quarta-feira.",
+     "base": "2 fontes independentes (Veja, ICL)"
+    },
+    {
+     "texto": "O Federal Reserve também anuncia sua decisão de juros nesta quarta-feira.",
+     "base": "2 fontes independentes (Axios, Valor)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Copom deve manter a Selic em 13,75% até o fim de 2026.",
+     "quem": "ICL, com base em expectativas do mercado"
+    },
+    {
+     "texto": "Economistas esperam duas altas seguidas de juros pelo Fed.",
+     "quem": "Pesquisa do Financial Times"
+    },
+    {
+     "texto": "O dólar subiu e a Bolsa caiu porque 'o mercado queria ganhar por 7 a 1'.",
+     "quem": "Professor ouvido pela CartaCapital"
+    },
+    {
+     "texto": "O pacote fiscal não convenceu o mercado e aumentou a cautela antes do Copom.",
+     "quem": "Veja"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Dólar sobe a R$ 5,72 com frustração sobre pacote fiscal e expectativa pela Superquarta; Ibovespa cai",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/08/dolar-ibovespa.ghtml",
+     "angulo": "Superquarta e queda do Ibovespa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "BC decide futuro da taxa de juros sob pressão da inflação e da piora das contas públicas",
+     "url": "https://www.gazetadopovo.com.br/economia/bc-futuro-juros-sob-pressao-inflacao-piora-contas-publicas/",
+     "angulo": "Pressão da inflação e das contas públicas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Dólar subiu e bolsa caiu após PEC do ajuste fiscal porque o mercado queria ganhar por 7 a 1, avalia professor",
+     "url": "https://www.cartacapital.com.br/economia/dolar-subiu-e-bolsa-caiu-apos-pec-do-ajuste-fiscal-porque-o-mercado-queria-ganhar-por-7-a-1-avalia-professor/",
+     "angulo": "Professor vê exagero na reação do mercado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Dólar termina sessão em alta, mas se afasta da máxima de R$ 5,80",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/08/dolar-termina-sessao-em-alta-mas-se-afasta-da-maxima-de-r-580.ghtml",
+     "angulo": "Afastou-se da máxima de R$ 5,80.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Dólar sobe com ajuste fiscal abaixo do esperado e juros no Brasil e EUA",
+     "url": "https://revistaoeste.com/economia/dolar-ajuste-fiscal-juros-brasil-eua/",
+     "angulo": "Ajuste abaixo do esperado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Dólar sobe até R$ 5,80, e Bolsa cai após frustração com pacote fiscal",
+     "url": "https://iclnoticias.com.br/economia/dolar-sobe-bolsa-cai-pacote-fiscal/",
+     "angulo": "Frustração com o pacote.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Copom começa reunião sob expectativa de manter Selic em 13,75%",
+     "url": "https://veja.abril.com.br/economia/copom-comeca-reuniao-sob-expectativa-de-manter-selic-em-1375/",
+     "angulo": "Expectativa de manutenção da Selic.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+     "angulo": "Reação ao pacote fiscal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Ibovespa abre em queda de 0,68%, aos 167.722 pontos, nesta terça-feira (8/12)",
+     "url": "https://jovempan.com.br/economia/ibovespa-abre-08-12-2026/",
+     "angulo": "Abertura em queda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "What to expect from this week's Fed meeting",
+     "url": "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview",
+     "angulo": "O que esperar do Fed (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Economists expect Fed to make back-to-back rate increases",
+     "url": "https://www.ft.com/content/084a131b-ddaf-4cc2-9105-fc43d66080fc?syn-25a6b1a6=1",
+     "angulo": "Expectativa de altas seguidas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Dólar sobe mais de 1,5% e se aproxima de R$ 5,80",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/dolar-sobe-mais-e-se-aproxima-de-5-80-reais",
+     "angulo": "Alta de mais de 1,5% no dia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "afd-elege-governador-e-extrema-direita-volta-ao-poder-na-alemanha",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "AfD elege governador na Saxônia-Anhalt, e extrema direita volta ao poder num estado alemão pela 1ª vez desde 1945",
+   "lide": "Ulrich Siegmund, de 36 anos, foi eleito pelo Parlamento regional no segundo turno, depois de ficar a um voto da maioria no primeiro. É a primeira vez desde o fim do nazismo que a extrema direita comandará um governo estadual na Alemanha.",
+   "fatos": [
+    {
+     "texto": "Ulrich Siegmund, da AfD, foi eleito na terça-feira (8) chefe do governo da Saxônia-Anhalt pelo Parlamento regional, no segundo turno.",
+     "base": "4 fontes independentes (g1, O Globo, Al Jazeera, CNN Brasil)"
+    },
+    {
+     "texto": "É a primeira vez desde 1945 que a extrema direita comandará um governo estadual na Alemanha.",
+     "base": "3 fontes independentes (DW Brasil, Estadão, O Globo)"
+    },
+    {
+     "texto": "No primeiro turno, Siegmund teve 41 votos, um a menos que a maioria na assembleia de 83 cadeiras.",
+     "base": "2 fontes independentes (Al Jazeera, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A vitória pressiona o chanceler Friedrich Merz, com a AfD em 28% nas pesquisas nacionais, à frente da CDU.",
+     "quem": "Fox News"
+    },
+    {
+     "texto": "A AfD teve quase 44% dos votos na eleição estadual de setembro.",
+     "quem": "AFP"
+    },
+    {
+     "texto": "Centenas de pessoas protestaram em Magdeburg contra o primeiro governo estadual da AfD.",
+     "quem": "Euronews"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "AfD elege premiê em estado alemão, e extrema direita volta ao poder no país pela 1ª vez desde o nazismo",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/08/candidato-da-afd-e-eleito-premie-de-estado-alemao-e-extrema-direita-volta-ao-poder-pela-1o-vez-desde-o-nazismo.ghtml",
+     "angulo": "Volta da extrema direita ao poder.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
+     "url": "https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor",
+     "angulo": "Pressão sobre Merz (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Far-right AfD’s Ulrich Siegmund elected premier in Germany’s Saxony-Anhalt",
+     "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
+     "angulo": "Primeiro governo estadual de extrema direita desde a guerra (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Alemanha tem primeiro governo estadual de extrema direita desde a Segunda Guerra Mundial",
+     "url": "https://www.estadao.com.br/internacional/alemanha-tem-primeiro-governo-estadual-de-extrema-direita-desde-a-segunda-guerra-mundial-npr/",
+     "angulo": "Eleição de Siegmund.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Extrema direita fica a um voto de voltar ao poder pela primeira vez na Alemanha desde o nazismo",
+     "url": "https://www.brasil247.com/mundo/extrema-direita-fica-a-um-voto-de-voltar-ao-poder-pela-primeira-vez-na-alemanha-desde-o-nazismo-2/",
+     "angulo": "Primeiro turno com 41 votos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "AfD vence eleição entre deputados e vai governar estado pela primeira vez",
+     "url": "https://www.gazetadopovo.com.br/mundo/afd-vence-eleicao-deputados-vai-governar-estado-primeira-vez/",
+     "angulo": "Vitória na votação dos deputados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Com agenda anti-imigração e pró-Rússia, AfD chega ao poder em estado alemão",
+     "url": "https://www.cnnbrasil.com.br/internacional/com-agenda-anti-imigracao-e-pro-russia-afd-chega-ao-poder-em-estado-alemao/",
+     "angulo": "Agenda do partido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Extrema direita no poder: AfD rompe barreira do pós-guerra e conquista primeiro governo estadual na Alemanha",
+     "url": "https://revistaforum.com.br/global/afd-primeiro-governo-estado-alemanha-extrema-direita/",
+     "angulo": "Ruptura do cordão sanitário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Líder da AfD vence votação em parlamento regional e extrema direita chega a Executivo na Alemanha pela primeira vez desde 1945",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/08/lider-da-afd-vence-votacao-em-parlamento-regional-e-extrema-direita-chega-a-executivo-na-alemanha-pela-primeira-vez-desde-1945.ghtml",
+     "angulo": "Primeiro chefe de Executivo de extrema direita desde 1945.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Germany: Hundreds rally against prospect of first AfD-led state government",
+     "url": "https://www.euronews.com/video/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government",
+     "angulo": "Protestos em Magdeburg (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "Ultradireita governará estado na Alemanha pela 1ª vez desde 1945",
+     "url": "https://www.dw.com/pt-br/ultradireita-governará-estado-na-alemanha-pela-1ª-vez-desde-1945/live-80164836?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Fim de um tabu do pós-guerra.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Who is Ulrich Siegmund, the man at the forefront of Germany's far-right surge",
+     "url": "https://www.france24.com/en/video/20261208-who-is-ulrich-siegmund-the-man-at-the-forefront-of-germany-s-far-right-surge",
+     "angulo": "Perfil do novo governador (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "senado-aprova-urgencia-mas-adia-projeto-que-pune-bancos",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Senado aprova urgência, mas adia para quarta projeto que pune bancos por 'discriminar' políticos",
+   "lide": "Sem acordo sobre a pena de prisão e o alcance do texto, Davi Alcolumbre adiou a votação do projeto que torna crime negar conta ou crédito a pessoas politicamente expostas. O relator, Cid Gomes, comparou a situação ao preconceito contra minorias e disse que pode rever a regra sobre fechamento de contas.",
+   "continua": {
+    "data": "2026-12-08",
+    "id": "senado-vota-projeto-que-pune-bancos-por-discriminar-politicos",
+    "titulo": "Senado vota projeto que pune bancos por negar conta a políticos; setor diz que medida protege investigados"
+   },
+   "fatos": [
+    {
+     "texto": "O Senado aprovou na terça-feira (8) a urgência para o projeto que pune bancos por discriminação contra pessoas politicamente expostas.",
+     "base": "2 fontes independentes (Congresso em Foco, Valor)"
+    },
+    {
+     "texto": "Davi Alcolumbre adiou a votação para quarta-feira (9), sem acordo sobre a pena de prisão e o alcance do texto.",
+     "base": "4 fontes independentes (Folha, O Globo, CartaCapital, Agência Senado)"
+    },
+    {
+     "texto": "O relator, Cid Gomes (PSB-CE), comparou a discriminação de políticos ao preconceito contra minorias.",
+     "base": "3 fontes independentes (Folha, g1, Brasil 247)"
+    },
+    {
+     "texto": "Cid Gomes disse que pode rever a regra sobre fechamento de contas, após alertas de entidades do setor.",
+     "base": "2 fontes independentes (g1, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A proposta prevê até quatro anos de prisão para quem negar conta, crédito ou outros serviços.",
+     "quem": "Congresso em Foco"
+    },
+    {
+     "texto": "É 'uma tentativa de tratar como discriminado quem é, na verdade, privilegiado'.",
+     "quem": "Senador Alessandro Vieira, ao Brasil 247"
+    },
+    {
+     "texto": "Na versão atual, o projeto enfraquece o combate ao crime organizado.",
+     "quem": "Entidades bancárias e de jornalismo, segundo O Globo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Senado adia votação de projeto para punir discriminação de bancos contra políticos",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/senado-adia-votacao-de-projeto-para-punir-discriminacao-de-bancos-contra-politicos.shtml",
+     "angulo": "Votação esperada para quarta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Entidades criticam pressa do Senado para votar PL contra discriminação bancária de autoridades",
+     "url": "https://www.gazetadopovo.com.br/republica/entidades-criticam-pressa-do-senado-para-votar-pl-contra-discriminacao-bancaria/",
+     "angulo": "Projeto voltou direto ao plenário após três anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Alessandro Vieira condena proposta que torna crime a discriminação bancária contra políticos",
+     "url": "https://www.brasil247.com/brasil/alessandro-vieira-condena-proposta-que-torna-crime-a-discriminacao-bancaria-contra-politicos/",
+     "angulo": "Crítica de senador ao privilégio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Cid Gomes diz que pode rever regra de projeto sobre fechamento de contas, mas defende punição a bancos",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/08/cid-gomes-diz-que-pode-rever-regra-de-projeto-sobre-fechamento-de-contas-mas-defende-punicao-a-bancos.ghtml",
+     "angulo": "Relator admite mudanças.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Senado adia votação de projeto que pune discriminação de bancos contra políticos",
+     "url": "https://revistaoeste.com/politica/senado-adia-votacao-de-projeto-que-pune-discriminacao-de-bancos-contra-politicos/",
+     "angulo": "Pontos que travaram a votação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Senado aprova urgência à pena para discriminação bancária a políticos",
+     "url": "https://www.congressoemfoco.com.br/noticia/132297/senado-aprova-urgencia-a-pena-para-discriminacao-bancaria-a-politicos",
+     "angulo": "Pena de até quatro anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Senado adia votação de projeto que pune a ‘discriminação’ de bancos contra políticos",
+     "url": "https://www.cartacapital.com.br/politica/senado-adia-votacao-de-projeto-que-pune-a-discriminacao-de-bancos-contra-politicos/",
+     "angulo": "Falta de acordo sobre o alcance.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Senado adia votação de projeto que pune bancos por discriminação contra políticos após divergências sobre pena de prisão",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/08/senado-adia-votacao-de-projeto-que-pune-bancos-por-discriminacao-contra-politicos-apos-divergencias-sobre-pena-de-prisao.ghtml",
+     "angulo": "Apoio de governistas e oposição, mas divergência sobre a prisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "agenciasenado",
+     "titulo": "Projeto que pune discriminação bancária contra políticos é adiado para quarta",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/projeto-que-pune-discriminacao-bancaria-contra-politicos-e-adiado-para-quarta",
+     "angulo": "Comunicado do Senado.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Alcolumbre adia para quarta-feira votação do projeto que pune bancos por 'discriminação' contra pessoas politicamente expostas",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-adia-para-quarta-feira-votacao-do-projeto-que-pune-bancos-por-discriminacao-contra-pessoas-politicamente-expostas.ghtml",
+     "angulo": "Senadores contra a votação acelerada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Relator compara discriminação de políticos a preconceito contra minorias e defende lei que pune bancos",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/relator-compara-discriminacao-de-politicos-a-preconceito-contra-minorias-e-defende-lei-que-pune-bancos.shtml",
+     "angulo": "Comparação com preconceito contra minorias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "ala-de-boulos-e-erika-hilton-deixa-psol-e-vai-para-o-pt",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Ala de Boulos e Erika Hilton deixa o PSOL e vai para o PT; ministro diz que mercado precisa de 'Rivotril'",
+   "lide": "A corrente Revolução Solidária anunciou na terça-feira (8) a saída do PSOL e a filiação ao PT. No mesmo dia, o ministro Guilherme Boulos criticou a reação do mercado ao ajuste fiscal, garantiu que os pisos de saúde e educação não serão alterados e defendeu um orçamento participativo nacional a partir de 2027.",
+   "fatos": [
+    {
+     "texto": "A Revolução Solidária, corrente do PSOL ligada a Guilherme Boulos e Erika Hilton, decidiu deixar o partido e ir para o PT.",
+     "base": "4 fontes independentes (Folha, CartaCapital, DCM, Oeste)"
+    },
+    {
+     "texto": "A saída foi anunciada pela deputada federal eleita Natália Boulos, mulher do ministro.",
+     "base": "3 fontes independentes (Folha, CartaCapital, Oeste)"
+    },
+    {
+     "texto": "Boulos disse que o mercado 'precisa tomar Rivotril' porque fica 'nervosinho' toda hora.",
+     "base": "4 fontes independentes (Folha, Poder360, Brasil 247, A Tarde)"
+    },
+    {
+     "texto": "O ministro afirmou que o governo não vai alterar os pisos constitucionais de saúde e educação.",
+     "base": "2 fontes independentes (A Tarde, Brasil 247)"
+    },
+    {
+     "texto": "Boulos defendeu a criação de um orçamento participativo nacional a partir de janeiro de 2027.",
+     "base": "3 fontes independentes (CartaCapital, Fórum, Brasil de Fato)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Lula vai condicionar a distribuição de ministérios ao Centrão à aprovação da segunda parte do ajuste fiscal.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "É preciso 'radicalizar a democracia' para vencer o fascismo.",
+     "quem": "Guilherme Boulos, segundo o Brasil de Fato"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Grupo de Boulos anuncia saída do PSOL e ida para o PT",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/grupo-de-boulos-anuncia-saida-do-psol-e-ida-para-o-pt.shtml",
+     "angulo": "Anúncio da Revolução Solidária.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Mulher de Boulos anuncia saída de grupo do Psol para o PT",
+     "url": "https://revistaoeste.com/politica/mulher-de-boulos-anuncia-saida-de-grupo-do-psol-para-o-pt/",
+     "angulo": "Destaca o papel de Natália Boulos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Ala de Boulos e Erika Hilton anuncia saída do PSOL e ida para o PT",
+     "url": "https://www.cartacapital.com.br/carta-capital/ala-de-boulos-e-erika-hilton-anuncia-saida-do-psol-e-ida-para-o-pt/",
+     "angulo": "Migração ao PT.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Ala de Boulos e Erika Hilton anuncia saída do PSOL e ingresso no PT",
+     "url": "https://jovempan.com.br/politica/ala-de-boulos-e-erika-hilton-anuncia-saida-do-psol-e-ingresso-no-pt/",
+     "angulo": "Relato da migração.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Mercado está “nervosinho” e precisa de Rivotril, diz Boulos",
+     "url": "https://www.poder360.com.br/poder-brasil/mercado-esta-nervosinho-e-precisa-de-rivotril-diz-boulos/",
+     "angulo": "Boulos defende o pacote fiscal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Boulos critica nervosismo do mercado contra pacote fiscal: ‘precisa tomar Rivotril’",
+     "url": "https://www.brasil247.com/economia/boulos-critica-nervosismo-do-mercado-contra-pacote-fiscal-precisa-tomar-rivotril/",
+     "angulo": "Pisos constitucionais inegociáveis.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Lula condiciona passaporte para ministérios a votos no Congresso e Centrão promete ‘trabucar’",
+     "url": "https://www.estadao.com.br/politica/vera-rosa/lula-condiciona-passaporte-para-ministerios-a-votos-no-congresso-e-centrao-promete-trabucar/",
+     "angulo": "Ministérios em troca de votos no ajuste.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Boulos defende orçamento participativo nacional a partir de 2027",
+     "url": "https://revistaforum.com.br/politica/boulos-orcamento-participativo-nacional-2027/",
+     "angulo": "Orçamento participativo a partir de 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "“Mercado tá precisando tomar um Rivotril”, diz Boulos sobre ajuste fiscal",
+     "url": "https://atarde.com.br/politica/mercado-ta-precisando-tomar-um-rivotril-diz-boulos-sobre-ajuste-fiscal-1412080",
+     "angulo": "Governo não alterará pisos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Grupo liderado por Boulos e Erika Hilton confirma saída do PSOL e filiação ao PT",
+     "url": "https://www.diariodocentrodomundo.com.br/ala-boulos-erika-hilton-deixa-psol-filiacao-pt/",
+     "angulo": "Saída após as eleições.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Boulos defende ‘radicalizar a democracia’ para vencer o fascismo na abertura do seminário sobre participação popular no governo Lula",
+     "url": "https://www.brasildefato.com.br/2026/12/08/boulos-defende-radicalizar-a-democracia-para-vencer-o-fascismo-na-abertura-do-seminario-sobre-participacao-popular-no-governo-lula/",
+     "angulo": "Discurso no seminário de participação social.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "knesset-vota-quinta-governo-de-eisenkot-apos-acordo-com-ultraortodoxos",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Knesset vota na quinta governo de Eisenkot, que fecha apoio ultraortodoxo; Netanyahu convoca protesto",
+   "lide": "O partido Judaísmo Unido da Torá deve romper a aliança com Netanyahu e apoiar a coalizão de Eisenkot, que passaria a ter maioria judaica no Parlamento. Em troca, entra em discussão a isenção do serviço militar para religiosos; Netanyahu chamou o novo governo de 'desastre nacional' e convocou ato diante do Knesset.",
+   "continua": {
+    "data": "2026-12-07",
+    "id": "eisenkot-anuncia-governo-de-minoria-para-substituir-netanyahu",
+    "titulo": "Eisenkot anuncia governo de minoria em Israel e leva ao Parlamento plano para tirar Netanyahu"
+   },
+   "fatos": [
+    {
+     "texto": "Eisenkot negocia um acordo de coalizão com o partido ultraortodoxo Judaísmo Unido da Torá, antigo aliado de Netanyahu.",
+     "base": "4 fontes independentes (Estadão, The Guardian, Opera Mundi, New York Times)"
+    },
+    {
+     "texto": "O Knesset fará o voto de confiança no novo governo na quinta-feira (10).",
+     "base": "3 fontes independentes (Bloomberg, Brasil 247, New York Times)"
+    },
+    {
+     "texto": "Netanyahu convocou seus apoiadores a protestar diante do Knesset contra a formação do governo.",
+     "base": "4 fontes independentes (Folha, Al Jazeera, Clarín, La Nación)"
+    },
+    {
+     "texto": "A possível manutenção da isenção do serviço militar para ultraortodoxos provoca divisões na coalizão.",
+     "base": "3 fontes independentes (Folha, O Antagonista, New York Times)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O resultado da votação pode ser decidido por apenas um voto.",
+     "quem": "CNN Brasil"
+    },
+    {
+     "texto": "Um governo de Eisenkot seria 'um engano' e 'um desastre nacional'.",
+     "quem": "Benjamin Netanyahu, segundo La Nación"
+    },
+    {
+     "texto": "Eisenkot promete criar na próxima semana uma comissão de inquérito sobre o 7 de Outubro.",
+     "quem": "Al Jazeera"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "guardian",
+     "titulo": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+     "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+     "angulo": "Rompimento do UTJ com Netanyahu (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Eisenkot está perto de fechar acordo de coalizão com partido religioso",
+     "url": "https://www.estadao.com.br/internacional/eisenkot-esta-perto-de-fechar-acordo-de-coalizao-com-partido-religioso-npr/",
+     "angulo": "Acordo com aliança religiosa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Eisenkot negocia apoio ultraortodoxo para formar governo de ‘maioria judaica’ em Israel",
+     "url": "https://operamundi.uol.com.br/israel/eisenkot-negocia-apoio-ultraortodoxo-para-formar-governo-maioria-judaica/",
+     "angulo": "Acordo do Yashar com o UTJ.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Eisenkot avança em negociações para formar governo em Israel, e Netanyahu convoca protesto",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/eisenkot-avanca-em-negociacoes-para-formar-governo-em-israel-e-netanyahu-convoca-protesto.shtml",
+     "angulo": "Concessões sobre o serviço militar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Israel Will Hold Confidence Vote on Eisenkot Government Thursday",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/israel-will-hold-confidence-vote-on-eisenkot-government-thursday",
+     "angulo": "Voto marcado para quinta (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Crusoé: Eisenkot se aproxima dos ultraortodoxos para chegar ao poder",
+     "url": "https://oantagonista.com.br/brasil/crusoe-eisenkot-se-aproxima-dos-ultraortodoxos-para-chegar-ao-poder/",
+     "angulo": "Divisões provocadas pelas concessões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+     "angulo": "Netanyahu lidera protesto (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Cambio de época en Israel: Benjamin Netanyahu llama a manifestarse ante la Knéset para frenar el gobierno de Gadi Eisenkot",
+     "url": "https://www.clarin.com/mundo/cambio-epoca-israel-benjamin-netanyahu-llama-manifestarse-kneset-frenar-gobierno-gadi-eisenkot_0_8DLNAxcVkO.html",
+     "angulo": "Ato diante do Knesset (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+     "angulo": "Dependência da questão do alistamento (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Parlamento de Israel vota formação de governo que pode tirar Netanyahu",
+     "url": "https://www.cnnbrasil.com.br/internacional/parlamento-de-israel-vota-hoje-formacao-de-governo-que-pode-tirar-netanyahu/",
+     "angulo": "Maioria simples; um voto pode decidir.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Parlamento israelense votará na quinta-feira formação de governo liderado por Gadi Eisenkot",
+     "url": "https://www.brasil247.com/geral/parlamento-israelense-votara-na-quinta-feira-formacao-de-governo-liderado-por-gadi-eisenkot/",
+     "angulo": "Resistências internas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "nexo",
+     "titulo": "Israel: a ascensão de Eisenkot e a nova configuração política",
+     "url": "https://www.nexojornal.com.br/ensaio/2026/12/08/israel-gabi-eisenkot-netanyahu-politica-extrema-direita",
+     "angulo": "Análise da nova configuração política.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "eua-acusam-executivo-chines-de-desviar-chips-da-nvidia-para-china",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "EUA acusam executivo chinês de desviar chips da Nvidia para a China em nome da Megaspeed",
+   "lide": "O Departamento de Justiça indiciou três pessoas por conspirar para enviar ilegalmente à China servidores com chips da Nvidia. No Congresso, o principal advogado da empresa contradisse Jensen Huang sobre quando o CEO soube do bloqueio de vendas à Megaspeed.",
+   "continua": {
+    "data": "2026-12-05",
+    "id": "nvidia-adia-balanco-admite-falhas-de-controle-e-trump-defende-huang",
+    "titulo": "Nvidia adia balanço e admite falhas em controles internos; Trump diz não ver crime na conduta de Huang"
+   },
+   "fatos": [
+    {
+     "texto": "O Departamento de Justiça dos EUA acusou três pessoas, entre elas um executivo chinês, de conspirar para desviar à China servidores com chips da Nvidia em nome da Megaspeed.",
+     "base": "4 fontes independentes (The Guardian, BBC, Al Jazeera, g1)"
+    },
+    {
+     "texto": "O advogado-geral da Nvidia, Tim Teter, disse a deputados que informou Huang 'imediatamente', em outubro de 2025, sobre o bloqueio de vendas à Megaspeed.",
+     "base": "3 fontes independentes (Breitbart, CNN Brasil, Folha)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A acusação não atinge a Nvidia, mas intermediários que agiram na sombra.",
+     "quem": "Le Monde"
+    },
+    {
+     "texto": "Executivos da Megaspeed mantiveram contato com a principal agência de espionagem da China.",
+     "quem": "The New York Times, segundo o g1"
+    },
+    {
+     "texto": "A Nvidia fez um acordo 'não público' com a China ao comprar uma empresa israelense.",
+     "quem": "Tim Teter, segundo a BBC"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quando Jensen Huang soube do bloqueio de vendas à Megaspeed",
+     "rotulo": "Contraditório",
+     "explicacao": "O depoimento de Tim Teter, de que avisou Huang logo após a decisão, contradiz a versão dada pelo CEO, segundo CNN Brasil e Breitbart.",
+     "onde_circula": "Congresso dos EUA e imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "guardian",
+     "titulo": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+     "angulo": "Três acusados pelo Departamento de Justiça (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Nvidia's Top Lawyer Contradicts CEO Jensen Huang on Sales Block to Girlfriend's Company Megaspeed",
+     "url": "https://www.breitbart.com/tech/2026/12/08/nvidias-top-lawyer-contradicts-ceo-jensen-huang-on-sales-block-to-girlfriends-company-megaspeed/",
+     "angulo": "Advogado contradiz Huang (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Executivo chinês desviou chips da Nvidia para a China, diz governo dos EUA",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
+     "angulo": "Investigação sobre a Megaspeed.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Chips de bilhões desviados (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Análise: Depoimento de diretor da Nvidia contradiz versão de Jensen Huang",
+     "url": "https://www.cnnbrasil.com.br/internacional/analise-depoimento-de-diretor-da-nvidia-contradiz-versao-de-jensen-huang/",
+     "angulo": "Contradição com a versão de Huang.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "US government accuses executive of diverting Nvidia AI chips to China",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+     "angulo": "Contorno dos controles de exportação (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Advogado da Nvidia sugeriu que Huang realizou 'medidas impróprias' para favorecer amante, dizem deputados",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/advogado-da-nvidia-sugeriu-que-huang-realizou-medidas-improprias-para-favorecer-amante-dizem-deputados.shtml",
+     "angulo": "Dúvidas de deputados sobre Huang.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Affaire Nvidia : un intermédiaire de Megaspeed inculpé aux Etats-Unis pour contrebande de puces vers la Chine",
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/affaire-nvidia-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-pour-contrebande-de-puces-vers-la-chine_6819550_3210.html",
+     "angulo": "Acusação não atinge a Nvidia (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Nvidia's secret deal with China",
+     "url": "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen",
+     "angulo": "Transcrição de 183 páginas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Executivos de companhia citada no escândalo da Nvidia mantiveram contato com agência de espionagem da China, diz jornal",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/08/executivos-de-companhia-citada-no-escandalo-da-nvidia-mantiveram-contato-com-agencia-de-espionagem-da-china-diz-jornal.ghtml",
+     "angulo": "Reportagem do NYT sobre a Megaspeed.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Acordo não público com a China (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "US Says Chinese CEO Helped Megaspeed Divert Nvidia Chips",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/us-says-chinese-ceo-helped-megaspeed-divert-nvidia-chips-video",
+     "angulo": "Controles de exportação em debate (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "bicheiro-vinicius-drumond-e-morto-a-tiros-em-shopping-no-rio",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Bicheiro Vinicius Drumond, herdeiro de Luizinho Drumond, é morto a tiros em shopping no Rio",
+   "lide": "O contraventor de 38 anos, apontado como integrante da nova cúpula do jogo do bicho, foi executado no estacionamento do Vogue Square, na Barra da Tijuca, na terça-feira (8). Ele havia sobrevivido a um atentado com mais de 30 tiros em 2025.",
+   "fatos": [
+    {
+     "texto": "Vinicius Pereira Drumond, de 38 anos, filho de Luizinho Drumond, foi morto a tiros no estacionamento do shopping Vogue Square, na Barra da Tijuca, na terça-feira (8).",
+     "base": "4 fontes independentes (Agência Brasil, IstoÉ, Terra Brasil Notícias, A Tarde)"
+    },
+    {
+     "texto": "Ele havia sobrevivido a um atentado com mais de 30 tiros em 2025.",
+     "base": "3 fontes independentes (SBT, Band, DCM)"
+    },
+    {
+     "texto": "Drumond era apontado por investigações como integrante da nova cúpula do jogo do bicho.",
+     "base": "3 fontes independentes (SBT, IstoÉ, A Tarde)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O contraventor circulava pelo Rio com escolta de policiais militares.",
+     "quem": "Registro policial citado pela Folha"
+    },
+    {
+     "texto": "No dia do crime, ele havia liberado a escolta e estava em carro sem blindagem; câmeras mostram ao menos três suspeitos.",
+     "quem": "CNN Brasil"
+    },
+    {
+     "texto": "O assassinato faz parte de um longo processo de redistribuição do poder entre contraventores no Rio.",
+     "quem": "Veja"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Contraventor Vinícius Drumond é executado em shopping no Rio",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/contraventor-vinicius-drumond-e-executado-em-shopping-no-rio",
+     "angulo": "Relato do crime.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Bicheiro morto no Rio sobreviveu a atentado com mais de 30 tiros em 2025",
+     "url": "https://sbtnews.sbt.com.br/noticia/policia/bicheiro-morto-no-rio-sobreviveu-a-atentado-com-mais-de-30-tiros-em-2025",
+     "angulo": "Atentado de 2025.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "O detalhe que intriga a polícia do Rio na execução do bicheiro Vinícius Drumond",
+     "url": "https://revistaforum.com.br/brasil/detalhe-intriga-policia-bicheiro-vinicius-drumond/",
+     "angulo": "Pergunta central da Delegacia de Homicídios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Bicheiro Vinicius Drumond, morto a tiros em shopping do RJ, teve escolta de PMs, diz polícia",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/bicheiro-vinicius-drumond-morto-a-tiros-em-shopping-do-rj-teve-escolta-de-pms-diz-policia.shtml",
+     "angulo": "Escolta policial do contraventor.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Bicheiro Vinicius Drumond é morto a tiros em shopping no Rio de Janeiro",
+     "url": "https://terrabrasilnoticias.com/2026/12/bicheiro-vinicius-drumond-e-morto-a-tiros-em-shopping-no-rio-de-janeiro/",
+     "angulo": "Um dos principais nomes do jogo do bicho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Vinicius Drumond é mais um da cúpula de bicheiros executados no Rio; veja outros casos",
+     "url": "https://www.diariodocentrodomundo.com.br/vinicius-drumond-e-mais-um-da-cupula-de-bicheiros-executados-no-rio-veja-outros-casos/",
+     "angulo": "Histórico de execuções de bicheiros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Vinicius Drumond: bicheiro liberou escolta e estava em carro sem blindagem",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/vinicius-drumond-bicheiro-liberou-escolta-e-estava-em-carro-sem-blindagem/",
+     "angulo": "Sem escolta e sem blindagem no dia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Como o assassinato de Vinicius Drumond impacta a organização da nova cúpula do bicho",
+     "url": "https://veja.abril.com.br/brasil/como-o-assassinato-de-vinicius-drumond-impacta-a-organizacao-da-nova-cupula-do-bicho/",
+     "angulo": "Disputa pelo poder no jogo do bicho.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Saiba quem era Vinicius Drumond, bicheiro morto a tiros no Rio",
+     "url": "https://www.brasil247.com/sudeste/saiba-quem-era-vinicius-drumond-bicheiro-morto-a-tiros-no-rio/",
+     "angulo": "Perfil do bicheiro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Vinícius, Maninho, filho de Castor e mais: relembre atentados a bicheiros",
+     "url": "https://www.band.com.br/nacional/rj/vinicius-maninho-filho-de-castor-e-mais-relembre-atentados-a-bicheiros",
+     "angulo": "Histórico de ataques.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Vinicius Drumond, herdeiro do jogo do bicho, é morto a tiros em shopping no Rio",
+     "url": "https://istoe.com.br/vinicius-drumond-morto-tiros-shopping-barra-tijuca-rio",
+     "angulo": "Nova geração do jogo do bicho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Morte de herdeiro de Luizinho Drumond reabre rastro de homicídios do jogo do bicho no Rio",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/morte-de-herdeiro-de-luizinho-drumond-reabre-rastro-de-homicidios-do-jogo-do-bicho-no-rio.shtml",
+     "angulo": "Investigações de homicídios ligados ao bicho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "hezbollah-convoca-greve-nacional-contra-caso-de-explosivos",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Hezbollah convoca greve nacional no Líbano depois que presidente leva caso de explosivos a tribunal especial",
+   "lide": "O presidente Joseph Aoun assinou decreto que mantém no Conselho de Justiça o processo contra detidos após a apreensão de explosivos do grupo, em outubro. Apoiadores do Hezbollah bloqueiam estradas há mais de uma semana, e o grupo chamou greve e protestos para esta quarta-feira (9).",
+   "fatos": [
+    {
+     "texto": "O presidente Joseph Aoun assinou na terça-feira (8) decreto que leva a um tribunal especial o caso dos detidos após a apreensão de explosivos do Hezbollah.",
+     "base": "3 fontes independentes (Opera Mundi, Le Monde, Folha)"
+    },
+    {
+     "texto": "O Hezbollah convocou greve geral e protestos em todo o Líbano para quarta-feira (9).",
+     "base": "4 fontes independentes (Folha, AFP, Al Jazeera, Opera Mundi)"
+    },
+    {
+     "texto": "Apoiadores do grupo bloqueiam estradas em Beirute e no Bekaa; os protestos já duram mais de uma semana.",
+     "base": "3 fontes independentes (Al Jazeera, Brasil 247, DW)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Hezbollah busca uma 'renegociação de toda a estrutura de poder', para além do debate sobre seu desarmamento.",
+     "quem": "Joseph Bahout, da Universidade Americana de Beirute, à AFP"
+    },
+    {
+     "texto": "Os protestos levantam o temor de uma nova guerra civil.",
+     "quem": "DW"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Hezbollah convoca greve e protesto contra governo do Líbano por disputa sobre explosivos na Justiça",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/hezbollah-convoca-greve-e-protesto-contra-governo-do-libano-por-disputa-sobre-explosivos-na-justica.shtml",
+     "angulo": "Disputa sobre explosivos na Justiça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Presidente libanês assina decreto para julgar ativistas do Hezbollah",
+     "url": "https://operamundi.uol.com.br/oriente-medio/presidente-libanes-assina-decreto-para-julgar-ativistas-do-hezbollah/",
+     "angulo": "Decreto para julgar ativistas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+     "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+     "angulo": "Aoun diz que não há volta (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Liban : face aux protestations du Hezbollah, le président Joseph Aoun déclare « irrévocable » le renvoi de l’affaire des explosifs devant une juridiction d’exception",
+     "url": "https://www.lemonde.fr/international/article/2026/12/08/liban-face-aux-protestations-du-hezbollah-le-president-joseph-aoun-declare-irrevocable-le-renvoi-de-l-affaire-des-explosifs-devant-une-juridiction-d-exception_6819509_3210.html",
+     "angulo": "Caso no Conselho de Justiça (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
+     "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
+     "angulo": "Grupo diz que sua existência está ameaçada (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Supporters of Hezbollah throw fireworks at police during demonstrations in Beirut",
+     "url": "https://www.euronews.com/video/2026/12/08/supporters-of-hezbollah-throw-fireworks-at-police-during-demonstrations-in-beirut",
+     "angulo": "Confrontos em Beirute (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "dw",
+     "titulo": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+     "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-xml-mrss",
+     "angulo": "Risco de escalada (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-08"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Protestos de ativistas do Hezbollah bloqueiam estradas no Líbano",
+     "url": "https://www.brasil247.com/mundo/protestos-de-ativistas-do-hezbollah-bloqueiam-estradas-no-libano/",
+     "angulo": "Oitavo dia de mobilização.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+     "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+     "angulo": "Estradas paralisadas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}
