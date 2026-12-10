@@ -1,0 +1,1218 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-10",
+ "gerado_em": "2026-12-10T05:57:29-03:00",
+ "historias": [
+  {
+   "id": "pf-envia-ao-stf-relatorios-com-indicios-contra-moraes-toffoli-e-kassio",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Delegados da PF enviam ao STF relatórios que veem indícios contra Moraes, Toffoli e Kassio no caso Master",
+   "lide": "Os documentos, antes rejeitados pelo diretor-geral Andrei Rodrigues, foram entregues diretamente a Edson Fachin por ordem do presidente do STF. Um novo relatório, por outro lado, conclui que as menções a André Mendonça no celular de Daniel Vorcaro não têm relevância penal.",
+   "continua": {
+    "data": "2026-12-07",
+    "id": "gilmar-propoe-regra-que-pode-levar-caso-master-ao-plenario-do-stf",
+    "titulo": "Gilmar propõe regra que pode levar caso Master da Segunda Turma ao plenário do STF"
+   },
+   "fatos": [
+    {
+     "texto": "Delegados da Operação Compliance Zero enviaram ao STF relatórios, antes rejeitados por Andrei Rodrigues, que apontam indícios de crimes dos ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques.",
+     "base": "4 fontes independentes (Folha, Band, Gazeta do Povo, A Tarde)"
+    },
+    {
+     "texto": "Um novo relatório da PF concluiu que as menções a André Mendonça no celular de Vorcaro não apresentam indícios de crime.",
+     "base": "4 fontes independentes (g1, Estadão, Gazeta do Povo, SBT)"
+    },
+    {
+     "texto": "Fachin determinou que os relatórios complementares fossem enviados diretamente pelos delegados, sem passar pela direção-geral da PF.",
+     "base": "2 fontes independentes (Terra Brasil Notícias, Gazeta do Povo)"
+    },
+    {
+     "texto": "Fachin manteve a prisão preventiva de Henrique Vorcaro, pai de Daniel Vorcaro.",
+     "base": "3 fontes independentes (Folha, Band, SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Delegados da PF aprovaram um voto de desconfiança e pediram a saída de Andrei Rodrigues.",
+     "quem": "Brasil 247 e DCM"
+    },
+    {
+     "texto": "Fachin deve arquivar o relatório sobre Mendonça e devolver a ele a relatoria do caso.",
+     "quem": "Brasil 247"
+    },
+    {
+     "texto": "Os delegados reverteram o parecer de Andrei sobre Mendonça.",
+     "quem": "Folha"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "PF envia ao STF relatórios do Master rejeitados por Andrei e vê indícios de crimes de Moraes, Toffoli e Kassio",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/pf-envia-ao-stf-relatorios-rejeitados-por-andrei-e-ve-indicios-de-crimes-de-moraes-toffoli-e-kassio.shtml",
+     "angulo": "Relatórios antes rejeitados por Andrei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Delegados encaminham ao STF relatórios com indícios de crimes de Moraes, Toffoli e Nunes Marques",
+     "url": "https://www.gazetadopovo.com.br/republica/delegados-encaminham-ao-stf-relatorios-com-indicios-de-crimes-de-moraes-toffoli-e-nunes-marques/",
+     "angulo": "Novo embate com Andrei.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Ala da PF crítica a Andrei ganha força com novos relatórios do caso Master",
+     "url": "https://www.brasil247.com/poder/ala-da-pf-critica-a-andrei-ganha-forca-com-novos-relatorios-do-caso-master/",
+     "angulo": "Divergências internas na PF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "PF entrega ao STF novo relatório sobre Mendonça; delegados dizem não ver indícios contra ministro no caso",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/09/pf-entrega-ao-stf-novo-relatorio-sobre-mencoes-ao-ministro-andre-mendonca-no-celular-de-vorcaro.ghtml",
+     "angulo": "Sem indícios contra Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Delegados pedem saída de Andrei do comando da Polícia Federal",
+     "url": "https://www.diariodocentrodomundo.com.br/delegados-voto-desconfianca-andrei-rodrigues-pf/",
+     "angulo": "Pedido de saída do diretor-geral.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "PF descarta ilícitos por parte de Mendonça em novo relatório sobre conteúdo do celular de Vorcaro",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-descarta-ilicitos-por-parte-de-mendonca-em-novo-relatorio-sobre-conteudo-do-celular-de-vorcaro/",
+     "angulo": "Relatório entregue a Fachin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "band",
+     "titulo": "PF vê indícios de crimes de Moraes, Toffoli e Kassio em caso Master",
+     "url": "https://www.band.com.br/politica/pf-ve-indicios-de-crimes-de-moraes-toffoli-e-kassio-em-caso-master",
+     "angulo": "Parecer sobre Mendonça afastou crime.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Caso Master: Delegados da PF vão entregar relatórios diretamente a Fachin, sem passar por Andrei Rodrigues; ENTENDA",
+     "url": "https://terrabrasilnoticias.com/2026/12/caso-master-delegados-da-pf-vao-entregar-relatorios-diretamente-a-fachin-sem-passar-por-andrei-rodrigues-entenda/",
+     "angulo": "Ordem de Fachin para pular a direção-geral.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "PF envia ao STF relatórios do Master e vê indícios de crimes de Moraes, Toffoli e Kassio",
+     "url": "https://iclnoticias.com.br/pf-envia-ao-stf-relatorios-master/",
+     "angulo": "Indícios contra três ministros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Fachin nega prisão domiciliar do pai de Vorcaro",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/fachin-nega-prisao-domiciliar-do-pai-de-vorcaro",
+     "angulo": "Pai de Vorcaro segue preso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "PF entrega relatório com informações complementares de ministros do STF e caso Master",
+     "url": "https://www.jota.info/stf/do-supremo/pf-entrega-relatorio-com-informacoes-complementares-de-ministros-do-stf-e-caso-master",
+     "angulo": "Menções a quatro ministros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "PF aponta indícios de crimes envolvendo Moraes, Toffoli e Nunes Marques no caso Master",
+     "url": "https://atarde.com.br/politica/pf-aponta-indicios-de-crimes-envolvendo-moraes-toffoli-e-nunes-marques-no-caso-master-1412195",
+     "angulo": "Relatórios sobre três ministros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "copom-mantem-selic-em-13-75-e-fed-eleva-juros-nos-eua",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Copom mantém Selic em 13,75% pela segunda vez e Fed eleva juros nos EUA contra pressão de Trump",
+   "lide": "O Banco Central encerrou 2026 com os juros no mesmo patamar em que Lula assumiu o mandato, mesmo projetando inflação mais alta. Nos EUA, o Fed subiu os juros para a faixa de 4% a 4,25% e indicou novas altas em 2027, e Trump acusou o banco de tentar 'matar' a economia.",
+   "continua": {
+    "data": "2026-12-09",
+    "id": "dolar-sobe-apos-pacote-fiscal-frustrar-mercado-copom-e-fed-decidem",
+    "titulo": "Dólar sobe a R$ 5,72 após pacote fiscal frustrar mercado; Copom e Fed decidem juros nesta quarta"
+   },
+   "fatos": [
+    {
+     "texto": "O Copom manteve a Selic em 13,75% ao ano na quarta-feira (9), pela segunda reunião seguida.",
+     "base": "3 fontes independentes (Folha, Exame, CartaCapital)"
+    },
+    {
+     "texto": "Com a decisão, o Brasil caiu para o terceiro lugar no ranking mundial de juros reais, atrás de Turquia e Rússia.",
+     "base": "3 fontes independentes (Folha, CartaCapital, Exame)"
+    },
+    {
+     "texto": "O Federal Reserve elevou os juros em 0,25 ponto, para a faixa de 4% a 4,25% ao ano, e sinalizou novas altas em 2027.",
+     "base": "4 fontes independentes (g1, Folha, BBC, Breitbart)"
+    },
+    {
+     "texto": "Trump acusou o Fed de tentar 'matar' a economia americana ao subir os juros.",
+     "base": "2 fontes independentes (CartaCapital, Le Monde)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Setor produtivo e centrais sindicais criticaram a manutenção da Selic.",
+     "quem": "Agência Brasil"
+    },
+    {
+     "texto": "O BC não poderia mexer na Selic com incertezas sobre câmbio, escala 5x2 e reforma tributária.",
+     "quem": "Economistas ouvidos pela Folha"
+    },
+    {
+     "texto": "O Fed não está 'atrás da curva' e a inflação não está piorando nos EUA.",
+     "quem": "Kevin Warsh, presidente do Fed, segundo o Valor"
+    },
+    {
+     "texto": "Lula encerra o terceiro mandato com a Selic no mesmo nível de janeiro de 2023.",
+     "quem": "Exame"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "A alta do Fed reduz a diferença de juros entre EUA e Brasil; o dólar caiu 0,70% e fechou abaixo de R$ 5,70 no dia (Agência Brasil, Valor).",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "BC mantém Selic em 13,75% ao ano pela segunda vez e vê inflação mais alta à frente",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/banco-central-mantem-selic-em-1375-pela-segunda-vez-seguida-no-ultimo-encontro-de-2026.shtml",
+     "angulo": "Inflação projetada mais alta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Federal Reserve Raises Rates By A Quarter Point",
+     "url": "https://www.breitbart.com/economy/2026/12/09/federal-reserve-raises-rates-by-a-quarter-point/",
+     "angulo": "Alta de um quarto de ponto (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Banco Central mantém Selic em 13,75%, deixando o Brasil com a 3ª maior taxa real de juros no mundo",
+     "url": "https://www.cartacapital.com.br/economia/banco-central-mantem-selic-em-1375-deixando-o-brasil-com-a-3a-maior-taxa-real-de-juros-no-mundo/",
+     "angulo": "Ranking de juros reais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
+     "url": "https://www.brasildefato.com.br/2026/12/09/copom-mantem-juros-basicos-em-1375-ao-ano-pela-segunda-vez-seguida/",
+     "angulo": "Segunda manutenção seguida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano e indica novas altas em 2027",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/09/decisao-fed-dezembro.ghtml",
+     "angulo": "Decisão unânime e sinal de novas altas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Trump acusa Fed de tentar ‘matar’ economia dos EUA ao elevar juros",
+     "url": "https://www.cartacapital.com.br/mundo/trump-acusa-fed-de-tentar-matar-economia-dos-eua-ao-elevar-juros/",
+     "angulo": "Reação de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie » américaine",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html",
+     "angulo": "Trump denuncia vontade de 'matar a economia' (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
+     "angulo": "Críticas da indústria e dos sindicatos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Para Warsh, Fed não está ‘atrás da curva’ e inflação não está piorando",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/09/para-warsh-fed-nao-esta-atras-da-curva-e-inflacao-nao-esta-piorando.ghtml",
+     "angulo": "Coletiva de Warsh.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "BC não poderia mudar Selic com incertezas sobre câmbio, escala 5x2 e reforma tributária, dizem economistas",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/bc-nao-poderia-mudar-selic-com-incertezas-sobre-cambio-escala-5x2-e-reforma-tributaria-dizem-economistas.shtml",
+     "angulo": "Economistas veem decisão adequada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Trump chamou juros altos de injustos (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Força Sindical critica manutenção da Selic em 13,75% e acusa Copom de sabotar a economia brasileira",
+     "url": "https://www.brasil247.com/economia/forca-sindical-critica-manutencao-da-selic-em-1375-e-acusa-copom-de-sabotar-a-economia-brasileira/",
+     "angulo": "Centrais acusam o Copom de sabotar a economia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "senado-aprova-regulacao-do-streaming-com-cota-e-taxa-de-ate-3",
+   "editoria": "Cultura",
+   "escopo": "brasil",
+   "titulo": "Senado aprova regulação do streaming com cota de conteúdo nacional e contribuição de até 3%",
+   "lide": "O projeto, que vai à sanção presidencial, obriga plataformas como Netflix e Prime Video a manter um percentual mínimo de produções brasileiras e a pagar a Condecine sobre o faturamento no país. O setor audiovisual se dividiu sobre o texto.",
+   "fatos": [
+    {
+     "texto": "O Senado aprovou na quarta-feira (9) o projeto que regulamenta as plataformas de streaming; o texto segue para sanção.",
+     "base": "4 fontes independentes (g1, Folha, Brasil 247, Valor)"
+    },
+    {
+     "texto": "As plataformas pagarão Condecine de até 3% sobre o faturamento no Brasil.",
+     "base": "4 fontes independentes (g1, CartaCapital, CNN Brasil, Brasil 247)"
+    },
+    {
+     "texto": "O texto exige cota mínima de 10% de obras brasileiras nos catálogos.",
+     "base": "2 fontes independentes (CNN Brasil, SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Plataformas de compartilhamento de vídeos, como o YouTube, terão contribuição de até 0,8%.",
+     "quem": "CNN Brasil"
+    },
+    {
+     "texto": "Empresas que descumprirem as regras poderão ser multadas de R$ 10 mil a R$ 50 milhões por infração.",
+     "quem": "Exame"
+    },
+    {
+     "texto": "A regulação divide o setor audiovisual.",
+     "quem": "O Antagonista"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Plataformas terão de destinar 3% da receita ao fomento",
+     "rotulo": "Falta contexto",
+     "explicacao": "O Antagonista fala em 3% fixos; g1, CartaCapital e CNN Brasil descrevem uma alíquota de até 3%, ou seja, um teto.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Senado aprova regulação do streaming com cota de conteúdo nacional e contribuição de até 3% das plataformas",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
+     "angulo": "Cota nacional e contribuição; vai à sanção.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Aprovada no Senado, regulação do streaming divide setor audiovisual",
+     "url": "https://oantagonista.com.br/brasil/aprovada-no-senado-regulacao-do-streaming-divide-setor-audiovisual/",
+     "angulo": "Divergência no setor.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Senado aprova projeto que regula as plataformas de streaming",
+     "url": "https://www.cartacapital.com.br/politica/senado-aprova-projeto-que-regula-as-plataformas-de-streaming/",
+     "angulo": "Taxa anual de até 3%.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Senado aprova projeto que regulamenta e tributa plataformas de streaming",
+     "url": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-regulamenta-e-tributa-plataformas-de-streaming/",
+     "angulo": "Cota de 10% e alíquota menor para YouTube.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Senado aprova regulação do streaming com cota nacional e taxa de até 3%",
+     "url": "https://www.brasil247.com/cultura/senado-aprova-regulacao-do-streaming-com-cota-nacional-e-taxa-de-ate-3/",
+     "angulo": "Exigência gradual de catálogo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Senado aprova regulamentação de streaming",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/senado-aprova-regulamentacao-de-streaming-1",
+     "angulo": "Fim da janela de cinema.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Senado aprova PL de regulação das plataformas de streaming no país",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/senado-aprova-pl-de-regulacao-das-plataformas-de-streaming-no-pais.shtml",
+     "angulo": "Relato da aprovação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Senado aprova regulação do streaming; veja o que muda",
+     "url": "https://exame.com/brasil/senado-aprova-regulacao-do-streaming-veja-o-que-muda/",
+     "angulo": "Multas de até R$ 50 milhões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Senado aprova regulamentação do streaming no Brasil",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/09/senado-aprova-regulamentacao-do-streaming-no-brasil.ghtml",
+     "angulo": "Condecine e cotas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Senado aprova projeto que regulamenta streaming; texto prevê cota de conteúdo brasileiro nas plataformas",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/09/senado-aprova-em-votacao-simbolica-projeto-que-regulamenta-plataformas-de-streaming.ghtml",
+     "angulo": "Votação simbólica.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Senado aprova taxação do streaming e cota para produções nacionais",
+     "url": "https://www.diariodocentrodomundo.com.br/senado-aprova-taxa-streaming-cota-obras-brasileiras/",
+     "angulo": "Taxação e cota nacional.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "rubio-chama-zelensky-de-ingrato-e-putin-promete-tomar-zaporizhzhia",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Rubio chama Zelensky de 'ingrato', e Putin promete tomar toda a região de Zaporizhzhia",
+   "lide": "O secretário de Estado americano respondeu a críticas do presidente ucraniano ao governo Trump e minimizou a chance de um acordo de paz rápido. Em Moscou, Putin disse esperar conquistar Zaporizhzhia e o restante de Donetsk.",
+   "fatos": [
+    {
+     "texto": "Marco Rubio chamou Volodimir Zelensky de 'ingrato' depois de o ucraniano criticar o apoio do governo Trump.",
+     "base": "4 fontes independentes (BBC, Al Jazeera, Financial Times, Gazeta do Povo)"
+    },
+    {
+     "texto": "Vladimir Putin disse que espera que a Rússia tome toda a região de Zaporizhzhia e que a conquista do restante de Donetsk segue como prioridade.",
+     "base": "3 fontes independentes (Estadão, g1, Fox News)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Zelensky havia acusado o governo Trump de não querer que a Ucrânia vença a guerra.",
+     "quem": "BBC"
+    },
+    {
+     "texto": "Rubio pôs em dúvida um fim rápido da guerra dias depois de o diretor do FBI visitar Moscou.",
+     "quem": "Financial Times"
+    },
+    {
+     "texto": "O comando militar ucraniano zombou do general russo por 'fingir' vitórias.",
+     "quem": "Fox News"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "bbc",
+     "titulo": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Críticas de Zelensky ao apoio americano (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Rubio rebate Zelensky e cobra gratidão por ajuda dos EUA à Ucrânia",
+     "url": "https://www.gazetadopovo.com.br/mundo/rubio-rebate-zelensky-e-cobra-gratidao-por-ajuda-dos-eua-a-ucrania/",
+     "angulo": "Envio de munições e defesas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+     "angulo": "Cobrança de gratidão (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Putin afirma que Rússia tomará regiões de Zaporizhzhia e Donetsk, na Ucrânia",
+     "url": "https://www.estadao.com.br/internacional/putin-afirma-que-russia-tomara-regioes-de-zaporizhzhia-e-donetsk-na-ucrania-npr/",
+     "angulo": "Objetivos territoriais de Putin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
+     "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+     "angulo": "Dúvidas sobre acordo de paz (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Russia says forces poised to storm major Ukrainian city as Kyiv mocks 'fake' war claims",
+     "url": "https://www.foxnews.com/world/russia-forces-poised-storm-major-ukrainian-city-kyiv-mocks-fake-war-claims",
+     "angulo": "Rússia ameaça grande cidade; Kiev zomba (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Rússia diz se preparar para invadir Zaporizhzhia, e Putin promete tomar regiões ucranianas",
+     "url": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/09/russia-se-prepara-invadir-zaporizhzhia-putin-promete-tomar-zaporizhzhia-donetsk.ghtml",
+     "angulo": "Plano russo para Zaporizhzhia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Marco Rubio defendió la política exterior de Trump: tildó a Zelenski de \"desagradecido\" y le marcó la cancha a María Corina Machado",
+     "url": "https://www.clarin.com/mundo/marco-rubio-defendio-politica-exterior-trump-tildo-zelensky-desagradecido-marco-cancha-maria-corina-machado_0_8cRNKRhLKl.html",
+     "angulo": "Rubio também fala de Venezuela e Espanha (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Zelensky eleva críticas a Trump e diz que EUA não querem que Ucrânia vença a guerra",
+     "url": "https://www.brasil247.com/mundo/zelensky-eleva-criticas-a-trump-e-diz-que-eua-nao-querem-que-ucrania-venca-a-guerra/",
+     "angulo": "Zelensky diz que EUA não querem vitória ucraniana.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+     "angulo": "Europa desconfia da tese de Trump (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "senado-aprova-cbs-de-10-5-em-2027-abaixo-dos-11-3-do-tcu",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Senado aprova alíquota de 10,5% para a CBS em 2027, abaixo dos 11,3% calculados pelo TCU",
+   "lide": "O novo tributo federal sobre o consumo, criado pela reforma tributária, substitui PIS, Cofins e parte do IPI a partir de 2027. A alíquota foi fechada em acordo do relator Eduardo Braga com a equipe econômica e aprovada em votação simbólica.",
+   "fatos": [
+    {
+     "texto": "O plenário do Senado aprovou na quarta-feira (9) a alíquota de referência de 10,5% para a CBS em 2027.",
+     "base": "4 fontes independentes (Folha, Exame, Agência Brasil, CartaCapital)"
+    },
+    {
+     "texto": "A alíquota é menor que os 11,3% calculados pelo TCU.",
+     "base": "3 fontes independentes (Folha, Gazeta do Povo, SBT)"
+    },
+    {
+     "texto": "O índice foi proposto pelo relator Eduardo Braga (MDB-AM) e aprovado antes na Comissão de Assuntos Econômicos, após acordo com a equipe econômica.",
+     "base": "3 fontes independentes (g1, SBT, Gazeta do Povo)"
+    },
+    {
+     "texto": "A CBS substitui PIS, Cofins e parte do IPI.",
+     "base": "2 fontes independentes (CartaCapital, Agência Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O texto não precisa passar pela Câmara nem de sanção presidencial.",
+     "quem": "Exame"
+    },
+    {
+     "texto": "A mudança teve como base a revisão do hiato de conformidade e dos anos-base.",
+     "quem": "Jota"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Senado aprova alíquota de 10,5% para a CBS da reforma tributária em 2027",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-aliquota-de-105-para-a-cbs-da-reforma-tributaria-em-2027.shtml",
+     "angulo": "Abaixo dos 11,3% do TCU.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Governo e Senado fecham acordo para fixar CBS em 10,5%, menor que o indicado pelo TCU",
+     "url": "https://www.gazetadopovo.com.br/republica/governo-senado-fecham-acordo-fixar-cbs-10-5/",
+     "angulo": "Prazo até 15 de dezembro para valer em 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+     "url": "https://www.cartacapital.com.br/politica/reforma-tributaria-senado-aprova-cbs-de-105-para-2027/",
+     "angulo": "Substitui PIS, Cofins e parte do IPI.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Reforma tributária: Senado aprova alíquota de 10,5% da CBS",
+     "url": "https://exame.com/economia/reforma-tributaria-senado-aprova-aliquota-de-105-da-cbs/",
+     "angulo": "Sem passar pela Câmara nem por sanção.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Senado aprova relatório que fixa alíquota de 10,5% para CBS",
+     "url": "https://www.brasil247.com/economia/senado-aprova-relatorio-que-fixa-aliquota-de-105-para-cbs/",
+     "angulo": "Relatório aprovado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Comissão do Senado aprova CBS de 10,5% após acordo com Durigan e Trabuco",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/comissao-do-senado-aprova-cbs-de-10-5-apos-acordo-com-durigan-e-trabuco",
+     "angulo": "Acordo com a equipe econômica.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Comissão do Senado aprova alíquota de 10,5% para a CBS, contribuição criada pela reforma tributária",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml",
+     "angulo": "Aprovação na CAE.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+     "angulo": "Votação simbólica no plenário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "CAE do Senado aprova alíquota proposta por Braga de 10,5% para a CBS em 2027",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/senador-eduardo-braga-propoe-aliquota-de-105-para-a-cbs-em-relatorio",
+     "angulo": "Base técnica da mudança.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Reforma tributária: senado aprova CBS de 10,5% para 2027",
+     "url": "https://www.brasildefato.com.br/2026/12/09/reforma-tributaria-senado-aprova-cbs-de-105-para-2027/",
+     "angulo": "Aprovação no plenário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "ira-fecha-reparticoes-e-empresas-para-economizar-combustivel",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Irã fecha repartições, escolas e bancos por um dia para economizar combustível em meio à guerra",
+   "lide": "O governo decretou feriado nacional na quarta-feira (9) para enfrentar a escassez de energia, agravada pelo bloqueio americano e por ataques à infraestrutura de gás, e um surto de gripe. Teerã acusa os EUA de 'punição coletiva'.",
+   "fatos": [
+    {
+     "texto": "O Irã decretou feriado nacional na quarta-feira (9) e fechou repartições públicas, escolas e bancos para economizar combustível.",
+     "base": "4 fontes independentes (g1, Folha, The Guardian, Euronews)"
+    },
+    {
+     "texto": "A medida também foi justificada por um surto de gripe.",
+     "base": "3 fontes independentes (Folha, BBC, New York Times)"
+    },
+    {
+     "texto": "O país está sob bloqueio naval e econômico dos Estados Unidos.",
+     "base": "2 fontes independentes (Folha, g1)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Os iranianos preferem paralisar a economia a capitular aos termos dos EUA.",
+     "quem": "Ali Vaez, do Crisis Group, à AFP"
+    },
+    {
+     "texto": "O inverno será pior por causa dos ataques americanos à infraestrutura de gás.",
+     "quem": "Líderes iranianos, segundo a BBC"
+    },
+    {
+     "texto": "Os EUA impõem uma 'punição coletiva' aos iranianos.",
+     "quem": "Governo do Irã, segundo o g1"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Irã fecha prédios públicos por escassez de combustível provocada pela guerra; Teerã acusa EUA de 'punição coletiva'",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/09/ira-fecha-predios-publicos-para-economizar-combustivel-escassez-bloqueio-eua-guerra.ghtml",
+     "angulo": "Teerã acusa EUA de punição coletiva.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Irã decreta feriado nacional para conter surto de gripe e economizar combustível durante a guerra",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ira-decreta-feriado-nacional-para-conter-surto-de-gripe-e-economizar-combustivel-durante-a-guerra.shtml",
+     "angulo": "Gripe e falta de combustível.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+     "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+     "angulo": "Falta de capacidade de refino (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Iran in public shutdown over flu outbreak and gas shortages",
+     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Ataques à infraestrutura de gás (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+     "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
+     "angulo": "EUA celebram efeito do bloqueio (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Tehran residents react as Iran shuts schools and banks to save fuel",
+     "url": "https://www.euronews.com/2026/12/09/tehran-residents-react-as-iran-shuts-schools-and-banks-to-save-fuel",
+     "angulo": "Reação de moradores (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+     "angulo": "Desafios do inverno (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "Iran declares public holiday to save gas and thwart flu outbreak",
+     "url": "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/",
+     "angulo": "Feriado contra falta de gás e gripe (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Iran : un jour férié décrété pour économiser l’énergie ; les administrations, écoles et commerces fermés",
+     "url": "https://www.lemonde.fr/international/article/2026/12/09/iran-un-jour-ferie-decrete-pour-economiser-l-energie-les-administrations-ecoles-et-commerces-fermes_6819771_3210.html",
+     "angulo": "Feriado para economizar energia (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-reduz-salario-de-huang-a-us-1-e-alerta-para-multas",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Nvidia reduz salário de Jensen Huang a US$ 1 e alerta para multas e investigações após escândalo",
+   "lide": "No relatório trimestral entregue com atraso, a empresa informou que o CEO receberá salário simbólico até 2028, revelou uma intimação de grande júri ligada à Megaspeed e alertou para possíveis multas relevantes, inclusive em Taiwan.",
+   "continua": {
+    "data": "2026-12-09",
+    "id": "eua-acusam-executivo-chines-de-desviar-chips-da-nvidia-para-china",
+    "titulo": "EUA acusam executivo chinês de desviar chips da Nvidia para a China em nome da Megaspeed"
+   },
+   "fatos": [
+    {
+     "texto": "A Nvidia entregou na quarta-feira (9) o relatório trimestral 10-Q que estava atrasado.",
+     "base": "3 fontes independentes (Axios, Folha, Exame)"
+    },
+    {
+     "texto": "Jensen Huang terá salário-base de US$ 1 por ano e não receberá bônus nem ações até o ano fiscal de 2028.",
+     "base": "4 fontes independentes (g1, Valor, Estadão, AFP)"
+    },
+    {
+     "texto": "A empresa alertou para o risco de multas relevantes ligadas a um cliente e a Taiwan.",
+     "base": "3 fontes independentes (Exame, Al Jazeera, BBC)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Nvidia revelou ter recebido uma intimação de grande júri relacionada à Megaspeed.",
+     "quem": "Folha, com base no relatório da empresa"
+    },
+    {
+     "texto": "Huang abriu mão de US$ 189 milhões em ações ao renunciar no mês passado, antes de voltar ao cargo.",
+     "quem": "Estadão e O Globo"
+    },
+    {
+     "texto": "Um 'Jensen danificado' ainda é melhor para a Nvidia do que a alternativa.",
+     "quem": "Analista Dan Ives, ao Breitbart"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Nvidia reduz salário de Jensen Huang a US$ 1 após escândalo de traições",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/nvidia-reduz-salario-de-jensen-huang-a-us-1-apos-escandalo-de-traicoes.shtml",
+     "angulo": "Intimação de grande júri sobre a Megaspeed.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Top Analyst Dan Ives: 'Damaged Jensen' Is Better for Nvidia 'Than the Alternative'",
+     "url": "https://www.breitbart.com/tech/2026/12/09/top-analyst-dan-ives-damaged-jensen-is-better-for-nvidia-than-the-alternative/",
+     "angulo": "Analista defende manter Huang (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+     "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+     "angulo": "Riscos de multas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Nvidia vê risco de multa em Taiwan e reduz salário-base de Jensen Huang a US$ 1",
+     "url": "https://exame.com/inteligencia-artificial/nvidia-ve-risco-de-multa-em-taiwan-e-reduz-salario-base-de-jensen-huang-a-us-1/",
+     "angulo": "Entregas sob revisão de um único cliente.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Nvidia just filed its delayed quarterly financial report",
+     "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+     "angulo": "Relatório entregue perto do prazo (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml",
+     "angulo": "Salário simbólico até 2028.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "CEO da Nvidia, Jensen Huang aceita salário anual de US$ 1 e renuncia a milhões de dólares em ações",
+     "url": "https://www.estadao.com.br/economia/ceo-nvidia-jensen-huang-aceita-salario-anual-us-1-npr/",
+     "angulo": "US$ 189 milhões em ações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
+     "url": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html",
+     "angulo": "Salário de 1 dólar (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
+     "angulo": "Divergências no governo sobre exportação de chips (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "angulo": "Investigações sobre a empresa (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+     "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties",
+     "angulo": "Riscos regulatórios e ações de acionistas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "ccj-do-senado-aprova-tornar-estupro-e-feminicidio-imprescritiveis",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "CCJ do Senado aprova tornar estupro e feminicídio crimes imprescritíveis",
+   "lide": "O projeto, aprovado por unanimidade na Comissão de Constituição e Justiça, acaba com o prazo para punir estupro, estupro de vulnerável e feminicídio. Se não houver recurso ao plenário, o texto segue direto para a Câmara.",
+   "fatos": [
+    {
+     "texto": "A CCJ do Senado aprovou na quarta-feira (9) o projeto que torna imprescritíveis os crimes de estupro, estupro de vulnerável e feminicídio.",
+     "base": "4 fontes independentes (g1, SBT, CartaCapital, IstoÉ)"
+    },
+    {
+     "texto": "Sem recurso para votação no plenário do Senado, o texto segue para a Câmara.",
+     "base": "3 fontes independentes (CartaCapital, SBT, A Tarde)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A aprovação na comissão foi unânime.",
+     "quem": "SBT"
+    },
+    {
+     "texto": "O projeto entra em rota de colisão com o STF, que passou a entender que a lista de crimes imprescritíveis na Constituição é fechada.",
+     "quem": "Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "O Senado aprovou a imprescritibilidade de estupro e feminicídio",
+     "rotulo": "Falta contexto",
+     "explicacao": "Títulos do g1, da CartaCapital e da IstoÉ dizem 'Senado aprova', mas a votação foi na CCJ; o plenário ainda pode ser chamado a votar e a Câmara precisa aprovar.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml",
+     "angulo": "Detalhes do projeto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "CCJ do Senado aprova fim da prescrição para estupro e feminicídio e entra em rota de colisão com o STF",
+     "url": "https://www.gazetadopovo.com.br/republica/ccj-do-senado-aprova-fim-da-prescricao-para-estupro-e-feminicidio-e-entra-em-rota-de-colisao-com-stf/",
+     "angulo": "Choque com entendimento do STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
+     "url": "https://www.cartacapital.com.br/politica/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis/",
+     "angulo": "Caminho até a Câmara.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Comissão do Senado aprova tornar estupro e feminicídio imprescritíveis",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/comissao-do-senado-aprova-tornar-estupro-e-feminicidio-imprescritiveis",
+     "angulo": "Aprovação unânime.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Senado aprova projeto que torna estupro e feminicídio imprescritíveis",
+     "url": "https://istoe.com.br/senado-aprova-estupro-feminicidio-imprescritiveis",
+     "angulo": "Objetivo de evitar a prescrição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Estupro e feminicídio podem se tornar crimes imprescritíveis no Brasil",
+     "url": "https://atarde.com.br/politica/estupro-e-feminicidio-podem-se-tornar-crimes-imprescritiveis-no-brasil-1412155",
+     "angulo": "Próximos passos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "presidente-da-colombia-diz-que-helicoptero-foi-alvo-de-atentado",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Presidente da Colômbia diz que seu helicóptero foi alvo de atentado com drone; uma pessoa morreu",
+   "lide": "Abelardo de la Espriella afirmou que um drone explosivo lançado em Pasto, no sudoeste do país, era dirigido contra sua aeronave; o artefato caiu perto do heliporto, matou uma mulher e feriu gravemente outra pessoa. No mesmo dia, um bombardeio militar matou dez suspeitos do Clã do Golfo.",
+   "fatos": [
+    {
+     "texto": "O presidente Abelardo de la Espriella disse que um drone explosivo lançado em Pasto, na quarta-feira (9), tinha como alvo seu helicóptero.",
+     "base": "4 fontes independentes (g1, Valor, Estadão, Fox News)"
+    },
+    {
+     "texto": "O explosivo não atingiu a aeronave, matou uma mulher e deixou outra pessoa em estado crítico.",
+     "base": "3 fontes independentes (Estadão, Exame, Fox News)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Um bombardeio militar matou ao menos dez suspeitos de integrar o Clã do Golfo.",
+     "quem": "g1, com base nas Forças Armadas colombianas"
+    },
+    {
+     "texto": "O governo atribui o ataque a dissidências das Farc.",
+     "quem": "Exame"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Presidente da Colômbia diz que seu helicóptero foi alvo de atentado; uma pessoa morreu",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/09/helicoptero-de-presidente-da-colombia-e-alvo-de-atentado-uma-pessoa-morreu.ghtml",
+     "angulo": "Comunicado do presidente.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Colombian president survives suspected assassination attempt as drone strike kills one",
+     "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+     "angulo": "Suposta tentativa de assassinato (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Presidente da Colômbia diz que um atentado contra seu helicóptero deixou um morto",
+     "url": "https://www.estadao.com.br/internacional/presidente-colombia-atentado-contra-helicoptero-npr/",
+     "angulo": "Drone não atingiu a aeronave.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Presidente da Colômbia diz que seu helicóptero foi alvo de ataque com drone",
+     "url": "https://exame.com/mundo/presidente-da-colombia-diz-que-seu-helicoptero-foi-alvo-de-ataque-com-drone/",
+     "angulo": "Suspeita recai sobre dissidências das Farc.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Espriella diz que seria o alvo de atentado no sul da Colômbia",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/09/espriella-diz-que-atentado-no-sul-da-colmbia-teria-sido-dirigido-contra-ele.ghtml",
+     "angulo": "Atentado em Pasto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Bombardeio militar mata 10 suspeitos de integrar grupo criminoso na Colômbia",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/09/bombardeio-militar-mata-10-suspeitos-de-integrar-grupo-criminoso-na-colombia.ghtml",
+     "angulo": "Ofensiva contra o Clã do Golfo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Colombia president says his helicopter targeted in drone attack",
+     "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+     "angulo": "Relato do ataque (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Colombia’s president says drone missed him but killed a woman",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+     "angulo": "Drone errou o alvo e matou uma mulher (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Abelardo de la Espriella denuncia un fallido atentado en su contra",
+     "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html",
+     "angulo": "Atentado fracassado (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Colombie : après une attaque qui a fait un mort, le président Abelardo de la Espriella dénonce un « attentat » contre sa personne",
+     "url": "https://www.lemonde.fr/international/article/2026/12/10/colombie-le-president-abelardo-de-la-espriella-denonce-un-attentat-dirige-contre-son-helicoptere-qui-a-fait-un-mort_6819949_3210.html",
+     "angulo": "Presidente denuncia atentado (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-09"
+    }
+   ]
+  }
+ ]
+}

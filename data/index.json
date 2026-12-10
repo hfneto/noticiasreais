@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-09T08:57:26+00:00",
+ "atualizado_em": "2026-12-10T08:57:30+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-10",
+   "arquivo": "data/edicoes/2026-12-10.json",
+   "historias": 9,
+   "gerado_em": "2026-12-10T05:57:29-03:00",
+   "manchete": "Delegados da PF enviam ao STF relatórios que veem indícios contra Moraes, Toffoli e Kassio no caso Master"
+  },
   {
    "data": "2026-12-09",
    "arquivo": "data/edicoes/2026-12-09.json",
