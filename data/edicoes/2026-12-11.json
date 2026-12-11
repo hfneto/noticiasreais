@@ -1,0 +1,1446 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-11",
+ "gerado_em": "2026-12-11T05:59:40-03:00",
+ "historias": [
+  {
+   "id": "camara-aprova-em-1-turno-pec-do-ajuste-que-retoma-doacao-de-empresas",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Câmara aprova em 1º turno PEC do ajuste fiscal, que reabre doação de empresas a campanhas",
+   "lide": "Horas depois de o Senado aprovar a PEC em dois turnos, a Câmara aprovou o texto-base por 356 a 116; destaques e segundo turno ficam para esta sexta (11). A versão do Senado reduziu a economia prevista e incluiu a volta do financiamento empresarial de campanhas, proibido pelo STF desde 2015.",
+   "contexto": "A PEC cria gatilhos que cortam despesas quando a dívida pública cresce em relação ao PIB. É uma das peças do pacote fiscal apresentado pelo governo na semana passada.",
+   "fatos": [
+    {
+     "texto": "A Câmara aprovou na noite de quinta-feira (10) o texto-base da PEC do ajuste fiscal em primeiro turno, por 356 votos a 116.",
+     "base": "3 fontes independentes (g1, Folha, Estadão)"
+    },
+    {
+     "texto": "Os destaques e a votação em segundo turno ficaram para sexta-feira (11).",
+     "base": "Agência Câmara e 2 fontes independentes (g1, CNN Brasil)"
+    },
+    {
+     "texto": "O Senado aprovou a PEC em dois turnos na mesma quinta-feira, com mudanças no texto.",
+     "base": "3 fontes independentes (Folha, O Globo, Brasil de Fato)"
+    },
+    {
+     "texto": "Se a dívida crescer em relação ao PIB, o texto corta 10% das emendas parlamentares e 30% do fundo eleitoral e das despesas de custeio.",
+     "base": "3 fontes independentes (Brasil de Fato, CNN Brasil, Estadão)"
+    },
+    {
+     "texto": "O texto abre caminho para a volta das doações de empresas a campanhas eleitorais, proibidas pelo STF em 2015.",
+     "base": "3 fontes independentes (Folha, O Globo, Estadão)"
+    },
+    {
+     "texto": "A estimativa de economia caiu de cerca de R$ 78 bilhões para cerca de R$ 70 bilhões por ano depois das mudanças no Senado.",
+     "base": "2 fontes independentes (Folha, InfoMoney)"
+    },
+    {
+     "texto": "O presidente da Câmara, Hugo Motta, anunciou acordo para retirar da PEC o limite a repasses a estados e municípios.",
+     "base": "Agência Câmara e SBT News"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A inclusão do financiamento empresarial foi pedida por Davi Alcolumbre como contrapartida ao corte no fundo eleitoral.",
+     "quem": "O Globo"
+    },
+    {
+     "texto": "Nem o PT nem o Planalto foram informados da inclusão do financiamento privado na PEC.",
+     "quem": "Edinho Silva, presidente do PT, segundo o SBT News"
+    },
+    {
+     "texto": "A condução de Camilo Santana como relator acendeu um alerta sobre sua ida para a Casa Civil.",
+     "quem": "Ala do governo ouvida pela Folha"
+    },
+    {
+     "texto": "A PEC deveria acabar com o fundo eleitoral em vez de remendá-lo com doações de empresas.",
+     "quem": "Fernando Schüler, colunista do Estadão"
+    },
+    {
+     "texto": "O voto de parlamentares do PL a favor do pacote indica que o quarto mandato de Lula terá vida mais fácil no Congresso.",
+     "quem": "Murilo Hidalgo, diretor do Paraná Pesquisas, à Veja"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A PEC vai economizar cerca de R$ 78 bilhões por ano",
+     "rotulo": "Falta contexto",
+     "explicacao": "Era a estimativa do texto original do governo. Folha e InfoMoney dizem que, depois das mudanças do Senado, a economia caiu para cerca de R$ 70 bilhões.",
+     "onde_circula": "Brasil 247, Agência Câmara",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Aprovação por larga margem nas duas Casas, com corte de emendas e de fundo eleitoral como sinal de responsabilidade fiscal.",
+    "oposicao": "Deputados do PL contrários dizem que o Congresso virou 'puxadinho do Executivo' e criticam o vaivém de jabutis no texto."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-08",
+    "id": "governo-apresenta-pacote-fiscal-de-r-100-bi-com-gatilho-de-gastos",
+    "titulo": "Governo apresenta pacote fiscal de R$ 100 bi com trava de gastos, corte de emendas e mais imposto para bancos"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
+     "angulo": "Placar e calendário dos destaques.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Câmara aprova em primeiro turno PEC de ajuste fiscal do governo Lula",
+     "url": "https://jovempan.com.br/politica/camara-aprova-em-primeiro-turno-pec-de-ajuste-fiscal-do-governo-lula/",
+     "angulo": "Próxima rodada de votação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Câmara aprova texto-base de PEC do ajuste em 1º turno, e economia de despesas cai de R$ 78 bi para R$ 70 bi ao ano",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml",
+     "angulo": "Destaca a queda da economia prevista, de R$ 78 bi para R$ 70 bi.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Deputados aprovam em 1º turno o texto-base da PEC do ajuste fiscal",
+     "url": "https://www.brasil247.com/economia/deputados-aprovam-texto-base-da-pec-do-ajuste-fiscal/",
+     "angulo": "Usa a estimativa original de R$ 78 bi por ano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Senado aprova PEC do ajuste fiscal que abre caminho para retomada do financiamento empresarial de campanhas",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-que-abre-caminho-para-retomada-do-financiamento-empresarial-de-campanhas.ghtml",
+     "angulo": "Origem do financiamento empresarial: pedido de Alcolumbre.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Pacote fiscal vira vale-tudo no Congresso: veja o que entrou e o que já saiu da proposta",
+     "url": "https://www.gazetadopovo.com.br/economia/pacote-fiscal-pl-pec-camara-senado/",
+     "angulo": "Lista o que entrou e saiu: vapes, 5x2, doações de empresas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Presidente do PT expõe irritação com Camilo sobre financiamento privado",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/presidente-do-pt-expoe-irritacao-com-camilo-sobre-financiamento-privado",
+     "angulo": "Racha no PT sobre o financiamento privado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Ajuste fiscal é apenas uma ‘peça do tabuleiro’ na relação de Lula e Congresso, analisa cientista político",
+     "url": "https://www.brasildefato.com.br/2026/12/10/ajuste-fiscal-e-apenas-uma-peca-do-tabuleiro-na-relacao-de-lula-e-congresso-analisa-cientista-politico/",
+     "angulo": "Cientista político vê a PEC como parte da relação Lula-Congresso.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "PEC não deveria fazer remendo, mas acabar de vez com o fundão eleitoral",
+     "url": "https://www.estadao.com.br/politica/fernando-schuler/pec-nao-deveria-fazer-remendo-mas-acabar-de-vez-com-o-fundao-eleitoral/",
+     "angulo": "Colunista defende o fim do fundão eleitoral.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Congresso é ‘puxadinho do Executivo’, diz deputado do PL",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/congresso-e-puxadinho-do-executivo-diz-deputado-do-pl",
+     "angulo": "Deputado do PL anuncia voto contra e critica lideranças.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Presidente do PT contraria Lula sobre financiamento privado em campanhas",
+     "url": "https://www.diariodocentrodomundo.com.br/presidente-do-pt-contraria-lula-sobre-financiamento-privado-em-campanhas/",
+     "angulo": "Edinho Silva quer rever posição do PT sobre regras eleitorais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "agenciacamara",
+     "titulo": "PEC do ajuste fiscal: Motta anuncia acordo para retirar limite a repasses aos estados",
+     "url": "https://www.camara.leg.br/noticias/1328515-pec-do-ajuste-fiscal-motta-anuncia-acordo-para-retirar-limite-a-repasses-aos-estados",
+     "angulo": "Acordo para tirar trava a repasses a estados.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "congresso-aprova-taxa-de-5-sobre-big-techs-e-alta-de-imposto-de-bancos",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Congresso aprova taxa de 5% sobre big techs e alta de imposto dos bancos; texto vai à sanção",
+   "lide": "A Câmara aprovou na madrugada desta sexta (11) as mudanças do Senado ao projeto de arrecadação do pacote fiscal, que segue para sanção de Lula. O texto cria contribuição sobre a receita de grandes plataformas digitais, eleva a CSLL dos bancos e cobra Imposto de Renda de títulos hoje isentos.",
+   "fatos": [
+    {
+     "texto": "O Senado aprovou o projeto (PL 6.155/2026) na quinta-feira (10) por 47 votos a 25; como houve mudanças, o texto voltou à Câmara.",
+     "base": "Agência Senado e g1"
+    },
+    {
+     "texto": "A Câmara aprovou o texto na madrugada de sexta-feira (11), e ele segue para sanção presidencial.",
+     "base": "4 fontes independentes (Estadão, CNN Brasil, Revista Oeste, CartaCapital)"
+    },
+    {
+     "texto": "O projeto cria contribuição de 5% sobre a receita de grandes plataformas digitais e eleva a CSLL dos bancos.",
+     "base": "3 fontes independentes (Veja, Brasil 247, SBT News)"
+    },
+    {
+     "texto": "O texto cobra Imposto de Renda sobre rendimentos de títulos de renda fixa hoje isentos para pessoas físicas, como LCI e LCA.",
+     "base": "3 fontes independentes (Estadão, O Globo, Gazeta do Povo)"
+    },
+    {
+     "texto": "O projeto reduz os repasses ao Sistema S.",
+     "base": "2 fontes independentes (SBT News, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Com a versão final, o governo arrecadará R$ 18 bilhões em 2027 e R$ 76,2 bilhões até 2030.",
+     "quem": "g1"
+    },
+    {
+     "texto": "O relator na Câmara, Cláudio Cajado (PP-BA), rejeitou duas mudanças feitas pelo senador Renan Filho.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "A aprovação é uma vitória parcial do governo, que quer as medidas valendo no Orçamento de 2027.",
+     "quem": "Jovem Pan"
+    },
+    {
+     "texto": "A taxa sobre big techs foi formulada na Secom e destina dinheiro a empresas de jornalismo sem definir critérios de distribuição.",
+     "quem": "Estadão"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "O imposto sobre big techs vai financiar veículos de comunicação escolhidos pelo próprio governo",
+     "rotulo": "Falta contexto",
+     "explicacao": "O Estadão relata que a proposta destina recursos a empresas de jornalismo, mas sem definir como o dinheiro será distribuído nem quem será beneficiado; que o governo escolherá os veículos é uma inferência.",
+     "onde_circula": "Gazeta do Povo",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Medidas de justiça tributária que cobram de bancos, plataformas e investimentos isentos em vez de cortar direitos sociais.",
+    "oposicao": "Aumento de impostos sobre investimentos e empresas, com dinheiro de big techs que pode bancar imprensa alinhada."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-08",
+    "id": "governo-apresenta-pacote-fiscal-de-r-100-bi-com-gatilho-de-gastos",
+    "titulo": "Governo apresenta pacote fiscal de R$ 100 bi com trava de gastos, corte de emendas e mais imposto para bancos"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Câmara aprova projeto que taxa big techs, bancos e títulos hoje isentos; texto vai à sanção",
+     "url": "https://www.estadao.com.br/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao/",
+     "angulo": "Relator rejeitou duas mudanças do Senado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Câmara aprova projeto do ajuste fiscal que taxa big techs e aumenta tributo de bancos",
+     "url": "https://www.cartacapital.com.br/politica/camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos/",
+     "angulo": "Aval final e ida à sanção.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Câmara valida mudanças feitas pelo Senado no PL do ajuste fiscal",
+     "url": "https://jovempan.com.br/politica/camara-valida-mudancas-feitas-pelo-senado-no-pl-do-ajuste-fiscal/",
+     "angulo": "Vitória parcial do governo, de olho no Orçamento 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Após mudanças no Senado, Câmara aprova taxação das big techs com receita de R$ 18 bilhões para o governo",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml",
+     "angulo": "Projeção de arrecadação: R$ 18 bi em 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Ajuste fiscal que taxa bancos e big techs passa com larga margem no Congresso e segue para sanção presidencial",
+     "url": "https://www.brasil247.com/brasilia/ajuste-fiscal-que-taxa-bancos-e-big-techs-passa-com-larga-margem-no-congresso-e-segue-para-sancao-presidencial/",
+     "angulo": "Detalha alíquotas: 5% para plataformas, CSLL de 20% para 25%.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Após mudanças do Senado, Câmara aprova projeto que taxa big techs e títulos do agro",
+     "url": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
+     "angulo": "Destaca a tributação de títulos do agro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Senado aprova PL do ajuste fiscal, que volta à Câmara; veja o que mudou",
+     "url": "https://www.jota.info/legislativo/senado-aprova-pl-do-ajuste-fiscal-que-volta-a-camara-veja-o-que-mudou",
+     "angulo": "O que o Senado mudou: alívio para 'serviços essenciais' e crédito rural.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Governo Lula quer usar dinheiro de big techs para bancar imprensa alinhada",
+     "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-dinheiro-big-techs-bancar-imprensa-alinhada/",
+     "angulo": "Diz que a taxa vai bancar imprensa escolhida pelo governo.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Nova taxa sobre big techs proposta pelo governo foi formulada pela Secom e tem digital de Pimenta",
+     "url": "https://www.estadao.com.br/economia/nova-taxa-sobre-big-techs-proposta-pelo-governo-foi-formulada-pela-secom-e-tem-digital-de-pimenta/",
+     "angulo": "Origem da taxa na Secom e destino a empresas de jornalismo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Mercado Livre faz terrorismo por mailing após taxação das big techs",
+     "url": "https://www.diariodocentrodomundo.com.br/mercado-livre-faz-terrorismo-por-mailing-apos-taxacao-das-big-techs/",
+     "angulo": "Critica campanha do Mercado Livre contra a taxa.",
+     "tipo": "opiniao",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "O que muda no LCI e LCA com a aprovação de cobrança de Imposto de Renda sobre esses títulos? Entenda",
+     "url": "https://oglobo.globo.com/economia/financas/noticia/2026/12/10/o-que-muda-no-lci-e-lca-com-a-aprovacao-de-cobranca-de-imposto-de-renda-sobre-esses-titulos-entenda.ghtml",
+     "angulo": "Explica o IR de 5% sobre títulos hoje isentos.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "agenciasenado",
+     "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+     "angulo": "Placar no Senado: 47 a 25.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-vence-voto-no-knesset-e-tira-netanyahu-do-poder-em-israel",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Eisenkot vence voto no Parlamento e substitui Netanyahu como premiê de Israel",
+   "lide": "O ex-chefe do Exército Gadi Eisenkot teve o governo aprovado no Knesset por 58 a 50 e assumiu à frente de uma coalizão minoritária que depende de partidos árabes. Netanyahu, que governou Israel por cerca de 19 anos em três períodos, vai para a oposição e promete derrubar o novo governo.",
+   "fatos": [
+    {
+     "texto": "O Knesset aprovou o governo de Gadi Eisenkot na quinta-feira (10) por 58 votos a 50, com 12 abstenções.",
+     "base": "3 fontes independentes (Gazeta do Povo, Brasil de Fato, Euronews)"
+    },
+    {
+     "texto": "Eisenkot, do partido Yashar, lidera um governo minoritário que depende do apoio parlamentar de partidos árabes.",
+     "base": "3 fontes independentes (Breitbart, El País, Brasil 247)"
+    },
+    {
+     "texto": "Netanyahu governou Israel por cerca de 19 anos, em três períodos.",
+     "base": "2 fontes independentes (BBC Brasil, Folha)"
+    },
+    {
+     "texto": "Antes da votação, Trump disse que Eisenkot será um 'excelente' primeiro-ministro; depois, os dois conversaram por telefone.",
+     "base": "3 fontes independentes (g1, Estadão, CartaCapital)"
+    },
+    {
+     "texto": "Netanyahu atacou o novo governo no Parlamento e prometeu trabalhar para derrubá-lo e voltar ao poder.",
+     "base": "3 fontes independentes (Estadão, Gazeta do Povo, Breitbart)"
+    },
+    {
+     "texto": "Eisenkot prometeu criar uma comissão para investigar o ataque do Hamas de 7 de outubro.",
+     "base": "3 fontes independentes (g1, Gazeta do Povo, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A coalizão heterogênea, da esquerda aos ultraortodoxos, terá dificuldade para se manter.",
+     "quem": "g1, Clarín e NYT"
+    },
+    {
+     "texto": "Netanyahu não está fora do jogo: responde a processo por corrupção, mas pode voltar se o governo cair.",
+     "quem": "The Guardian"
+    },
+    {
+     "texto": "A troca de premiê não muda a política israelense para Gaza e o Irã.",
+     "quem": "John Mearsheimer, cientista político, à Fórum"
+    },
+    {
+     "texto": "A Autoridade Palestina espera que Eisenkot seja um 'aliado genuíno' pela paz.",
+     "quem": "Autoridade Palestina, segundo o g1"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-09",
+    "id": "knesset-vota-quinta-governo-de-eisenkot-apos-acordo-com-ultraortodoxos",
+    "titulo": "Knesset vota na quinta governo de Eisenkot, que fecha apoio ultraortodoxo; Netanyahu convoca protesto"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Gadi Eisenkot, rival de Netanyahu, é eleito primeiro-ministro de Israel",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/10/gadi-eisenkot-rival-de-netanyahu-e-eleito-primeiro-ministro-de-israel.ghtml",
+     "angulo": "Votação e fim da era Netanyahu.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Parlamento de Israel elege Gadi Eisenkot primeiro-ministro e encerra gestão de Netanyahu",
+     "url": "https://www.gazetadopovo.com.br/mundo/parlamento-de-israel-elege-gadi-eisenkot-primeiro-ministro-e-encerra-gestao-de-netanyahu/",
+     "angulo": "Placar com 12 abstenções.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Parlamento de Israel elege Gadi Eisenkot como novo primeiro-ministro e encerra era Netanyahu, mas sem ruptura política",
+     "url": "https://www.brasildefato.com.br/2026/12/10/parlamento-de-israel-elege-gadi-eisenkot-como-novo-primeiro-ministro-e-encerra-era-netanyahu-mas-sem-ruptura-politica/",
+     "angulo": "Diz que a troca não representa ruptura política.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Gadi Eisenkot Becomes Israel's Prime Minister — Netanyahu Vows to Topple 'Evil and Dangerous' Government",
+     "url": "https://www.breitbart.com/politics/2026/12/10/gadi-eisenkot-becomes-israels-prime-minister-netanyahu-vows-to-topple-evil-and-dangerous-government/",
+     "angulo": "Destaca a dependência de partidos árabes e a promessa de Netanyahu de derrubar o governo (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Gadi Eisenkot destrona Netanyahu e se torna primeiro-ministro de Israel",
+     "url": "https://www.estadao.com.br/internacional/gadi-eisenkot-destrona-netanyahu-e-se-torna-primeiro-ministro-de-israel-npr/",
+     "angulo": "Coalizão de centro-direita e desafios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+     "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+     "angulo": "Netanyahu pode voltar se o governo cair (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Novo primeiro-ministro de Israel e Trump prometem ‘fortalecer a cooperação’",
+     "url": "https://www.cartacapital.com.br/mundo/novo-primeiro-ministro-de-israel-e-trump-prometem-fortalecer-a-cooperacao/",
+     "angulo": "Telefonema com Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Gadi Eisenkot substitui Netanyahu como primeiro-ministro de Israel após novo governo vencer votação no Parlamento",
+     "url": "https://www.bbc.com/portuguese/articles/c60mdylx9nv8o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Os 19 anos de Netanyahu no poder.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Lawmaker From Netanyahu’s Party Calls on Him to Resign",
+     "url": "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html",
+     "angulo": "Deputado do Likud pede renúncia de Netanyahu para entrar em governo de união (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Trocar Netanyahu por Eisenkot não muda nada, diz Mearsheimer",
+     "url": "https://revistaforum.com.br/blogs/o-cafezinho/trocar-netanyahu-por-eisenkot-nao-muda-nada-diz-mearsheimer/",
+     "angulo": "Mearsheimer: Eisenkot participou da guerra em Gaza.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Netanyahu diz que coalizão de Eisenkot não duraria “uma semana” sem apoio de deputados árabes",
+     "url": "https://www.gazetadopovo.com.br/mundo/netanyahu-diz-que-coalizao-de-eisenkot-nao-duraria-uma-semana-sem-apoio-de-deputados-arabes/",
+     "angulo": "Ataques de Netanyahu aos partidos árabes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
+     "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
+     "angulo": "Governo em minoria (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "fachin-devolve-caso-master-a-mendonca-e-envia-relatorios-da-pf-a-pgr",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Fachin devolve caso Master a Mendonça e manda à PGR relatórios da PF sobre quatro ministros",
+   "lide": "O presidente do STF devolveu a André Mendonça a relatoria das investigações do Banco Master, mas manteve na presidência as apurações sobre ministros da Corte. No mesmo dia, veio a público que a PGR pediu para investigar o Instituto Iter, do qual Mendonça foi sócio, sem imputar crime ao ministro.",
+   "fatos": [
+    {
+     "texto": "Edson Fachin devolveu na quinta-feira (10) a relatoria do caso Master ao ministro André Mendonça.",
+     "base": "4 fontes independentes (Folha, g1, Estadão, Revista Oeste)"
+    },
+    {
+     "texto": "A decisão saiu na véspera do fim do prazo de 90 dias em que o caso ficou provisoriamente com a presidência do STF.",
+     "base": "2 fontes independentes (SBT News, Revista Oeste)"
+    },
+    {
+     "texto": "As apurações que envolvem ministros do STF continuam sob a presidência da Corte.",
+     "base": "3 fontes independentes (Estadão, Jota, Congresso em Foco)"
+    },
+    {
+     "texto": "Fachin enviou à PGR os relatórios da PF sobre as relações de Mendonça, Alexandre de Moraes, Kassio Nunes Marques e Dias Toffoli com Daniel Vorcaro.",
+     "base": "3 fontes independentes (g1, Estadão, CartaCapital)"
+    },
+    {
+     "texto": "O relatório da PF sobre Mendonça não apontou indícios de crime; os relatórios sobre Moraes, Toffoli e Kassio apontam indícios.",
+     "base": "3 fontes independentes (Estadão, Revista Oeste, Brasil 247)"
+    },
+    {
+     "texto": "A PGR defendeu que o Instituto Iter, do qual Mendonça foi sócio, seja investigado no inquérito sobre suposta venda de influência que tem como alvo o deputado Cezinha de Madureira (PL-SP), sem imputar crime ao ministro.",
+     "base": "4 fontes independentes (Valor, O Globo, ICL, Fórum)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A PGR tem dez dias para analisar os relatórios e se manifestar.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "O caso de Mendonça deve ser arquivado.",
+     "quem": "Band"
+    },
+    {
+     "texto": "Os relatórios que livram Mendonça e apontam indícios contra Moraes foram feitos por delegados antes afastados pela cúpula da PF.",
+     "quem": "Brasil 247"
+    },
+    {
+     "texto": "Houve interferência do diretor-geral da PF, Andrei Rodrigues, no vaivém dos relatórios.",
+     "quem": "Delegados ouvidos sob anonimato pelo Estadão"
+    },
+    {
+     "texto": "Os delegados que retiraram o nome de Mendonça do relatório vão responder a sindicância na Corregedoria da PF.",
+     "quem": "Coluna de Bela Megale (O Globo), citada pela Fórum"
+    },
+    {
+     "texto": "Emendas de Cezinha de Madureira a municípios que contrataram o Iter estão entre as suspeitas.",
+     "quem": "ICL"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "PGR aponta indícios de venda de influência em processos ligados a Mendonça",
+     "rotulo": "Falta contexto",
+     "explicacao": "A PGR pediu para investigar o instituto e o deputado Cezinha de Madureira, mas disse que não imputa crime ao ministro; a PF também não viu indícios contra ele.",
+     "onde_circula": "Terra Brasil Notícias",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-10",
+    "id": "pf-envia-ao-stf-relatorios-com-indicios-contra-moraes-toffoli-e-kassio",
+    "titulo": "Delegados da PF enviam ao STF relatórios que veem indícios contra Moraes, Toffoli e Kassio no caso Master"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Fachin devolve caso Master à relatoria de André Mendonça",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/fachin-devolve-caso-master-a-relatoria-de-andre-mendonca.shtml",
+     "angulo": "Fachin diz que não há mais razão para manter o caso na presidência.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Fachin devolve a Mendonça a relatoria do Master",
+     "url": "https://revistaoeste.com/politica/andre-mendonca-recebe-de-volta-a-relatoria-do-master/",
+     "angulo": "Prazo de 90 dias e histórico desde setembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Fachin envia à PGR relatórios da PF com indícios de crimes de ministros do STF",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-envia-a-pgr-relatorios-da-pf-com-indicios-de-crimes-de-ministros-do-stf/",
+     "angulo": "Destaca os indícios contra Moraes, Toffoli e Kassio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Delegados afastados pela Cúpula da PF fizeram relatório que blinda Mendonça e acusa Moraes",
+     "url": "https://www.brasil247.com/blog/delegados-afastados-pela-cupula-da-pf-fizeram-relatorio-que-blinda-mendonca-e-acusa-moraes/",
+     "angulo": "Questiona a origem dos relatórios que livram Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Fachin devolve caso Master para Mendonça, mas deixa caso de ministros na presidência",
+     "url": "https://www.jota.info/stf/do-supremo/fachin-devolve-caso-master-para-mendonca-mas-deixa-caso-de-ministros-na-presidencia",
+     "angulo": "Ministros ficam na presidência; sessão sobre policiais em gabinetes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "PGR pede investigação de instituto que Mendonça foi sócio por relação com Vorcaro",
+     "url": "https://www.gazetadopovo.com.br/republica/pgr-investigacao-instituto-mendonca-socio-relacao-vorcaro/",
+     "angulo": "Liga o pedido ao encontro de Mendonça com Vorcaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "PFs que retiraram nome de Mendonça do relatório do Master vão responder a sindicância",
+     "url": "https://revistaforum.com.br/politica/pfs-mendonca-relatorio-sindicancia/",
+     "angulo": "Sindicância contra os delegados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "PGR defende investigar instituto criado por André Mendonça",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/10/pgr-defende-investigar-instituto-criado-por-andr-mendona.ghtml",
+     "angulo": "Inquérito sobre o deputado Cezinha de Madureira.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "PGR aponta indícios de venda de influência em processos ligados a Mendonça",
+     "url": "https://terrabrasilnoticias.com/2026/12/pgr-aponta-indicios-de-venda-de-influencia-em-processos-ligados-a-mendonca/",
+     "angulo": "Título liga os indícios a Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Fachin devolve caso Master a Mendonça após novo relatório da PF",
+     "url": "https://www.diariodocentrodomundo.com.br/fachin-devolve-caso-master-andre-mendonca-stf/",
+     "angulo": "Fundamento da decisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Fachin devolve relatoria do caso Master a André Mendonça",
+     "url": "https://jovempan.com.br/politica/fachin-devolve-relatoria-do-caso-master-a-andre-mendonca/",
+     "angulo": "Precedente: Fachin já devolvera a Operação Sem Desconto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Fachin envia relatórios da PF à PGR; caso Mendonça deve ser arquivado",
+     "url": "https://www.band.com.br/politica/fachin-envia-relatorios-da-pf-a-pgr-caso-mendonca-deve-ser-arquivado",
+     "angulo": "Prevê o arquivamento do caso de Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "el-nino-segue-forte-ate-marco-e-sp-decreta-emergencia-em-10-cidades",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "El Niño deve seguir forte até março, diz agência dos EUA; SP decreta emergência em 10 cidades",
+   "lide": "A NOAA informou que o El Niño atual está entre os mais intensos já registrados e deve atingir o pico em janeiro. No Brasil, temporais deixaram mortos no Paraná e levaram São Paulo a decretar emergência em dez cidades da região de Campinas.",
+   "fatos": [
+    {
+     "texto": "A NOAA, agência americana de oceanos e atmosfera, divulgou na quinta-feira (10) que o El Niño atual rivaliza com os mais fortes já registrados.",
+     "base": "3 fontes independentes (Folha, Opera Mundi, Estadão)"
+    },
+    {
+     "texto": "Segundo a NOAA, o El Niño deve atingir o pico em janeiro e seguir intenso até março de 2027.",
+     "base": "2 fontes independentes (Estadão, Agência Brasil)"
+    },
+    {
+     "texto": "O governo de São Paulo decretou situação de emergência em dez municípios atingidos pelas chuvas, com validade de 180 dias.",
+     "base": "Diário Oficial (Decreto 71.079), segundo ICL, Jovem Pan e SBT News"
+    },
+    {
+     "texto": "O Corpo de Bombeiros do Paraná confirmou duas mortes em acidentes ligados às chuvas na região de Curitiba.",
+     "base": "Corpo de Bombeiros do Paraná, segundo a Agência Brasil"
+    },
+    {
+     "texto": "Um temporal matou 12 pessoas no Paraguai e deixou centenas de milhares sem luz em Assunção.",
+     "base": "2 fontes independentes (Veja, Folha)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Os temporais deixaram 402 pessoas desabrigadas e 1.290 desalojadas na região de Campinas.",
+     "quem": "SBT News"
+    },
+    {
+     "texto": "O El Niño deve manter chuvas acima da média no Paraná até abril.",
+     "quem": "Simepar, citado pela Band"
+    },
+    {
+     "texto": "Os rios da Amazônia entraram na temporada de chuvas até 3 metros abaixo do normal, e o El Niño tende a agravar o quadro.",
+     "quem": "Folha"
+    },
+    {
+     "texto": "O El Niño somado ao aquecimento causado pelo homem pode fazer de 2027 o ano mais quente já registrado.",
+     "quem": "Meteorologistas ouvidos pela BBC Brasil"
+    },
+    {
+     "texto": "Marina Silva prepara projeto de marco legal da emergência climática.",
+     "quem": "Folha e Brasil 247"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "El Niño atual rivaliza com os mais fortes da história, diz agência dos EUA",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/el-nino-atual-rivaliza-com-os-mais-fortes-da-historia-diz-agencia-dos-eua.shtml",
+     "angulo": "Relatório da NOAA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "SP reconhece situação de emergência em dez municípios atingidos por temporais",
+     "url": "https://jovempan.com.br/brasil/sp-reconhece-situacao-de-emergencia-em-dez-municipios-atingidos-por-temporais/",
+     "angulo": "Decreto de 180 dias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "El Niño deve atingir pico em janeiro e manter forte intensidade até março, diz agência dos EUA",
+     "url": "https://www.estadao.com.br/internacional/el-nino-deve-atingir-pico-janeiro-forte-intensidade-ate-marco-diz-agencia-eua-npr/",
+     "angulo": "Probabilidades e calendário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "El Niño pode alcançar pico de intensidade histórico, aponta agência dos EUA",
+     "url": "https://operamundi.uol.com.br/meio-ambiente/el-nino-pode-alcancar-pico-de-intensidade-historico-aponta-agencia-dos-eua/",
+     "angulo": "Força do fenômeno.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "10 cidades em SP têm situação de emergência decretada após fortes chuvas",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/10-cidades-em-sp-tem-situacao-de-emergencia-decretada-apos-fortes-chuvas",
+     "angulo": "Desabrigados e desalojados na região de Campinas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Paraná confirma duas mortes em acidentes relacionados às chuvas",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parana-confirma-duas-mortes-em-acidentes-relacionados-chuvas",
+     "angulo": "Vítimas no Paraná e danos no RS.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "band",
+     "titulo": "El Niño deve manter chuva acima da média no Paraná até abril de 2027",
+     "url": "https://www.band.com.br/nacional/pr/el-nino-deve-manter-chuva-acima-da-media-no-parana-ate-abril-de-2027",
+     "angulo": "Previsão do Simepar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Após temporal matar 12 pessoas no Paraguai, 280.000 seguem sem luz na capital",
+     "url": "https://veja.abril.com.br/mundo/apos-temporal-matar-12-pessoas-no-paraguai-280-000-seguem-sem-luz-na-capital/",
+     "angulo": "Estragos no país vizinho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "A previsão que mostra 2027 como o ano 'mais quente' da história do planeta, segundo meteorologistas",
+     "url": "https://www.bbc.com/portuguese/articles/c9j3kgegl58eo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Projeção de ano mais quente.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Marina Silva prepara projeto para instituir marco legal da emergência climática",
+     "url": "https://www.brasil247.com/meio-ambiente/1124837/",
+     "angulo": "Resposta política à crise climática.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Governo de SP decreta situação de emergência em 10 cidades após fortes chuvas",
+     "url": "https://iclnoticias.com.br/governo-de-sp-decreta-situacao-de-emergencia-em-10-cidades-apos-fortes-chuvas/",
+     "angulo": "Número do decreto e datas das chuvas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "putin-diz-que-conquista-de-donetsk-e-inevitavel-e-exalta-arsenal",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Putin diz que conquista de Donetsk é inevitável e exalta arsenal nuclear em coletiva anual",
+   "lide": "Na entrevista de fim de ano, o presidente russo não deu prazo para o fim da guerra, anunciou reforço militar em Kaliningrado e disse ter mais armas nucleares táticas que a Otan. Também usou uma conversa falsa entre Macron e o britânico Andy Burnham para acusar a Europa.",
+   "fatos": [
+    {
+     "texto": "Na coletiva anual de quinta-feira (10), Putin disse que a conquista de toda a região de Donetsk é inevitável.",
+     "base": "4 fontes independentes (BBC, Brasil de Fato, Revista Oeste, IstoÉ)"
+    },
+    {
+     "texto": "Putin não deu prazo para o fim da guerra na Ucrânia.",
+     "base": "3 fontes independentes (Al Jazeera, Euronews, Revista Oeste)"
+    },
+    {
+     "texto": "Putin afirmou que a Rússia tem muito mais armas nucleares táticas que a Otan.",
+     "base": "3 fontes independentes (Estadão, El País, NYT)"
+    },
+    {
+     "texto": "Putin anunciou reforço da presença militar russa no enclave de Kaliningrado, entre Polônia e Lituânia.",
+     "base": "3 fontes independentes (Guardian, Euronews, Gazeta do Povo)"
+    },
+    {
+     "texto": "Putin disse que a Rússia está disposta a assinar garantias de segurança num acordo para encerrar a guerra.",
+     "base": "2 fontes independentes (Opera Mundi, Brasil de Fato)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A guerra acabaria em poucos meses se o Ocidente parasse de apoiar Kiev.",
+     "quem": "Vladimir Putin, segundo o Brasil de Fato"
+    },
+    {
+     "texto": "A Rússia planeja enviar até 40 mil soldados a Kaliningrado, e o reforço já começou.",
+     "quem": "Volodymyr Zelensky, citando a inteligência militar ucraniana"
+    },
+    {
+     "texto": "A paz na Ucrânia não está no horizonte porque Moscou barra as tentativas de cessar-fogo.",
+     "quem": "Kaja Kallas, chefe da diplomacia da UE"
+    },
+    {
+     "texto": "Putin enfrenta pressão fiscal, política e social crescente dentro da Rússia, em contraste com o tom confiante da coletiva.",
+     "quem": "Fabrice Pothier, ex-diretor de planejamento da Otan, à France 24"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Uma conversa vazada entre Emmanuel Macron e Andy Burnham mostraria planos europeus contra a Rússia",
+     "rotulo": "Falso",
+     "explicacao": "Guardian, Financial Times e El País descrevem a conversa citada por Putin como falsa; Putin desafiou os dois a desmenti-la publicamente.",
+     "onde_circula": "Coletiva de Putin e mídia estatal russa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-10",
+    "id": "rubio-chama-zelensky-de-ingrato-e-putin-promete-tomar-zaporizhzhia",
+    "titulo": "Rubio chama Zelensky de 'ingrato', e Putin promete tomar toda a região de Zaporizhzhia"
+   },
+   "materias": [
+    {
+     "fonte": "bbc",
+     "titulo": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Russos perguntam quando a guerra acaba (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Putin diz que controle total de Donetsk é ‘inevitável’ e fala em garantias de segurança para a Ucrânia no pós-guerra",
+     "url": "https://www.brasildefato.com.br/2026/12/10/putin-diz-que-controle-total-de-donetsk-e-inevitavel-e-fala-em-garantias-de-seguranca-para-a-ucrania-no-pos-guerra/",
+     "angulo": "Destaca a oferta de garantias de segurança no pós-guerra.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Putin exalta arsenal nuclear e promete novos avanços na Ucrânia",
+     "url": "https://revistaoeste.com/mundo/putin-exalta-arsenal-nuclear-e-promete-novos-avancos-na-ucrania/",
+     "angulo": "Iniciativa estratégica e Donetsk.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Putin se gaba dos avanços da Rússia na Ucrânia e de seu arsenal nuclear em coletiva de imprensa",
+     "url": "https://www.estadao.com.br/internacional/putin-se-gaba-dos-avancos-da-russia-na-ucrania-e-de-seu-arsenal-nuclear-em-coletiva-de-imprensa-npr/",
+     "angulo": "Armas nucleares táticas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+     "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+     "angulo": "Ameaça nuclear velada e conversa falsa (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Zelenski diz que Rússia planeja enviar até 40 mil soldados a Kaliningrado",
+     "url": "https://www.gazetadopovo.com.br/mundo/zelenski-diz-que-russia-planeja-enviar-ate-40-mil-soldados-a-kaliningrado/",
+     "angulo": "Reforço em Kaliningrado segundo Kiev.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Putin agita la retórica nuclear y presume de tener más armas “que todos los países de la OTAN juntos”",
+     "url": "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
+     "angulo": "Chama de boato a conversa Macron-Burnham (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Putin diz que Rússia está pronta para assinar garantias de segurança em acordo sobre Ucrânia",
+     "url": "https://operamundi.uol.com.br/guerra-na-ucrania/putin-diz-que-russia-esta-pronta-para-assinar-garantias-de-seguranca-em-acordo-sobre-ucrania/",
+     "angulo": "Destaca a disposição de Putin para um acordo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Putin só admite negociar após cumprir sua meta na Ucrânia",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/putin-so-admite-negociar-apos-cumprir-sua-meta-na-ucrania.shtml",
+     "angulo": "Negociação só depois de ocupar territórios anexados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+     "angulo": "Recado aos aliados europeus de Kiev (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Kallas diz que paz na Ucrânia não está no horizonte; Putin prevê fim do dinheiro ocidental para Kiev",
+     "url": "https://www.gazetadopovo.com.br/mundo/kallas-diz-que-paz-na-ucrania-nao-esta-no-horizonte-putin-preve-fim-do-dinheiro-ocidental-para-kiev/",
+     "angulo": "Resposta da UE.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Putin refuses to give timeline for ending Ukraine war",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
+     "angulo": "Sem prazo para o fim da guerra (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "ipsos-ipec-aprovacao-de-lula-sobe-a-51-e-supera-desaprovacao",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Ipsos-Ipec: aprovação de Lula sobe para 51% e supera a desaprovação",
+   "lide": "A pesquisa, feita de 3 a 7 de dezembro, mostra alta de 9 pontos na aprovação desde setembro e desaprovação de 44%. A avaliação ótimo ou bom do governo chegou a 38%.",
+   "fatos": [
+    {
+     "texto": "51% aprovam a maneira como Lula governa e 44% desaprovam, segundo a pesquisa Ipsos-Ipec divulgada na quinta-feira (10).",
+     "base": "3 fontes independentes (Estadão, CNN Brasil, Fórum)"
+    },
+    {
+     "texto": "A aprovação subiu 9 pontos em relação à pesquisa de setembro.",
+     "base": "2 fontes independentes (Estadão, Fórum)"
+    },
+    {
+     "texto": "38% avaliam o governo como ótimo ou bom, 34% como ruim ou péssimo e 27% como regular.",
+     "base": "3 fontes independentes (g1, DCM, Fórum)"
+    },
+    {
+     "texto": "48% dizem confiar em Lula e 49% dizem não confiar.",
+     "base": "2 fontes independentes (CNN Brasil, Fórum)"
+    },
+    {
+     "texto": "Para 40%, a economia piorou nos últimos seis meses.",
+     "base": "2 fontes independentes (CNN Brasil, Fórum)"
+    },
+    {
+     "texto": "A pesquisa ouviu 2.000 pessoas em 131 municípios entre 3 e 7 de dezembro, com margem de erro de 2 pontos.",
+     "base": "2 fontes independentes (CNN Brasil, CartaCapital)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "É a primeira vez desde dezembro de 2024 que a aprovação supera a desaprovação na série Ipsos-Ipec.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "A expectativa de piora da economia à frente subiu: 36% esperam piora, ante 25% em setembro.",
+     "quem": "Fórum"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "Direita: a pesquisa não foi encontrada nos feeds nem na busca em Gazeta do Povo, Revista Oeste, Jovem Pan, Conexão Política, Diário do Poder e Terra Brasil Notícias. Esses veículos noticiaram edições anteriores da pesquisa, quando a desaprovação era maior.",
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Ipsos-Ipec: Aprovação de Lula cresce para 51% e supera desaprovação pela primeira vez desde 2024",
+     "url": "https://www.estadao.com.br/politica/ipsos-ipec-aprovacao-de-lula-cresce-para-51-e-supera-desaprovacao-pela-primeira-vez-desde-2024/",
+     "angulo": "Destaca a primeira virada desde 2024.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Aprovação pessoal de Lula dispara 9 pontos e chega a 51%, segundo Ipsos-Ipec",
+     "url": "https://revistaforum.com.br/blogs/o-cafezinho/aprovacao-pessoal-de-lula-dispara-9-pontos-e-chega-a-51-segundo-ipsos-ipec/",
+     "angulo": "Alta de 9 pontos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Ipsos-Ipec: 38% avaliam governo Lula como ótimo ou bom, 34% consideram ruim ou péssimo e, para 27%, é regular",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/10/ipsos-ipec-avaliacao-governo-lula-dezembro.ghtml",
+     "angulo": "Avaliação do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Pesquisa Ipsos-Ipec aponta alta na aprovação de Lula e queda na rejeição",
+     "url": "https://www.diariodocentrodomundo.com.br/pesquisa-ipsos-ipec-aprovacao-lula-sobe-rejeicao-cai/",
+     "angulo": "Aprovação e avaliação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ipsos/Ipec: 51% aprovam gestão Lula; desaprovação é de 44%",
+     "url": "https://www.cnnbrasil.com.br/politica/ipsos-ipec-51-aprovam-gestao-lula-desaprovacao-e-de-44/",
+     "angulo": "Números e metodologia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "A avaliação do governo Lula em nova pesquisa Ipsos-Ipec",
+     "url": "https://www.cartacapital.com.br/politica/a-avaliacao-do-governo-lula-em-nova-pesquisa-ipsos-ipec/",
+     "angulo": "Avaliação do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ipsos: 40% veem piora da economia em 6 meses; 41% esperam melhora",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ipsos-40-veem-piora-da-economia-em-6-meses-41-esperam-melhora/",
+     "angulo": "Percepção da economia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Menos brasileiros veem a economia pior, diz Ipsos-Ipec",
+     "url": "https://revistaforum.com.br/blogs/o-cafezinho/menos-brasileiros-veem-a-economia-pior-diz-ipsos-ipec/",
+     "angulo": "Expectativa de piora à frente.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "operacao-falso-hulk-mira-lavagem-do-pcc-entre-brasil-e-portugal",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Operação Falso Hulk mira rede que lavaria dinheiro do tráfico do PCC entre Brasil e Portugal",
+   "lide": "A Polícia Civil e o Ministério Público de São Paulo cumpriram mandados contra dez suspeitos e nove empresas, e a Justiça bloqueou até R$ 15,5 milhões. Um dos alvos é Ygor Daniel Zago, o Hulk, apontado como braço do PCC na Europa, que está em Portugal.",
+   "fatos": [
+    {
+     "texto": "A Polícia Civil e o Ministério Público de São Paulo deflagraram na quinta-feira (10) a Operação Falso Hulk, contra uma rede suspeita de lavar dinheiro do tráfico de drogas.",
+     "base": "4 fontes independentes (Agência Brasil, Folha, g1, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "A Justiça bloqueou até R$ 15,5 milhões dos investigados.",
+     "base": "2 fontes independentes (DCM, Band)"
+    },
+    {
+     "texto": "Um dos investigados é Ygor Daniel Zago, o Hulk, condenado a 29 anos por tráfico internacional e apontado como integrante do PCC na Europa.",
+     "base": "3 fontes independentes (g1, CNN Brasil, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "A operação é desdobramento da Operação Falso Mercúrio, de 2025.",
+     "base": "2 fontes independentes (g1, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "São dez suspeitos e nove empresas, com buscas na capital, Carapicuíba, Osasco e Santana de Parnaíba.",
+     "quem": "Polícia Civil, segundo a Agência Brasil"
+    },
+    {
+     "texto": "Carros de superluxo como McLaren e Hummer eram usados para ocultar patrimônio e lavar dinheiro.",
+     "quem": "Polícia Civil, segundo o g1"
+    },
+    {
+     "texto": "Hulk segue em Lisboa depois que a defesa barrou a extradição para o Brasil.",
+     "quem": "Band"
+    },
+    {
+     "texto": "Hulk seria o financiador do esquema de lavagem.",
+     "quem": "Investigação citada pela CNN Brasil"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Operação da PF mira Hulk",
+     "rotulo": "Falso",
+     "explicacao": "A operação foi feita pela Polícia Civil e pelo Ministério Público de São Paulo, como diz o próprio texto da matéria; a Polícia Federal não é citada como responsável.",
+     "onde_circula": "Terra Brasil Notícias (título)",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Polícia faz operação contra esquema de lavagem de dinheiro do tráfico",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policia-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-do-trafico",
+     "angulo": "Alvos e cidades da operação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Quem é Hulk, ligado ao PCC que foi preso em Portugal e é suspeito de lavar dinheiro com postos de combustíveis",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/quem-e-hulk-ligado-ao-pcc-que-foi-preso-em-portugal-e-e-suspeito-de-lavar-dinheiro-com-postos-de-combustiveis.ghtml",
+     "angulo": "Perfil do principal investigado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Operação da PF mira Hulk, apontado como braço do PCC na Europa",
+     "url": "https://terrabrasilnoticias.com/2026/12/operacao-da-pf-mira-hulk-apontado-como-braco-do-pcc-na-europa/",
+     "angulo": "Título atribui a operação à PF; o texto fala em Polícia Civil.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Hulk, braço do PCC na Europa, é alvo de operação em SP",
+     "url": "https://www.diariodocentrodomundo.com.br/operacao-falso-hulk-lavagem-dinheiro-pcc-europa/",
+     "angulo": "Bloqueio de R$ 15,5 milhões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Polícia Civil faz operação contra rede suspeita de lavar dinheiro do tráfico de drogas do PCC",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-civil-faz-operacao-contra-rede-suspeita-de-lavar-dinheiro-do-trafico-de-drogas-do-pcc.shtml",
+     "angulo": "Operação contra a rede do PCC.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "SP: polícia mira esquema internacional de tráfico envolvendo “Hulk” do PCC",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-policia-mira-esquema-internacional-de-trafico-envolvendo-hulk-do-pcc/",
+     "angulo": "Terceiro desdobramento da investigação sobre bets ilegais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "band",
+     "titulo": "'Hulk do PCC' é alvo de operação contra lavagem de dinheiro para a facção",
+     "url": "https://www.band.com.br/nacional/brasil/hulk-do-pcc-e-alvo-de-operacao-contra-lavagem-de-dinheiro-para-a-faccao",
+     "angulo": "Hulk segue em Lisboa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Polícia aponta uso de carros superluxo como McLaren, Hummer e Mercedes para lavagem de dinheiro do PCC em SP",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/policia-aponta-uso-de-carros-superluxo-como-mclaren-hummer-e-mercedes-para-lavagem-de-dinheiro-do-pcc-em-sp.ghtml",
+     "angulo": "Carros de luxo na lavagem.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "PCC: operação mira sistema financeiro do tráfico entre Portugal e Brasil",
+     "url": "https://www.metropoles.com/sao-paulo/pcc-policia-mira-sistema-financeiro-do-trafico-entre-portugal-e-brasil",
+     "angulo": "Fluxo financeiro entre os dois países.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    }
+   ]
+  },
+  {
+   "id": "nobel-da-paz-navi-pillay-condena-sancoes-dos-eua-ao-tpi",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Ao receber o Nobel da Paz, Navi Pillay condena sanções dos EUA ao Tribunal Penal Internacional",
+   "lide": "A jurista sul-africana, ex-juíza do TPI e ex-alta comissária da ONU para direitos humanos, recebeu o prêmio em Oslo. No discurso, comparou os ataques dos EUA à corte aos da Rússia e disse que não há imunidade para crimes de guerra e genocídio.",
+   "fatos": [
+    {
+     "texto": "Navi Pillay recebeu o Prêmio Nobel da Paz de 2026 em cerimônia em Oslo na quinta-feira (10).",
+     "base": "4 fontes independentes (Al Jazeera, Euronews, Valor, Veja)"
+    },
+    {
+     "texto": "No discurso, Pillay criticou as sanções dos EUA ao Tribunal Penal Internacional.",
+     "base": "4 fontes independentes (NYT, Opera Mundi, Breitbart, Le Monde)"
+    },
+    {
+     "texto": "Pillay disse que a derrota do apartheid lhe ensinou que mudanças fundamentais são possíveis.",
+     "base": "2 fontes independentes (AFP, Valor)"
+    },
+    {
+     "texto": "Pillay foi juíza do TPI e alta comissária da ONU para os direitos humanos.",
+     "base": "2 fontes independentes (Al Jazeera, Opera Mundi)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Pillay disse que os EUA, assim como a Rússia, atacam instituições criadas para punir autores de atrocidades.",
+     "quem": "NYT"
+    },
+    {
+     "texto": "A cerimônia foi marcada pela ausência de representantes de Israel.",
+     "quem": "Valor"
+    },
+    {
+     "texto": "As sanções atingem 17 juízes e promotores do TPI e foram anunciadas por Marco Rubio no dia do anúncio do prêmio.",
+     "quem": "UPI, reproduzida pelo Breitbart"
+    },
+    {
+     "texto": "Pillay tem histórico de posições contra Israel na ONU.",
+     "quem": "Breitbart e Fox News, em outubro, quando o prêmio foi anunciado"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "nyt",
+     "titulo": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+     "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+     "angulo": "Compara EUA e Rússia nos ataques ao TPI (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Ao receber Nobel da Paz, Navi Pillay critica Trump e ataques à Justiça internacional",
+     "url": "https://veja.abril.com.br/mundo/ao-receber-nobel-da-paz-navi-pillay-critica-trump-e-ataques-a-justica-internacional/",
+     "angulo": "Críticas a Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Nobel Peace Prize winner Pillay criticizes U.S. sanctions on the ICC",
+     "url": "https://www.breitbart.com/news/nobel-peace-prize-winner-pillay-criticizes-u-s-sanctions-on-the-icc/",
+     "angulo": "Texto da UPI; detalha as sanções de Rubio a 17 juízes e promotores (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Nobel da Paz, Navi Pillay critica sanções ‘vergonhosas’ dos EUA à Justiça Internacional",
+     "url": "https://operamundi.uol.com.br/direitos-humanos/nobel-da-paz-navi-pillay-critica-sancoes-vergonhosas-dos-eua-a-justica-internacional/",
+     "angulo": "Ataques 'vergonhosos' das grandes potências.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Ao receber o Nobel da Paz, Navi Pillay critica Trump e defende a Justiça internacional",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/10/ao-receber-o-nobel-da-paz-navi-pillay-critica-trump-e-defende-a-justia-internacional.ghtml",
+     "angulo": "Ausência de Israel na cerimônia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "La Nobel de la paix Navanethem Pillay rappelle aux chefs d’Etats qu’il n’y a pas d’immunité pour les crimes de guerre et les génocides",
+     "url": "https://www.lemonde.fr/international/article/2026/12/10/la-nobel-de-la-paix-navanethem-pillay-rappelle-aux-chefs-d-etats-qu-il-n-y-a-pas-d-immunite-pour-les-crimes-de-guerre-et-les-genocides_6820371_3210.html",
+     "angulo": "Sem imunidade para crimes de guerra (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+     "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+     "angulo": "Lições do apartheid (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss",
+     "angulo": "Trajetória na ONU e no TPI (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Who is Navi Pillay? Nobel Peace Prize winner's UN record renews fierce antisemitism accusations",
+     "url": "https://www.foxnews.com/world/who-navi-pillay-nobel-peace-prize-winners-un-record-renews-fierce-antisemitism-accusations.amp",
+     "angulo": "Perfil de outubro com acusações de antissemitismo contra Pillay (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro"
+    }
+   ]
+  }
+ ]
+}

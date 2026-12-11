@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-10T08:57:30+00:00",
+ "atualizado_em": "2026-12-11T08:59:40+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-11",
+   "arquivo": "data/edicoes/2026-12-11.json",
+   "historias": 9,
+   "gerado_em": "2026-12-11T05:59:40-03:00",
+   "manchete": "Câmara aprova em 1º turno PEC do ajuste fiscal, que reabre doação de empresas a campanhas"
+  },
   {
    "data": "2026-12-10",
    "arquivo": "data/edicoes/2026-12-10.json",
