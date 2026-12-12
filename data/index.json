@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-11T08:59:40+00:00",
+ "atualizado_em": "2026-12-12T08:58:00+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-12",
+   "arquivo": "data/edicoes/2026-12-12.json",
+   "historias": 9,
+   "gerado_em": "2026-12-12T05:58:00-03:00",
+   "manchete": "Congresso promulga PEC do ajuste fiscal, e Câmara libera doações de empresas sem limite"
+  },
   {
    "data": "2026-12-11",
    "arquivo": "data/edicoes/2026-12-11.json",

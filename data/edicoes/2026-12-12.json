@@ -1,0 +1,1452 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-12",
+ "gerado_em": "2026-12-12T05:58:00-03:00",
+ "historias": [
+  {
+   "id": "congresso-promulga-pec-do-ajuste-e-libera-doacao-de-empresas-sem-teto",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Congresso promulga PEC do ajuste fiscal, e Câmara libera doações de empresas sem limite",
+   "lide": "A Câmara aprovou a PEC em segundo turno por 362 a 121 e derrubou as travas que o Senado tinha posto às doações de empresas a campanhas; o texto foi promulgado no mesmo dia. Senadores e uma deputada do PSOL contestam o rito, e Fachin disse que o STF vai examinar a volta do financiamento empresarial.",
+   "fatos": [
+    {
+     "texto": "A Câmara aprovou a PEC do ajuste fiscal em segundo turno na sexta-feira (11), por 362 votos a 121, com duas abstenções.",
+     "base": "3 fontes independentes (g1, Folha, Brasil de Fato)"
+    },
+    {
+     "texto": "Num destaque, a Câmara derrubou as restrições do Senado às doações de empresas, que ficam liberadas sem teto.",
+     "base": "4 fontes independentes (Estadão, g1, Gazeta do Povo, SBT News)"
+    },
+    {
+     "texto": "O Congresso promulgou a PEC na mesma sexta-feira.",
+     "base": "4 fontes independentes (Estadão, Exame, CartaCapital, ICL)"
+    },
+    {
+     "texto": "O financiamento empresarial de campanhas tinha sido declarado inconstitucional pelo STF em 2015.",
+     "base": "3 fontes independentes (Estadão, SBT News, Nexo)"
+    },
+    {
+     "texto": "O senador Alessandro Vieira pediu a Davi Alcolumbre que não promulgasse a mudança, por não ter passado pelo Senado.",
+     "base": "2 fontes independentes (Veja, Brasil 247)"
+    },
+    {
+     "texto": "Na eleição de 2014, a última com doações de empresas, elas responderam por 84% do valor doado.",
+     "base": "dados do TSE, segundo o g1"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Hugo Motta fez uma manobra para mandar a PEC à promulgação mesmo após a Câmara alterá-la.",
+     "quem": "Folha"
+    },
+    {
+     "texto": "O STF vai examinar a volta do financiamento empresarial.",
+     "quem": "Edson Fachin, presidente do STF, segundo o Brasil 247"
+    },
+    {
+     "texto": "A volta das doações empresariais teve articulação do Centrão e de setores da direita e da esquerda.",
+     "quem": "Gazeta do Povo"
+    },
+    {
+     "texto": "PL e PT votaram juntos contra as doações privadas, mas o Centrão prevaleceu.",
+     "quem": "SBT News"
+    },
+    {
+     "texto": "O financiamento empresarial ameaça o ajuste e fortalece o Centrão e a extrema direita.",
+     "quem": "Especialistas ouvidos pelo Brasil de Fato"
+    },
+    {
+     "texto": "Lula 'quer que o povo pague a conta' com o ajuste.",
+     "quem": "Rogério Marinho (PL-RN), líder da oposição no Senado"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A PEC promulgada vai economizar R$ 70 bilhões por ano",
+     "rotulo": "Contraditório",
+     "explicacao": "Exame, g1 e Brasil 247 falam em R$ 70 bilhões; o ICL diz que a economia prevista caiu para R$ 59 bilhões.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Ajuste aprovado por ampla maioria; o PT se opôs à volta das doações de empresas, imposta pelo Centrão.",
+    "oposicao": "A oposição diz que o ajuste põe o custo no contribuinte; parte do PL votou contra as doações sem limite."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-11",
+    "id": "camara-aprova-em-1-turno-pec-do-ajuste-que-retoma-doacao-de-empresas",
+    "titulo": "Câmara aprova em 1º turno PEC do ajuste fiscal, que reabre doação de empresas a campanhas"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos",
+     "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+     "angulo": "Placar do 2º turno e doações sem limite.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-10"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Câmara retoma financiamento privado de campanhas sem limite",
+     "url": "https://www.gazetadopovo.com.br/republica/camara-retoma-financiamento-privado-campanhas-limite/",
+     "angulo": "Compara com as travas do Senado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Volta do financiamento empresarial ameaça ajuste fiscal e fortalece centrão e extrema direita, analisam especialistas",
+     "url": "https://www.brasildefato.com.br/2026/12/11/volta-do-financiamento-empresarial-ameaca-ajuste-fiscal-e-fortalece-centrao-e-extrema-direita-analisam-especialistas/",
+     "angulo": "Riscos do poder econômico nas campanhas.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Motta manobra para liberar doações de empresas e manda PEC à promulgação mesmo após Câmara alterá-la",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/motta-manobra-para-liberar-doacoes-de-empresas-e-manda-pec-a-promulgacao-mesmo-apos-camara-altera-la.shtml",
+     "angulo": "Manobra para promulgar sem voltar ao Senado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Congresso promulga PEC do ajuste fiscal que libera doações de empresas a campanhas",
+     "url": "https://www.estadao.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-que-libera-doacoes-de-empresas-a-campanhas/",
+     "angulo": "Promulgação e histórico do STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Marinho diz que Lula ‘quer que o povo pague a conta’ com o tal ajuste fiscal",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/marinho-diz-que-lula-quer-que-o-povo-pague-a-conta-com-o-tal-ajuste-fiscal",
+     "angulo": "Oposição critica o ajuste.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Deputada do PSOL aciona o STF contra emenda do ajuste fiscal",
+     "url": "https://www.cartacapital.com.br/politica/deputada-do-psol-aciona-o-stf-contra-emenda-do-ajuste-fiscal/",
+     "angulo": "Contestação do rito no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "PL e PT se unem contra doações privadas, mas Centrão prevalece",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/pl-e-pt-se-unem-contra-doacoes-privadas-mas-centrao-prevalece",
+     "angulo": "Quem votou como no destaque.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Congresso promulga PEC do ajuste fiscal; economia prevista cai para R$ 59 bilhões",
+     "url": "https://iclnoticias.com.br/congresso-promulga-pec-ajuste-fiscal/",
+     "angulo": "Economia de R$ 59 bi.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Senador pede para Alcolumbre não promulgar retorno de doação de empresas sem limites",
+     "url": "https://veja.abril.com.br/brasil/senador-pede-para-alcolumbre-nao-promulgar-retorno-de-doacao-de-empresas-sem-limites/",
+     "angulo": "Senado não analisou a mudança.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Volta das doações de empresas nas eleições tem articulação do Centrão, da direita e da esquerda",
+     "url": "https://www.gazetadopovo.com.br/republica/volta-das-doacoes-de-empresas-nas-eleicoes-tem-articulacao-do-centrao-da-direita-e-da-esquerda/",
+     "angulo": "Articulação suprapartidária.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "‘Iremos examinar’, diz Fachin sobre possibilidade do STF julgar financiamento empresarial de campanhas",
+     "url": "https://www.brasil247.com/brasil/iremos-examinar-diz-fachin-sobre-possibilidade-do-stf-julgar-financiamento-empresarial-de-campanhas/",
+     "angulo": "Fachin sinaliza análise no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "pgr-pede-ao-stf-adiar-primeira-etapa-do-fim-da-escala-6x1",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "PGR pede ao STF que adie a primeira etapa do fim da escala 6x1, prevista para quarta (16)",
+   "lide": "Paulo Gonet considerou insuficiente o prazo de dois meses para as empresas reduzirem a jornada de 44 para 42 horas; o STF julga as ações a partir de segunda (14). No mesmo dia, o Ministério do Trabalho publicou portaria que amplia a compensação de folgas.",
+   "fatos": [
+    {
+     "texto": "Em parecer ao STF na sexta-feira (11), o procurador-geral Paulo Gonet defendeu adiar o início da redução da jornada, marcado para quarta-feira (16).",
+     "base": "4 fontes independentes (Folha, Estadão, CNN Brasil, Gazeta do Povo)"
+    },
+    {
+     "texto": "Gonet considerou insuficiente o prazo de dois meses fixado pelo Congresso para as empresas se adaptarem.",
+     "base": "3 fontes independentes (Estadão, CNN Brasil, CartaCapital)"
+    },
+    {
+     "texto": "A primeira etapa reduz a jornada máxima de 44 para 42 horas semanais.",
+     "base": "2 fontes independentes (g1, Gazeta do Povo)"
+    },
+    {
+     "texto": "O STF julga em plenário virtual, de segunda (14) a terça (15), quatro ações que questionam a transição.",
+     "base": "3 fontes independentes (g1, Brasil de Fato, Jota)"
+    },
+    {
+     "texto": "O Ministério do Trabalho publicou a Portaria 2.184/2026, que amplia a compensação de folgas por acordo e garante salário a quem recebe por hora, dia ou produção.",
+     "base": "Diário Oficial, segundo Agência Brasil, g1 e Gazeta do Povo"
+    },
+    {
+     "texto": "A CNI apoiou o parecer da PGR.",
+     "base": "2 fontes independentes (A Tarde, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O parecer desrespeita milhões de trabalhadores e prejudica especialmente as mulheres; 'direito aprovado é direito para ser cumprido'.",
+     "quem": "Gleisi Hoffmann (PT), segundo o Brasil 247"
+    },
+    {
+     "texto": "Ao propor o adiamento, Gonet 'ensina como levar trabalhadores às ruas'.",
+     "quem": "Leonardo Sakamoto, colunista, no DCM"
+    },
+    {
+     "texto": "O parecer acata parcialmente os argumentos das entidades empresariais.",
+     "quem": "Estadão"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A PGR quer prorrogar em dois meses o prazo da escala 5x2",
+     "rotulo": "Contraditório",
+     "explicacao": "O DCM fala em mais dois meses; a InfoMoney diz que a PGR não propôs nova data, e os demais veículos falam apenas em adiamento.",
+     "onde_circula": "DCM",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "PGR pede para adiar transição para escala 5x2, prevista para iniciar na quarta-feira",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/pgr-pede-para-adiar-inicio-da-transicao-para-o-fim-da-escala-6x1-prevista-para-quarta-feira.shtml",
+     "angulo": "Data da primeira etapa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "PGR pede adiamento do fim da escala 6×1",
+     "url": "https://revistaoeste.com/economia/pgr-pede-adiamento-do-fim-da-escala-6x1/",
+     "angulo": "Destaca a preocupação com os empregadores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "PGR defende adiar fim da escala 6×1; STF marca julgamento para próxima semana",
+     "url": "https://www.cartacapital.com.br/justica/pgr-defende-adiar-fim-da-escala-6x1-stf-marca-julgamento-para-proxima-semana/",
+     "angulo": "Prazo insuficiente e julgamento no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "PGR defende adiamento do início da escala 5X2",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pgr-defende-adiamento-do-inicio-da-escala-5x2/",
+     "angulo": "Parecer acata parte dos argumentos empresariais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Gleisi critica PGR por pedir adiamento do fim da escala 6×1: “Direito aprovado é direito para ser cumprido”",
+     "url": "https://www.brasil247.com/poder/gleisi-critica-pgr-por-pedir-adiamento-do-fim-da-escala-6x1-direito-aprovado-e-direito-para-ser-cumprido/",
+     "angulo": "Reação do PT.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "CNI apoia pedido de Gonet para adiar mudanças na jornada de trabalho",
+     "url": "https://jovempan.com.br/economia/cni-apoia-pedido-de-gonet-para-adiar-mudancas-na-jornada-de-trabalho/",
+     "angulo": "Apoio da indústria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+     "angulo": "Portaria do MTE.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Sakamoto: Ao propor adiar o fim da 6×1, Gonet ensina como levar trabalhadores às ruas",
+     "url": "https://www.diariodocentrodomundo.com.br/gonet-propoe-adiar-fim-escala-6x1-trabalhadores/",
+     "angulo": "Coluna critica Gonet.",
+     "tipo": "opiniao",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "PGR recomenda adiar primeira etapa do fim da escala 6×1",
+     "url": "https://www.gazetadopovo.com.br/economia/pgr-recomenda-adiar-primeira-etapa-do-fim-da-escala-6x1/",
+     "angulo": "Jornada de 42 horas a partir de 16/12.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Escala 5×2: PGR pede que STF adie primeira etapa da redução da jornada",
+     "url": "https://www.infomoney.com.br/politica/escala-5x2-pgr-pede-que-stf-adie-primeira-etapa-da-reducao-da-jornada/",
+     "angulo": "PGR não propôs nova data.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "STF julga a partir de segunda (14) ações de empresários que questionam regras e tentam adiar fim da escala 6×1",
+     "url": "https://www.brasildefato.com.br/2026/12/11/stf-julga-a-partir-de-segunda-14-acoes-de-empresarios-que-questionam-regras-e-tentam-adiar-fim-da-escala-6x1/",
+     "angulo": "Ações de empresários no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+     "angulo": "Detalhes da Portaria 2.184.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "ipca-sobe-0-36-em-novembro-com-alimentos-e-minimo-de-2027-sera-r-1-743",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Inflação sobe 0,36% em novembro com alta dos alimentos; mínimo de 2027 deve ser R$ 1.743",
+   "lide": "O IPCA de novembro teve a maior alta de alimentos desde abril de 2022, com o tomate subindo 43%, e o acumulado em 12 meses foi a 4,82%, acima do teto da meta. Com o INPC fechado, o governo confirmou que o salário mínimo deve passar de R$ 1.621 para R$ 1.743 em janeiro.",
+   "fatos": [
+    {
+     "texto": "O IPCA subiu 0,36% em novembro, segundo o IBGE.",
+     "base": "dado do IBGE, segundo g1, Brasil de Fato e Jovem Pan"
+    },
+    {
+     "texto": "O grupo Alimentação e bebidas subiu 1,70%, a maior alta desde abril de 2022.",
+     "base": "dado do IBGE, segundo g1 e Brasil de Fato"
+    },
+    {
+     "texto": "O tomate subiu 43,36% no mês, a maior alta desde 2018.",
+     "base": "dado do IBGE, segundo Folha e ICL"
+    },
+    {
+     "texto": "O IPCA acumulado em 12 meses chegou a 4,82%, acima do teto de 4,5% da meta.",
+     "base": "2 fontes independentes (Brasil de Fato, Jovem Pan)"
+    },
+    {
+     "texto": "Pela regra vigente, o salário mínimo deve passar de R$ 1.621 para R$ 1.743 em 2027, alta de cerca de 7,5%.",
+     "base": "Ministério do Planejamento, segundo Estadão e O Globo"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O El Niño e o ciclo da pecuária estão por trás da alta dos alimentos.",
+     "quem": "Agência Brasil, reproduzida pelo ICL"
+    },
+    {
+     "texto": "O novo mínimo ficou R$ 2 acima do que o governo previa em agosto.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "Os alimentos consumidos em casa subiram 8% em 12 meses, encarecendo a ceia de Natal.",
+     "quem": "g1"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Lula anunciou salário mínimo de R$ 2.500 para 2027",
+     "rotulo": "Falso",
+     "explicacao": "O vídeo é uma deepfake feita com imagens de outubro; pela regra vigente, o mínimo de 2027 deve ser de R$ 1.743.",
+     "onde_circula": "redes sociais",
+     "checagem": [
+      {
+       "nome": "Aos Fatos",
+       "url": "https://www.aosfatos.org/noticias/lula-salario-minimo-2027/"
+      }
+     ]
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/11/ipca-inflacao-novembro.ghtml",
+     "angulo": "Resultado do mês.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "IPCA sobe 0,36% em novembro e acumula alta de 4,82% em 12 meses",
+     "url": "https://jovempan.com.br/economia/ipca-sobe-036-em-novembro-e-acumula-alta-de-482-em-12-meses/",
+     "angulo": "Acumulado de 12 meses.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+     "url": "https://www.brasildefato.com.br/2026/12/11/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos/",
+     "angulo": "Distância da meta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Tomate dispara 43% em novembro e tem maior alta desde 2018; veja o que mais subiu ou baixou",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/tomate-dispara-43-em-novembro-e-tem-maior-alta-desde-2018-veja-o-que-mais-subiu-ou-baixou.shtml",
+     "angulo": "O que mais subiu e caiu.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Alta nos preços dos alimentos puxa inflação, que acelera em novembro",
+     "url": "https://revistaoeste.com/economia/alta-nos-precos-dos-alimentos-puxa-inflacao-que-acelera-em-novembro/",
+     "angulo": "Alimentos como motor da alta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "El Niño e ciclo do gado afetam preços e dominam a inflação de novembro",
+     "url": "https://iclnoticias.com.br/economia/el-nino-gado-precos-inflacao-novembro/",
+     "angulo": "Causas climáticas e da pecuária.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Salário mínimo deve chegar a R$1.743 em 2027; entenda o cálculo",
+     "url": "https://www.estadao.com.br/economia/salario-minimo-deve-chegar-1743-2027-entenda-calculo-npr/",
+     "angulo": "Cálculo do novo mínimo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "De benefício do INSS ao PIS/Pasep, veja o que muda com o salário mínimo de R$ 1.743 em 2027",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/12/de-beneficio-do-inss-ao-pispasep-veja-o-que-muda-com-o-salario-minimo-de-r-1743-em-2027.ghtml",
+     "angulo": "Efeitos em INSS e PIS/Pasep.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml",
+     "angulo": "Alimentos em casa no ano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "aosfatos",
+     "titulo": "É falso que Lula anunciou salário mínimo de R$ 2.500 para 2027",
+     "url": "https://www.aosfatos.org/noticias/lula-salario-minimo-2027/",
+     "angulo": "Vídeo com Lula é deepfake.",
+     "tipo": "checagem",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "dino-leva-a-fachin-pedido-para-investigar-instituto-de-mendonca",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Dino leva a Fachin pedido para investigar instituto de Mendonça, que fala em intimidação",
+   "lide": "Um dia depois de Mendonça reassumir o caso Master, Flávio Dino enviou ao presidente do STF a investigação sobre o Instituto Iter e pediu que o plenário avalie abrir inquérito que pode alcançar o colega. Mendonça respondeu em nota que é 'mais uma tentativa de intimidação'.",
+   "fatos": [
+    {
+     "texto": "Flávio Dino enviou na sexta-feira (11) a Edson Fachin o pedido de investigação sobre o Instituto Iter, fundado por André Mendonça.",
+     "base": "4 fontes independentes (Folha, g1, Gazeta do Povo, SBT News)"
+    },
+    {
+     "texto": "Dino entendeu que os elementos da investigação da PF sobre exploração de prestígio podem alcançar Mendonça e pediu que o plenário avalie abrir inquérito.",
+     "base": "2 fontes independentes (g1, CNN Brasil)"
+    },
+    {
+     "texto": "Em nota, Mendonça classificou o encaminhamento como 'mais uma tentativa de intimidação'.",
+     "base": "4 fontes independentes (g1, Jota, Revista Oeste, CNN Brasil)"
+    },
+    {
+     "texto": "A investigação apura suposta venda de influência em tribunais superiores envolvendo o deputado Cezinha de Madureira (PL-SP).",
+     "base": "2 fontes independentes (Congresso em Foco, Folha)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Mendonça disse não ter recebido lucros ou dividendos do instituto.",
+     "quem": "Nota de Mendonça, segundo o Terra Brasil Notícias"
+    },
+    {
+     "texto": "Ministros ligados a Alexandre de Moraes articulam para tirar Mendonça da relatoria do caso Master.",
+     "quem": "g1"
+    },
+    {
+     "texto": "Aliados de Mendonça reconhecem que a relatoria ficou 'vulnerável'.",
+     "quem": "Brasil 247"
+    },
+    {
+     "texto": "A devolução do caso a Mendonça suspendeu o julgamento da prisão de Augusto Lima, ex-sócio do Master.",
+     "quem": "Folha"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-11",
+    "id": "fachin-devolve-caso-master-a-mendonca-e-envia-relatorios-da-pf-a-pgr",
+    "titulo": "Fachin devolve caso Master a Mendonça e manda à PGR relatórios da PF sobre quatro ministros"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Dino envia a Fachin pedido de investigação de instituto fundado por Mendonça",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/dino-envia-a-fachin-pedido-de-investigacao-de-instituto-fundado-por-mendonca.shtml",
+     "angulo": "Pedido de Dino a Fachin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "André Mendonça reclama de ‘tentativa de intimidação’ de Dino",
+     "url": "https://revistaoeste.com/politica/andre-mendonca-reclama-de-tentativa-de-intimidacao-de-dino/",
+     "angulo": "Reação de Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Dino vê indícios contra Mendonça e envia para Fachin caso sobre investigação de instituto",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/11/dino-ve-indicios-contra-mendonca-e-envia-para-fachin-caso-sobre-investigacao-de-instituto.ghtml",
+     "angulo": "Elementos podem alcançar o ministro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Caso Master: aliados de Mendonça reconhecem que relatoria está ‘vulnerável’ após pedido de investigação de instituto",
+     "url": "https://www.brasil247.com/brasil/caso-master-aliados-de-mendonca-reconhecem-que-relatoria-esta-vulneravel-apos-pedido-de-investigacao-de-instituto/",
+     "angulo": "Pressão por redistribuição do caso Master.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Mendonça vê “intimidação” após Dino levar a Fachin apuração sobre Iter",
+     "url": "https://www.cnnbrasil.com.br/politica/mendonca-ve-intimidacao-apos-dino-levar-a-fachin-apuracao-sobre-iter/",
+     "angulo": "Pedido para o plenário avaliar inquérito.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "VÍDEO – Mendonça se vitimiza após pedido de investigação de Dino: “Enfrentando poderosos”",
+     "url": "https://www.diariodocentrodomundo.com.br/mendonca-enfrentar-poderosos-risco-vida-imagem/",
+     "angulo": "Título diz que Mendonça 'se vitimiza'.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "André Mendonça reage a retaliação de Dino e denuncia tentativa de intimidação",
+     "url": "https://diariodopoder.com.br/justica/ttc-justica/andre-mendonca-reage-a-retaliacao-de-dino-e-denuncia-tentativa-de-intimidacao",
+     "angulo": "Título trata o pedido de Dino como retaliação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Dino encaminha para presidência do STF pedido para investigar instituto que pertenceu à Mendonça",
+     "url": "https://www.jota.info/stf/do-supremo/dino-encaminha-para-presidencia-do-stf-pedido-para-investigar-instituto-que-pertenceu-a-mendonca",
+     "angulo": "Nota de Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Dino atende PGR e pede a Fachin para investigar instituto que teve Mendonça como sócio",
+     "url": "https://www.gazetadopovo.com.br/republica/dino-atende-pgr-pede-fachin-investigar-instituto-mendonca-socio/",
+     "angulo": "Liga o Iter a deputado e a Vorcaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Grupo de Moraes reage e quer Mendonça fora da relatoria do Master",
+     "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/11/grupo-de-moraes-reage-e-quer-mendonca-fora-da-relatoria-do-master.ghtml",
+     "angulo": "Bastidores contra Mendonça na relatoria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Dino manda a Fachin pedido para investigar instituto de André Mendonça",
+     "url": "https://www.congressoemfoco.com.br/noticia/132403/dino-manda-a-fachin-pedido-para-investigar-instituto-de-andre-mendonca",
+     "angulo": "Origem do pedido da PGR.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Mendonça faz desabafo sobre pedido de investigação de Flávio Dino; VEJA",
+     "url": "https://terrabrasilnoticias.com/2026/12/mendonca-faz-desabafo-sobre-pedido-de-investigacao-de-flavio-dino-veja/",
+     "angulo": "Mendonça nega ter recebido dividendos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "lula-convida-kassab-para-cidades-e-psd-deve-ficar-com-agricultura",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Lula convida Kassab para o Ministério das Cidades, e PSD deve ficar também com a Agricultura",
+   "lide": "O presidente do PSD foi chamado ao Alvorada nesta sexta e recebeu o convite; o deputado Domingos Neto (PSD-CE) deve ir para a Agricultura. Lula deixou para a próxima semana a definição dos outros nomes do Centrão e deve anunciar ministros petistas em live neste sábado.",
+   "fatos": [
+    {
+     "texto": "Lula convidou Gilberto Kassab, presidente do PSD, para o Ministério das Cidades na sexta-feira (11).",
+     "base": "4 fontes independentes (Folha, Exame, Poder360, Brasil 247)"
+    },
+    {
+     "texto": "O deputado Domingos Neto (PSD-CE) foi convidado para o Ministério da Agricultura.",
+     "base": "3 fontes independentes (Folha, Poder360, Brasil 247)"
+    },
+    {
+     "texto": "Os convites foram aceitos na noite de sexta, segundo aliados e fontes do governo.",
+     "base": "2 fontes independentes (Folha, g1)"
+    },
+    {
+     "texto": "Kassab já comandou o Ministério das Cidades no segundo mandato de Dilma Rousseff.",
+     "base": "2 fontes independentes (Exame, InfoMoney)"
+    },
+    {
+     "texto": "Lula adiou para a próxima semana a definição dos nomes indicados pelos partidos do Centrão.",
+     "base": "2 fontes independentes (A Tarde, SBT News)"
+    },
+    {
+     "texto": "Lula deve anunciar ministros petistas numa live na manhã de sábado (12).",
+     "base": "3 fontes independentes (Valor, Brasil de Fato, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Centrão já aderiu majoritariamente ao governo, o que dificulta barrar a reeleição de Hugo Motta.",
+     "quem": "Flávio Bolsonaro (PL), segundo o Diário do Poder"
+    },
+    {
+     "texto": "A articulação política do Planalto ficará com o MDB, o que não ocorria desde o governo Dilma.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "O MDB deve chefiar três ministérios, e Aguinaldo Ribeiro (PP) é cotado para o Desenvolvimento.",
+     "quem": "SBT News"
+    },
+    {
+     "texto": "Anunciar só petistas no sábado é um gesto ao PT, insatisfeito com o avanço do Centrão em pastas-chave.",
+     "quem": "Valor"
+    },
+    {
+     "texto": "A nova Esplanada, com mais de 30 pastas, tende a ter poucas mulheres.",
+     "quem": "Cientistas políticas ouvidas pelo Nexo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Ampliar a base com PSD, MDB e PP para garantir governabilidade no quarto mandato.",
+    "oposicao": "Flávio Bolsonaro admite que o Centrão já aderiu majoritariamente ao governo, o que isola o PL na Câmara."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula convida Kassab para o Ministério das Cidades e acerta espaço do MDB e PSD no governo",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
+     "angulo": "Convites a Kassab e Domingos Neto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Kassab, Domingos Neto, Camilo e Jaques Wagner serão anunciados ministros de Lula em live neste sábado",
+     "url": "https://jovempan.com.br/politica/kassab-domingos-neto-camilo-e-jaques-wagner-serao-anunciados-ministros-de-lula-em-live-neste-sabado/",
+     "angulo": "Nomes que devem ser anunciados na live.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula chama Gilberto Kassab para assumir Ministério das Cidades",
+     "url": "https://www.brasil247.com/poder/lula-chama-gilberto-kassab-para-assumir-ministerio-das-cidades/",
+     "angulo": "Reunião no Planalto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Kassab aceita convite de Lula para ser novo ministro das Cidades",
+     "url": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
+     "angulo": "Aceite confirmado por fontes do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Lula monta ‘cozinha’ do Planalto, MDB volta ao núcleo do governo e Kassab fica com Cidades",
+     "url": "https://www.estadao.com.br/politica/lula-monta-cozinha-do-planalto-mdb-volta-ao-nucleo-do-governo-e-kassab-fica-com-cidades/",
+     "angulo": "MDB volta à articulação política.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula oferece Cidades a Kassab e deve levar um dos maiores caciques do Centrão para o governo",
+     "url": "https://jovempan.com.br/politica/lula-oferece-cidades-a-kassab-e-deve-levar-um-dos-maiores-caciques-do-centrao-para-o-governo/",
+     "angulo": "Kassab como cacique do Centrão no governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Lula deve anunciar até 11 ministros em transmissão ao vivo no sábado com foco no PT e na área social",
+     "url": "https://www.brasildefato.com.br/2026/12/11/lula-deve-anunciar-ate-onze-ministros-em-transmissao-ao-vivo-no-sabado-com-foco-no-pt-e-na-area-social/",
+     "angulo": "Foco no PT e na área social.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Lula recebe líderes do Centrão para discutir ministérios; veja nomes",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-recebe-lideres-do-centrao-para-discutir-ministerios-veja-nomes",
+     "angulo": "Cotas de MDB e PP.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Lula convida Kassab e Domingos Neto para Cidades e Agricultura",
+     "url": "https://www.poder360.com.br/poder-governo/lula-convida-kassab-e-domingos-neto-para-cidades-e-agricultura/",
+     "angulo": "Convites no Alvorada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Lula deve apresentar primeiros nomes de ministros petistas neste sábado; veja quem são",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/11/lula-deve-apresentar-primeiros-nomes-de-ministros-petistas-neste-sabado-veja-quem-sao.ghtml",
+     "angulo": "Gesto ao PT.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "nexo",
+     "titulo": "O que o Brasil perde com um ministeriado sem mulheres",
+     "url": "https://www.nexojornal.com.br/expresso/2026/12/11/lula-ministra-stf-indicacao-lula-ministros-homens-e-mulheres",
+     "angulo": "Poucas mulheres cotadas.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Flávio vê dificuldade para barrar reeleição de Hugo Motta na Câmara",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/flavio-ve-dificuldade-para-barrar-reeleicao-de-hugo-motta-na-camara",
+     "angulo": "Flávio diz que o Centrão aderiu ao governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "eua-pressionam-cupula-de-cuba-a-se-exilar-sob-ameaca-de-acao-militar",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "EUA pressionam cúpula de Cuba a se exilar na Turquia sob ameaça de ação militar, dizem jornais",
+   "lide": "O New York Times informou que o governo Trump ofereceu exílio na Turquia a dirigentes cubanos, e a revista The Atlantic disse que um plano de operação militar aguarda o aval de Trump e Rubio. Havana chamou o relato de 'fábula'.",
+   "contexto": "Desde janeiro, os EUA bloqueiam praticamente todas as importações de petróleo para Cuba, o que agravou a crise energética e humanitária na ilha.",
+   "fatos": [
+    {
+     "texto": "O New York Times publicou na sexta-feira (11) que o governo Trump pressiona líderes cubanos a aceitar exílio na Turquia sob ameaça de intervenção militar.",
+     "base": "reportagem do NYT, repercutida por Folha, Estadão e g1"
+    },
+    {
+     "texto": "A revista The Atlantic publicou que um plano de operação militar em Cuba aguarda aprovação de Trump e do secretário de Estado, Marco Rubio, e pode ocorrer antes do Ano Novo.",
+     "base": "reportagem da The Atlantic, repercutida por g1, Gazeta do Povo e CNN Brasil"
+    },
+    {
+     "texto": "O vice-chanceler cubano Carlos Fernández de Cossío classificou o relato do NYT como 'fábula'.",
+     "base": "2 fontes independentes (DW Brasil, Brasil 247)"
+    },
+    {
+     "texto": "Os EUA bloqueiam praticamente todas as importações de petróleo para Cuba desde janeiro.",
+     "base": "2 fontes independentes (Folha, NYT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O plano enfrenta obstáculos porque os líderes cubanos duvidam que os EUA cumpram a ameaça de invasão.",
+     "quem": "NYT"
+    },
+    {
+     "texto": "Integrantes do regime procuraram Washington em busca de salvo-conduto.",
+     "quem": "Autoridade americana ouvida pela Fox News"
+    },
+    {
+     "texto": "Os EUA querem cubanos 'livres, felizes e prósperos' e ofereceram mais de US$ 100 milhões em ajuda humanitária.",
+     "quem": "Tommy Pigott, porta-voz do Departamento de Estado, segundo a Gazeta do Povo"
+    },
+    {
+     "texto": "Trump ameaça repetir em Cuba a operação feita na Venezuela contra Maduro.",
+     "quem": "Página/12 e Brasil 247"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Membros do regime cubano procuraram Trump para negociar saída segura",
+     "rotulo": "Contraditório",
+     "explicacao": "A Fox News atribui a informação a uma autoridade americana; o NYT diz que os líderes cubanos duvidam da ameaça, e o governo de Cuba nega e chama o relato de fábula.",
+     "onde_circula": "Fox News",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "nyt",
+     "titulo": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+     "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+     "angulo": "Reportagem original sobre o exílio na Turquia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Operação militar dos EUA contra Cuba pode ocorrer antes do Ano Novo, diz revista",
+     "url": "https://www.gazetadopovo.com.br/mundo/operacao-militar-dos-eua-contra-cuba-pode-ocorrer-antes-do-ano-novo-diz-revista/",
+     "angulo": "Plano militar segundo a The Atlantic.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Cuba rejeita versão sobre suposto exílio de dirigentes na Turquia e denuncia pressão dos EUA",
+     "url": "https://www.brasil247.com/america-latina/cuba-rejeita-versao-sobre-suposto-exilio-de-dirigentes-na-turquia-e-denuncia-pressao-dos-eua/",
+     "angulo": "Resposta de Havana.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Entenda como Trump aperta o cerco a Cuba e pressiona o regime comunista",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/entenda-como-trump-aperta-o-cerco-a-cuba-e-pressiona-o-regime-comunista.shtml",
+     "angulo": "Bloqueio de petróleo e pressão econômica.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
+     "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
+     "angulo": "Diz que dirigentes buscaram salvo-conduto (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Trump faz ultimato a Cuba e ameaça intervenção militar",
+     "url": "https://revistaforum.com.br/global/trump-cuba-intervencao-militar/",
+     "angulo": "Trata a pressão como ultimato.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/11/acao-militar-dos-eua-em-cuba-aguarda-aprovacao-de-trump-e-pode-acontecer-antes-do-ano-novo-diz-revista.ghtml",
+     "angulo": "Prazo antes do Ano Novo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Trump aumentou pressão sobre Cuba e fez oferta ao regime: fugir ou enfrentar invasão",
+     "url": "https://www.estadao.com.br/internacional/trump-aumentou-pressao-sobre-cuba-e-fez-oferta-ao-regime-fugir-ou-enfrentar-invasao/",
+     "angulo": "Oferta: fugir ou enfrentar invasão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Departamento de Estado diz querer cubanos “livres, felizes e prósperos” após reportagem sobre plano militar",
+     "url": "https://www.gazetadopovo.com.br/mundo/departamento-de-estado-diz-querer-cubanos-livres-felizes-e-prosperos-apos-reportagem-sobre-plano-militar/",
+     "angulo": "Resposta oficial dos EUA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "Presión de Estados Unidos para descabezar al gobierno cubano",
+     "url": "https://www.pagina12.com.ar/2026/12/12/presion-de-estados-unidos-para-descabezar-al-gobierno-cubano/",
+     "angulo": "Compara com a operação na Venezuela (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Cubans' mental health at breaking point as US blockade bites",
+     "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Efeitos do bloqueio na população (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "EUA pressionam líderes de Cuba a deixar ilha e se exilar, diz jornal",
+     "url": "https://www.dw.com/pt-br/eua-pressionam-líderes-de-cuba-a-deixar-ilha-e-se-exilar-diz-jornal/a-80204047?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Havana fala em 'fábulas'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "flavio-e-eduardo-pedem-a-valdemar-comando-da-fundacao-do-pl",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Nos EUA, Flávio e Eduardo Bolsonaro pedem a Valdemar o comando da fundação do PL",
+   "lide": "Primeira reunião de Valdemar Costa Neto com Flávio desde a derrota na eleição e a saída do senador do país. Os irmãos pediram a fundação do partido, que recebe dinheiro do Fundo Partidário, e cargos estratégicos; no mesmo dia, Flávio voltou a criticar Michelle Bolsonaro.",
+   "fatos": [
+    {
+     "texto": "Flávio e Eduardo Bolsonaro se reuniram com Valdemar Costa Neto nos EUA na sexta-feira (11).",
+     "base": "4 fontes independentes (Estadão, Folha, Jovem Pan, Brasil 247)"
+    },
+    {
+     "texto": "Os irmãos pediram o comando da fundação do PL e cargos na estrutura do partido.",
+     "base": "4 fontes independentes (Estadão, Folha, SBT News, Poder360)"
+    },
+    {
+     "texto": "A fundação do PL tem direito a recursos do Fundo Partidário.",
+     "base": "2 fontes independentes (SBT News, Band)"
+    },
+    {
+     "texto": "Flávio atribuiu a Michelle Bolsonaro problemas na campanha e disse que não fala mais com ela.",
+     "base": "2 fontes independentes (A Tarde, Terra Brasil Notícias)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A reunião tratou da reorganização da sigla.",
+     "quem": "PL, segundo a CNN Brasil"
+    },
+    {
+     "texto": "'Quero que o PL seja inquestionavelmente de direita.'",
+     "quem": "Flávio Bolsonaro, ao jornalista Claudio Dantas, segundo O Antagonista"
+    },
+    {
+     "texto": "Flávio cobra mais protagonismo da ala bolsonarista no comando do partido.",
+     "quem": "Valor"
+    },
+    {
+     "texto": "Flávio queria que Valdemar rejeitasse qualquer negociação com Lula.",
+     "quem": "Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-08",
+    "id": "racha-no-pl-eduardo-ataca-nikolas-e-valdemar-vai-aos-eua",
+    "titulo": "Racha no PL: Eduardo Bolsonaro diz que Nikolas deveria sair do partido, e Valdemar vai aos EUA conter crise"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Flávio diz ter pedido a Valdemar comando de fundação milionária e cargos estratégicos no PL",
+     "url": "https://www.estadao.com.br/politica/flavio-diz-ter-pedido-a-valdemar-comando-de-fundacao-milionaria-e-cargos-estrategicos-no-pl/",
+     "angulo": "Fundação milionária e cargos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Em reunião com Valdemar, clã Bolsonaro cobra comando da fundação do PL e espaço em decisões",
+     "url": "https://www.brasil247.com/brasil/em-reuniao-com-valdemar-cla-bolsonaro-cobra-comando-da-fundacao-do-pl-e-espaco-em-decisoes/",
+     "angulo": "Cobrança por espaço nas decisões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Flávio, Eduardo e Valdemar se encontram nos EUA e discutem reorganização do PL",
+     "url": "https://jovempan.com.br/politica/flavio-eduardo-e-valdemar-se-encontram-nos-eua-e-discutem-reorganizacao-do-pl/",
+     "angulo": "Reorganização em meio a desentendimentos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Flávio e Eduardo Bolsonaro encontram Valdemar nos EUA e pedem comando de órgão do PL",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/flavio-e-eduardo-bolsonaro-encontram-valdemar-nos-eua-e-pedem-comando-de-orgao-do-pl.shtml",
+     "angulo": "Pedido de comando de órgão do PL.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "O que Flávio e Eduardo Bolsonaro reivindicaram em reunião com Valdemar",
+     "url": "https://revistaforum.com.br/politica/flavio-eduardo-bolsonaro-reuniao-valdemar/",
+     "angulo": "Primeiro encontro desde a fuga de Flávio para os EUA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Flávio Bolsonaro cobrará Valdemar a rejeitar qualquer negociação com Lula",
+     "url": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/",
+     "angulo": "Rejeição a negociar com Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Nos EUA, Flávio e Eduardo pedem para controlar fundação do PL",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/nos-eua-flavio-e-eduardo-pedem-para-comandar-fundacao-do-pl",
+     "angulo": "Fundação recebe Fundo Partidário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "“Quero que o PL seja inquestionavelmente de direita”, diz Flávio",
+     "url": "https://oantagonista.com.br/brasil/quero-que-o-pl-seja-inquestionavelmente-de-direita-diz-flavio/",
+     "angulo": "PL 'inquestionavelmente de direita'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Flávio e Eduardo pedem a Valdemar controle de fundação que recebe 'fundão'",
+     "url": "https://www.band.com.br/politica/flavio-e-eduardo-pedem-a-valdemar-controle-de-fundacao-que-recebe-fundao",
+     "angulo": "Fundação recebe 'fundão'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "PL diz que reunião de Valdemar com Flávio tratou de reorganização da sigla",
+     "url": "https://www.cnnbrasil.com.br/politica/pl-diz-que-reuniao-de-valdemar-com-flavio-tratou-de-reorganizacao-da-sigla/",
+     "angulo": "Versão do partido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Flávio Bolsonaro volta a criticar Michelle e aponta problemas durante campanha",
+     "url": "https://atarde.com.br/politica/flavio-bolsonaro-volta-a-criticar-michelle-e-aponta-problemas-durante-campanha-1412424",
+     "angulo": "Críticas a Michelle.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "atirador-com-suastica-mata-uma-pessoa-em-centro-islamico-de-milwaukee",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Atirador com suástica no colete mata uma pessoa em centro islâmico de Milwaukee, nos EUA",
+   "lide": "Um jovem de 19 anos abriu fogo diante do Islamic Dawah Center na sexta (11), dia de orações, matou uma pessoa e feriu outra antes de ser morto a tiros. A polícia classificou o caso como ataque direcionado à comunidade muçulmana.",
+   "fatos": [
+    {
+     "texto": "Um atirador de 19 anos abriu fogo no Islamic Dawah Center, em Milwaukee, na sexta-feira (11), matou uma pessoa e feriu outra.",
+     "base": "4 fontes independentes (Folha, Estadão, Al Jazeera, Clarín)"
+    },
+    {
+     "texto": "O atirador usava colete à prova de balas com uma suástica.",
+     "base": "4 fontes independentes (Folha, g1, NY Post, Al Jazeera)"
+    },
+    {
+     "texto": "O atirador foi morto a tiros no local.",
+     "base": "3 fontes independentes (Folha, Le Monde, Breitbart)"
+    },
+    {
+     "texto": "O chefe de polícia Jeffrey Norman disse que foi um ataque direcionado à comunidade muçulmana.",
+     "base": "3 fontes independentes (Al Jazeera, Brasil 247, Le Monde)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A vítima era um segurança de 21 anos em seu primeiro dia de trabalho.",
+     "quem": "NY Post"
+    },
+    {
+     "texto": "O atirador transmitiu o ataque ao vivo.",
+     "quem": "Fox 6, citada pelo Breitbart, e NY Post"
+    },
+    {
+     "texto": "O ataque ocorreu dias depois de mesquitas nos EUA receberem mais de 100 ameaças.",
+     "quem": "Clarín"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quem matou o atirador",
+     "rotulo": "Contraditório",
+     "explicacao": "A Folha diz que foi um segurança; o Le Monde, uma pessoa armada que assistia à cena; o Breitbart destaca o elogio do chefe de polícia a um 'cidadão armado'.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    },
+    {
+     "alegacao": "Ataque deixa dois mortos",
+     "rotulo": "Falta contexto",
+     "explicacao": "O segundo morto é o próprio atirador; o ataque matou uma pessoa.",
+     "onde_circula": "Band (título)",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Atirador com suástica em colete mata uma pessoa em ataque a tiros contra mesquita nos EUA",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-duas-pessoas-morrem-em-ataque-a-tiros-contra-mesquita-nos-eua.shtml",
+     "angulo": "Atirador morto por segurança.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Milwaukee Police Chief Praises Good Guy with Gun Who Shot Alleged Mosque Attacker Dead",
+     "url": "https://www.breitbart.com/2nd-amendment/2026/12/11/milwaukee-police-chief-praises-good-guy-with-gun-who-shot-alleged-mosque-attacker-dead/",
+     "angulo": "Destaca o elogio a quem matou o atirador (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+     "angulo": "Ataque direcionado a muçulmanos (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Atirador vestindo colete com suástica abre fogo em centro islâmico nos EUA e deixa um morto",
+     "url": "https://www.estadao.com.br/internacional/ataque-tiros-centro-islamico-eua-mortos-feridos-npr/",
+     "angulo": "Dia de orações semanais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Milwaukee mosque shooter’s victim ID’d as 21-year-old security guard on first day of the job",
+     "url": "https://nypost.com/2026/12/11/us-news/milwaukee-mosque-shooters-victim-idd-as-21-year-old-security-guard-on-first-day-of-the-job/",
+     "angulo": "Perfil da vítima (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Atirador vestindo suástica abre fogo e deixa 2 mortos em centro islâmico dos EUA (vídeo)",
+     "url": "https://www.brasil247.com/mundo/atirador-vestindo-suastica-abre-fogo-e-deixa-2-mortos-em-centro-islamico-dos-eua-video/",
+     "angulo": "Fala do chefe de polícia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Un tirador abrió fuego contra un Centro Islámico de Milwaukee luego de una ola de amenazas contra mezquitas",
+     "url": "https://www.clarin.com/mundo/tirador-abrio-fuego-centro-islamico-milwaukee-reportan-multiples-victimas_0_CdDrQoSDPY.html",
+     "angulo": "Onda de ameaças a mesquitas (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Atirador usando suástica abre fogo em centro islâmico de Milwaukee, nos EUA; uma pessoa morreu",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/11/policia-responde-a-incidente-com-tiros-em-centro-islamico-em-wisconsin-nos-eua.ghtml",
+     "angulo": "Relato do ataque.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Etats-Unis : un tireur a fait un mort et un blessé dans un centre islamique de Milwaukee",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html",
+     "angulo": "Atirador morto por pessoa armada que assistia (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Ataque a tiros em frente a centro islâmico nos EUA deixa dois mortos",
+     "url": "https://www.band.com.br/internacional/ataque-a-tiros-em-frente-a-centro-islamico-nos-eua-deixa-dois-mortos",
+     "angulo": "Título conta o atirador entre os mortos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Autor de ataque a centro islâmico nos EUA usava suástica; uma pessoa morreu",
+     "url": "https://www.diariodocentrodomundo.com.br/autor-ataque-centro-islamico-eua-usava-suastica/",
+     "angulo": "Suástica no colete.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Ataque a tiros em centro islâmico nos EUA deixa um morto e ao menos um ferido, diz TV",
+     "url": "https://jovempan.com.br/mundo/ataque-a-tiros-em-centro-islamico-nos-eua-deixa-um-morto-e-ao-menos-um-ferido-diz-tv/",
+     "angulo": "Primeiras informações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "senado-dos-eua-aprova-verba-ate-marco-e-evita-paralisacao-do-governo",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Senado dos EUA aprova verba provisória até março e evita paralisação do governo",
+   "lide": "O texto, já aprovado pela Câmara, passou por 82 a 14 horas antes do prazo da meia-noite de sexta (11) e segue para sanção de Trump. A disputa sobre limitar o dinheiro da guerra com o Irã ficou para depois.",
+   "fatos": [
+    {
+     "texto": "O Senado americano aprovou na sexta-feira (11), por 82 votos a 14, a lei de financiamento provisório que evita a paralisação do governo.",
+     "base": "3 fontes independentes (Guardian, CNN Brasil, Le Monde)"
+    },
+    {
+     "texto": "A lei financia a maior parte das agências federais até 19 de março e segue para sanção de Trump.",
+     "base": "3 fontes independentes (O Globo, Band, FT)"
+    },
+    {
+     "texto": "O texto foi aprovado sem as restrições ao financiamento da guerra com o Irã pedidas por democratas.",
+     "base": "2 fontes independentes (Al Jazeera, Bloomberg)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A aprovação adia o confronto entre democratas e a Casa Branca sobre a impopular guerra com o Irã.",
+     "quem": "Bloomberg"
+    },
+    {
+     "texto": "Trump sinalizou apoio ao texto.",
+     "quem": "O Globo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "guardian",
+     "titulo": "US Senate passes short-term measure to avoid government shutdown",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+     "angulo": "Placar e prazo até março (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Government shutdown averted as funding measure heads to Trump’s desk",
+     "url": "https://www.foxnews.com/live-news/senate-house-votes-avoid-government-shutdown-midnight-deadline-12-11-26",
+     "angulo": "Cobertura ao vivo da votação (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Senado dos EUA aprova financiamento provisório e evita nova paralisação do governo",
+     "url": "https://www.brasil247.com/mundo/senado-dos-eua-aprova-financiamento-provisorio-e-evita-nova-paralisacao-do-governo/",
+     "angulo": "Paralisação evitada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war",
+     "angulo": "Disputa sobre a guerra do Irã adiada (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+     "angulo": "Pressão democrata contra verba de guerra (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Senado dos EUA vota para evitar “shutdown” do governo antes da meia-noite",
+     "url": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-vota-para-evitar-shutdown-do-governo-antes-da-meia-noite/",
+     "angulo": "Votação antes da meia-noite.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Congresso dos EUA aprova novo orçamento para evitar paralisação do governo",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/12/congresso-dos-eua-aprova-lei-de-financiamento-para-evitar-paralisacao-do-governo.ghtml",
+     "angulo": "Financiamento até 19 de março.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": null,
+     "titulo": "Senate passes House government funding bill, averting shutdown",
+     "url": "https://www.washingtonexaminer.com/news/senate/4831883/senate-government-funding-march-shutdown/",
+     "angulo": "Aprovação do texto da Câmara (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "veiculo": "Washington Examiner",
+     "vies_materia": "direita"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html",
+     "angulo": "Paralisação evitada antes do Natal (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    }
+   ]
+  }
+ ]
+}
