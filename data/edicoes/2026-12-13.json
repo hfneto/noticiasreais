@@ -1,0 +1,1256 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-13",
+ "gerado_em": "2026-12-13T05:57:51-03:00",
+ "historias": [
+  {
+   "id": "lula-e-agu-pedem-ao-stf-que-mantenha-inicio-da-escala-5x2-na-quarta",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Lula e AGU reagem à PGR e pedem ao STF que mantenha o início da escala 5x2 na quarta (16)",
+   "lide": "Lula disse em live que telefonou a Paulo Gonet para discordar do pedido de adiamento, e a AGU pediu ao STF que rejeite a ação da CNI. O Supremo julga as ações de segunda (14) a terça (15), véspera da redução da jornada de 44 para 42 horas.",
+   "fatos": [
+    {
+     "texto": "Em live no sábado (12), Lula disse que não há 'necessidade nenhuma' de adiar a escala 5x2 e que telefonou a Paulo Gonet para manifestar discordância.",
+     "base": "4 fontes independentes (Folha, CNN Brasil, Valor, Jovem Pan)"
+    },
+    {
+     "texto": "A AGU enviou ao STF manifestação pedindo a rejeição da ação da CNI e a manutenção das regras e da data da nova jornada.",
+     "base": "4 fontes independentes (Agência Brasil, g1, Gazeta do Povo, Fórum)"
+    },
+    {
+     "texto": "A partir de quarta-feira (16), a jornada máxima cai de 44 para 42 horas semanais e o segundo dia de descanso remunerado passa a ser obrigatório; em dezembro de 2027, o limite cai para 40 horas.",
+     "base": "Emenda Constitucional 141/2026, segundo Valor e Exame"
+    },
+    {
+     "texto": "O ministro do Trabalho, Luiz Marinho, defendeu a manutenção do calendário.",
+     "base": "2 fontes independentes (IstoÉ, Terra)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Empresários 'não sabem o que é escala de trabalho'.",
+     "quem": "Lula, segundo a Revista Oeste e o Brasil 247"
+    },
+    {
+     "texto": "O fim da escala 6x1 pode agravar a falta de mão de obra.",
+     "quem": "Alexandre Ramos, ministro do TST, à Revista Oeste"
+    },
+    {
+     "texto": "A mudança na jornada pode elevar o custo do transporte em São Paulo.",
+     "quem": "Ricardo Nunes (MDB), prefeito de São Paulo, segundo O Antagonista"
+    },
+    {
+     "texto": "Vai mobilizar a população nas redes para evitar o adiamento.",
+     "quem": "André Janones (Rede-MG), segundo a Jovem Pan"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O adiamento é desnecessário e seria um retrocesso para os trabalhadores; empresas tiveram tempo para se adaptar.",
+    "oposicao": "Críticos da medida, como o ministro do TST Alexandre Ramos e o prefeito Ricardo Nunes (MDB), apontam risco de falta de mão de obra e alta de custos."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-12",
+    "id": "pgr-pede-ao-stf-adiar-primeira-etapa-do-fim-da-escala-6x1",
+    "titulo": "PGR pede ao STF que adie a primeira etapa do fim da escala 6x1, prevista para quarta (16)"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula rejeita adiamento da jornada 5x2 e cobra diálogo com empresariado",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml",
+     "angulo": "Lula cobra diálogo com empresários.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "‘Empresários não sabem o que é escala de trabalho’, diz Lula",
+     "url": "https://revistaoeste.com/politica/empresarios-nao-sabem-o-que-e-escala-de-trabalho-diz-lula/",
+     "angulo": "Destaca a crítica de Lula aos empresários.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "‘Não tem razão nenhuma de atrasar’, afirma Lula sobre fim da escala 6×1",
+     "url": "https://www.brasildefato.com.br/2026/12/12/nao-tem-razao-nenhuma-de-atrasar-afirma-lula-sobre-fim-da-escala-6x1/",
+     "angulo": "Fala de Lula na live.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2; STF se prepara para julgar pedido de adiamento",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml",
+     "angulo": "Manifestação da AGU e julgamento no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula se diz contra adiar escala 5×2: ‘Não tem necessidade’",
+     "url": "https://jovempan.com.br/politica/lula-se-diz-contra-adiar-escala-5x2-nao-tem-necessidade/",
+     "angulo": "Janones promete mobilizar as redes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Advogado-Geral da União defende no STF a escala 5×2 sem redução salarial",
+     "url": "https://revistaforum.com.br/politica/agu-defende-stf-escala-5x2-sem-reducao-salarial/",
+     "angulo": "Competência do presidente para regulamentar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Fim da escala 6×1 pode agravar falta de mão de obra, alerta ministro do TST",
+     "url": "https://revistaoeste.com/politica/fim-da-escala-6x1-pode-agravar-falta-de-mao-de-obra-alerta-ministro-do-tst/",
+     "angulo": "Alerta de ministro do TST sobre mão de obra.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6×1",
+     "url": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/",
+     "angulo": "Alerta de insegurança jurídica.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Nunes diz que fim da escala 6×1 pode elevar custo do transporte em SP",
+     "url": "https://oantagonista.com.br/brasil/nunes-diz-que-fim-da-escala-6x1-pode-elevar-custo-do-transporte-em-sp/",
+     "angulo": "Efeito na tarifa de ônibus em SP.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula rebate entidades patronais sobre fim da escala 6×1: “Não sabem o que é jornada”",
+     "url": "https://www.brasil247.com/poder/lula-rebate-entidades-patronais-sobre-fim-da-escala-6x1-nao-sabem-o-que-e-jornada/",
+     "angulo": "Lula contra entidades patronais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Lula critica tentativa da PGR de adiar escala 5×2 e diz que procurou Gonet",
+     "url": "https://www.diariodocentrodomundo.com.br/lula-critica-tentativa-da-pgr-de-adiar-escala-5x2-e-diz-que-procurou-gonet/",
+     "angulo": "Telefonema a Gonet.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Fim da escala 6x1: Entenda o que muda a partir do dia 16",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/12/fim-da-escala-6x1-entenda-o-que-muda-a-partir-do-dia-16.ghtml",
+     "angulo": "O que muda no dia 16.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "russia-e-ucrania-apoiam-tregua-de-fim-de-ano-proposta-por-trump",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Rússia e Ucrânia apoiam tréguas de fim de ano propostas por Trump; datas ainda indefinidas",
+   "lide": "Depois de telefonemas com Trump, Putin e Zelensky disseram apoiar cessar-fogos curtos no Ano Novo e no Natal ortodoxo, além de uma troca de prisioneiros. As datas exatas não estão fechadas, e um ataque russo a ônibus em Zaporíjia matou ao menos 20 civis na véspera.",
+   "fatos": [
+    {
+     "texto": "Trump disse na sexta-feira (11) que Putin aceitou cessar-fogos durante as festas de fim de ano; Zelensky disse apoiar a proposta.",
+     "base": "4 fontes independentes (FT, Al Jazeera, BBC, CNN Brasil)"
+    },
+    {
+     "texto": "Putin e Zelensky discutiram com Trump, em telefonemas separados, uma troca de prisioneiros.",
+     "base": "2 fontes independentes (BBC, Estadão)"
+    },
+    {
+     "texto": "Um ataque russo a ônibus em Zaporíjia matou ao menos 20 civis na sexta-feira (11).",
+     "base": "2 fontes independentes (Al Jazeera, Gazeta do Povo)"
+    },
+    {
+     "texto": "Zelensky renovou o convite para Trump visitar a Ucrânia.",
+     "base": "2 fontes independentes (Estadão, Revista Oeste)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A trégua seria dividida em 31 de dezembro a 2 de janeiro e a partir de 6 de janeiro, no Natal ortodoxo.",
+     "quem": "Trump, segundo o Terra Brasil Notícias"
+    },
+    {
+     "texto": "A trégua é 'uma boa oportunidade para parar a guerra e negociar uma paz duradoura'.",
+     "quem": "Volodymyr Zelensky, segundo a AFP"
+    },
+    {
+     "texto": "Trump elevou o tom com Zelensky num telefonema tenso e cobrou que ele vá a Moscou.",
+     "quem": "FT, citado pelo Guardian e pelo DCM"
+    },
+    {
+     "texto": "Putin participará da cúpula do G20 por videoconferência.",
+     "quem": "Trump, segundo o Le Monde"
+    },
+    {
+     "texto": "O número de mortos no ataque em Zaporíjia subiu para 27.",
+     "quem": "Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Putin aceitou as três janelas de cessar-fogo",
+     "rotulo": "Contraditório",
+     "explicacao": "Zelensky fala em três janelas que somam nove dias; Trump diz que Putin aceitou duas delas, e o Kremlin não detalhou publicamente as datas.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-11",
+    "id": "putin-diz-que-conquista-de-donetsk-e-inevitavel-e-exalta-arsenal",
+    "titulo": "Putin diz que conquista de Donetsk é inevitável e exalta arsenal nuclear em coletiva anual"
+   },
+   "materias": [
+    {
+     "fonte": "ft",
+     "titulo": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+     "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+     "angulo": "Anúncio após telefonema 'produtivo' (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Zelensky detalha três janelas de cessar-fogo e diz que gostaria de evitar retomada dos combates",
+     "url": "https://www.gazetadopovo.com.br/mundo/zelensky-detalha-tres-janelas-de-cessar-fogo-e-diz-que-gostaria-de-evitar-retomada-dos-combates/",
+     "angulo": "Três janelas e nove dias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+     "angulo": "Duas tréguas aceitas pela Rússia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Trump eleva tom com Zelenski e cobra acordo rápido com Putin, dizem autoridades",
+     "url": "https://www.diariodocentrodomundo.com.br/trump-eleva-tom-zelenski-acordo-putin-guerra-ucrania/",
+     "angulo": "Pressão de Trump sobre Zelensky.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Após Putin, Zelensky também apoia proposta de trégua de fim de ano de Trump",
+     "url": "https://www.cnnbrasil.com.br/internacional/zelensky-diz-apoiar-proposta-de-trump-para-tregua-de-fim-de-ano-com-russia/",
+     "angulo": "Natal católico, Ano Novo e Natal ortodoxo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Zelensky renova convite a Trump para visitar a Ucrânia em meio a cessar-fogo",
+     "url": "https://revistaoeste.com/mundo/volodymyr-zelensky-renova-convite-a-trump-para-visitar-a-ucrania/",
+     "angulo": "Convite para Trump visitar a Ucrânia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "angulo": "Troca de prisioneiros (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+     "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+     "angulo": "Telefonema tenso segundo o FT (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Zelenski renova convite para Trump visitar a Ucrânia em meio a cessar-fogos previstos para o período",
+     "url": "https://www.estadao.com.br/internacional/zelenski-renova-convite-para-trump-visitar-a-ucrania-em-meio-a-cessar-fogos-previstos-para-o-periodo/",
+     "angulo": "Troca de milhares de prisioneiros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump",
+     "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html",
+     "angulo": "Putin no G20 por vídeo (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+     "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+     "angulo": "Zelensky critica exclusão do G20 (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "casos-graves-de-covid-sobem-363-e-df-e-tres-estados-entram-em-alerta",
+   "editoria": "Saúde",
+   "escopo": "brasil",
+   "titulo": "Casos graves de Covid sobem 363% em seis semanas; DF e três estados entram em alerta",
+   "lide": "Segundo o Ministério da Saúde e a Fiocruz, os casos semanais de síndrome respiratória grave por Covid passaram de 78 para 361 entre outubro e novembro, e a doença já responde por 58% das mortes por SRAG. Distrito Federal, Rio, Espírito Santo e Minas estão em nível de alerta.",
+   "fatos": [
+    {
+     "texto": "Os casos graves semanais de Covid-19 passaram de 78 no início de outubro para 361 na terceira semana de novembro, alta de 363%; as mortes semanais subiram de 9 para 32.",
+     "base": "dados do Ministério da Saúde, segundo g1 e A Tarde"
+    },
+    {
+     "texto": "Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais entraram em nível de alerta no boletim InfoGripe da Fiocruz.",
+     "base": "4 fontes independentes (Fórum, IstoÉ, Poder360, SBT News)"
+    },
+    {
+     "texto": "Nas últimas quatro semanas epidemiológicas, a Covid respondeu por 35,7% dos casos e 58% das mortes por SRAG.",
+     "base": "Boletim InfoGripe, segundo Jovem Pan e CNN Brasil"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Ministério da Saúde descarta, até o momento, cenário semelhante ao de uma nova pandemia.",
+     "quem": "SBT News"
+    },
+    {
+     "texto": "A incidência de casos graves é maior entre crianças menores de 2 anos, e a mortalidade, entre idosos.",
+     "quem": "Poder360"
+    },
+    {
+     "texto": "Os casos graves associados à Covid estão em alta em dez estados e no DF.",
+     "quem": "Fiocruz, segundo a Folha"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Casos graves de Covid-19 mais que quadruplicam em seis semanas no Brasil; Ministério da Saúde mantém alerta",
+     "url": "https://g1.globo.com/saude/noticia/2026/12/12/casos-graves-de-covid-19-mais-que-quadruplicam-em-seis-semanas-no-brasil-ministerio-da-saude-mantem-alerta.ghtml",
+     "angulo": "Alta de 363% em seis semanas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Covid-19 já responde por 58% das mortes por síndromes respiratórias no País",
+     "url": "https://jovempan.com.br/saude/covid-19-ja-responde-por-58-das-mortes-por-sindromes-respiratorias-no-pais/",
+     "angulo": "Peso da Covid nas mortes por SRAG.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Há uma nova onda de Covid no Brasil? Ministro da Saúde responde",
+     "url": "https://revistaforum.com.br/brasil/covid-cresce-em-quatro-estados/",
+     "angulo": "Resposta do ministro da Saúde.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Casos graves de Covid aumentam em dez estados e no DF, aponta Fiocruz",
+     "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/casos-graves-de-covid-aumentam-em-dez-estados-e-no-df-aponta-fiocruz.shtml",
+     "angulo": "Alta em dez estados e no DF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Covid-19 responde por 58% das mortes por síndromes respiratórias no Brasil",
+     "url": "https://www.cnnbrasil.com.br/saude/covid-19-responde-por-58-das-mortes-por-sindromes-respiratorias-no-brasil/",
+     "angulo": "Boletim InfoGripe.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "DF e mais 3 Estados entram em alerta por alta em casos de covid",
+     "url": "https://www.poder360.com.br/poder-saude/df-e-mais-3-estados-entram-em-alerta-por-alta-em-casos-de-covid/",
+     "angulo": "Crianças e idosos mais afetados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Quatro estados estão em nível de alerta para alta de covid-19",
+     "url": "https://iclnoticias.com.br/quatro-estados-nivel-alerta-alta-de-covid-19/",
+     "angulo": "Estados em alerta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Covid-19: três estados e DF estão em alerta para alta de casos graves",
+     "url": "https://sbtnews.sbt.com.br/noticia/saude/covid-19-tres-estados-e-df-estao-em-alerta-para-alta-de-casos-graves",
+     "angulo": "Ministério descarta nova pandemia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Covid-19: quatro estados entram em alerta após aumento de casos graves",
+     "url": "https://istoe.com.br/covid-19-quatro-estados-alerta-casos-graves-fiocruz",
+     "angulo": "Boletim da Fiocruz.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Covid-19 tem um aumento de mais de 360% em seis semanas no Brasil",
+     "url": "https://atarde.com.br/saude/covid-19-tem-um-aumento-de-mais-de-360-em-seis-semanas-no-brasil-1412464",
+     "angulo": "Mortes semanais de 9 para 32.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "naufragio-de-pesqueiro-no-rs-deixa-um-morto-e-15-desaparecidos",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Naufrágio de pesqueiro no litoral do RS deixa um morto e 15 desaparecidos; Marinha e PF apuram",
+   "lide": "O barco Alalunga V, de 53 anos, voltava a Itajaí depois de quase um mês no mar quando afundou na quarta (9). Dez pescadores foram resgatados após cerca de 36 horas à deriva; um deles, o mestre da embarcação, morreu no sábado.",
+   "fatos": [
+    {
+     "texto": "O pesqueiro Alalunga V naufragou na quarta-feira (9) no litoral norte do Rio Grande do Sul; 15 tripulantes seguem desaparecidos.",
+     "base": "4 fontes independentes (g1, IstoÉ, Band, Jovem Pan)"
+    },
+    {
+     "texto": "Dez pescadores foram resgatados depois de passar cerca de 36 horas à deriva.",
+     "base": "3 fontes independentes (g1, Exame, SBT News)"
+    },
+    {
+     "texto": "O mestre da embarcação, Edmilson Paulo da Silva, de 53 anos, morreu no sábado (12) no hospital de Tramandaí.",
+     "base": "4 fontes independentes (Folha, CNN Brasil, Exame, Brasil 247)"
+    },
+    {
+     "texto": "A Marinha e a Polícia Federal apuram as circunstâncias do naufrágio.",
+     "base": "2 fontes independentes (g1, Band)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O barco tinha 53 anos e saiu de Itajaí (SC) em 12 de novembro.",
+     "quem": "g1"
+    },
+    {
+     "texto": "Cinco dos dez resgatados tiveram diagnóstico de rabdomiólise, síndrome que pode comprometer rins e coração.",
+     "quem": "Folha"
+    },
+    {
+     "texto": "Os sobreviventes improvisaram uma jangada com botijões de gás.",
+     "quem": "CNN Brasil"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Resgatado de naufrágio no RS morre após infarto",
+     "rotulo": "Falta contexto",
+     "explicacao": "A CNN Brasil informa que ele teve infarto e rabdomiólise; Folha, Brasil 247 e Metrópoles atribuem a morte ao quadro de rabdomiólise. O título do DCM cita só o infarto.",
+     "onde_circula": "DCM (título)",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Naufrágio no RS: Marinha e PF apuram circunstâncias do acidente no mar que deixou 1 morto, 15 desaparecidos e 9 sobreviventes",
+     "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/naufragio-rs-marinha-pf-apuram-circunstancias-acidente-mar-rs.ghtml",
+     "angulo": "Apurações e balanço.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Dez pescadores são resgatados após sumiço de pesqueiro no RS; 15 seguem desaparecidos",
+     "url": "https://jovempan.com.br/brasil/dez-pescadores-sao-resgatados-apos-sumico-de-pesqueiro-no-rs-15-seguem-desaparecidos/",
+     "angulo": "Resgate e meios da FAB e da Marinha.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Homem resgatado após naufrágio morre; quatro sobreviventes estão com rabdomiólise, e Marinha busca 15 desaparecidos",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/homem-resgatado-apos-naufragio-morre-quatro-sobreviventes-estao-com-rabdomiolise-e-marinha-busca-15-desaparecidos.shtml",
+     "angulo": "Morte e rabdomiólise nos sobreviventes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Sobrevivente de naufrágio no RS morre em hospital com rabdomiólise",
+     "url": "https://www.brasil247.com/sul/sobrevivente-de-naufragio-no-rs-morre-em-hospital-com-rabdomiolise/",
+     "angulo": "Morte na UTI de Tramandaí.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "RS: Sobreviventes de naufrágio improvisaram jangada com botijões de gás",
+     "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/rs-sobreviventes-de-naufragio-improvisaram-jangada-com-botijoes-de-gas/",
+     "angulo": "Como os sobreviventes resistiram.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Resgatado de naufrágio no RS morre após infarto",
+     "url": "https://www.diariodocentrodomundo.com.br/sobrevivente-naufragio-alalunga-v-morre-infarto-rs/",
+     "angulo": "Título cita só o infarto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Veja tudo o que se sabe sobre naufrágio com 15 desaparecidos no litoral gaúcho",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/12/veja-tudo-o-que-se-sabe-sobre-naufragio-com-15-desaparecidos-no-litoral-gaucho.ghtml",
+     "angulo": "Última localização perto de Tramandaí.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Marinha investiga causas de naufrágio no RS; pescador resgatado morreu",
+     "url": "https://www.band.com.br/nacional/rs/marinha-investiga-causas-de-naufragio-no-rs-pescador-resgatado-morreu",
+     "angulo": "Cinco já tiveram alta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Morre pescador resgatado após passar 36 horas à deriva em naufrágio no RS; 15 seguem desaparecidos",
+     "url": "https://exame.com/brasil/morre-pescador-resgatado-apos-passar-36-horas-a-deriva-em-naufragio-no-rs-15-seguem-desaparecidos/",
+     "angulo": "36 horas à deriva.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Marinha mantém buscas por 15 desaparecidos após naufrágio no RS",
+     "url": "https://istoe.com.br/marinha-buscas-15-desaparecidos-naufragio-alalunga-v-rs",
+     "angulo": "Buscas pela madrugada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Rabdomiólise: entenda a síndrome que matou sobrevivente de naufrágio no RS",
+     "url": "https://www.diariodocentrodomundo.com.br/rabdomiolise-entenda-a-sindrome-que-matou-sobrevivente-de-naufragio-no-rs/",
+     "angulo": "Explica a síndrome.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "santarem-tem-segunda-morte-por-fumaca-e-amazonia-tem-21-mil-focos",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Santarém confirma segunda morte por fumaça de queimadas; Amazônia teve 21,6 mil focos em novembro",
+   "lide": "A cidade do oeste do Pará, em emergência de saúde desde novembro, registrou a segunda morte por intoxicação com fumaça. Dados do Inpe mostram o terceiro maior número de focos de calor para novembro desde 1998 e alta de 40% nos alertas de desmatamento.",
+   "fatos": [
+    {
+     "texto": "A Prefeitura de Santarém (PA) confirmou a segunda morte por intoxicação causada pela fumaça das queimadas.",
+     "base": "4 fontes independentes (Agência Brasil, Folha, Band, SBT News)"
+    },
+    {
+     "texto": "Santarém está em situação de emergência em saúde pública desde o fim de novembro.",
+     "base": "3 fontes independentes (Band, SBT News, Jovem Pan)"
+    },
+    {
+     "texto": "A Amazônia registrou 21.638 focos de calor em novembro, o terceiro maior número para o mês desde 1998.",
+     "base": "dados do Inpe, segundo a IstoÉ"
+    },
+    {
+     "texto": "Os alertas de desmatamento na Amazônia cresceram 40% em novembro em relação ao mesmo mês do ano passado; no Cerrado, caíram 3%.",
+     "base": "dados do Inpe, segundo Folha e ICL"
+    },
+    {
+     "texto": "Parintins lidera os focos de calor no Amazonas nos 12 primeiros dias de dezembro.",
+     "base": "dados do Ipaam, segundo o g1"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Ao todo, 558 pessoas procuraram atendimento médico no município.",
+     "quem": "SBT News"
+    },
+    {
+     "texto": "As ações contra incêndios na Amazônia só ocorrem em emergências e deveriam ser permanentes.",
+     "quem": "Pesquisadora ouvida pela CartaCapital e especialista ouvido pela IstoÉ"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Data em que a segunda morte foi confirmada",
+     "rotulo": "Contraditório",
+     "explicacao": "A Folha diz que a prefeitura confirmou a morte na sexta-feira (11); Agência Brasil, Band e SBT News falam em sábado (12).",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-06",
+    "id": "amazonas-nega-omissao-no-stf-e-atribui-fumaca-em-manaus-ao-para",
+    "titulo": "Amazonas nega ao STF omissão nas queimadas e atribui fumaça em Manaus a incêndios no Pará"
+   },
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Santarém tem segunda morte por intoxicação causada por queimadas",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas",
+     "angulo": "Confirmação da prefeitura.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Santarém tem 2ª morte causada por intoxicação causada por queimadas",
+     "url": "https://jovempan.com.br/brasil/santarem-tem-2a-morte-causada-por-intoxicacao-causada-por-queimadas/",
+     "angulo": "Emergência desde novembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Santarém registra 2ª morte por inalação de fumaça causada por incêndios",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/santarem-registra-2a-morte-por-inalacao-de-fumaca-causada-por-incendios.shtml",
+     "angulo": "Primeira vítima e histórico.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Em meio a queimadas, áreas em alertas de desmate crescem 40% na Amazônia",
+     "url": "https://iclnoticias.com.br/em-meio-a-queimadas-areas-em-alertas/",
+     "angulo": "Alta de 40% nos alertas de desmatamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-11"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Santarém (PA) confirma segunda morte relacionada à fumaça das queimadas",
+     "url": "https://www.band.com.br/nacional/pa/santarem-pa-confirma-segunda-morte-relacionada-a-fumaca-das-queimadas",
+     "angulo": "72 atendimentos no dia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Amazônia tem 21,6 mil focos de calor e especialista cobra prevenção permanente",
+     "url": "https://istoe.com.br/amazonia-focos-calor-novembro-2026-prevencao",
+     "angulo": "Terceiro maior novembro da série.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Pesquisadora defende trabalho permanente contra incêndios na Amazônia",
+     "url": "https://www.cartacapital.com.br/politica/pesquisadora-defende-trabalho-permanente-contra-incendios-na-amazonia/",
+     "angulo": "Prevenção permanente.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Parintins lidera focos de calor no AM nos 12 primeiros dias de dezembro e segue sob fumaça",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/parintins-lidera-focos-de-calor-no-am-nos-12-primeiros-dias-de-dezembro-e-segue-sob-fumaca.ghtml",
+     "angulo": "Fumaça no Amazonas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "‘Queimou tudo. Estamos ao deus-dará’, diz sobrevivente de incêndios na Amazônia – VÍDEO",
+     "url": "https://veja.abril.com.br/brasil/queimou-tudo-estamos-ao-deus-dara-diz-sobrevivente-de-incendios-na-amazonia-video/",
+     "angulo": "Família perde casa em Alter do Chão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Santarém registra segunda morte por fumaça de queimadas no Pará",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/santarem-registra-segunda-morte-por-fumaca-de-queimadas-no-para",
+     "angulo": "558 atendimentos no total.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "lula-adia-anuncio-de-ministros-e-promete-projeto-contra-supersalarios",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Lula adia anúncio de ministros para depois do G20 e promete projeto contra supersalários",
+   "lide": "Na live de sábado com André Janones, em vez de anunciar ministros, Lula disse que vai concluir o governo depois da viagem à cúpula do G20, em Miami. Prometeu enviar ao Congresso, na segunda (14), projeto contra os supersalários e falou em reformas política e do Judiciário.",
+   "fatos": [
+    {
+     "texto": "Lula adiou para depois da cúpula do G20 o anúncio de novos ministros esperado para a live de sábado (12).",
+     "base": "4 fontes independentes (Folha, Exame, Revista Oeste, Jovem Pan)"
+    },
+    {
+     "texto": "Lula disse que enviará ao Congresso na segunda-feira (14) projeto contra os supersalários no serviço público.",
+     "base": "4 fontes independentes (g1, Veja, CNN Brasil, ICL)"
+    },
+    {
+     "texto": "Lula defendeu uma reforma política e uma reforma do Judiciário no novo mandato.",
+     "base": "2 fontes independentes (g1, ICL)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Pessoas denunciadas por corrupção serão afastadas imediatamente do governo.",
+     "quem": "Lula, segundo a Folha"
+    },
+    {
+     "texto": "Depois do acerto com Kassab, Lula fechou com Bulhões para a Secretaria de Relações Institucionais.",
+     "quem": "Jovem Pan"
+    },
+    {
+     "texto": "Lula disse querer um governo de coalizão 'o mais democrático possível'.",
+     "quem": "Jovem Pan"
+    },
+    {
+     "texto": "Lula sugeriu que um senador mentiu a Camilo Santana para incluir na PEC o jabuti sobre a 6x1.",
+     "quem": "Fórum"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-12",
+    "id": "lula-convida-kassab-para-cidades-e-psd-deve-ficar-com-agricultura",
+    "titulo": "Lula convida Kassab para o Ministério das Cidades, e PSD deve ficar também com a Agricultura"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula adia anúncio de novos ministros e diz que auxiliar acusado de corrupção será afastado imediatamente",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml",
+     "angulo": "Afastamento de acusados de corrupção.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Lula adia anúncio de novos ministros para depois do G-20, nos EUA",
+     "url": "https://revistaoeste.com/politica/lula-adia-anuncio-de-novos-ministros-para-depois-do-g-20-nos-eua/",
+     "angulo": "Anúncio fica para depois do G20.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Lula anuncia projeto contra supersalários e defende reformas política e do Judiciário",
+     "url": "https://iclnoticias.com.br/lula-anuncia-projeto-contra-supersalarios/",
+     "angulo": "Reformas política e do Judiciário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml",
+     "angulo": "Projeto contra penduricalhos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Após acerto com Kassab, Lula fecha com Bulhões para a SRI e avança nas negociações com o Centrão",
+     "url": "https://jovempan.com.br/politica/apos-acerto-com-kassab-lula-fecha-com-bulhoes-para-a-sri-e-avanca-nas-negociacoes-com-o-centrao/",
+     "angulo": "Bulhões na SRI.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Ajuste fiscal: Lula sinaliza que “um senador” mentiu a Camilo Santana para incluir jabuti sobre fim da 6×1",
+     "url": "https://revistaforum.com.br/politica/lula-camilo-santana-jabuti-fim-da-6x1/",
+     "angulo": "Bastidores do jabuti da 6x1.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Lula revela quando vai enviar projeto sobre supersalários ao Congresso",
+     "url": "https://veja.abril.com.br/politica/lula-revela-quando-vai-enviar-projeto-sobre-supersalarios-ao-congresso/",
+     "angulo": "Data do projeto dos supersalários.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Lula deixa anúncio de novos ministros para depois da cúpula do G20",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-deixa-anuncio-de-novos-ministros-para-depois-da-cupula-do-g20/",
+     "angulo": "Viagem ao G20 adia ministros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Lula adia anúncio de novos ministros para depois da cúpula do G20",
+     "url": "https://exame.com/brasil/lula-adia-anuncio-de-novos-ministros-para-depois-da-cupula-do-g20/",
+     "angulo": "Negociação com aliados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Lula adia anúncio de ministros e promete afastar auxiliares denunciados por corrupção",
+     "url": "https://www.diariodocentrodomundo.com.br/lula-adia-anuncio-ministros-afastamento-corrupcao/",
+     "angulo": "Afastamento de denunciados e supersalários.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Em anticlímax, Lula adia anúncio de ministros para a próxima semana, na volta da viagem aos Estados Unidos",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/12/em-anticlmax-lula-adia-anncio-de-ministros-para-a-prxima-semana-na-volta-da-viagem-aos-estados-unidos.ghtml",
+     "angulo": "Adiamento como anticlímax no mundo político.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "explosao-em-fabrica-de-explosivos-na-servia-mata-11-e-fere-1-700",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Explosão em fábrica de explosivos perto de Belgrado mata 11 e fere mais de 1.700 na Sérvia",
+   "lide": "Uma série de explosões na madrugada de sábado (12) na fábrica Prva Iskra, em Barič, destruiu casas e forçou a retirada de moradores. O governo interino decretou três dias de luto, e as autoridades investigam as causas, inclusive a hipótese de sabotagem.",
+   "fatos": [
+    {
+     "texto": "Explosões na madrugada de sábado (12) em uma fábrica de explosivos em Barič, perto de Belgrado, mataram ao menos 11 pessoas.",
+     "base": "4 fontes independentes (Folha, Estadão, Euronews, Opera Mundi)"
+    },
+    {
+     "texto": "O premiê interino, Djuro Macut, disse que 1.772 pessoas buscaram atendimento médico e decretou três dias de luto nacional.",
+     "base": "2 fontes independentes (Euronews, Agência Brasil)"
+    },
+    {
+     "texto": "As explosões danificaram casas e forçaram a retirada de moradores; o município de Obrenovac declarou estado de emergência.",
+     "base": "3 fontes independentes (O Globo, Clarín, Breitbart)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Um bombeiro está entre os mortos.",
+     "quem": "AFP"
+    },
+    {
+     "texto": "As autoridades investigam se a explosão foi sabotagem para frear envios de munição à Ucrânia.",
+     "quem": "Clarín"
+    },
+    {
+     "texto": "A tragédia ocorre enquanto a Sérvia aguarda um novo governo, sem primeiro-ministro indicado pelo movimento estudantil que derrubou o anterior.",
+     "quem": "NYT"
+    },
+    {
+     "texto": "A explosão pode ter efeitos à saúde a longo prazo.",
+     "quem": "Especialista ouvido pela CNN Brasil"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Explosões na Sérvia deixam sete mortos e 1.300 feridos",
+     "rotulo": "Falta contexto",
+     "explicacao": "Os números eram de balanço parcial; o governo sérvio informou depois ao menos 11 mortos e 1.772 atendidos.",
+     "onde_circula": "SBT News, Página/12",
+     "checagem": []
+    },
+    {
+     "alegacao": "A explosão foi sabotagem",
+     "rotulo": "Em apuração",
+     "explicacao": "Autoridades investigam as causas e não confirmaram sabotagem.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Explosão em fábrica de explosivos na Sérvia mata ao menos 11 pessoas e fere mais de 1.700",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/explosao-em-fabrica-de-explosivos-na-servia-deixa-mortos-e-fere-ao-menos-700.shtml",
+     "angulo": "Balanço de mortos e feridos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Huge Blast at Serbian Explosives Factory Causes Fatalities and Injures over 1,000",
+     "url": "https://www.breitbart.com/europe/2026/12/12/huge-blast-at-serbian-explosives-factory-causes-fatalities-and-injures-over-1000/",
+     "angulo": "Causa ainda desconhecida (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Explosões em fábrica na Sérvia deixam ao menos 11 mortos e mais de mil feridos",
+     "url": "https://operamundi.uol.com.br/europa/explosoes-em-fabrica-na-servia-deixam-ao-menos-11-mortos-e-mais-de-mil-feridos/",
+     "angulo": "Números do Ministério do Interior.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
+     "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+     "angulo": "Luto de três dias (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Megaexplosión en Serbia: once muertos y más de 1.800 heridos e investigan si fue un sabotaje para frenar envíos a Ucrania",
+     "url": "https://www.clarin.com/mundo/megaexplosion-serbia-700-heridos-varios-muertos-descartan-sabotaje_0_IqhHhX1oWQ.html",
+     "angulo": "Hipótese de sabotagem ligada à Ucrânia (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Deadly Explosion Comes as Serbia Awaits a New Government",
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
+     "angulo": "Contexto político (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Explosão em fábrica de explosivos na Sérvia deixa ao menos 11 mortos e mais de 1.700 feridos",
+     "url": "https://www.estadao.com.br/internacional/explosao-em-fabrica-de-explosivos-na-servia-deixa-mortos-e-centenas-de-feridos/",
+     "angulo": "Retirada de moradores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Explosões na Sérvia deixam sete mortos e 1.300 feridos",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-em-fabrica-estatal-na-servia-deixam-centenas-de-feridos",
+     "angulo": "Balanço parcial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
+     "angulo": "Luto nacional.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Explosão em fábrica na Sérvia deixa ao menos 11 mortos e 1.600 feridos",
+     "url": "https://www.brasil247.com/mundo/explosao-em-fabrica-na-servia-deixa-ao-menos-11-mortos-e-1-600-feridos/",
+     "angulo": "Balanço de mortos e feridos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Acidente em fábrica de explosivos de alta potência na Sérvia deixam 11 mortos e mais de 1,6 mil feridos",
+     "url": "https://revistaforum.com.br/global/explosivos-servia/",
+     "angulo": "Danos e retirada da população.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "Serbia: más de 1.300 heridos y siete muertos por una explosión en un complejo industrial",
+     "url": "https://www.pagina12.com.ar/2026/12/12/serbia-mas-de-1300-heridos-y-siete-muertos-por-una-explosion-en-un-complejo-industrial/",
+     "angulo": "Balanço parcial (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": "g20-em-resort-de-trump-em-miami-tem-jantar-com-xi-e-baixa-expectativa",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "G20 se reúne em resort de Trump em Miami com jantar Trump-Xi e expectativa baixa de acordos",
+   "lide": "A cúpula de segunda (14) e terça (15) no Trump National Doral terá Lula entre os líderes e um jantar privado de Trump com Xi Jinping no encerramento. A Casa Branca diz não esperar anúncios, e as ausências de Putin e Zelensky marcam o encontro.",
+   "fatos": [
+    {
+     "texto": "A cúpula do G20 acontece na segunda (14) e na terça (15) no Trump National Doral, resort de golfe de Trump em Miami.",
+     "base": "2 fontes independentes (Gazeta do Povo, CartaCapital)"
+    },
+    {
+     "texto": "Trump e Xi Jinping terão um jantar privado na terça-feira (15), no encerramento da cúpula.",
+     "base": "4 fontes independentes (g1, Valor, CNN Brasil, Bloomberg)"
+    },
+    {
+     "texto": "A Casa Branca disse não esperar anúncios do encontro com Xi nem acordos comerciais com México e Canadá durante a cúpula.",
+     "base": "3 fontes independentes (Exame, Gazeta do Povo, Bloomberg)"
+    },
+    {
+     "texto": "Lula vai à cúpula e deixou o anúncio de novos ministros para a volta.",
+     "base": "4 fontes independentes (Veja, SBT News, Band, Exame)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "É a primeira cúpula de líderes do G20 presidida pelos EUA desde 2009.",
+     "quem": "Página/12"
+    },
+    {
+     "texto": "Putin participará por videoconferência, e Zelensky não será convidado porque a Ucrânia não é membro do G20.",
+     "quem": "Trump, segundo o Le Monde"
+    },
+    {
+     "texto": "Macron pediu a Trump que convide Zelensky para abrir caminho a uma trégua.",
+     "quem": "AFP e Gazeta do Povo"
+    },
+    {
+     "texto": "Trump vai prorrogar a trégua comercial com a China, que vence em 10 de janeiro; Pequim não confirmou.",
+     "quem": "Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Como a Rússia será representada no G20",
+     "rotulo": "Contraditório",
+     "explicacao": "A Gazeta do Povo diz que a Rússia será representada pelo chanceler Lavrov; segundo o Le Monde, Trump disse que Putin participará por videoconferência.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    },
+    {
+     "alegacao": "Data da viagem de Lula aos EUA",
+     "rotulo": "Contraditório",
+     "explicacao": "SBT News e Brasil 247 dizem que Lula embarca no domingo (13); a Veja, na segunda-feira (14).",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "Lula participa da cúpula, onde deve se reunir com Xi Jinping, Claudia Sheinbaum e Mark Carney, segundo o Brasil 247; balanço do governo brasileiro citado pelo mesmo site critica a Casa Branca por limitar debates e deixar de fora a transição ecológica.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "G20 reúne delegações em resort de Trump na Flórida, sob críticas éticas e com expectativa baixa de acordos",
+     "url": "https://www.gazetadopovo.com.br/mundo/g20-reune-delegacoes-em-resort-de-trump-na-florida-sob-criticas-eticas-e-com-expectativa-baixa-de-acordos/",
+     "angulo": "Críticas éticas e expectativa baixa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "“Divergências entre EUA e China esvaziam expectativas para a cúpula do G20 na Flórida",
+     "url": "https://www.cartacapital.com.br/agencia/divergencias-entre-eua-e-china-esvaziam-expectativas-para-a-cupula-do-g20-na-florida/",
+     "angulo": "Ausências de Putin e Zelensky.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Trump e Xi Jinping terão jantar bilateral em meio a tensões comerciais entre EUA e China",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/12/trump-e-xi-jinping-terao-jantar-bilateral-em-meio-a-tensoes-comerciais-entre-eua-e-china.ghtml",
+     "angulo": "Jantar bilateral em meio a tensões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Trump and Xi to Dine After G20 as US Officials Downplay Tension",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-and-xi-to-dine-after-g20-as-us-officials-downplay-tension",
+     "angulo": "EUA minimizam tensões (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Mais além da trégua comercial, Xi se prepara uma luta maior contra Trump",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/12/mais-alem-da-tregua-comercial-xi-se-prepara-uma-luta-maior-contra-trump.ghtml",
+     "angulo": "Disputa maior entre China e EUA.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Vance warns CEOs of ‘revolution’ if workers don’t share in AI riches",
+     "url": "https://nypost.com/2026/12/12/us-news/jd-vance-warns-ceos-of-revolution-if-ai-boom-fails-to-lift-workers-wages/",
+     "angulo": "Vance fala a empresários no Doral (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "G20 en formato Trumpista",
+     "url": "https://www.pagina12.com.ar/2026/12/12/g20-en-formato-trumpista/",
+     "angulo": "Primeira cúpula presidida pelos EUA desde 2009 (em espanhol).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula embarca hoje para os EUA e leva ao G20 agenda de paz, comércio e articulação diplomática",
+     "url": "https://www.brasil247.com/brasil/lula-embarca-hoje-para-os-eua-e-leva-ao-g20-agenda-de-paz-comercio-e-articulacao-diplomatica/",
+     "angulo": "Agenda de Lula com Xi, Sheinbaum e Carney.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "EUA não esperam acordos comerciais com México e Canadá durante G20",
+     "url": "https://exame.com/mundo/eua-nao-esperam-acordos-comerciais-com-mexico-e-canada-durante-g20/",
+     "angulo": "Sem acordos com México e Canadá.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Brasil critica gestão dos EUA no G20 e aponta exclusão de temas estratégicos",
+     "url": "https://www.brasil247.com/poder/brasil-critica-gestao-dos-eua-no-g20-e-aponta-exclusao-de-temas-estrategicos/",
+     "angulo": "Governo brasileiro critica a agenda americana.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Lula adia anúncio de ministros para depois do G20",
+     "url": "https://veja.abril.com.br/politica/lula-adia-anuncio-de-ministros-para-depois-do-g20/",
+     "angulo": "Lula viaja na segunda, segundo a Veja.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Lula diz que anunciará ministros após voltar de viagem aos EUA",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-diz-que-anunciara-ministros-apos-voltar-de-viagem-aos-eua",
+     "angulo": "Lula embarca no domingo, segundo o SBT.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    }
+   ]
+  }
+ ]
+}
