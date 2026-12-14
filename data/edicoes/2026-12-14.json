@@ -1,0 +1,1141 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-14",
+ "gerado_em": "2026-12-14T05:56:54-03:00",
+ "historias": [
+  {
+   "id": "lula-chega-a-miami-para-o-g20-com-reunioes-com-xi-mas-nao-com-trump",
+   "editoria": "Internacional",
+   "escopo": "brasil",
+   "titulo": "Lula chega a Miami para o G20 com reuniões previstas com Xi, Carney e Sheinbaum, mas não com Trump",
+   "lide": "A cúpula começa nesta segunda (14) no resort de Trump, com Putin participando por vídeo. Lula tem bilateral com Xi Jinping e trilateral com Canadá e México, e disse esperar conversar com Trump e Putin; o vice americano JD Vance afirmou que 'a era do globalismo acabou'.",
+   "fatos": [
+    {
+     "texto": "Lula desembarcou em Miami no domingo (13) para a cúpula do G20, acompanhado do chanceler Mauro Vieira.",
+     "base": "3 fontes independentes (Folha, g1, Fórum)"
+    },
+    {
+     "texto": "A agenda de Lula prevê reunião bilateral com Xi Jinping e encontro trilateral com Mark Carney e Claudia Sheinbaum; não há bilateral marcada com Trump.",
+     "base": "4 fontes independentes (Folha, Al Jazeera, Exame, Jovem Pan)"
+    },
+    {
+     "texto": "A cúpula acontece na segunda (14) e na terça-feira (15).",
+     "base": "3 fontes independentes (Fórum, Gazeta do Povo, Opera Mundi)"
+    },
+    {
+     "texto": "Putin participará da cúpula por videoconferência.",
+     "base": "3 fontes independentes (CartaCapital, Veja, Fox News)"
+    },
+    {
+     "texto": "O vice-presidente JD Vance disse que 'a era do globalismo acabou'.",
+     "base": "3 fontes independentes (CNN Brasil, O Antagonista, NPR)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Lula vai defender paz, multilateralismo e diálogo no G20.",
+     "quem": "Lula, segundo a CartaCapital"
+    },
+    {
+     "texto": "Lula espera conversar com Trump e Putin durante a cúpula.",
+     "quem": "Lula, segundo a Jovem Pan"
+    },
+    {
+     "texto": "As divergências com Trump ameaçam a declaração conjunta do G20.",
+     "quem": "Exame"
+    },
+    {
+     "texto": "O aval ao novo embaixador dos EUA no Brasil pode depender de um encontro Lula-Trump.",
+     "quem": "Poder360"
+    },
+    {
+     "texto": "O premiê britânico, Andy Burnham, pretende confrontar Putin sobre a Ucrânia durante a cúpula.",
+     "quem": "Fox News, Guardian e Bloomberg"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "A Al Jazeera destaca que Lula tem reuniões com os principais rivais comerciais de Trump, mas nenhuma bilateral com o anfitrião.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-13",
+    "id": "g20-em-resort-de-trump-em-miami-tem-jantar-com-xi-e-baixa-expectativa",
+    "titulo": "G20 se reúne em resort de Trump em Miami com jantar Trump-Xi e expectativa baixa de acordos"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula chega nos EUA para G20 com encontro previsto com Xi, mas não com Trump",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/lula-chega-nos-eua-para-g20-com-encontro-previsto-com-xi-mas-nao-com-trump.shtml",
+     "angulo": "Encontro com Xi, não com Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula chega a Miami para Cúpula do G20 e reuniões com Xi, Carney e Sheinbaum",
+     "url": "https://jovempan.com.br/politica/lula-chega-a-miami-para-cupula-do-g20-e-reunioes-com-xi-carney-e-sheinbaum/",
+     "angulo": "Lula quer conversar com Trump e Putin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "G20 começa em Miami com disputa entre Lula e Trump sobre multilateralismo",
+     "url": "https://operamundi.uol.com.br/politica-e-economia/g20-comeca-em-miami-com-disputa-entre-lula-e-trump-sobre-multilateralismo/",
+     "angulo": "Disputa sobre multilateralismo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+     "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+     "angulo": "Reuniões com rivais de Trump (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Xi Jinping chega a Miami para o G20 e jantará com Trump na terça-feira",
+     "url": "https://www.gazetadopovo.com.br/mundo/xi-jinping-chega-a-miami-para-o-g20-e-jantara-com-trump-na-terca-feira/",
+     "angulo": "Jantar Trump-Xi e trégua comercial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Lula viaja para o G20 em Miami: encontros com Xi Jinping e sindicalistas dos EUA;Trump é duvida",
+     "url": "https://revistaforum.com.br/politica/lula-g20-xi-jinping-sindicalistas-eua-trump/",
+     "angulo": "Encontros com sindicalistas dos EUA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Lula embarca para o G20 e busca diálogo com Trump, Xi Jinping e Putin",
+     "url": "https://exame.com/brasil/lula-embarca-para-o-g20-e-busca-dialogo-com-trump-xi-jinping-e-putin/",
+     "angulo": "Risco à declaração conjunta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+     "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+     "angulo": "Burnham contra Putin (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Aval a embaixador dos EUA pode depender de reunião Lula-Trump no G20",
+     "url": "https://www.poder360.com.br/poder-governo/aval-a-embaixador-dos-eua-pode-depender-de-reuniao-lula-trump-no-g20/",
+     "angulo": "Agrément do embaixador americano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Vice dos EUA declara que “era do globalismo acabou” antes da Cúpula do G20",
+     "url": "https://www.cnnbrasil.com.br/internacional/vice-dos-eua-declara-que-era-do-globalismo-acabou-antes-da-cupula-do-g20/",
+     "angulo": "Vance e o fim do globalismo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "G20 começa sob tensão, e Lula pode liderar resistência à agenda de Trump",
+     "url": "https://www.brasil247.com/brasil/g20-comeca-sob-tensao-e-lula-pode-liderar-resistencia-a-agenda-de-trump/",
+     "angulo": "Lula pode liderar resistência à agenda de Trump.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "JD Vance: “A era do globalismo acabou”",
+     "url": "https://oantagonista.com.br/mundo/jd-vance-a-era-do-globalismo-acabou/",
+     "angulo": "Fala de Vance.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "dino-antecipa-voto-para-manter-escala-5x2-e-stf-julga-a-partir-de-hoje",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Dino antecipa voto para manter início da escala 5x2 na quarta; STF julga a partir desta segunda",
+   "lide": "Relator das ações, Flávio Dino rejeitou o adiamento pedido pela PGR e por entidades empresariais e propôs jornada diária de 8h24 durante a transição, sem necessidade de acordo coletivo. O plenário virtual vota nesta segunda (14) e terça (15), véspera da redução para 42 horas semanais.",
+   "fatos": [
+    {
+     "texto": "Flávio Dino antecipou no domingo (13) seu voto e defendeu manter na quarta-feira (16) o início da redução da jornada para 42 horas semanais.",
+     "base": "4 fontes independentes (Folha, Estadão, CNN Brasil, Jovem Pan)"
+    },
+    {
+     "texto": "Dino propôs que as empresas possam dividir as horas em cinco dias, com jornada diária de 8h24, sem necessidade de convenção coletiva.",
+     "base": "3 fontes independentes (Estadão, g1, Jota)"
+    },
+    {
+     "texto": "O voto mantém dois dias de descanso remunerado por semana e rejeita redução de salários.",
+     "base": "3 fontes independentes (Brasil 247, InfoMoney, Jovem Pan)"
+    },
+    {
+     "texto": "O julgamento no plenário virtual do STF ocorre na segunda (14) e na terça-feira (15).",
+     "base": "3 fontes independentes (g1, CNN Brasil, Poder360)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O voto de Dino fortalece a posição do governo e terá amplo apoio no STF.",
+     "quem": "Secretário do Ministério do Trabalho, segundo o Brasil 247"
+    },
+    {
+     "texto": "O fim da 6x1 é medida populista e subestima a maturidade da sociedade.",
+     "quem": "Zeina Latif, economista, à Band"
+    },
+    {
+     "texto": "As controvérsias jurídicas a poucos dias da vigência revelam os riscos do açodamento na aprovação e na implementação.",
+     "quem": "Editorial da Folha"
+    },
+    {
+     "texto": "O Natal será o primeiro grande teste da transição no comércio.",
+     "quem": "Gazeta do Povo e A Tarde"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O voto confirma que não há razão para adiar um direito aprovado pelo Congresso.",
+    "oposicao": "Críticos como Zeina Latif e o editorial da Folha veem medida populista e implementação apressada."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-13",
+    "id": "lula-e-agu-pedem-ao-stf-que-mantenha-inicio-da-escala-5x2-na-quarta",
+    "titulo": "Lula e AGU reagem à PGR e pedem ao STF que mantenha o início da escala 5x2 na quarta (16)"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Flávio Dino antecipa voto e defende manter início da escala 5x2 na quarta (16)",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+     "angulo": "Voto contra o adiamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Dino contraria PGR e vota para manter início da escala 5×2 na próxima quarta-feira",
+     "url": "https://jovempan.com.br/politica/dino-contraria-pgr-e-vota-para-manter-inicio-da-escala-5x2-na-proxima-quarta-feira/",
+     "angulo": "Dino contraria a PGR.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Dino vota contra adiar o fim da escala 6×1 e defende duas folgas remuneradas a cada semana",
+     "url": "https://www.brasil247.com/geral/dino-vota-contra-adiar-o-fim-da-escala-6x1-e-defende-duas-folgas-remuneradas-a-cada-semana/",
+     "angulo": "Duas folgas e sem corte salarial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Dino antecipa voto e propõe manter início da 5x2 no dia 16, com jornada de 8h24 durante transição",
+     "url": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
+     "angulo": "Jornada de 8h24 na transição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Dino vota para manter início da redução da jornada em 16 de dezembro",
+     "url": "https://oantagonista.com.br/brasil/dino-vota-para-manter-inicio-da-reducao-da-jornada-em-16-de-dezembro/",
+     "angulo": "Regra para dividir as horas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Leia o voto de Dino contra pedido para adiar o fim da escala 6×1",
+     "url": "https://www.cartacapital.com.br/justica/leia-o-voto-de-dino-contra-pedido-para-adiar-o-fim-da-escala-6x1/",
+     "angulo": "Íntegra do voto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Varejo nacional enfrenta desafio inédito no Natal com transição da jornada 5×2",
+     "url": "https://www.gazetadopovo.com.br/economia/varejo-nacional-enfrenta-desafio-inedito-no-natal-com-transicao-da-jornada-5x2/",
+     "angulo": "Impacto no comércio no Natal.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Fim da 6x1 é medida populista e subestima maturidade da sociedade', diz Latif",
+     "url": "https://www.band.com.br/economia/fim-da-6x1-e-medida-populista-e-subestima-maturidade-da-sociedade-diz-lat",
+     "angulo": "Entrevista com a economista Zeina Latif, crítica da medida.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Fim da escala 6×1: voto de Dino fortalece posição do governo e terá amplo apoio no STF, diz secretário de Trabalho",
+     "url": "https://www.brasil247.com/poder/fim-da-escala-6x1-voto-de-dino-fortalece-posicao-do-governo-e-tera-amplo-apoio-no-stf-diz-secretario-de-trabalho/",
+     "angulo": "Governo comemora o voto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "O fim apressado da 6x1",
+     "url": "https://www1.folha.uol.com.br/opiniao/2026/12/o-fim-apressado-da-6x1.shtml",
+     "angulo": "Editorial vê açodamento.",
+     "tipo": "opiniao",
+     "enquadramento": "oposicao",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Dino vota para que implementação da 5×2 comece em 16 de dezembro",
+     "url": "https://www.jota.info/stf/do-supremo/dino-vota-para-que-implementacao-da-5x2-comece-em-16-de-dezembro",
+     "angulo": "Divisão das horas sem convenção coletiva.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Dino antecipa voto e propõe manter início da escala 5×2 na quarta, 16",
+     "url": "https://www.diariodocentrodomundo.com.br/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-na-quarta-16/",
+     "angulo": "Voto contra o adiamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "terremoto-no-noroeste-da-china-mata-ao-menos-61-pessoas",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Terremoto no noroeste da China mata ao menos 61 pessoas na província de Gansu",
+   "lide": "O tremor atingiu Gansu e a vizinha Ningxia na madrugada desta segunda (14), no horário local, derrubando casas; equipes de resgate procuram soterrados sob temperaturas abaixo de zero. Segundo o Le Monde, Xi Jinping mandou mobilizar todos os esforços de socorro.",
+   "fatos": [
+    {
+     "texto": "Um terremoto na madrugada de segunda-feira (14), no horário local, matou ao menos 61 pessoas no noroeste da China, segundo a mídia estatal.",
+     "base": "4 fontes independentes (Folha, Al Jazeera, Guardian, BBC)"
+    },
+    {
+     "texto": "A maioria das mortes foi na província de Gansu; duas ocorreram na região vizinha de Ningxia.",
+     "base": "2 fontes independentes (Al Jazeera, Euronews)"
+    },
+    {
+     "texto": "O resgate ocorre em temperaturas abaixo de zero, com pessoas presas nos escombros.",
+     "base": "3 fontes independentes (NPR, Guardian, BBC)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Xi Jinping ordenou que 'tudo seja feito' para socorrer os atingidos.",
+     "quem": "Le Monde"
+    },
+    {
+     "texto": "Milhares de casas desabaram.",
+     "quem": "NYT"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Magnitude do terremoto",
+     "rotulo": "Contraditório",
+     "explicacao": "O centro sismológico chinês fala em 5,8; o Serviço Geológico dos EUA (USGS), em 5,4. Veículos usam um ou outro número.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    },
+    {
+     "alegacao": "Terremoto deixa 16 (ou 39) mortos",
+     "rotulo": "Falta contexto",
+     "explicacao": "Eram balanços parciais; a mídia estatal chinesa informou depois ao menos 61 mortos.",
+     "onde_circula": "Terra Brasil Notícias, Clarín, Opera Mundi",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Terremoto mata ao menos 61 pessoas e fere 121 na China",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/terremoto-mata-ao-menos-16-pessoas-e-fere-66-na-china.shtml",
+     "angulo": "Balanço da mídia estatal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Terremoto mata ao menos 16 e fere 66 no noroeste da China",
+     "url": "https://terrabrasilnoticias.com/2026/12/terremoto-mata-ao-menos-16-e-fere-66-no-noroeste-da-china/",
+     "angulo": "Balanço parcial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+     "angulo": "Resgate no frio (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Terremoto de magnitude 5.8 no noroeste da China deixa ao menos 39 mortos e 90 feridos",
+     "url": "https://operamundi.uol.com.br/asia/terremoto-de-magnitude-5-8-no-noroeste-da-china-deixa-ao-menos-39-mortos-e-90-feridos/",
+     "angulo": "Balanço preliminar de 39 mortos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Earthquake in northwest China kills at least 61 people",
+     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+     "angulo": "Mortes em Gansu e Ningxia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Powerful 5.8 magnitude earthquake kills at least 61 people in China's northwestern Gansu province",
+     "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+     "angulo": "Magnitude segundo o USGS (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Un séisme de magnitude 5,8 fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine",
+     "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
+     "angulo": "Ordem de Xi (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Earthquake Kills Dozens in Northwest China",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+     "angulo": "Milhares de casas desabadas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+     "angulo": "Soterrados (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Terremoto deixa 61 mortos e 121 feridos na China, diz agência",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
+     "angulo": "Imagens da Xinhua.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Un terremoto de magnitud 5,8 sacudió el noroeste de China y hay al menos 39 muertos",
+     "url": "https://www.clarin.com/mundo/terremoto-magnitud-58-sacudio-noroeste-china-39-muertos_0_3BFVvKHX8E.html",
+     "angulo": "Balanço de 39 mortos (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Terremoto de magnitude 5,8 deixa ao menos 61 mortos na China",
+     "url": "https://www.poder360.com.br/poder-china/terremoto-deixa-mortos-na-china/",
+     "angulo": "Gansu mais atingida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "moraes-vota-para-condenar-ex-assessor-tagliaferro-a-11-anos-de-prisao",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Moraes vota para condenar ex-assessor Eduardo Tagliaferro a 11 anos e 4 meses de prisão",
+   "lide": "Relator, Alexandre de Moraes votou pela condenação do ex-chefe da assessoria de combate à desinformação do TSE pelo vazamento de mensagens de seu gabinete. Tagliaferro, que vive na Itália, chamou o voto de perseguição e pediu proteção à OEA.",
+   "fatos": [
+    {
+     "texto": "Alexandre de Moraes votou para condenar Eduardo Tagliaferro, ex-chefe da Assessoria Especial de Enfrentamento à Desinformação do TSE, a 11 anos e 4 meses de prisão.",
+     "base": "4 fontes independentes (Folha, Fórum, Brasil 247, O Antagonista)"
+    },
+    {
+     "texto": "A acusação envolve o vazamento de mensagens e informações sigilosas do gabinete de Moraes.",
+     "base": "3 fontes independentes (Folha, Fórum, Band)"
+    },
+    {
+     "texto": "Tagliaferro pediu proteção urgente à OEA e que o STF adie a proclamação do resultado.",
+     "base": "3 fontes independentes (Gazeta do Povo, O Antagonista, Revista Oeste)"
+    },
+    {
+     "texto": "Tagliaferro chamou o voto de perseguição.",
+     "base": "2 fontes independentes (Band, O Antagonista)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Tagliaferro é acusado também de obstruir as investigações sobre a trama golpista.",
+     "quem": "Folha"
+    },
+    {
+     "texto": "Moraes aponta elo entre Tagliaferro e a ofensiva de Eduardo Bolsonaro contra o STF nos EUA.",
+     "quem": "Fórum"
+    },
+    {
+     "texto": "Tagliaferro está na Itália.",
+     "quem": "Poder360"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Moraes vota para condenar ex-assessor do TSE a 11 anos e 4 meses de prisão",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-vota-para-condenar-ex-assessor-do-tse-a-11-anos-e-4-meses-de-prisao.shtml",
+     "angulo": "Vazamento e obstrução.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Moraes vota por condenar Tagliaferro a 11 anos de prisão",
+     "url": "https://oantagonista.com.br/brasil/moraes-vota-por-condenar-tagliaferro-a-11-anos-de-prisao/",
+     "angulo": "Voto do relator.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Moraes vota por condenar Tagliaferro a 11 anos de prisão e reforça revelações da Fórum sobre vazamento à Folha",
+     "url": "https://revistaforum.com.br/politica/moraes-condenar-tagliaferro-vazamento-folha/",
+     "angulo": "Liga o caso a reportagens da Fórum.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Tagliaferro pede proteção com urgência à OEA após voto de Moraes para condená-lo",
+     "url": "https://www.gazetadopovo.com.br/republica/tagliaferro-pede-protecao-com-urgencia-a-oea-apos-voto-de-moraes-para-condena-lo/",
+     "angulo": "Pedido à OEA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Moraes vota para condenar Tagliaferro a 11 anos e 4 meses de prisão",
+     "url": "https://www.brasil247.com/poder/moraes-vota-para-condenar-tagliaferro-a-11-anos-e-4-meses-de-prisao/",
+     "angulo": "Vazamentos contra a investigação do golpe.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "OEA recebe caso Tagliaferro para análise depois de voto de Moraes por 11 anos de prisão",
+     "url": "https://revistaoeste.com/no-ponto/oea-recebe-caso-eduardo-tagliaferro-para-analise-depois-de-voto-de-moraes-por-11-anos-de-prisao/",
+     "angulo": "OEA recebe o caso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Tagliaferro critica voto de Moraes por 11 anos de prisão: ‘Perseguição’",
+     "url": "https://www.band.com.br/politica/tagliaferro-critica-voto-de-moraes-por-11-anos-de-prisao-perseguicao",
+     "angulo": "Tagliaferro fala em perseguição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-12"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Moraes aponta elo entre Tagliaferro e ofensiva de Eduardo Bolsonaro nos EUA e cita campanha por Pix",
+     "url": "https://revistaforum.com.br/politica/moraes-elo-tagliaferro-eduardo-bolsonaro/",
+     "angulo": "Ligação com Eduardo Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Moraes vota para condenar Tagliaferro a 11 anos de prisão",
+     "url": "https://www.poder360.com.br/poder-justica/moraes-vota-para-condenar-tagliaferro-a-11-anos-de-prisao/",
+     "angulo": "Tagliaferro na Itália.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Caso Tagliaferro tem novo capítulo após voto de Moraes; entenda",
+     "url": "https://terrabrasilnoticias.com/2026/12/caso-tagliaferro-tem-novo-capitulo-apos-voto-de-moraes-entenda/",
+     "angulo": "Resumo do caso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    }
+   ]
+  },
+  {
+   "id": "governo-eisenkot-cria-comissao-sobre-7-de-outubro",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Governo Eisenkot cria comissão sobre o 7 de Outubro; chanceler Lapid chama Gaza de 'tragédia humana'",
+   "lide": "Nos primeiros dias, o novo governo israelense abriu a investigação estatal que Netanyahu recusava, e o chanceler Yair Lapid condenou a violência de colonos, mas descartou um Estado palestino. A UE sinalizou reaproximação, e Trump deve receber Eisenkot em Mar-a-Lago.",
+   "fatos": [
+    {
+     "texto": "O governo de Gadi Eisenkot criou uma comissão estatal para investigar as falhas no ataque de 7 de outubro de 2023.",
+     "base": "4 fontes independentes (Gazeta do Povo, Euronews, Jovem Pan, Clarín)"
+    },
+    {
+     "texto": "O chanceler Yair Lapid classificou a situação dos palestinos em Gaza como 'tragédia humana', mas descartou um Estado palestino nos próximos anos.",
+     "base": "4 fontes independentes (Brasil de Fato, CartaCapital, BBC, Estadão)"
+    },
+    {
+     "texto": "Ursula von der Leyen disse que a UE está pronta para restabelecer relações com Israel.",
+     "base": "3 fontes independentes (g1, Valor, Le Monde)"
+    },
+    {
+     "texto": "Trump deve receber Eisenkot em Mar-a-Lago na próxima semana.",
+     "base": "3 fontes independentes (Axios, Bloomberg, Gazeta do Povo)"
+    },
+    {
+     "texto": "Um protesto contra o novo governo em Tel Aviv terminou com manifestantes presos pela polícia.",
+     "base": "3 fontes independentes (Estadão, Opera Mundi, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Lapid chamou de 'terroristas' os colonos violentos na Cisjordânia e negou apartheid e genocídio.",
+     "quem": "Al Jazeera"
+    },
+    {
+     "texto": "Trump disse que precisava de um novo governo israelense para retomar grandes operações contra o Irã.",
+     "quem": "Axios"
+    },
+    {
+     "texto": "O protesto convocado por Netanyahu teve cânticos de 'morte aos árabes'.",
+     "quem": "Opera Mundi"
+    },
+    {
+     "texto": "A imagem de Eisenkot como 'moderado' é um mito.",
+     "quem": "Artigo de opinião na Al Jazeera"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-11",
+    "id": "eisenkot-vence-voto-no-knesset-e-tira-netanyahu-do-poder-em-israel",
+    "titulo": "Eisenkot vence voto no Parlamento e substitui Netanyahu como premiê de Israel"
+   },
+   "materias": [
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Eisenkot cria comissão estatal para investigar falhas no ataque de 7 de outubro",
+     "url": "https://www.gazetadopovo.com.br/mundo/eisenkot-cria-comissao-estatal-para-investigar-falhas-no-ataque-de-7-de-outubro/",
+     "angulo": "Comissão sobre o 7 de Outubro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Chanceler de Israel chama Gaza de ‘tragédia humana’, mas descarta Estado palestino",
+     "url": "https://www.brasildefato.com.br/2026/12/13/chanceler-de-israel-chama-gaza-de-tragedia-humana-mas-descarta-estado-palestino/",
+     "angulo": "Lapid descarta Estado palestino.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Eisenkot anuncia investigação sobre falhas de segurança nos ataques de 7 de outubro",
+     "url": "https://jovempan.com.br/mundo/eisenkot-anuncia-investigacao-sobre-falhas-de-seguranca-nos-ataques-de-7-de-outubro/",
+     "angulo": "Netanyahu resistia à investigação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+     "angulo": "Colonos chamados de terroristas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+     "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
+     "angulo": "Encontro e possível ofensiva contra o Irã (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Protesto contra novo governo de Israel termina em violência e cânticos de ‘morte aos árabes’",
+     "url": "https://operamundi.uol.com.br/israel/protesto-contra-novo-governo-de-israel-termina-em-violencia-e-canticos-de-morte-aos-arabes/",
+     "angulo": "Violência e racismo no protesto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Polícia de Israel prende 16 manifestantes em protesto contra novo governo em Tel-Aviv",
+     "url": "https://www.estadao.com.br/internacional/policia-de-israel-prende-manifestantes-em-protesto-contra-novo-governo-em-tel-aviv-npr/",
+     "angulo": "Protestos contra e a favor do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Presidente da Comissão Europeia, Ursula von der Leyen, parabeniza novo premiê de Israel e sinaliza retomada das relações",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/13/von-der-leyen-europa-israel.ghtml",
+     "angulo": "Reaproximação da UE.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+     "angulo": "Primeiro discurso de Lapid (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
+     "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss",
+     "angulo": "Contesta a imagem moderada de Eisenkot (em inglês).",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Novo chanceler de Israel evoca ‘tragédia humana’ em Gaza, mas rejeita estado palestino ‘nos próximos anos’",
+     "url": "https://www.cartacapital.com.br/agencia/novo-chanceler-de-israel-evoca-tragedia-humana-em-gaza-mas-rejeita-estado-palestino-nos-proximos-anos/",
+     "angulo": "Tragédia humana e Estado palestino.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Trump receberá premiê Eisenkot em Mar-a-Lago na próxima semana, enquanto avalia atacar o Irã",
+     "url": "https://www.gazetadopovo.com.br/mundo/trump-recebera-premie-eisenkot-em-mar-a-lago-na-proxima-semana-enquanto-avalia-atacar-o-ira/",
+     "angulo": "Mar-a-Lago e Irã.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "diaz-canel-ve-ameaca-real-e-trump-diz-nao-prever-acao-militar-por-ora",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Díaz-Canel diz que ameaça militar dos EUA é 'real e crescente'; Trump não prevê ação 'por enquanto'",
+   "lide": "Depois das reportagens sobre um plano de exílio e de operação militar, Trump disse que não pensa em atacar Cuba por ora, mas que a situação da ilha é 'muito grave'. Em Havana, Díaz-Canel afirmou que o país se prepara para um possível ataque e reconheceu ineficiências internas.",
+   "fatos": [
+    {
+     "texto": "Trump disse que não prevê ação militar contra Cuba 'por enquanto' e que a situação da ilha é muito grave.",
+     "base": "4 fontes independentes (g1, Estadão, Folha, Gazeta do Povo)"
+    },
+    {
+     "texto": "Miguel Díaz-Canel classificou a ameaça militar dos EUA como 'real e crescente' e disse que Cuba prioriza a preparação para a defesa.",
+     "base": "4 fontes independentes (O Antagonista, Terra Brasil Notícias, Metrópoles, Poder360)"
+    },
+    {
+     "texto": "Díaz-Canel disse que nenhuma potência governará Cuba.",
+     "base": "2 fontes independentes (Brasil de Fato, Opera Mundi)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Díaz-Canel reconheceu 'erros próprios' e alertou para um ano difícil.",
+     "quem": "CNN Brasil"
+    },
+    {
+     "texto": "Apoiaria uma ação militar do governo Trump em Cuba.",
+     "quem": "Deputado republicano Dan Crenshaw, segundo o Breitbart"
+    },
+    {
+     "texto": "Os bispos católicos de Cuba pedem 'soluções profundas' para a crise.",
+     "quem": "Gazeta do Povo"
+    },
+    {
+     "texto": "'Já não somos livres como cantei um dia.'",
+     "quem": "Silvio Rodríguez, cantor cubano, segundo DCM e Opera Mundi"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-12",
+    "id": "eua-pressionam-cupula-de-cuba-a-se-exilar-sob-ameaca-de-acao-militar",
+    "titulo": "EUA pressionam cúpula de Cuba a se exilar na Turquia sob ameaça de ação militar, dizem jornais"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Trump diz que não planeja ação militar contra Cuba 'por enquanto' e vê situação da ilha como 'muito grave'",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-nao-planeja-acao-militar-contra-cuba.ghtml",
+     "angulo": "Situação 'muito grave'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Trump diz que “ainda” não pensa em ação militar contra Cuba e evita falar em transição",
+     "url": "https://www.gazetadopovo.com.br/mundo/trump-diz-que-ainda-nao-pensa-em-acao-militar-contra-cuba-e-evita-falar-em-transicao/",
+     "angulo": "Trump evita falar em transição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Díaz-Canel rechaça ameaças dos EUA e diz que nenhuma potência governará Cuba",
+     "url": "https://www.brasildefato.com.br/2026/12/13/diaz-canel-rechaca-ameacas-dos-eua-e-diz-que-nenhuma-potencia-governara-cuba/",
+     "angulo": "Nenhuma potência governará Cuba.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Ditador de Cuba vê ameaça militar dos EUA como “real e crescente”",
+     "url": "https://oantagonista.com.br/mundo/ditador-de-cuba-ve-ameaca-militar-dos-eua-como-real-e-crescente/",
+     "angulo": "Ameaça 'real e crescente'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Presidente de Cuba reconhece ineficiência interna e alerta para ano difícil",
+     "url": "https://www.cnnbrasil.com.br/internacional/presidente-de-cuba-reconhece-ineficiencia-interna-e-alerta-para-ano-dificil/",
+     "angulo": "Ineficiência interna.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Rep. Crenshaw: I Would Support Trump Administration Military Action in Cuba",
+     "url": "https://www.breitbart.com/clips/2026/12/13/rep-crenshaw-i-would-support-trump-administration-military-action-in-cuba/",
+     "angulo": "Republicano apoia ação militar (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
+     "url": "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html",
+     "angulo": "Reação dos cubanos ao plano dos EUA (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Silvio Rodríguez expõe crise em Cuba e desabafa: “Já não somos livres”",
+     "url": "https://www.diariodocentrodomundo.com.br/silvio-rodriguez-expoe-crise-em-cuba-e-desabafa-ja-nao-somos-livres/",
+     "angulo": "Crítica de Silvio Rodríguez.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Cuba prioriza preparo militar contra eventual ataque dos EUA",
+     "url": "https://www.poder360.com.br/poder-internacional/cuba-prioriza-preparo-militar-contra-eventual-ataque-dos-eua/",
+     "angulo": "Preparo para possível ataque.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Trump diz que não prevê ação militar contra Cuba ‘por enquanto’",
+     "url": "https://www.estadao.com.br/internacional/trump-diz-que-nao-preve-acao-militar-contra-cuba-por-enquanto-npr/",
+     "angulo": "Declaração de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Bispos católicos de Cuba pedem “soluções profundas” para crise em mensagem de Natal",
+     "url": "https://www.gazetadopovo.com.br/mundo/bispos-catolicos-de-cuba-pedem-solucoes-profundas-para-crise-em-mensagem-de-natal/",
+     "angulo": "Mensagem de Natal dos bispos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Díaz-Canel rechaça ameaças dos EUA e diz que nenhuma potência governará Cuba",
+     "url": "https://operamundi.uol.com.br/america-latina/diaz-canel-rechaca-ameacas-dos-eua-e-diz-que-nenhuma-potencia-governara-cuba/",
+     "angulo": "Discurso ao Partido Comunista.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "forca-nacional-do-sus-envia-mais-34-profissionais-a-santarem",
+   "editoria": "Saúde",
+   "escopo": "brasil",
+   "titulo": "Força Nacional do SUS envia mais 34 profissionais a Santarém, afetada por fumaça de queimadas",
+   "lide": "Com o reforço, a missão no oeste do Pará chega a 44 profissionais, incluindo dez que já atuavam em territórios indígenas. A cidade, em emergência de saúde pública, registrou duas mortes por intoxicação com fumaça.",
+   "fatos": [
+    {
+     "texto": "A Força Nacional do SUS enviou mais 34 profissionais a Santarém (PA) desde sábado (12); a missão soma 44 pessoas.",
+     "base": "3 fontes independentes (Agência Brasil, Band, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "Santarém registrou duas mortes por intoxicação causada pela fumaça das queimadas.",
+     "base": "4 fontes independentes (CartaCapital, IstoÉ, Brasil de Fato, Agência Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Pará registrou 937 focos de calor até 11 de dezembro.",
+     "quem": "Prefeitura de Santarém, segundo o Terra Brasil Notícias"
+    },
+    {
+     "texto": "A segunda morte ocorreu na quinta-feira (10).",
+     "quem": "IstoÉ"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-13",
+    "id": "santarem-tem-segunda-morte-por-fumaca-e-amazonia-tem-21-mil-focos",
+    "titulo": "Santarém confirma segunda morte por fumaça de queimadas; Amazônia teve 21,6 mil focos em novembro"
+   },
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+     "angulo": "Reforço de 34 profissionais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Força Nacional do SUS amplia equipe em Santarém com 34 profissionais após queimadas",
+     "url": "https://terrabrasilnoticias.com/2026/12/forca-nacional-do-sus-amplia-equipe-em-santarem-com-34-profissionais-apos-queimadas/",
+     "angulo": "Focos no Pará.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Força Nacional do SUS amplia atuação em comunidades afetadas pelas queimadas em Santarém",
+     "url": "https://www.cartacapital.com.br/sociedade/forca-nacional-do-sus-amplia-atuacao-em-comunidades-afetadas-pelas-queimadas-em-santarem/",
+     "angulo": "Mortes por intoxicação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Força Nacional do SUS amplia assistência a atingidos por queimadas em Santarém",
+     "url": "https://www.band.com.br/nacional/pa/forca-nacional-do-sus-amplia-assistencia-a-atingidos-por-queimadas-em-santarem",
+     "angulo": "Equipe em territórios indígenas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Fumaça de queimadas está associada a duas mortes em Santarém, no Pará",
+     "url": "https://istoe.com.br/fumaca-queimadas-duas-mortes-santarem-para-2026",
+     "angulo": "Emergência de saúde pública.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Santarém tem segunda morte por intoxicação causada por queimadas",
+     "url": "https://www.brasildefato.com.br/2026/12/13/santarem-tem-segunda-morte-por-intoxicacao-causada-por-queimadas/",
+     "angulo": "Boletim da prefeitura.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "barco-que-naufragou-no-rs-ja-tinha-afundado-em-2009-buscas-seguem",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Barco que naufragou no RS já tinha afundado em 2009; buscas por 15 pescadores cobrem 6 mil km²",
+   "lide": "Segundo a Marinha, o pesqueiro Alalunga V passou por reforma depois do acidente de 2009 e estava com a vistoria em dia. Marinha e FAB seguem procurando os 15 desaparecidos numa área de cerca de 6 mil km² perto de Tramandaí.",
+   "fatos": [
+    {
+     "texto": "O pesqueiro Alalunga V já havia afundado em 2009, em Santa Catarina.",
+     "base": "2 fontes independentes (CNN Brasil, Band)"
+    },
+    {
+     "texto": "Segundo a Marinha, a embarcação foi reformada depois daquele acidente e estava com documentos e vistoria de segurança em dia.",
+     "base": "2 fontes independentes (CNN Brasil, Band)"
+    },
+    {
+     "texto": "As buscas pelos 15 desaparecidos, coordenadas pela Marinha com apoio da FAB, cobrem cerca de 6 mil km² em alto-mar perto de Tramandaí.",
+     "base": "3 fontes independentes (Agência Brasil, CartaCapital, Band)"
+    },
+    {
+     "texto": "O pescador Edmilson Paulo da Silva, de 53 anos, resgatado com vida, morreu no sábado (12) no hospital de Tramandaí.",
+     "base": "2 fontes independentes (IstoÉ, CNN Brasil)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-13",
+    "id": "naufragio-de-pesqueiro-no-rs-deixa-um-morto-e-15-desaparecidos",
+    "titulo": "Naufrágio de pesqueiro no litoral do RS deixa um morto e 15 desaparecidos; Marinha e PF apuram"
+   },
+   "materias": [
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Barco que naufragou no litoral gaúcho já havia afundado há 17 anos em SC",
+     "url": "https://www.cnnbrasil.com.br/nacional/sul/barco-que-naufragou-no-litoral-gaucho-ja-havia-afundado-ha-17-anos-em-sc/",
+     "angulo": "Naufrágio anterior em 2009.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Barco que naufragou no RS estava regular e se envolveu em acidente em 2009",
+     "url": "https://www.band.com.br/nacional/rs/barco-que-naufragou-no-rs-estava-regular-e-se-envolveu-em-acidente-em-2009",
+     "angulo": "Documentos em dia, segundo a Marinha.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+     "angulo": "Área de buscas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Buscas por 15 pescadores desaparecidos após naufrágio no RS continuam",
+     "url": "https://www.cartacapital.com.br/sociedade/buscas-por-15-pescadores-desaparecidos-apos-naufragio-no-rs-continuam/",
+     "angulo": "Aeronaves e navio mobilizados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Naufrágio no RS: buscas por 15 desaparecidos se estendem 6 mil km",
+     "url": "https://www.band.com.br/nacional/rs/naufragio-no-rs-buscas-por-15-desaparecidos-se-estendem-6-mil-km",
+     "angulo": "Área de 6 mil km².",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Morre pescador resgatado de naufrágio no RS; 15 seguem desaparecidos",
+     "url": "https://istoe.com.br/morre-pescador-naufragio-alalunga-v-rs-15-desaparecidos-2",
+     "angulo": "Morte do mestre do barco.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    }
+   ]
+  }
+ ]
+}
