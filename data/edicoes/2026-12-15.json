@@ -1,0 +1,1353 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-15",
+ "gerado_em": "2026-12-15T05:57:01-03:00",
+ "historias": [
+  {
+   "id": "morre-cacique-raoni-simbolo-mundial-da-defesa-da-amazonia",
+   "editoria": "Brasil",
+   "escopo": "brasil",
+   "titulo": "Morre o cacique Raoni, líder kayapó e símbolo mundial da defesa da Amazônia",
+   "lide": "Raoni Metuktire morreu nesta segunda (14), em Mato Grosso, após tratar um câncer no sistema digestório. Lula decretou luto oficial de três dias, e líderes como Emmanuel Macron lamentaram a morte de quem levou ao mundo a luta pelos territórios indígenas do Xingu.",
+   "fatos": [
+    {
+     "texto": "O cacique Raoni Metuktire, do povo Kayapó, morreu na segunda-feira (14) em Peixoto de Azevedo (MT).",
+     "base": "4 fontes independentes (Opera Mundi, Gazeta do Povo, NPR, Le Monde)"
+    },
+    {
+     "texto": "Raoni estava em cuidados paliativos após diagnóstico de câncer no sistema digestório.",
+     "base": "3 fontes independentes (g1, Jovem Pan, Congresso em Foco)"
+    },
+    {
+     "texto": "Lula decretou luto oficial de três dias.",
+     "base": "4 fontes independentes (g1, Agência Brasil, DCM, O Antagonista)"
+    },
+    {
+     "texto": "Emmanuel Macron lamentou a morte e disse ter perdido um amigo.",
+     "base": "3 fontes independentes (g1, Jovem Pan, BBC Brasil)"
+    },
+    {
+     "texto": "O corpo será velado em Peixoto de Azevedo e levado à aldeia Piaraçu, no Xingu, para rituais kayapó.",
+     "base": "2 fontes independentes (DCM, O Antagonista)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A morte ocorreu dias depois de Lula assinar a portaria que reconhece a Terra Indígena Kapôt Nhinore.",
+     "quem": "A Tarde"
+    },
+    {
+     "texto": "Raoni morreu em decorrência de choque séptico.",
+     "quem": "Jornal citado pela Jovem Pan"
+    },
+    {
+     "texto": "O sobrinho Megaron Txukarramãe ganha protagonismo na sucessão da liderança no Xingu.",
+     "quem": "DCM"
+    },
+    {
+     "texto": "A morte 'abre uma lacuna difícil de preencher'.",
+     "quem": "Hugo Motta, presidente da Câmara"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Raoni morreu aos 94 anos",
+     "rotulo": "Falta contexto",
+     "explicacao": "A idade é a mais citada, mas não há registro preciso de nascimento; o Guardian diz que ela era estimada entre 89 e 94 anos.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "NYT, Guardian, Le Monde e NPR deram destaque à morte e trataram Raoni como o líder que tornou global a luta pela Amazônia e pelos direitos indígenas.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "operamundi",
+     "titulo": "Cacique Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas",
+     "url": "https://operamundi.uol.com.br/obituario/cacique-raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas/",
+     "angulo": "Legado e confirmação do MPI.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Cacique Raoni morre aos 94 anos no Mato Grosso",
+     "url": "https://www.gazetadopovo.com.br/brasil/cacique-raoni-morre-94-anos-mato-grosso/",
+     "angulo": "Morte e trajetória.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Lula lamenta morte do cacique Raoni e decreta luto oficial de três dias; ministério destaca atuação na defesa da Amazônia",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/14/ministerio-dos-povos-indigenas-manifesta-pesar-pela-morte-de-raoni-dedicou-sua-vida-a-protecao-da-floresta-amazonica.ghtml",
+     "angulo": "Luto oficial e reação do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Cacique Raoni morreu em decorrência de um choque séptico, diz jornal",
+     "url": "https://jovempan.com.br/brasil/cacique-raoni-morreu-em-decorrencia-de-um-choque-septico-diz-jornal/",
+     "angulo": "Causa da morte.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+     "angulo": "Obituário (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Megaron Txukarramãe ganha protagonismo após morte de Raoni no Xingu",
+     "url": "https://www.diariodocentrodomundo.com.br/megaron-txukarramae-sucessor-raoni-xingu/",
+     "angulo": "Sucessão no Xingu.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Morre cacique Raoni, aos 94 anos",
+     "url": "https://revistaoeste.com/brasil/morre-cacique-raoni-aos-94-anos/",
+     "angulo": "Notícia da morte.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+     "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+     "angulo": "Idade estimada entre 89 e 94 anos (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Cacique Raoni morre dias após Lula reconhecer posse de terra indígena",
+     "url": "https://atarde.com.br/brasil/cacique-raoni-morre-dias-apos-lula-reconhecer-posse-de-terra-indigena-1412627",
+     "angulo": "Portaria da Terra Indígena Kapôt Nhinore.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Como cacique Raoni fez com que o resto do mundo passasse a se importar com a Amazônia",
+     "url": "https://www.bbc.com/portuguese/articles/c6pw0zxxkn7o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Projeção internacional da causa.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "‘Deu voz a múltiplas etnias e inspirou respeito à pluralidade’, afirma Alckmin sobre cacique Raoni",
+     "url": "https://www.brasil247.com/poder/alckmin-decreta-luto-de-tres-dias-e-exalta-legado-de-raoni/",
+     "angulo": "Homenagem de Alckmin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Em meio a guerras e negacionismo, Raoni lutou pelo bem, defendendo a paz",
+     "url": "https://www.estadao.com.br/politica/eliane-cantanhede/em-meio-a-guerras-e-negacionismo-raoni-lutou-pelo-bem-defendendo-a-paz/",
+     "angulo": "Artigo de homenagem.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "stf-tem-4-a-0-para-manter-escala-5x2-e-julgamento-termina-hoje",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "STF tem 4 a 0 para manter início da escala 5x2 nesta quarta; julgamento termina nesta terça",
+   "lide": "Gilmar Mendes, Alexandre de Moraes e Cármen Lúcia acompanharam o relator Flávio Dino contra o adiamento. Pesquisa do Banco Central mostra que 79% das empresas esperam alta no custo da folha, e seis em cada dez preveem mais investimento em automação.",
+   "fatos": [
+    {
+     "texto": "Gilmar Mendes, Alexandre de Moraes e Cármen Lúcia acompanharam Flávio Dino, e o placar no STF é de 4 a 0 para manter o início da escala 5x2 na quarta-feira (16).",
+     "base": "3 fontes independentes (g1, Jovem Pan, Gazeta do Povo)"
+    },
+    {
+     "texto": "O julgamento virtual termina nesta terça-feira (15).",
+     "base": "3 fontes independentes (g1, Jovem Pan, SBT News)"
+    },
+    {
+     "texto": "Em pesquisa do Banco Central, 79,4% das empresas esperam aumento no custo da folha salarial com o fim da escala 6x1.",
+     "base": "Pesquisa Firmus do Banco Central, segundo Band, Valor e Jovem Pan"
+    },
+    {
+     "texto": "Seis em cada dez empresários disseram que o fim da 6x1 vai aumentar o investimento em automação.",
+     "base": "Pesquisa Firmus do Banco Central, segundo o Valor"
+    },
+    {
+     "texto": "A partir de quarta-feira (16), a jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado e sem redução salarial.",
+     "base": "Agência Senado e Emenda Constitucional 141"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A CNI não vai 'incorporar o nós contra eles', em resposta às críticas de Lula aos empresários.",
+     "quem": "Ricardo Alban, presidente da CNI, à CNN Brasil"
+    },
+    {
+     "texto": "Trabalhadores relatam nas redes aumento da jornada diária e perda de benefícios com a transição.",
+     "quem": "Gazeta do Povo"
+    },
+    {
+     "texto": "Trabalhadores devem denunciar empresas que mantiverem a 6x1.",
+     "quem": "Éden Valadares, secretário de Comunicação do PT, segundo O Antagonista"
+    },
+    {
+     "texto": "Jornalistas do Estadão rejeitaram a escala 5x2 com jornada de 8h24 imposta pela empresa e ameaçam parar.",
+     "quem": "DCM"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O STF confirma o direito aprovado pelo Congresso, e as empresas tiveram tempo para se adaptar.",
+    "oposicao": "Empresários e veículos críticos apontam alta de custos, reajustes de preços e jornadas diárias mais longas."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-14",
+    "id": "dino-antecipa-voto-para-manter-escala-5x2-e-stf-julga-a-partir-de-hoje",
+    "titulo": "Dino antecipa voto para manter início da escala 5x2 na quarta; STF julga a partir desta segunda"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 4x0 por início na quarta",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+     "angulo": "Placar de 4 a 0.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Gilmar Mendes acompanha Dino, e STF tem 4 a 0 pela implantação da 5×2",
+     "url": "https://jovempan.com.br/politica/gilmar-mendes-acompanha-dino-e-stf-tem-4-a-0-pela-implantacao-da-5x2/",
+     "angulo": "Julgamento termina terça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Cármen Lúcia acompanha Dino e placar no STF vai a 3 a 0 contra adiamento do fim da escala 6×1",
+     "url": "https://www.brasildefato.com.br/2026/12/14/carmen-lucia-acompanha-dino-e-placar-no-stf-vai-a-3-a-0-contra-adiamento-do-fim-da-escala-6x1/",
+     "angulo": "Placar de 3 a 0.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Com fim da escala 6×1, trabalhadores relatam aumento da jornada diária e perda de benefícios",
+     "url": "https://www.gazetadopovo.com.br/economia/fim-escala-6x1-trabalhadores-aumento-jornada-perda-beneficios/",
+     "angulo": "Relatos de jornada maior e perda de benefícios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Maioria das empresas prevê alta no investimento em automação com o fim da escala 6x1, aponta pesquisa do BC",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/14/maioria-das-empresas-preve-alta-no-investimento-em-automacao-com-o-fim-da-escala-6x1-aponta-pesquisa-do-bc.ghtml",
+     "angulo": "Automação, segundo pesquisa do BC.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Dirigente do PT orienta trabalhadores a denunciar empresas que mantiverem 6×1",
+     "url": "https://oantagonista.com.br/brasil/dirigente-do-pt-orienta-trabalhadores-a-denunciar-empresas-que-mantiverem-6x1/",
+     "angulo": "PT incentiva denúncias contra empresas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Jornalistas do Estadão rejeitam escala 5×2 imposta e ameaçam parar",
+     "url": "https://www.diariodocentrodomundo.com.br/jornalistas-do-estadao-rejeitam-escala-5x2-imposta-e-ameacam-parar/",
+     "angulo": "Assembleia no Estadão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Pesquisa: 79% das empresas esperam aumento na folha salarial com fim da 6x1",
+     "url": "https://www.band.com.br/economia/pesquisa-79-das-empresas-esperam-aumento-na-folha-salarial-com-fim-da-6x1",
+     "angulo": "Custo da folha.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Não vamos incorporar o nós contra eles, diz CNI sobre críticas de Lula",
+     "url": "https://www.cnnbrasil.com.br/politica/nao-vamos-incorporar-o-nos-contra-eles-diz-cni-sobre-criticas-de-lula/",
+     "angulo": "Resposta da CNI a Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Fim da 6x1 e tributária fazem operadora do Porto de Santos reajustar em 15,6% seus serviços",
+     "url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/fim-da-6x1-e-tributaria-fazem-operadora-do-portos-de-santos-reajustar-em-156-seus-servicos.shtml",
+     "angulo": "Reajuste de 15,6% no Porto de Santos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Fim da escala 6×1: Edinho Silva reforça Lula e cobra duas folgas já nesta quarta",
+     "url": "https://revistaforum.com.br/politica/fim-da-escala-6x1-edinho-silva/",
+     "angulo": "PT cobra duas folgas já.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "agenciasenado",
+     "titulo": "Semana de 42 horas e dois dias de folga começa a valer nesta quarta-feira",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira",
+     "angulo": "O que muda na quarta.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "no-g20-lula-critica-tarifaco-e-diz-que-comercio-nao-pode-ser-arma",
+   "editoria": "Internacional",
+   "escopo": "brasil",
+   "titulo": "No G20, Lula critica tarifaço e diz que aceitar discriminação tarifária é usar comércio como arma",
+   "lide": "No discurso de abertura da cúpula, no resort de Trump, Lula criticou as tarifas unilaterais, as guerras, a exclusão da África do Sul e alertou para uma bolha da inteligência artificial. Nesta terça, tem reuniões com Xi Jinping, Claudia Sheinbaum e Mark Carney.",
+   "fatos": [
+    {
+     "texto": "No discurso no G20, na segunda-feira (14), Lula disse que aceitar a 'discriminação tarifária' entre países equivale a usar o comércio como arma.",
+     "base": "4 fontes independentes (g1, Opera Mundi, Clarín, Estadão)"
+    },
+    {
+     "texto": "Lula criticou a exclusão da África do Sul da cúpula.",
+     "base": "3 fontes independentes (SBT News, Gazeta do Povo, Clarín)"
+    },
+    {
+     "texto": "Lula alertou para uma bolha no mercado de inteligência artificial.",
+     "base": "3 fontes independentes (Jota, SBT News, IstoÉ)"
+    },
+    {
+     "texto": "Lula tem reuniões com Xi Jinping, Claudia Sheinbaum e Mark Carney nesta terça-feira (15).",
+     "base": "2 fontes independentes (Exame, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "'A globalização neoliberal fracassou. Mas o unilateralismo não é a alternativa.'",
+     "quem": "Lula, segundo o Brasil de Fato"
+    },
+    {
+     "texto": "Lula usou o discurso para antagonizar com Trump, que falou antes dele.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "As bilaterais com Canadá e México põem acordos de livre comércio na pauta, em resposta às negociações de Argentina e Uruguai fora do Mercosul.",
+     "quem": "Exame"
+    },
+    {
+     "texto": "Um navio com diesel russo parado ao largo de Nova York foi redirecionado para o porto de Paranaguá.",
+     "quem": "Fox News"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Lula foi impedido de se hospedar no hotel de Trump durante o G20",
+     "rotulo": "Falso",
+     "explicacao": "Lula escolheu outra hospedagem por questões logísticas, e outros chefes de Estado, como o da França, também ficaram fora do hotel.",
+     "onde_circula": "redes sociais",
+     "checagem": [
+      {
+       "nome": "Lupa",
+       "url": "https://www.agencialupa.org/verificacao/2026/12/14/e-falso-que-lula-foi-impedido-de-ficar-em-hotel-de-trump-durante-o-g20/"
+      }
+     ]
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "O Clarín destacou que Lula se diferenciou de Trump e criticou o uso das tarifas como arma de pressão.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-14",
+    "id": "lula-chega-a-miami-para-o-g20-com-reunioes-com-xi-mas-nao-com-trump",
+    "titulo": "Lula chega a Miami para o G20 com reuniões previstas com Xi, Carney e Sheinbaum, mas não com Trump"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "No G20, Lula diz que aceitar 'discriminação tarifária' entre países equivale a usar 'comércio como arma'",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/14/lula-g20.ghtml",
+     "angulo": "Comércio como arma.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "No G20, Lula alfineta Trump por guerra, tarifaço, exclusão da África do Sul e IA",
+     "url": "https://www.gazetadopovo.com.br/mundo/discurso-lula-g20-alfineta-trump/",
+     "angulo": "Descreve o discurso como alfinetadas em Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "‘A globalização neoliberal fracassou’, afirma Lula em discurso no G20",
+     "url": "https://www.brasildefato.com.br/2026/12/14/a-globalizacao-neoliberal-fracassou-afirma-lula-em-discurso-no-g20/",
+     "angulo": "Frase sobre globalização.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Tarifaço e guerras causam instabilidade e dificultam crescimento econômico, diz Lula no G-20",
+     "url": "https://www.estadao.com.br/internacional/lula-e-lideres-mundiais-chegam-a-cupula-do-g-20-em-resort-de-trump-na-florida-npr/",
+     "angulo": "Lula antagoniza Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "No G20, Lula critica EUA e afirma que ‘comércio não pode ser usado como arma’",
+     "url": "https://operamundi.uol.com.br/brasil/no-g20-lula-critica-eua-e-afirma-que-comercio-nao-pode-ser-usado-como-arma/",
+     "angulo": "Crítica às medidas unilaterais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "No G20, Lula confronta Trump e critica exclusão da África do Sul",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/no-g20-lula-confronta-trump-e-critica-exclusao-da-africa-do-sul",
+     "angulo": "Exclusão da África do Sul.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "No G20, Lula alerta para bolha no mercado de IA e critica unilateralismo",
+     "url": "https://www.jota.info/internacional/no-g20-lula-alerta-para-bolha-no-mercado-de-ia-e-critica-unilateralismo",
+     "angulo": "Bolha da IA.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Cumbre del G20: Lula se diferencia de Trump y critica el uso de los aranceles \"como arma\" en las negociaciones entre países",
+     "url": "https://www.clarin.com/mundo/cumbre-g20-lula-diferencia-trump-critica-uso-aranceles-arma-negociaciones-paises_0_Q59AwlGS34.html",
+     "angulo": "Diferença em relação a Trump (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Por que Lula decidiu se hospedar fora da 'Trumplândia' durante o G20",
+     "url": "https://www.bbc.com/portuguese/articles/ck1wrx2ngyqno?at_medium=RSS&at_campaign=rss",
+     "angulo": "Hospedagem fora do resort de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "lupa",
+     "titulo": "É falso que Lula foi impedido de ficar em hotel de Trump durante o G20",
+     "url": "https://www.agencialupa.org/verificacao/2026/12/14/e-falso-que-lula-foi-impedido-de-ficar-em-hotel-de-trump-durante-o-g20/",
+     "angulo": "Checagem sobre a hospedagem.",
+     "tipo": "checagem",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Lula se reúne com Xi Jinping, Sheinbaum e Carney nesta terça-feira",
+     "url": "https://exame.com/mundo/lula-se-reune-com-xi-jinping-sheinbaum-e-carney-nesta-terca-feira/",
+     "angulo": "Agenda desta terça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
+     "url": "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles",
+     "angulo": "Diesel russo a caminho de Paranaguá (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "no-g20-putin-nega-invasao-da-ucrania-e-europeus-cobram-fim-da-guerra",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "No G20, Putin nega ter invadido a Ucrânia e ouve cobranças europeias; trégua se estende ao Natal",
+   "lide": "Por vídeo, Putin disse que a guerra é sobre 'autodeterminação' e condicionou um acordo à legitimidade do governo ucraniano; Macron, Merz e Von der Leyen cobraram o fim da guerra. Trump anunciou que a Rússia aceitou ampliar o cessar-fogo de fim de ano para 24 a 26 de dezembro.",
+   "fatos": [
+    {
+     "texto": "Em discurso por vídeo no G20, Putin negou que a Rússia tenha invadido a Ucrânia.",
+     "base": "4 fontes independentes (g1, AFP, Euronews, Opera Mundi)"
+    },
+    {
+     "texto": "Putin condicionou um acordo de paz à confirmação da legitimidade das autoridades de Kiev.",
+     "base": "3 fontes independentes (g1, Brasil de Fato, Opera Mundi)"
+    },
+    {
+     "texto": "Macron disse que, para o fim das sanções, Putin deve encerrar a guerra; Von der Leyen perguntou por que não acabar com a guerra hoje.",
+     "base": "3 fontes independentes (Estadão, Gazeta do Povo, IstoÉ)"
+    },
+    {
+     "texto": "Trump disse que Putin aceitou estender o cessar-fogo de fim de ano para incluir 24 a 26 de dezembro.",
+     "base": "3 fontes independentes (Axios, Breitbart, Al Jazeera)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Com o acréscimo, o cessar-fogo soma nove dias, entre Natal, Ano Novo e Natal ortodoxo.",
+     "quem": "Axios"
+    },
+    {
+     "texto": "Putin 'não escuta', e a Europa espera que a Rússia se sente à mesa.",
+     "quem": "Friedrich Merz, segundo a Gazeta do Povo"
+    },
+    {
+     "texto": "Haverá mais oportunidades para um acordo de paz na Ucrânia.",
+     "quem": "Trump, segundo o SBT News"
+    },
+    {
+     "texto": "O Reino Unido atribuiu ao FSB russo seu primeiro ciberataque estatal conhecido contra o setor de energia.",
+     "quem": "Fox News"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A Rússia não invadiu a Ucrânia; a guerra é sobre autodeterminação",
+     "rotulo": "Falso",
+     "explicacao": "Tropas russas entraram em território ucraniano em fevereiro de 2022, num ataque reconhecido como invasão pela Assembleia Geral da ONU; Putin repetiu a narrativa no G20.",
+     "onde_circula": "discurso de Putin",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-13",
+    "id": "russia-e-ucrania-apoiam-tregua-de-fim-de-ano-proposta-por-trump",
+    "titulo": "Rússia e Ucrânia apoiam tréguas de fim de ano propostas por Trump; datas ainda indefinidas"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Em discurso por vídeo no G20, Putin nega ter invadido a Ucrânia e critica sanções contra a Rússia",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/14/putin-discursa-no-g20-por-videoconferencia.ghtml",
+     "angulo": "Putin questiona legitimidade de Kiev.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Trump Announces Three-Day Russia-Ukraine Ceasefire Beginning Christmas Eve",
+     "url": "https://www.breitbart.com/politics/2026/12/14/trump-announces-three-day-russia-ukraine-ceasefire-beginning-christmas-eve/",
+     "angulo": "Trégua de Natal anunciada por Trump (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Ucrânia, condições de paz e ‘sinal de Miami’: confira o discurso de Putin no G20",
+     "url": "https://www.brasildefato.com.br/2026/12/14/ucrania-condicoes-de-paz-e-sinal-de-miami-confira-o-discurso-de-putin-no-g20/",
+     "angulo": "Condições de Putin para a paz.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Putin draws sharp rebuke from European leaders at G20 after claiming Ukraine was not invaded",
+     "url": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit",
+     "angulo": "Reação europeia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Macron e Merz respondem a Putin no G20: francês cobra fim da guerra e alemão, negociações",
+     "url": "https://www.gazetadopovo.com.br/mundo/macron-e-merz-respondem-a-putin-no-g20-frances-cobra-fim-da-guerra-e-alemao-negociacoes/",
+     "angulo": "Respostas de Macron e Merz.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "No G20, Putin rejeita termo ‘invasão’ da Ucrânia e defende negociação com EUA e Europa",
+     "url": "https://operamundi.uol.com.br/guerra-na-ucrania/no-g20-putin-rejeita-termo-invasao-da-ucrania-e-defende-negociacao-com-eua-e-europa/",
+     "angulo": "Putin defende negociação com EUA e Europa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+     "angulo": "Cessar-fogo de nove dias (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Macron pede a Putin que pare a guerra na Ucrânia se quiser pôr fim às sanções contra a Rússia",
+     "url": "https://www.estadao.com.br/internacional/macron-pede-a-putin-que-pare-a-guerra-na-ucrania-se-quiser-por-fim-as-sancoes-contra-a-russia-npr/",
+     "angulo": "Macron propõe armistício.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Putin’s Defense of War on Ukraine Gets Heavy Pushback at G20",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/putin-s-defense-of-war-on-ukraine-sparks-heated-pushback-at-g20",
+     "angulo": "Cobranças em tempo real (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Von der Leyen cobra Putin no G20: ‘Por que não acabar com a guerra hoje?’",
+     "url": "https://istoe.com.br/von-der-leyen-cobra-putin-g20-fim-guerra-ucrania",
+     "angulo": "Pergunta de Von der Leyen.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+     "url": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
+     "angulo": "Ciberataque atribuído à Rússia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Russia agrees additional holiday pause in hostilities against Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+     "angulo": "Esforços de paz seguem travados (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "stf-forma-maioria-para-vetar-delegados-e-militares-em-gabinetes",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "STF forma maioria para vetar delegados e militares em gabinetes; Mendonça pede vista e Fux ataca Moraes",
+   "lide": "A proposta de Gilmar Mendes proíbe policiais e militares cedidos aos gabinetes dos ministros e atinge os delegados que auxiliam Mendonça nos casos Master e INSS. Mendonça suspendeu o julgamento e disse que a medida tem 'destinatário'; Fux afirmou que o gabinete de Moraes virou 'cartório e delegacia'.",
+   "fatos": [
+    {
+     "texto": "O STF formou maioria na segunda-feira (14) para proibir que delegados da PF, militares e outros agentes de segurança atuem cedidos aos gabinetes dos ministros.",
+     "base": "4 fontes independentes (Estadão, O Globo, SBT News, CNN Brasil)"
+    },
+    {
+     "texto": "A proposta é de Gilmar Mendes; Fachin, Dino, Toffoli, Moraes e Zanin votaram a favor.",
+     "base": "2 fontes independentes (O Globo, SBT News)"
+    },
+    {
+     "texto": "André Mendonça pediu vista e suspendeu o julgamento; o resultado só será proclamado depois que ele devolver o processo.",
+     "base": "4 fontes independentes (CNN Brasil, Diário do Poder, Jovem Pan, Valor)"
+    },
+    {
+     "texto": "Luiz Fux votou contra e disse que o gabinete de Moraes se converteu em 'cartório e delegacia'.",
+     "base": "4 fontes independentes (Gazeta do Povo, O Antagonista, Poder360, CartaCapital)"
+    },
+    {
+     "texto": "Mendonça pediu que o código de conduta do STF seja apresentado e votado com urgência.",
+     "base": "3 fontes independentes (SBT News, O Antagonista, O Globo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A proposta tem 'destinatário' e mira a relatoria do caso Master.",
+     "quem": "André Mendonça, segundo Valor e Estadão"
+    },
+    {
+     "texto": "Mendonça tem dois delegados da PF no gabinete, que o auxiliam nos casos Master e INSS.",
+     "quem": "ICL e Gazeta do Povo"
+    },
+    {
+     "texto": "O embate evidencia nova fratura entre as alas do STF desde o caso Master.",
+     "quem": "Estadão"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Placar da votação",
+     "rotulo": "Contraditório",
+     "explicacao": "Brasil 247 noticiou 4 a 1, a CNN Brasil 5 a 1, e O Globo lista seis ministros a favor; os números mudaram à medida que votos foram antecipados.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-12",
+    "id": "dino-leva-a-fachin-pedido-para-investigar-instituto-de-mendonca",
+    "titulo": "Dino leva a Fachin pedido para investigar instituto de Mendonça, que fala em intimidação"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "STF tem maioria para vetar delegados em gabinetes; Mendonça vê ofensiva contra relatoria do Master",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-vota-contra-presenca-de-delegados-e-militares-nos-gabinetes-do-stf-mendonca-pede-vista/",
+     "angulo": "Mendonça vê ofensiva contra a relatoria do Master.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Fux acusa Moraes de transformar gabinete em “cartório e delegacia”",
+     "url": "https://www.gazetadopovo.com.br/republica/fux-acusa-moraes-de-transformar-gabinete-em-cartorio-e-delegacia/",
+     "angulo": "Crítica de Fux a Moraes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "STF forma maioria de 4 a 1 contra atuação de policiais em gabinetes",
+     "url": "https://www.brasil247.com/poder/stf-forma-maioria-de-4-a-1-contra-atuacao-de-policiais-em-gabinetes/",
+     "angulo": "Placar de 4 a 1.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Fux e Mendonça se rebelam contra Gilmar e Moraes",
+     "url": "https://oantagonista.com.br/brasil/fux-e-mendonca-se-rebelam-contra-gilmar-mendes-e-alexandre-de-moraes/",
+     "angulo": "Disputa entre alas do STF.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "STF tem maioria para vetar delegados da PF em gabinetes; Mendonça pede vista",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/14/stf-tem-4x1-para-vetar-delegados-da-pf-em-gabinetes-mendonca-pede-vista.ghtml",
+     "angulo": "Lista de votos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Mendonça suspende votação que pode retirar delegados da PF de seu gabinete",
+     "url": "https://iclnoticias.com.br/mendonca-suspende-votacao/",
+     "angulo": "Dois delegados no gabinete de Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Mendonça diz que proposta para vetar delegados em gabinetes do STF tem 'destinatário' e suspende julgamento",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/14/mendonca-suspende-analise-sobre-veto-a-delegados-da-pf-em-gabinetes-de-ministros-do-stf-placar-esta-em-5x1.ghtml",
+     "angulo": "'Destinatário' da proposta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Mendonça suspende análise de veto a delegados no STF, mas Fux antecipa voto e critica Moraes",
+     "url": "https://www.cartacapital.com.br/justica/mendonca-suspende-analise-de-veto-a-delegados-no-stf-mas-fux-antecipa-voto-e-critica-moraes/",
+     "angulo": "Voto antecipado de Fux.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Fachin vota pela proibição de delegados e militares em gabinetes de ministros do STF",
+     "url": "https://jovempan.com.br/politica/fachin-vota-pela-proibicao-de-delegados-e-militares-em-gabinetes-de-ministros-do-stf/",
+     "angulo": "Voto do presidente do STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "STF tem 5 a 1 contra atuação de delegados em gabinetes de ministros",
+     "url": "https://www.cnnbrasil.com.br/politica/stf-julga-atuacao-de-delegados-em-gabinetes-de-ministros/",
+     "angulo": "Placar de 5 a 1.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Mendonça interrompe julgamento que pode mudar atuação da PF dentro do STF; entenda",
+     "url": "https://terrabrasilnoticias.com/2026/12/mendonca-interrompe-julgamento-que-pode-mudar-atuacao-da-pf-dentro-do-stf-entenda/",
+     "angulo": "Explica a proposta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Gabinete de Moraes se converteu em cartório e delegacia, diz Fux",
+     "url": "https://www.poder360.com.br/poder-justica/gabinete-de-moraes-se-converteu-em-cartorio-e-delegacia-diz-fux/",
+     "angulo": "Inquérito das fake news como 'estrutura cartorária paralela'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "projeto-contra-supersalarios-nao-sai-na-segunda-e-governo-avalia-adiar",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Projeto contra supersalários não é enviado na segunda, e governo avalia adiar para 2027",
+   "lide": "Durigan disse que o texto iria ao Congresso na segunda (14), mas, depois de Alckmin se reunir com Motta e Alcolumbre, líderes do governo afirmaram que o envio ainda depende de Lula. A Fazenda quer limitar os ganhos a até 25% acima do teto, cerca de R$ 58 mil.",
+   "fatos": [
+    {
+     "texto": "O ministro da Fazenda, Dario Durigan, disse na segunda-feira (14) que o governo enviaria naquele dia o projeto contra os supersalários.",
+     "base": "4 fontes independentes (g1, Valor, O Globo, Veja)"
+    },
+    {
+     "texto": "Geraldo Alckmin, presidente em exercício, reuniu-se com Hugo Motta e Davi Alcolumbre para discutir o projeto.",
+     "base": "3 fontes independentes (g1, CNN Brasil, DCM)"
+    },
+    {
+     "texto": "Os líderes do governo Paulo Pimenta e Randolfe Rodrigues disseram que o Executivo ainda avalia quando enviará o projeto e que Alckmin vai conversar com Lula.",
+     "base": "3 fontes independentes (Estadão, Terra, Brasil 247)"
+    },
+    {
+     "texto": "Estudo da Transparência Brasil aponta que salários de juízes subiram em 23 de 40 tribunais após o STF limitar os penduricalhos.",
+     "base": "3 fontes independentes (Folha, g1, Estadão)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Fazenda quer limitar os supersalários a até 25% acima do teto.",
+     "quem": "Veja e Brasil 247"
+    },
+    {
+     "texto": "O governo avalia adiar o projeto para 2027.",
+     "quem": "Congresso em Foco"
+    },
+    {
+     "texto": "Pagamentos acima do teto custaram R$ 24,3 bilhões em 2025.",
+     "quem": "Gazeta do Povo"
+    },
+    {
+     "texto": "O teto para supersalários pode corrigir desigualdade, e a proposta pode ser votada nesta semana.",
+     "quem": "Chico Alencar (PSOL), ao SBT News"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-13",
+    "id": "lula-adia-anuncio-de-ministros-e-promete-projeto-contra-supersalarios",
+    "titulo": "Lula adia anúncio de ministros para depois do G20 e promete projeto contra supersalários"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
+     "angulo": "Durigan promete envio na segunda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Projeto do governo contra supersalários deve ser enviado ao Congresso nesta segunda-feira",
+     "url": "https://www.gazetadopovo.com.br/economia/projeto-governo-contra-supersalarios-enviado-nesta-segunda-feira/",
+     "angulo": "Custo de R$ 24,3 bi em 2025.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "“Todos devem pagar um pouco”: Fazenda atua para limitar supersalários em até 25% do teto",
+     "url": "https://www.brasil247.com/economia/todos-devem-pagar-um-pouco-fazenda-atua-para-limitar-supersalarios-em-ate-25-do-teto/",
+     "angulo": "Limite em torno de R$ 58 mil.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Alckmin vai conversar com Lula sobre projeto de combate aos supersalários, dizem líderes do governo",
+     "url": "https://www.estadao.com.br/economia/alckmin-vai-conversar-com-lula-sobre-projeto-de-combate-aos-supersalarios-dizem-lideres-do-governo/",
+     "angulo": "Líderes dizem que envio depende de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Governo avalia adiar projeto do fim dos supersalários para 2027",
+     "url": "https://www.congressoemfoco.com.br/noticia/132456/governo-avalia-adiar-projeto-do-fim-dos-supersalarios-para-2027",
+     "angulo": "Possível adiamento para 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Fazenda tenta limitar supersalários em até 25% acima do teto",
+     "url": "https://veja.abril.com.br/politica/fazenda-tenta-limitar-supersalarios-em-ate-25-acima-do-teto/",
+     "angulo": "Limite de 25% acima do teto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Salários de juízes subiram em 23 tribunais após decisão do STF sobre penduricalhos, aponta estudo",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
+     "angulo": "Efeito da decisão do STF sobre penduricalhos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Teto para supersalários pode corrigir desigualdade, diz Chico Alencar",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/teto-para-supersalarios-pode-corrigir-desigualdade-diz-chico-alencar",
+     "angulo": "Defesa do PSOL.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Alckmin reúne Hugo e Alcolumbre para discutir projeto sobre supersalários",
+     "url": "https://www.cnnbrasil.com.br/politica/alckmin-reune-hugo-e-alcolumbre-para-discutir-projeto-sobre-supersalarios/",
+     "angulo": "Reunião com chefes do Legislativo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Alckmin reúne Motta e Alcolumbre para discutir projeto contra supersalários",
+     "url": "https://www.diariodocentrodomundo.com.br/alckmin-motta-alcolumbre-projeto-contra-supersalarios/",
+     "angulo": "Reunião no Planalto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Pauta cheia no Congresso ameaça avanço do projeto dos supersalários em 2026",
+     "url": "https://www.brasil247.com/brasilia/pauta-cheia-no-congresso-ameaca-avanco-do-projeto-dos-supersalarios-em-2026/",
+     "angulo": "Calendário apertado no Congresso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Teto e credibilidade",
+     "url": "https://atarde.com.br/opiniao/teto-e-credibilidade-1412679",
+     "angulo": "Editorial defende o projeto.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "ira-ataca-base-usada-pelos-eua-no-kuwait-e-trump-ameaca-nova-ofensiva",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Irã diz ter atacado base usada pelos EUA no Kuwait, e Trump fala em ofensiva para 'encerrar' a guerra",
+   "lide": "A Guarda Revolucionária afirmou ter destruído um centro de comunicações de drones americanos na base de Ali Al Salem; o Kuwait chamou o ataque de 'escalada perigosa'. No G20, Trump disse que os EUA podem lançar uma ofensiva para encerrar a guerra, que dura mais de nove meses.",
+   "fatos": [
+    {
+     "texto": "A Guarda Revolucionária do Irã reivindicou na segunda-feira (14) um ataque ao centro de comunicações de drones dos EUA na base aérea de Ali Al Salem, no Kuwait.",
+     "base": "4 fontes independentes (g1, Opera Mundi, Gazeta do Povo, Al Jazeera)"
+    },
+    {
+     "texto": "O Kuwait classificou o ataque como uma 'escalada perigosa'.",
+     "base": "Euronews e nota do governo do Kuwait"
+    },
+    {
+     "texto": "Trump disse que os EUA podem realizar uma ofensiva para 'encerrar' a guerra com o Irã.",
+     "base": "3 fontes independentes (CNN Brasil, Brasil 247, Jovem Pan)"
+    },
+    {
+     "texto": "Trump sinalizou que pode vetar o projeto de orçamento de defesa se ele limitar ataques ofensivos contra o Irã.",
+     "base": "Bloomberg, com declaração do próprio Trump"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O ministro da Defesa saudita pediu a Trump que reduza as tensões com o Irã.",
+     "quem": "Autoridade saudita ouvida pelo Axios"
+    },
+    {
+     "texto": "Petroleiros atingiram minas navais no Estreito de Ormuz.",
+     "quem": "Marinha da Guarda Revolucionária, segundo a AFP/France 24"
+    },
+    {
+     "texto": "Teerã ataca infraestrutura militar americana para atrapalhar esforços de contornar suas restrições em Ormuz.",
+     "quem": "Especialistas ouvidos pela Al Jazeera"
+    },
+    {
+     "texto": "A decisão de retomar ataques israelenses ao Irã cabe a Israel.",
+     "quem": "Trump, segundo o Breitbart"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "O Irã destruiu com sucesso o centro de comunicações dos EUA no Kuwait",
+     "rotulo": "Em apuração",
+     "explicacao": "A afirmação é da Guarda Revolucionária; o Exército do Kuwait disse apenas que suas defesas responderam a drones hostis, e os EUA não confirmaram danos.",
+     "onde_circula": "mídia estatal iraniana",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Guarda Revolucionária Islâmica do Irã afirma ter atacado o centro de comunicações de drones dos EUA no Kuwait",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/14/guarda-revolucionaria-islamica-do-ira-afirma-ter-atacado-o-centro-de-comunicacoes-de-drones-dos-eua-no-kuwait.ghtml",
+     "angulo": "Ataque reivindicado e resposta do Kuwait.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Trump não descarta novos ataques ao Irã e afirma que país está enfraquecido",
+     "url": "https://jovempan.com.br/mundo/trump-nao-descarta-novos-ataques-ao-ira-e-afirma-que-pais-esta-enfraquecido/",
+     "angulo": "Trump vê Irã enfraquecido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Irã reivindica ataque a base dos EUA no Kuwait e Trump ameaça nova ofensiva militar",
+     "url": "https://www.brasil247.com/mundo/ira-reivindica-ataque-a-base-dos-eua-no-kuwait-e-trump-ameaca-nova-ofensiva-militar/",
+     "angulo": "Trump ameaça 'acabar com tudo'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Kuwait slams 'dangerous escalation' after Iranian drone attack",
+     "url": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
+     "angulo": "'Escalada perigosa' (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Irã anuncia destruição ‘bem-sucedida’ do centro de comunicações dos EUA no Kuwait",
+     "url": "https://operamundi.uol.com.br/guerra-eua-israel-x-ira/ira-reivindica-ataque-contra-centro-de-comunicacoes-dos-eua-no-kuwait/",
+     "angulo": "Versão iraniana.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Irã reivindica ataque contra base aérea usada pelos EUA no Kuwait",
+     "url": "https://www.gazetadopovo.com.br/mundo/ira-reivindica-ataque-contra-base-aerea-usada-pelos-eua-no-kuwait/",
+     "angulo": "Escalada no Golfo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Trump diz que EUA podem realizar ofensiva para “encerrar” guerra com o Irã",
+     "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-eua-podem-realizar-ofensiva-para-encerrar-guerra-com-o-ira/",
+     "angulo": "Ofensiva para encerrar a guerra.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+     "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+     "angulo": "Pressão saudita por desescalada (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Trump Signals Possible Veto of Key Defense Bill Over Iran Limits",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-signals-possible-veto-of-key-defense-bill-over-iran-limits",
+     "angulo": "Veto ao orçamento de defesa (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-13"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Why has Iran struck Kuwait’s airbase again?",
+     "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+     "angulo": "Por que o Irã ataca o Kuwait (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Trump: Renewed Israeli Strikes on Iran Are ‘up to’ Israel -- Sees ‘Better’ Prospects for Abraham Accords Under Eisenkot",
+     "url": "https://www.breitbart.com/politics/2026/12/14/trump-says-renewed-itrump-renewed-israeli-strikes-on-iran-are-up-to-israel-sees-better-prospects-for-abraham-accords-under-eisenkotran-strikes-up-to-isra/",
+     "angulo": "Decisão sobre Israel (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Iran says oil tankers hit naval mines in Strait of Hormuz",
+     "url": "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
+     "angulo": "Minas em Ormuz (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "incendio-atinge-predios-e-lojas-na-regiao-da-25-de-marco-em-sp",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Incêndio atinge prédios e lojas na região da 25 de Março, em SP; edifício de sete andares pode desabar",
+   "lide": "O fogo começou entre a noite de domingo e a madrugada de segunda (14) e se espalhou por imóveis vizinhos no maior polo de comércio popular de São Paulo. A Defesa Civil avalia as estruturas, e parte dos imóveis não tinha auto de vistoria dos Bombeiros.",
+   "fatos": [
+    {
+     "texto": "Um incêndio de grandes proporções atingiu imóveis comerciais na região da rua 25 de Março, no centro de São Paulo, na madrugada de segunda-feira (14).",
+     "base": "4 fontes independentes (Folha, CNN Brasil, Brasil de Fato, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "Um prédio de sete andares na rua Comendador Abdo Schahin tem rachaduras e corre risco de desabar, segundo os Bombeiros.",
+     "base": "4 fontes independentes (Folha, SBT News, Brasil de Fato, CNN Brasil)"
+    },
+    {
+     "texto": "Parte dos imóveis atingidos não tinha Auto de Vistoria do Corpo de Bombeiros (AVCB).",
+     "base": "2 fontes independentes (Folha, ICL)"
+    },
+    {
+     "texto": "Ruas no entorno foram interditadas, e a Defesa Civil começou a avaliar os imóveis.",
+     "base": "3 fontes independentes (Agência Brasil, IstoÉ, Poder360)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O incêndio atingiu mais de 30 lojas e deixou uma pessoa ferida.",
+     "quem": "Poder360 e A Tarde"
+    },
+    {
+     "texto": "Nove prédios foram interditados.",
+     "quem": "SBT News"
+    },
+    {
+     "texto": "O incêndio derrubou as vendas e afastou clientes da região às vésperas do Natal.",
+     "quem": "Comerciantes ouvidos pela Folha"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Número de imóveis atingidos",
+     "rotulo": "Contraditório",
+     "explicacao": "Os relatos variam de quatro (Brasil de Fato, Jovem Pan) a seis (g1, A Tarde) ou sete (Agência Brasil) imóveis, e o SBT fala em nove prédios interditados; os números mudaram ao longo do dia.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    },
+    {
+     "alegacao": "Onde o fogo começou",
+     "rotulo": "Contraditório",
+     "explicacao": "A Folha, citando os Bombeiros, diz que começou numa drogaria; o SBT News fala em uma galeria na Sé.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Prédio em chamas corre o risco de desabar na região da 25 de Março, em SP",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/predio-em-chamas-corre-o-risco-de-desabar-na-regiao-da-25-de-marco-em-sp.shtml",
+     "angulo": "Risco de colapso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Incêndio segue em combate em um prédio e está controlado em outros 3 na 25 de Março",
+     "url": "https://jovempan.com.br/brasil/incendio-combate-predios-25-de-marco-sao-paulo/",
+     "angulo": "Combate em quatro edifícios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Incêndio atinge quatro imóveis na região da 25 de Março, em SP, e prédio de sete andares corre risco de desabar",
+     "url": "https://www.brasildefato.com.br/2026/12/14/incendio-atinge-quatro-imoveis-na-regiao-da-25-de-marco-em-sp-e-predio-de-sete-andares-corre-risco-de-desabar/",
+     "angulo": "Rachaduras no prédio de sete andares.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Parte dos imóveis atingidos por incêndio na 25 de Março, em SP, estão irregulares",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/parte-dos-imoveis-atingidos-por-incendio-na-25-de-marco-em-sp-estao-irregulares.shtml",
+     "angulo": "Imóveis sem AVCB.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Incêndio de grandes proporções na 25 de Março provoca correria, mobiliza bombeiros e fecha ruas; VEJA VÍDEO",
+     "url": "https://terrabrasilnoticias.com/2026/12/incendio-de-grandes-proporcoes-na-25-de-marco-provoca-correria-mobiliza-bombeiros-e-fecha-ruas-veja-video/",
+     "angulo": "Correria e ruas fechadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Prédio em chamas está sob risco de desabamento próximo à 25 de Março",
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco",
+     "angulo": "Ruas interditadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "O que se sabe e o que falta saber sobre o incêndio na região da 25 de Março, Centro de SP",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/o-que-se-sabe-e-o-que-falta-saber-sobre-o-incendio-na-regiao-da-25-de-marco-centro-de-sp.ghtml",
+     "angulo": "Resumo do caso.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Incêndio na 25 de Março interdita nove prédios no centro de SP",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/incendio-na-25-de-marco-interdita-nove-predios-no-centro-de-sp",
+     "angulo": "Nove prédios interditados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Prédio atingido por incêndio na 25 de Março pode ser demolido",
+     "url": "https://www.cartacapital.com.br/sociedade/predio-atingido-por-incendio-na-25-de-marco-pode-ser-demolido/",
+     "angulo": "Possível demolição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Veja imagens do incêndio e do desabamento em SP",
+     "url": "https://www.poder360.com.br/poder-brasil/veja-imagens-do-incendio-e-do-desabamento-em-sp/",
+     "angulo": "Mais de 30 lojas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Bombeiros iniciam fase de rescaldo em 3 prédios na 25 de março; existe risco de desabamento",
+     "url": "https://www.brasil247.com/brasil/bombeiros-iniciam-fase-de-rescaldo-em-3-predios-na-25-de-marco-existe-risco-de-desabamento/",
+     "angulo": "Rescaldo em três prédios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Fora de área fechada por incêndio, consumidores chegam à Rua 25 de Março: 'vida normal'",
+     "url": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/14/fora-de-area-fechada-por-incendio-consumidores-chegam-a-rua-25-de-marco-vida-normal.ghtml",
+     "angulo": "Comércio fora da área isolada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-14T08:56:56+00:00",
+ "atualizado_em": "2026-12-15T08:57:02+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-15",
+   "arquivo": "data/edicoes/2026-12-15.json",
+   "historias": 8,
+   "gerado_em": "2026-12-15T05:57:01-03:00",
+   "manchete": "Morre o cacique Raoni, líder kayapó e símbolo mundial da defesa da Amazônia"
+  },
   {
    "data": "2026-12-14",
    "arquivo": "data/edicoes/2026-12-14.json",
