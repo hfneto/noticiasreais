@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-15T08:57:02+00:00",
+ "atualizado_em": "2026-12-16T08:59:10+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-16",
+   "arquivo": "data/edicoes/2026-12-16.json",
+   "historias": 9,
+   "gerado_em": "2026-12-16T05:59:10-03:00",
+   "manchete": "Escala 5x2 começa a valer nesta quarta após STF rejeitar adiamento"
+  },
   {
    "data": "2026-12-15",
    "arquivo": "data/edicoes/2026-12-15.json",

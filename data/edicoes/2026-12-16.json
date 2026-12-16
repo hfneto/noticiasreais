@@ -1,0 +1,1518 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-16",
+ "gerado_em": "2026-12-16T05:59:10-03:00",
+ "historias": [
+  {
+   "id": "escala-5x2-comeca-a-valer-apos-stf-rejeitar-adiamento",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Escala 5x2 começa a valer nesta quarta após STF rejeitar adiamento",
+   "lide": "A jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado e sem corte de salário. O STF formou maioria para manter a data, com oito dos dez votos segundo o Valor; quase metade dos acordos coletivos ainda não estava adaptada na véspera, segundo o Ministério do Trabalho.",
+   "fatos": [
+    {
+     "texto": "O STF formou maioria na terça-feira (15) para manter o início da escala 5x2 nesta quarta-feira (16), como aprovado pelo Congresso.",
+     "base": "3 fontes independentes (Valor, CartaCapital, Brasil de Fato)"
+    },
+    {
+     "texto": "O ministro Luiz Fux abriu divergência do relator, Flávio Dino, e defendeu adiar a mudança para fevereiro.",
+     "base": "2 fontes independentes (CartaCapital, O Antagonista)"
+    },
+    {
+     "texto": "A jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado, sem redução salarial.",
+     "base": "2 fontes independentes (O Antagonista, Gazeta do Povo)"
+    },
+    {
+     "texto": "Na véspera, 46,76% dos 36.878 acordos e convenções coletivas ainda não estavam adaptados às novas regras.",
+     "base": "dados do Ministério do Trabalho, segundo o g1"
+    },
+    {
+     "texto": "A CUT se prepara para ir à Justiça contra empresas que não adotarem a nova jornada.",
+     "base": "2 fontes independentes (Folha, ICL)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A mudança entra em vigor com dúvidas e insegurança jurídica e eleva o custo ao consumidor.",
+     "quem": "Ricardo Alban, presidente da CNI, à CNN Brasil"
+    },
+    {
+     "texto": "A tarifa de ônibus em São Paulo pode subir quase 20%, para R$ 6,34 sem subsídio.",
+     "quem": "Estudo da Prefeitura de São Paulo, segundo a Band"
+    },
+    {
+     "texto": "A escala começa com desafios jurídicos, falta de mão de obra e aumento de custos.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "A escala é 'eleitoreira' e já provoca uma onda de demissões no país (o veículo não cita dados oficiais no resumo).",
+     "quem": "Diário do Poder"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Conquista histórica dos trabalhadores, confirmada pelo STF; empresas que descumprirem podem ser denunciadas.",
+    "oposicao": "Medida eleitoreira e apressada, que eleva custos, gera insegurança jurídica e pode causar demissões."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-15",
+    "id": "stf-tem-4-a-0-para-manter-escala-5x2-e-julgamento-termina-hoje",
+    "titulo": "STF tem 4 a 0 para manter início da escala 5x2 nesta quarta; julgamento termina nesta terça"
+   },
+   "materias": [
+    {
+     "fonte": "valor",
+     "titulo": "Mendonça vota por adiamento, mas maioria no STF decide que fim da escala 6x1 começa a valer nesta quarta-feira",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/15/mendonca-vota-por-adiamento-mas-maioria-no-stf-decide-que-fim-da-escala-6x1-comeca-a-valer-nesta-quarta-feira.ghtml",
+     "angulo": "Placar final de 8 a 2.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Maioria do STF endossa escala eleitoreira que já provoca onda de demissões no País",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/maioria-do-stf-endossa-escala-de-trabalho-eleitoreira-que-ja-provoca-onda-de-demissoes-no-pais",
+     "angulo": "Chama a escala de eleitoreira.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "STF forma maioria para manter início da escala 5×2 nesta quarta (16); Fux e Fachin divergem",
+     "url": "https://www.brasildefato.com.br/2026/12/15/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-16/",
+     "angulo": "Maioria formada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Escala 6×1 acaba nesta quarta-feira. Veja o que muda nos salários, folgas e horas extras",
+     "url": "https://www.gazetadopovo.com.br/economia/fim-escala-6x1-16-12-2026-o-que-voce-precisa-saber/",
+     "angulo": "O que muda em salários e folgas.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Fux defende que fim da escala 6×1 aconteça apenas em fevereiro",
+     "url": "https://www.cartacapital.com.br/justica/fux-defende-que-fim-da-escala-6x1-aconteca-apenas-em-fevereiro/",
+     "angulo": "Fux queria adiar para fevereiro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Escala 5x2 começa no Brasil com desafios jurídicos, falta de mão de obra e aumento de custos",
+     "url": "https://www.estadao.com.br/economia/escala-5x2-comeca-no-brasil-com-desafios-juridicos-falta-de-mao-de-obra-e-aumento-de-custos/",
+     "angulo": "Desafios e custos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Faltando menos de um dia para mudança na escala 6x1, quase metade dos acordos coletivos ainda não foi adaptada",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/faltando-menos-de-um-dia-para-mudanca-na-escala-6x1-quase-metade-dos-acordos-coletivos-ainda-nao-foi-adaptada.ghtml",
+     "angulo": "Acordos coletivos não adaptados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "5×2 entra em vigor com dúvidas e insegurança jurídica, diz CNI",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/",
+     "angulo": "Crítica da CNI.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "CUT se prepara para ir à Justiça contra empresas que não adotarem fim da escala 6x1",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/cut-se-prepara-para-ir-a-justica-contra-empresas-que-nao-adotarem-fim-da-escala-6x1.shtml",
+     "angulo": "CUT promete ações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "band",
+     "titulo": "SP: tarifa de ônibus pode subir quase 20% com fim da escala 6x1, diz estudo",
+     "url": "https://www.band.com.br/nacional/sp/sp-tarifa-de-onibus-pode-subir-quase-20-com-fim-da-escala-6x1-diz-estudo",
+     "angulo": "Impacto na tarifa de ônibus.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Fux diverge de Dino e defende adiar implementação da escala 5×2",
+     "url": "https://oantagonista.com.br/brasil/fux-diverge-de-dino-e-defende-adiar-implementacao-da-escala-5x2/",
+     "angulo": "Voto de Fux.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Escala 5×2: o que muda nesta quarta e como denunciar empresas que descumprirem as novas regras",
+     "url": "https://revistaforum.com.br/revista-forum/escla-5x2-quarta-denunciar-empresas/",
+     "angulo": "Como denunciar descumprimento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "stf-valida-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "STF valida Lei da Dosimetria, que pode reduzir penas de Bolsonaro e condenados do 8 de Janeiro",
+   "lide": "O plenário virtual concluiu nesta terça (15) o julgamento e manteve a lei aprovada pelo Congresso, que reduz penas e facilita a progressão de regime. As defesas poderão pedir revisão, mas cada caso será analisado individualmente; Fachin divergiu sobre a progressão.",
+   "fatos": [
+    {
+     "texto": "O STF concluiu na terça-feira (15) o julgamento e validou, por maioria, a Lei da Dosimetria (Lei 15.402/2026).",
+     "base": "4 fontes independentes (Folha, Valor, Gazeta do Povo, BBC Brasil)"
+    },
+    {
+     "texto": "A lei permite reduzir as penas dos condenados pela trama golpista e pelos ataques de 8 de janeiro, entre eles Jair Bolsonaro.",
+     "base": "4 fontes independentes (Folha, Valor, Veja, CartaCapital)"
+    },
+    {
+     "texto": "Edson Fachin votou contra o trecho que acelera a progressão de regime para crimes contra o Estado Democrático de Direito.",
+     "base": "3 fontes independentes (Valor, ICL, Brasil 247)"
+    },
+    {
+     "texto": "A redução das penas não é automática; as defesas terão de pedir revisão, e cada caso será analisado pelo STF.",
+     "base": "3 fontes independentes (CNN Brasil, Veja, g1)"
+    },
+    {
+     "texto": "Fux e Mendonça afirmaram que a Constituição não veda anistia, graça ou indulto para esses crimes.",
+     "base": "2 fontes independentes (CartaCapital, DCM)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Fachin apontou falhas do Congresso ao derrubar o veto de Lula à lei.",
+     "quem": "Brasil 247"
+    },
+    {
+     "texto": "A lei pode beneficiar Bolsonaro e outros 454 condenados pelo 8 de Janeiro.",
+     "quem": "BBC Brasil"
+    },
+    {
+     "texto": "A pena de Débora Rodrigues, a 'Débora do Batom', pode cair pela metade.",
+     "quem": "O Globo"
+    },
+    {
+     "texto": "Moraes pediu a Kassio Nunes Marques que não pautasse a revisão da pena de Bolsonaro.",
+     "quem": "Veja"
+    },
+    {
+     "texto": "O STF acerta ao validar a lei; o erro histórico foi do Congresso.",
+     "quem": "Advogado ouvido pelo Brasil de Fato"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Placar final do julgamento",
+     "rotulo": "Contraditório",
+     "explicacao": "CartaCapital e Jovem Pan noticiaram 8 a 2; o Valor, 9 a 1. Os veículos divergem sobre como contar votos que validaram a lei com ressalvas.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    },
+    {
+     "alegacao": "STF valida lei que reduz a pena de Bolsonaro",
+     "rotulo": "Falta contexto",
+     "explicacao": "A lei permite pedir a redução, mas ela não é automática: a defesa precisa pedir revisão, e o STF analisará caso a caso.",
+     "onde_circula": "títulos de CartaCapital e outros",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-07",
+    "id": "stf-forma-maioria-para-validar-lei-da-dosimetria",
+    "titulo": "STF forma maioria de 6 a 0 para validar Lei da Dosimetria, que pode reduzir pena de Bolsonaro"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "STF conclui julgamento da Lei da Dosimetria e decide validar norma por maioria",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
+     "angulo": "Validação por maioria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "STF valida Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
+     "url": "https://www.gazetadopovo.com.br/republica/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro/",
+     "angulo": "Caminho para reduzir a pena de Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "STF valida Lei da Dosimetria, que reduz a pena de Bolsonaro",
+     "url": "https://www.cartacapital.com.br/justica/stf-valida-lei-da-dosimetria-que-reduz-a-pena-de-bolsonaro/",
+     "angulo": "Título fala em redução da pena.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Cármen Lúcia vota para validar lei da dosimetria; placar no STF vai está 8 x 2",
+     "url": "https://jovempan.com.br/politica/carmen-lucia-vota-para-validar-lei-da-dosimetria-e-placar-no-stf-vai-a-7-a-0/",
+     "angulo": "Placar de 8 a 2.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "STF valida Lei da Dosimetria, que reduz pena de condenados por tentativa de golpe",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/15/stf-valida-lei-da-dosimetria-que-reduz-pena-de-condenados-por-tentativa-de-golpe.ghtml",
+     "angulo": "Placar de 9 a 1.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Fachin abre divergência e aponta inconstitucionalidade na Lei da Dosimetria",
+     "url": "https://iclnoticias.com.br/fachin-abre-divergencia-lei-dosimetria/",
+     "angulo": "Divergência sobre progressão de regime.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Dosimetria: o que pode mudar nas penas de Bolsonaro e outros condenados",
+     "url": "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados/",
+     "angulo": "Revisão caso a caso.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Alexandre de Moraes pediu para Kassio não pautar revisão de Bolsonaro – veja bastidores",
+     "url": "https://veja.abril.com.br/politica/alexandre-de-moraes-pediu-para-kassio-nao-pautar-revisao-de-bolsonaro-veja-bastidores/",
+     "angulo": "Bastidores sobre a revisão de Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Dosimetria: Fux e Mendonça admitem anistia a Bolsonaro e golpistas",
+     "url": "https://www.diariodocentrodomundo.com.br/fux-mendonca-admitem-anistia-bolsonaro-condenados-8-janeiro-2/",
+     "angulo": "Fux e Mendonça sobre anistia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Pena de ‘Débora do Batom’ pode cair pela metade após STF confirmar dosimetria",
+     "url": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/pena-de-debora-do-batom-pode-cair-pela-metade-apos-stf-confirmar-dosimetria.ghtml",
+     "angulo": "Efeito sobre condenada do 8 de Janeiro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "STF tem 7 a 0 pela validação da Lei da Dosimetria",
+     "url": "https://oantagonista.com.br/brasil/stf-tem-7-a-0-pela-validacao-da-lei-da-dosimetria/",
+     "angulo": "Placar parcial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+     "url": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss",
+     "angulo": "454 condenados podem ser beneficiados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "brasil-nao-assina-declaracao-do-g20-e-firma-parceria-com-mexico",
+   "editoria": "Internacional",
+   "escopo": "brasil",
+   "titulo": "Brasil não assina declaração final do G20 e anuncia parceria com México e Canadá",
+   "lide": "A 'Declaração de Doral', publicada pela Casa Branca, teve a assinatura de todos os outros participantes; o Itamaraty disse não reconhecê-la por omitir temas como clima. À margem da cúpula, Lula fechou parceria trilateral com México e Canadá e se reuniu com Xi Jinping.",
+   "fatos": [
+    {
+     "texto": "O Brasil não assinou a 'Declaração de Doral', publicada pela Casa Branca ao fim do G20 e assinada pelos demais participantes, pela União Europeia e pela União Africana.",
+     "base": "4 fontes independentes (Agência Brasil, g1, Valor, Gazeta do Povo)"
+    },
+    {
+     "texto": "O Itamaraty disse não reconhecer o texto como declaração final dos líderes e criticou a omissão de temas relevantes.",
+     "base": "3 fontes independentes (g1, CartaCapital, Jovem Pan)"
+    },
+    {
+     "texto": "A declaração não menciona a guerra na Ucrânia nem o clima.",
+     "base": "3 fontes independentes (Guardian, g1, Exame)"
+    },
+    {
+     "texto": "Brasil, México e Canadá anunciaram parceria trilateral para ampliar comércio e investimentos, cooperar em minerais críticos e combater o crime organizado.",
+     "base": "4 fontes independentes (Folha, g1, DW Brasil, Clarín)"
+    },
+    {
+     "texto": "Lula se reuniu por cerca de 30 minutos com Xi Jinping.",
+     "base": "3 fontes independentes (Folha, g1, CNN Brasil)"
+    },
+    {
+     "texto": "Lula foi o único líder a não comparecer ao jantar oferecido por Trump.",
+     "base": "2 fontes independentes (SBT News, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Os trechos sobre trabalho forçado buscam legitimar o tarifaço dos EUA.",
+     "quem": "Itamaraty, segundo a CartaCapital"
+    },
+    {
+     "texto": "'Não dá para assinar se não concorda'; as decisões do G20 foram 'inúteis'.",
+     "quem": "Lula, segundo Jovem Pan e Brasil 247"
+    },
+    {
+     "texto": "Não cumprimentou Trump porque não o viu chegar.",
+     "quem": "Lula, segundo Fórum e Jovem Pan"
+    },
+    {
+     "texto": "A cúpula foi um 'grande sucesso'.",
+     "quem": "Trump, segundo a Jovem Pan"
+    },
+    {
+     "texto": "Os EUA viraram 'receptores de milicianos da família Bolsonaro'.",
+     "quem": "Lula, em entrevista após o G20, segundo Fórum e Jovem Pan"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Trump prometeu um 'presentão' ao Brasil no Ano Novo",
+     "rotulo": "Falso",
+     "explicacao": "Não há registro de anúncio ou declaração de Trump sobre o suposto presente.",
+     "onde_circula": "redes sociais",
+     "checagem": [
+      {
+       "nome": "Lupa",
+       "url": "https://www.agencialupa.org/verificacao/2026/12/15/e-falso-que-trump-prometeu-presentao-ao-brasil-no-ano-novo/"
+      }
+     ]
+    }
+   ],
+   "enquadramentos": {
+    "governo": "O Brasil se dissociou de um texto divulgado sem consulta e que ignora clima e guerras, e ampliou alianças com México, Canadá e China.",
+    "oposicao": "O Brasil ficou isolado, à margem da cúpula, ao não assinar a declaração que todos os outros assinaram."
+   },
+   "visao_de_fora": "O Guardian destacou que a declaração omitiu a guerra na Ucrânia; o Clarín tratou a parceria Brasil-México-Canadá como frente comum contra as tarifas de Trump.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-15",
+    "id": "no-g20-lula-critica-tarifaco-e-diz-que-comercio-nao-pode-ser-arma",
+    "titulo": "No G20, Lula critica tarifaço e diz que aceitar discriminação tarifária é usar comércio como arma"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Brasil não assina declaração do G20 e diz que governo Trump omitiu 'temas relevantes'",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/15/brasil-nao-aparece-em-declaracao-do-g20.ghtml",
+     "angulo": "Nota do Itamaraty.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Brasil fica isolado, à margem, e nem sequer assina declaração da cúpula de países do G20",
+     "url": "https://diariodopoder.com.br/exteriores/ttc-internacional/brasil-fica-isolado-a-margem-e-nem-sequer-assina-declaracao-da-cupula-de-paises-do-g20",
+     "angulo": "Vê o Brasil isolado.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Brasil rejeita declaração do G20 divulgada sem sua consulta: ‘Nos dissociamos do seu conteúdo’, diz Vieira",
+     "url": "https://www.brasil247.com/brasil/brasil-rejeita-declaracao-do-g20-divulgada-sem-sua-consulta-nos-dissociamos-do-seu-conteudo-diz-vieira/",
+     "angulo": "Declaração divulgada sem consulta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Brasil não assina declaração do G20 que defende menos burocracia e combate ao narcotráfico",
+     "url": "https://www.gazetadopovo.com.br/mundo/brasil-nao-assina-declaracao-do-g20-que-defende-menos-burocracia-e-combate-ao-narcotrafico/",
+     "angulo": "Destaca o que a declaração defende.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "No G20, Brasil, Canadá e México anunciam parceria para ampliar cooperação",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/no-g20-brasil-canada-e-mexico-anunciam-parceria-para-ampliar-cooperacao.shtml",
+     "angulo": "Parceria trilateral.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "‘Não dá para assinar se não concorda’, diz Lula sobre rejeição do Brasil à declaração do G20",
+     "url": "https://jovempan.com.br/politica/nao-da-para-assinar-se-nao-concorda-diz-lula-sobre-rejeicao-do-brasil-a-da-declaracao-do-g20/",
+     "angulo": "Lula explica a recusa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Brasil diz que não reconhece declaração do G20 divulgada pelo governo Trump",
+     "url": "https://www.cartacapital.com.br/politica/brasil-diz-que-nao-reconhece-declaracao-do-g20-divulgada-pelo-governo-trump/",
+     "angulo": "Trabalho forçado e tarifaço.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+     "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+     "angulo": "Declaração omite a Ucrânia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Trump despreza articulação de México e Canadá sem mencionar o Brasil",
+     "url": "https://revistaforum.com.br/global/trump-mexico-canada-brasil/",
+     "angulo": "Reação de Trump à parceria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Lula é o único líder da cúpula do G20 a não ir a jantar oferecido por Trump",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/lula-e-o-unico-lider-da-cupula-do-g20-a-nao-ir-a-jantar-oferecido-por-trump",
+     "angulo": "Ausência no jantar de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Cumbre del G20: Brasil, Canadá y México arman un frente común ante los desafíos arancelarios de Donald Trump",
+     "url": "https://www.clarin.com/mundo/cumbre-g20-brasil-canada-mexico-arman-frente-comun-desafios-arancelarios-donald-trump_0_eDva9INWhX.html",
+     "angulo": "Frente comum contra tarifas (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "lupa",
+     "titulo": "É falso que Trump prometeu ‘presentão’ ao Brasil no Ano Novo",
+     "url": "https://www.agencialupa.org/verificacao/2026/12/15/e-falso-que-trump-prometeu-presentao-ao-brasil-no-ano-novo/",
+     "angulo": "Checagem do 'presentão'.",
+     "tipo": "checagem",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "pf-faz-buscas-contra-ibaneis-rocha-em-nova-fase-do-caso-master",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "PF faz buscas contra Ibaneis Rocha em nova fase do caso Master; ex-governador fica proibido de deixar o país",
+   "lide": "A 12ª fase da Operação Compliance Zero apura a atuação do ex-governador do DF na tentativa de compra do Banco Master pelo BRB. A PF também aponta o presidente do União Brasil, Antônio Rueda, como articulador dos negócios de Vorcaro com o banco estatal; a defesa de Ibaneis nega responsabilidade.",
+   "fatos": [
+    {
+     "texto": "A Polícia Federal cumpriu na terça-feira (15) 11 mandados de busca e apreensão na 12ª fase da Operação Compliance Zero; o principal alvo é o ex-governador do DF Ibaneis Rocha (MDB).",
+     "base": "4 fontes independentes (Folha, Estadão, Revista Oeste, g1)"
+    },
+    {
+     "texto": "Ibaneis e outros alvos ficaram proibidos de deixar o país.",
+     "base": "2 fontes independentes (Folha, Metrópoles)"
+    },
+    {
+     "texto": "A investigação apura a atuação de Ibaneis na tentativa de compra do Master pelo BRB, que ele autorizou como governador.",
+     "base": "3 fontes independentes (Estadão, O Globo, Folha)"
+    },
+    {
+     "texto": "A PF pediu as buscas ao STF em agosto, e a operação foi autorizada por Fachin antes de devolver a relatoria a Mendonça.",
+     "base": "3 fontes independentes (Folha, Metrópoles, Jovem Pan)"
+    },
+    {
+     "texto": "A defesa nega responsabilidade de Ibaneis pelos negócios do BRB com o Master e diz que ele nunca foi chamado a depor.",
+     "base": "2 fontes independentes (Congresso em Foco, Estado de Minas)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O presidente do União Brasil, Antônio Rueda, foi um dos articuladores dos negócios de Vorcaro com o BRB, e a PF apura repasse de R$ 15 milhões.",
+     "quem": "PF, segundo a Folha"
+    },
+    {
+     "texto": "Ibaneis cobrou do presidente do BRB um desfecho para a compra e reclamou de 'desgaste'.",
+     "quem": "O Globo e Brasil 247"
+    },
+    {
+     "texto": "Há suspeita de propina de R$ 400 milhões.",
+     "quem": "Fórum, com base em relatórios da PF"
+    },
+    {
+     "texto": "A PGR pediu, e Fachin autorizou, o bloqueio de mais de R$ 15 bilhões ligados ao Master.",
+     "quem": "TV Globo, citada por O Antagonista"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-12",
+    "id": "dino-leva-a-fachin-pedido-para-investigar-instituto-de-mendonca",
+    "titulo": "Dino leva a Fachin pedido para investigar instituto de Mendonça, que fala em intimidação"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Ibaneis é alvo de buscas da PF em operação sobre Master e fica proibido de deixar o país",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/pf-faz-buscas-relacionadas-a-ibaneis-rocha-em-nova-fase-da-operacao-sobre-banco-master.shtml",
+     "angulo": "11 mandados e proibição de sair do país.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Ibaneis é alvo da PF em ação do caso Master",
+     "url": "https://revistaoeste.com/politica/pf-faz-buscas-em-enderecos-de-ibaneis-rocha-no-caso-banco-master/",
+     "angulo": "Nova fase da Compliance Zero.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "O que levou à ação da PF contra Ibaneis no caso Master: da reunião na Suíça à suspeita de propina de R$ 400 milhões",
+     "url": "https://revistaforum.com.br/politica/caso-master-ibaneis-pf-suica-propina-400-milhoes/",
+     "angulo": "Da reunião na Suíça à suspeita de propina.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Caso Master: PF faz buscas contra Ibaneis, que autorizou compra do banco de Vorcaro pelo BRB",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/caso-master-pf-amplia-investigacao-e-cumpre-11-mandados-de-busca-em-nova-fase-da-compliance-zero/",
+     "angulo": "Ibaneis autorizou a compra pelo BRB.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Fachin autorizou operação que mira Ibaneis antes de devolver caso Master a Mendonça",
+     "url": "https://jovempan.com.br/colunistas/bruno-pinheiro/fachin-autorizou-operacao-que-mira-ibaneis-antes-de-devolver-caso-master-a-mendonca/",
+     "angulo": "Decisão de Fachin antes da devolução.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Caso Master: Ibaneis pressionou presidente do BRB por desfecho da compra do banco",
+     "url": "https://www.brasil247.com/brasil/caso-master-ibaneis-pressionou-presidente-do-brb-por-desfecho-da-compra-do-banco/",
+     "angulo": "Pressão por desfecho.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "PF diz que presidente do União Brasil aproximou Vorcaro do BRB e apura repasse de R$ 15 milhões",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/pf-diz-que-presidente-do-uniao-brasil-aproximou-vorcaro-do-brb-e-apura-repasse-de-r-15-milhoes.shtml",
+     "angulo": "Rueda e repasse de R$ 15 milhões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Defesa nega responsabilidade de Ibaneis por negócios do BRB com Master",
+     "url": "https://www.congressoemfoco.com.br/noticia/132463/defesa-nega-responsabilidade-de-ibaneis-por-negocios-do-brb-com-master",
+     "angulo": "Versão da defesa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "PF apreendeu 2 carros, celular e documentos na casa de Ibaneis, no Lago Sul",
+     "url": "https://www.metropoles.com/distrito-federal/pf-apreendeu-2-carros-celular-e-documentos-na-casa-de-ibaneis-no-lago-sul",
+     "angulo": "O que foi apreendido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "PGR tenta bloquear mais de R$ 15 bilhões ligados ao Master",
+     "url": "https://oantagonista.com.br/brasil/pgr-tenta-bloquear-mais-de-r-15-bilhoes-ligados-ao-master/",
+     "angulo": "Bloqueio de R$ 15 bilhões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Caso Master: Ibaneis Rocha é alvo de busca e apreensão da PF",
+     "url": "https://www.diariodocentrodomundo.com.br/pf-buscas-ibaneis-rocha-caso-banco-master/",
+     "angulo": "Busca e apreensão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "PF deflagra operação contra Ibaneis Rocha no caso Master; VEJA DETALHES",
+     "url": "https://terrabrasilnoticias.com/2026/12/pf-mira-ibaneis-rocha-em-nova-operacao-sobre-o-banco-master-veja-detalhes/",
+     "angulo": "Detalhes da operação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "zelensky-diz-aceitar-deixar-cargo-se-russia-encerrar-a-guerra",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Zelensky diz que aceita deixar o cargo se a Rússia encerrar a guerra",
+   "lide": "A declaração veio no dia em que Rússia e Ucrânia começaram a maior troca de prisioneiros da guerra e um ataque com mísseis matou sete pessoas em Kiev. Ao encerrar o G20, Trump disse que Putin quer um acordo e Zelensky não.",
+   "fatos": [
+    {
+     "texto": "Em entrevista à Reuters, Zelensky disse que deixaria o cargo e abriria mão de disputar eleições se a Rússia aceitar encerrar a guerra.",
+     "base": "4 fontes independentes (AFP, Fox News, CNN Brasil, Brasil 247)"
+    },
+    {
+     "texto": "Rússia e Ucrânia trocaram 500 prisioneiros de cada lado na terça-feira (15), na Bielorrússia, na primeira fase da maior troca da guerra.",
+     "base": "3 fontes independentes (Estadão, O Globo, SBT)"
+    },
+    {
+     "texto": "Um ataque russo com mísseis balísticos matou ao menos sete pessoas em Kiev na terça-feira.",
+     "base": "4 fontes independentes (Estadão, Gazeta do Povo, CNN Brasil, AFP)"
+    },
+    {
+     "texto": "Trump encerrou o G20 dizendo que Putin quer um acordo e Zelensky não, e defendeu que a Ucrânia faça eleições.",
+     "base": "3 fontes independentes (BBC, CNN Brasil, Gazeta do Povo)"
+    },
+    {
+     "texto": "A declaração final do G20 não menciona a guerra na Ucrânia, pela primeira vez desde 2022.",
+     "base": "2 fontes independentes (g1, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A cada gesto de Trump favorável à Rússia, a confiança dos ucranianos nas negociações se desfaz.",
+     "quem": "The New York Times"
+    },
+    {
+     "texto": "Moscou faz 'tudo o que pode' para não aproximar a paz.",
+     "quem": "Volodymyr Zelensky, segundo a Gazeta do Povo"
+    },
+    {
+     "texto": "A Europa engana suas populações sobre a guerra.",
+     "quem": "Chanceler russo Sergei Lavrov, segundo o Brasil de Fato"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A troca de prisioneiros envolve 1.000 pessoas / 3.400 pessoas",
+     "rotulo": "Falta contexto",
+     "explicacao": "Os números se referem a etapas diferentes: 500 de cada lado (1.000 no total) na primeira fase, segundo Moscou; a Gazeta do Povo fala em 3.400 presos na operação completa.",
+     "onde_circula": "títulos de SBT e Gazeta do Povo",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "O G20 em que o Brasil não assinou a declaração final terminou sem menção à guerra; Lula pediu paz na Ucrânia no discurso, segundo a CNN Brasil.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-15",
+    "id": "no-g20-putin-nega-invasao-da-ucrania-e-europeus-cobram-fim-da-guerra",
+    "titulo": "No G20, Putin nega ter invadido a Ucrânia e ouve cobranças europeias; trégua se estende ao Natal"
+   },
+   "materias": [
+    {
+     "fonte": "afp",
+     "titulo": "Zelensky says he is ready to step down if Russia ends the war",
+     "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+     "angulo": "Íntegra da entrevista à Reuters (em inglês: Zelensky diz estar pronto para deixar o cargo).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Zelenski admite renunciar à Presidência se isso encerrar a guerra com a Rússia",
+     "url": "https://www.brasil247.com/mundo/zelenski-admite-renunciar-a-presidencia-se-isso-encerrar-a-guerra-com-a-russia/",
+     "angulo": "Destaca a recusa a entregar o Donbass.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+     "url": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election",
+     "angulo": "Liga a oferta à pressão de Trump por eleições (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Rússia e Ucrânia trocam 500 prisioneiros de guerra na Bielorrússia",
+     "url": "https://www.estadao.com.br/internacional/russia-ucrania-trocam-500-prisioneiros-guerra-npr/",
+     "angulo": "Primeira fase da troca.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Mísseis caem sobre Kiev enquanto enviados de Trump rumam a Belarus para troca de 3.400 prisioneiros",
+     "url": "https://www.gazetadopovo.com.br/mundo/misseis-caem-sobre-kiev-enquanto-enviados-de-trump-rumam-a-belarus-para-troca-de-3-400-prisioneiros/",
+     "angulo": "Ataque e troca de 3.400 presos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+     "angulo": "Análise: ucranianos perdem a fé nas negociações (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ataque russo mata sete em Kiev e Zelensky acusa Moscou de barrar a paz",
+     "url": "https://www.cnnbrasil.com.br/internacional/ataque-russo-com-misseis-deixa-mortos-em-kiev-diz-zelensky/",
+     "angulo": "Ataque durante a troca.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+     "angulo": "Trump culpa Zelensky (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Chanceler da Rússia diz que Europa engana suas populações sobre guerra na Ucrânia",
+     "url": "https://www.brasildefato.com.br/2026/12/15/no-g20-chanceler-da-russia-diz-que-europa-engana-suas-populacoes-sobre-guerra-na-ucrania/",
+     "angulo": "Versão russa no G20.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Rússia e Ucrânia trocam 1.000 prisioneiros de guerra",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/russia-e-ucrania-trocam-1-000-prisioneiros-de-guerra",
+     "angulo": "Mediação de EUA e Emirados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Rússia e Ucrânia trocam 500 prisioneiros de guerra, e Trump pede diálogo: 'Poderiam resolver em 10 minutos'",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/16/russia-e-ucrania-trocam-500-prisioneiros-de-guerra-e-trump-pede-dialogo-poderiam-resolver-em-10-minutos.ghtml",
+     "angulo": "Trump pede diálogo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Declaração do G20 deixa guerra na Ucrânia de fora pela primeira vez desde 2022",
+     "url": "https://www.brasil247.com/mundo/declaracao-do-g20-deixa-guerra-na-ucrania-de-fora-pela-primeira-vez-desde-2022/",
+     "angulo": "Ausência da guerra na declaração.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "senado-pode-votar-hoje-pec-que-acaba-com-reeleicao-no-executivo",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Senado pode votar nesta quarta a PEC que acaba com a reeleição para cargos do Executivo",
+   "lide": "Alcolumbre quer votar antes do recesso a proposta que proíbe a reeleição de presidente, governadores e prefeitos e fixa mandatos de cinco anos; a votação de terça foi adiada por falta de acordo entre líderes. No mesmo dia, o PT fechou apoio à reeleição de Alcolumbre à presidência do Senado.",
+   "contexto": "A PEC 12/2022, do senador Jorge Kajuru (PSB-GO), é relatada por Marcelo Castro (MDB-PI). Uma PEC precisa de três quintos dos votos em dois turnos em cada Casa.",
+   "fatos": [
+    {
+     "texto": "O presidente do Senado, Davi Alcolumbre, indicou na terça-feira (15) que pretende votar ainda nesta semana a PEC que acaba com a reeleição para cargos do Executivo.",
+     "base": "4 fontes independentes (Folha, Estadão, CNN Brasil, CartaCapital) e Agência Senado"
+    },
+    {
+     "texto": "A votação marcada para terça-feira foi adiada por falta de acordo; Alcolumbre disse que o Plenário pode votar a proposta nesta quarta-feira (16).",
+     "base": "Agência Senado; O Globo e O Antagonista citam a votação nesta quarta"
+    },
+    {
+     "texto": "O texto fixa mandatos de cinco anos e unifica as eleições gerais e municipais.",
+     "base": "3 fontes independentes (Folha, Estadão, SBT)"
+    },
+    {
+     "texto": "O PT decidiu apoiar a reeleição de Alcolumbre à presidência do Senado; a bancada terá 11 votos na próxima legislatura, de 41 necessários.",
+     "base": "3 fontes independentes (SBT, Band, Fórum)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Há consenso pela PEC do fim da reeleição.",
+     "quem": "Davi Alcolumbre, segundo O Globo"
+    },
+    {
+     "texto": "O apoio do PT a Alcolumbre serve para barrar o avanço da extrema direita no Senado.",
+     "quem": "Fórum"
+    },
+    {
+     "texto": "Senadores do PL que devem apoiar Alcolumbre seriam motivados pelo acesso a emendas parlamentares.",
+     "quem": "Coluna de Bela Megale, citada pelo Terra Brasil Notícias"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Senado votará nesta semana PEC do fim da reeleição para o Executivo a partir de 2028, indica Alcolumbre",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml",
+     "angulo": "Calendário e conteúdo da PEC.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Senado deve votar PEC do fim da reeleição nesta semana, prevê Alcolumbre",
+     "url": "https://www.brasil247.com/brasil/senado-deve-votar-pec-do-fim-da-reeleicao-nesta-semana-preve-alcolumbre/",
+     "angulo": "Previsão de Alcolumbre.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Alcolumbre sinaliza votação de PEC que acaba com reeleição de presidente e fixa mandatos de 5 anos",
+     "url": "https://www.estadao.com.br/politica/alcolumbre-sinaliza-votacao-de-pec-que-acaba-com-reeleicao-de-presidente-e-fixa-mandatos-de-5-anos/",
+     "angulo": "Mandatos de cinco anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Fim da reeleição: Alcolumbre quer votar texto até esta quarta",
+     "url": "https://oantagonista.com.br/brasil/fim-da-reeleicao-alcolumbre-quer-votar-texto-ate-esta-quarta/",
+     "angulo": "Prazo até quarta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "agenciasenado",
+     "titulo": "PEC que acaba com reeleição pode ser votada nesta quarta, diz Davi",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/pec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi",
+     "angulo": "Texto oficial do Senado.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "PT bate martelo sobre apoio a Alcolumbre para barrar avanço da extrema direita no Senado",
+     "url": "https://revistaforum.com.br/politica/pt-apoio-alcolumbre-senado/",
+     "angulo": "Apoio do PT como barreira à extrema direita.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Alcolumbre sinaliza votar PEC que acaba com reeleição ainda neste ano",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/alcolumbre-sinaliza-votar-pec-que-acaba-com-reeleicao-ainda-neste-ano",
+     "angulo": "Unificação das eleições em 2034.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Alcolumbre movimenta o Senado com PEC que pode mudar o sistema eleitoral brasileiro",
+     "url": "https://terrabrasilnoticias.com/2026/12/alcolumbre-movimenta-o-senado-com-pec-que-pode-mudar-o-sistema-eleitoral-brasileiro/",
+     "angulo": "Ênfase na mudança do sistema eleitoral.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Alcolumbre indica que pode pautar PEC do fim da reeleição ainda esta semana",
+     "url": "https://www.cartacapital.com.br/politica/alcolumbre-indica-que-pode-pautar-pec-do-fim-da-reeleicao-ainda-esta-semana/",
+     "angulo": "Sinalização de Alcolumbre.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Alcolumbre diz haver consenso pela PEC do fim da reeleição e promete encaminhar votação",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/16/alcolumbre-diz-haver-consenso-pela-pec-do-fim-da-reeleicao-e-promete-encaminhar-votacao.ghtml",
+     "angulo": "Alcolumbre fala em consenso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "band",
+     "titulo": "PT decide apoiar reeleição de Alcolumbre à presidência do Senado",
+     "url": "https://www.band.com.br/politica/pt-decide-apoiar-reeleicao-de-alcolumbre-a-presidencia-do-senado",
+     "angulo": "Apoio do PT.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Alcolumbre sinaliza votação da PEC do fim da reeleição ainda nesta semana",
+     "url": "https://www.cnnbrasil.com.br/politica/alcolumbre-sinaliza-votacao-da-pec-do-fim-da-reeleicao-ainda-nesta-semana/",
+     "angulo": "Busca de acordo pelo relator.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "camara-aprova-desenrola-3-e-prorroga-gas-do-povo-ate-2031",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Câmara aprova Desenrola 3.0, que inclui MEIs e prorroga Gás do Povo até 2031",
+   "lide": "A medida provisória de renegociação de dívidas passou por 365 votos a 105 e segue para o Senado. O texto autoriza até R$ 15 bilhões para a compra de dívidas em atraso e ganhou dispositivos que não estavam na versão original, como a prorrogação do Gás do Povo.",
+   "fatos": [
+    {
+     "texto": "A Câmara aprovou na terça-feira (15) a MP 1.393/2026, que institui o Desenrola Brasil 3.0; o texto vai ao Senado.",
+     "base": "4 fontes independentes (Estadão, Valor, Revista Oeste, O Antagonista) e Agência Câmara"
+    },
+    {
+     "texto": "O placar foi de 365 votos a 105, e os destaques do PL e do Novo foram rejeitados.",
+     "base": "Estadão; Valor confirma a rejeição dos destaques"
+    },
+    {
+     "texto": "A medida autoriza a União a destinar até R$ 15 bilhões à aquisição de dívidas em atraso de pessoas físicas e microempreendedores individuais.",
+     "base": "3 fontes independentes (Congresso em Foco, Revista Oeste, DCM)"
+    },
+    {
+     "texto": "O texto prorroga o programa Gás do Povo até 2031; a renovação havia sido proposta em outra medida provisória e entrou no relatório a pedido do governo.",
+     "base": "2 fontes independentes (Folha, Revista Oeste)"
+    },
+    {
+     "texto": "O relator foi o senador Cid Gomes (PSB-CE).",
+     "base": "Estadão e Valor"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A MP se tornou prioridade do governo antes do fim do ano legislativo.",
+     "quem": "CNN Brasil"
+    },
+    {
+     "texto": "A inclusão do Gás do Povo é um 'jabuti', tema estranho ao objeto original da MP.",
+     "quem": "Folha (título)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Prioridade de fim de ano: amplia a renegociação de dívidas a MEIs e garante o Gás do Povo por mais cinco anos.",
+    "oposicao": "PL e Novo tentaram mudar o texto com destaques, todos rejeitados; críticos apontam jabutis incluídos na MP."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Câmara aprova Desenrola 3.0 com jabuti para prorrogar Gás do Povo até 2031",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/comissao-aprova-relatorio-do-desenrola-30-com-jabuti-para-prorrogar-gas-do-povo-ate-2031.shtml",
+     "angulo": "Destaca o jabuti do Gás do Povo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Câmara aprova MP que prevê até R$ 15 bi para Desenrola 3.0",
+     "url": "https://revistaoeste.com/politica/camara-aprova-mp-que-preve-ate-r-15-bi-para-desenrola-3-0/",
+     "angulo": "Valor e inclusão dos MEIs.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Câmara aprova novo Desenrola e proposta segue agora para o Senado",
+     "url": "https://www.diariodocentrodomundo.com.br/camara-aprova-mp-desenrola-3-0-texto-senado/",
+     "angulo": "Resumo da aprovação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Câmara aprova MP do Desenrola 3, que prorroga Gás do Povo até 2031; texto vai ao Senado",
+     "url": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/",
+     "angulo": "Placar e destaques rejeitados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Câmara aprova medida provisória da terceira edição do Desenrola Brasil",
+     "url": "https://www.congressoemfoco.com.br/noticia/132505/camara-aprova-medida-provisoria-da-terceira-edicao-do-desenrola-brasil",
+     "angulo": "Repasse de até R$ 15 bilhões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Câmara aprova MP do Desenrola 3.0",
+     "url": "https://oantagonista.com.br/brasil/camara-aprova-mp-do-desenrola-3-0/",
+     "angulo": "Inclusão dos MEIs.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Câmara aprova “Desenrola 3.0” para renegociação de dívidas",
+     "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-desenrola-3-0-para-renegociacao-de-dividas/",
+     "angulo": "Prioridade do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Deputados rejeitam destaques e aprovam projeto de lei do Desenrola 3.0",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/15/deputados-rejeitam-destaques-e-aprovam-projeto-de-lei-do-desenrola-30.ghtml",
+     "angulo": "Rejeição dos destaques e relatoria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Comissão aprova Desenrola 3.0 e inclui MEIs no programa de renegociação",
+     "url": "https://www.band.com.br/economia/comissao-aprova-desenrola-3-0-e-inclui-meis-no-programa-de-renegociacao",
+     "angulo": "Etapa na comissão: Auxílio Gás e multas a postos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
+     "angulo": "Texto-base aprovado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Comissão aprova texto que cria Desenrola 3.0 e prorroga Gás do Povo",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/comissao-aprova-texto-que-cria-desenrola-3-0-e-prorroga-gas-do-povo",
+     "angulo": "Jabutis no Minha Casa, Minha Vida e no INSS.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "agenciacamara",
+     "titulo": "Câmara aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs em renegociação de dívidas",
+     "url": "https://www.camara.leg.br/noticias/1330061-camara-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis-em-renegociacao-de-dividas",
+     "angulo": "Texto oficial da Câmara.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "venezuela-indulta-cerca-de-1200-pessoas-e-solta-presos-politicos",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Venezuela indulta cerca de 1.200 pessoas e começa a soltar presos políticos",
+   "lide": "A presidente interina Delcy Rodríguez chamou a medida de maior perdão da história do país; cerca de 300 beneficiados estavam presos. A ONG Foro Penal contou mais de 140 libertações nas primeiras horas, entre elas a do advogado de María Corina Machado.",
+   "contexto": "Delcy Rodríguez governa interinamente desde a captura de Nicolás Maduro pelos EUA, há quase um ano; Washington pressiona Caracas a libertar presos políticos.",
+   "fatos": [
+    {
+     "texto": "Delcy Rodríguez anunciou na segunda-feira (14) indulto a cerca de 1.200 pessoas processadas ou condenadas pelo que o governo classifica como violência política e desestabilização.",
+     "base": "4 fontes independentes (Folha, CNN Brasil, Estadão, BBC)"
+    },
+    {
+     "texto": "Cerca de 300 dos beneficiados estavam presos; os demais cumpriam medidas cautelares ou penas alternativas.",
+     "base": "3 fontes independentes (Gazeta do Povo, Revista Oeste, Estadão)"
+    },
+    {
+     "texto": "Mais de 140 presos foram libertados nas primeiras horas após o decreto, segundo a ONG Foro Penal.",
+     "base": "3 fontes independentes (CNN Brasil, BBC, g1)"
+    },
+    {
+     "texto": "O advogado Perkins Rocha, assessor jurídico de María Corina Machado, foi beneficiado pelo indulto.",
+     "base": "2 fontes independentes (Terra Brasil Notícias, El País)"
+    },
+    {
+     "texto": "O governo também indultou militares condenados por rebelião, que haviam sido excluídos da lei de anistia aprovada no início do ano.",
+     "base": "Estadão"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O indulto é um passo da abertura política apoiada pelos EUA.",
+     "quem": "Bloomberg"
+    },
+    {
+     "texto": "Os libertados incluem vítimas da 'criminalização da pobreza'.",
+     "quem": "Governo venezuelano, segundo o Brasil de Fato"
+    },
+    {
+     "texto": "O indulto representa uma 'vitória infinita' da oposição.",
+     "quem": "María Corina Machado, segundo a Fox News"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A Venezuela libertou mais de mil presos políticos",
+     "rotulo": "Falta contexto",
+     "explicacao": "O indulto alcança cerca de 1.200 pessoas, mas só cerca de 300 estavam presas; as demais cumpriam medidas alternativas. A ONG Foro Penal confirmou pouco mais de 140 solturas nas primeiras horas.",
+     "onde_circula": "títulos de Fox News e Brasil de Fato",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Regime da Venezuela anuncia anistia a cerca de 1.200 pessoas, incluindo ao menos 300 presos políticos",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/regime-da-venezuela-anuncia-anistia-a-cerca-de-1200-pessoas-incluindo-ao-menos-300-presos-politicos.shtml",
+     "angulo": "Chama o governo de ditadura e destaca os 300 presos políticos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Venezuela inicia libertação de mais de mil presos políticos e vítimas da ‘criminalização da pobreza’",
+     "url": "https://www.brasildefato.com.br/2026/12/14/venezuela-inicia-libertacao-de-mais-de-mil-presos-politicos-e-vitimas-da-criminalizacao-da-pobreza/",
+     "angulo": "Adota a versão do governo sobre 'criminalização da pobreza'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "María Corina Machado declares ‘infinite victory’ as Venezuela pardons over 1,000 detainees",
+     "url": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees",
+     "angulo": "Reação da oposição (em inglês: Machado declara 'vitória infinita').",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Mais de 140 presos são libertados na Venezuela após indulto, diz ONG",
+     "url": "https://www.cnnbrasil.com.br/internacional/mais-de-140-presos-sao-libertados-na-venezuela-apos-indulto-diz-ong/",
+     "angulo": "Contagem do Foro Penal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Venezuela concede indulto a 1,2 mil pessoas “vinculadas ao conflito político” da era chavista",
+     "url": "https://www.gazetadopovo.com.br/mundo/venezuela-concede-indulto-vinculadas-conflito-politico-era-chavista/",
+     "angulo": "Quantos estão presos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Venezuela solta presos políticos e inclui mais de 400 mulheres",
+     "url": "https://www.brasil247.com/america-latina/venezuela-solta-presos-politicos-e-inclui-mais-de-400-mulheres/",
+     "angulo": "Mulheres entre os libertados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Venezuela pardons more than 1,000 people detained over political protests",
+     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Libertações confirmadas (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Venezuela concedeu indulto a militares condenados por rebelião, excluídos da lei de anistia",
+     "url": "https://www.estadao.com.br/internacional/venezuela-indulto-militares-condenados-rebeliao-excluidos-lei-anistia-npr/",
+     "angulo": "Indulto a militares excluídos da anistia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Presidenta da Venezuela anuncia indulto para 1.200 pessoas",
+     "url": "https://www.cartacapital.com.br/mundo/presidenta-da-venezuela-anuncia-indulto-de-1-200-pessoas/",
+     "angulo": "Perfil dos beneficiados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Advogado de María Corina Machado volta a ser livre após decisão anunciada pela presidente da Venezuela; VEJA VÍDEO",
+     "url": "https://terrabrasilnoticias.com/2026/12/advogado-de-maria-corina-machado-volta-a-ser-livre-apos-decisao-da-venezuela-veja-video/",
+     "angulo": "Soltura de Perkins Rocha.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Noche de abrazos en las plazas de Caracas tras la liberación de presos políticos: “Dicen que me dan un perdón, pero yo no cometí ningún delito”",
+     "url": "https://elpais.com/america/2026-12-15/noche-de-abrazos-en-las-plazas-de-caracas-tras-la-liberacion-de-presos-politicos-dicen-que-me-dan-un-perdon-pero-yo-no-cometi-ningun-delito.html",
+     "angulo": "Reencontros nas praças de Caracas (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Regime da Venezuela anuncia indulto para mais de mil pessoas",
+     "url": "https://revistaoeste.com/mundo/regime-da-venezuela-anuncia-indulto-para-mais-de-mil-pessoas/",
+     "angulo": "Presos e penas alternativas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "tarcisio-anuncia-intervencao-nas-linhas-8-e-9-da-viamobilidade",
+   "editoria": "Cidades",
+   "escopo": "brasil",
+   "titulo": "Tarcísio anuncia intervenção nas linhas 8 e 9 de trens operadas pela ViaMobilidade em SP",
+   "lide": "Depois de falhas seguidas que deixaram passageiros horas sem transporte na Grande São Paulo, o governo paulista pôs o presidente da CPTM no comando da concessão. O contrato pode ser encerrado se os problemas continuarem.",
+   "fatos": [
+    {
+     "texto": "O governador Tarcísio de Freitas anunciou na terça-feira (15) intervenção na concessão das linhas 8-Diamante e 9-Esmeralda, operadas pela ViaMobilidade, do grupo Motiva.",
+     "base": "4 fontes independentes (Folha, Brasil de Fato, Revista Oeste, IstoÉ)"
+    },
+    {
+     "texto": "O presidente da CPTM foi nomeado interventor.",
+     "base": "2 fontes independentes (Brasil de Fato, Revista Oeste)"
+    },
+    {
+     "texto": "A Artesp registrou neste ano 108 notificações de multas e processos administrativos contra a ViaMobilidade pelas linhas 8 e 9.",
+     "base": "2 fontes independentes (Folha, Valor)"
+    },
+    {
+     "texto": "A linha 9-Esmeralda teve 14 ocorrências operacionais na primeira quinzena de dezembro.",
+     "base": "DCM; a Folha contou ao menos 19 ocorrências nas duas linhas no mês"
+    },
+    {
+     "texto": "O Ministério Público de São Paulo vai apurar as novas falhas; um inquérito civil já investigava o cumprimento de acordo de 2023 com a concessionária.",
+     "base": "2 fontes independentes (Metrópoles, CartaCapital)"
+    },
+    {
+     "texto": "No mesmo dia da intervenção, o governo Lula entregou ao diretor-presidente da Motiva, Miguel Setas, uma medalha de honra ao mérito por serviços ao setor de transportes.",
+     "base": "Folha"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A intervenção é medida excepcional e difícil de reverter.",
+     "quem": "Especialistas ouvidos pela Folha"
+    },
+    {
+     "texto": "A intervenção traz riscos financeiros à Motiva, mas a perda da concessão está distante.",
+     "quem": "Analistas ouvidos pelo Valor"
+    },
+    {
+     "texto": "Se as falhas continuarem, o estado pode abrir processo de caducidade e romper a concessão.",
+     "quem": "Governo de São Paulo, segundo Conexão Política e Revista Oeste"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "brasildefato",
+     "titulo": "Após falhas recorrentes, Tarcísio anuncia intervenção e coloca presidente da CPTM no comando da ViaMobilidade",
+     "url": "https://www.brasildefato.com.br/2026/12/15/apos-falhas-recorrentes-tarcisio-anuncia-intervencao-e-coloca-presidente-da-cptm-no-comando-da-viamobilidade/",
+     "angulo": "Interventor e histórico de falhas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Tarcísio anuncia intervenção em linhas da ViaMobilidade depois de novas falhas",
+     "url": "https://revistaoeste.com/politica/tarcisio-anuncia-intervencao-em-linhas-da-viamobilidade-depois-de-novas-falhas/",
+     "angulo": "Prazo e papel da concessionária.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Intervenção na ViaMobilidade, em SP, é medida excepcional e difícil de reverter, dizem especialistas",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/intervencao-na-viamobilidade-em-sp-e-medida-excepcional-e-dificil-de-reverter-dizem-especialistas.shtml",
+     "angulo": "Análise de especialistas.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "conexaopolitica",
+     "titulo": "Após caos nos trens, Tarcísio decreta intervenção na ViaMobilidade e ameaça romper concessão",
+     "url": "https://www.conexaopolitica.com.br/executivo/apos-caos-nos-trens-tarcisio-decreta-intervencao-na-viamobilidade-e-ameaca-romper-concessao/",
+     "angulo": "Ameaça de romper a concessão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "ViaMobilidade: Linha 9 acumulou 14 falhas em apenas 15 dias",
+     "url": "https://www.diariodocentrodomundo.com.br/viamobilidade-linha-9-acumulou-14-falhas-em-apenas-15-dias/",
+     "angulo": "Contagem de falhas em dezembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Intervenção nas linhas 8 e 9 da Motiva traz riscos financeiros, mas perda da concessão está distante, dizem analistas",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/15/intervencao-nas-linhas-8-e-9-da-motiva-traz-riscos-financeiros-mas-perda-da-concessao-esta-distante-dizem-analistas.ghtml",
+     "angulo": "Riscos para a Motiva.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Governo de SP vai pagar R$ 300 milhões à ViaMobilidade após intervenção",
+     "url": "https://www.metropoles.com/colunas/ramiro-brites/governo-de-sp-vai-pagar-r-300-milhoes-a-viamobilidade-apos-intervencao",
+     "angulo": "Pagamento previsto apesar da intervenção.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Tarcísio anuncia 'intervenção' após novas falhas em linhas de trens; MP pede vistoria de urgência",
+     "url": "https://www.cartacapital.com.br/politica/tarcisio-anuncia-intervencao-apos-novas-falhas-em-linhas-de-trens-mp-pede-vistoria-de-urgencia/",
+     "angulo": "Pedido de vistoria do MP.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Governo Lula homenageia chefe da Motiva no dia de intervenção nos trens anunciada por Tarcísio",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-lula-homenageia-chefe-da-motiva-no-dia-de-intervencao-nos-trens-anunciada-por-tarcisio.shtml",
+     "angulo": "Medalha federal no dia da intervenção.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Tarcísio anuncia intervenção nas linhas de trem 8 e 9",
+     "url": "https://oantagonista.com.br/brasil/tarcisio-anuncia-intervencao-nas-linhas-de-trem-8-e-9/",
+     "angulo": "Anúncio do governador.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "'Estou chorando de exaustão': passageira desabafa após dificuldade de usar Linha 9-Esmeralda durante falha que provocou caos em SP",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/estou-chorando-de-exaustao-passageira-desabafa-apos-dificuldade-de-usar-linha-9-esmeralda-durante-falha-que-provocou-caos-em-sp.ghtml",
+     "angulo": "Relato de passageiros na falha de segunda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Tarcísio anuncia intervenção nas linhas 8 e 9 após falhas da ViaMobilidade",
+     "url": "https://istoe.com.br/tarcisio-intervencao-viamobilidade-linhas-8-9",
+     "angulo": "Motivação da medida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-15"
+    }
+   ]
+  }
+ ]
+}
