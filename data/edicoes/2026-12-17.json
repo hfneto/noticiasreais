@@ -1,0 +1,1487 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-17",
+ "gerado_em": "2026-12-17T05:58:07-03:00",
+ "historias": [
+  {
+   "id": "tse-julga-dallagnol-apos-fux-derrubar-decisao-de-dino-sobre-diplomacao",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "TSE julga elegibilidade de Dallagnol hoje após Fux derrubar decisão de Dino que barrava diplomação",
+   "lide": "Flávio Dino suspendeu na quarta-feira (16) a diplomação do senador eleito pelo Paraná até o TSE decidir se ele é elegível; horas depois, Luiz Fux derrubou a liminar e mandou o TRE-PR diplomá-lo nesta quinta. O TSE marcou o julgamento para as 10h, antes da cerimônia.",
+   "contexto": "Dallagnol teve o mandato de deputado cassado pelo TSE em 2023, por fraude à Lei da Ficha Limpa; a candidatura ao Senado é contestada desde setembro e o TSE adiou o julgamento após a eleição.",
+   "fatos": [
+    {
+     "texto": "Flávio Dino suspendeu a diplomação de Deltan Dallagnol (Novo-PR) e de seus suplentes até que o plenário do TSE julgue sua elegibilidade.",
+     "base": "4 fontes independentes (Folha, Estadão, Brasil de Fato, Agência Brasil)"
+    },
+    {
+     "texto": "Luiz Fux suspendeu a liminar de Dino, a pedido de Dallagnol e do senador Flávio Bolsonaro, e determinou que o TRE-PR faça a diplomação nesta quinta-feira (17).",
+     "base": "3 fontes independentes (O Globo, Estadão, Revista Oeste)"
+    },
+    {
+     "texto": "André Mendonça pediu vista no julgamento da decisão de Fux na Segunda Turma, e a liminar de Fux continua valendo.",
+     "base": "3 fontes independentes (Metrópoles, Gazeta do Povo, CartaCapital)"
+    },
+    {
+     "texto": "O TRE-PR informou que vai cumprir a decisão de Fux.",
+     "base": "3 fontes independentes (O Globo, Estadão, O Antagonista)"
+    },
+    {
+     "texto": "O presidente do TSE, Kassio Nunes Marques, marcou para as 10h desta quinta o julgamento da candidatura de Dallagnol, depois de pedido do presidente do STF, Edson Fachin.",
+     "base": "3 fontes independentes (CartaCapital, Exame, g1)"
+    },
+    {
+     "texto": "Dallagnol chamou a decisão de Dino de 'fraude eleitoral' e disse que recorreria; o Novo anunciou pedido de impeachment de Dino.",
+     "base": "3 fontes independentes (Folha, Revista Oeste, O Antagonista)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A decisão de Dino foi uma tentativa de golpe contra a lei e o eleitor paranaense.",
+     "quem": "Gazeta do Povo, em editorial"
+    },
+    {
+     "texto": "Dallagnol sabia que estava inelegível e enganou o eleitor do Paraná.",
+     "quem": "Marco Aurélio de Carvalho, coordenador do grupo Prerrogativas"
+    },
+    {
+     "texto": "Dino usou um atalho processual, numa ação sem relação direta com o caso, para tentar barrar a diplomação.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "A mudança de postura de Fux no STF foi obra de Eduardo Bolsonaro.",
+     "quem": "Carlos Bolsonaro, segundo o DCM"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Horário da diplomação no TRE-PR",
+     "rotulo": "Contraditório",
+     "explicacao": "O Globo informou que a cerimônia começa às 17h; CartaCapital e Terra Brasil Notícias falam em 15h.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Aliados do governo e juristas de esquerda apoiam Dino: Dallagnol já foi declarado inelegível e o TSE demorou a julgar.",
+    "oposicao": "Oposição e Novo falam em golpe e desrespeito a 2,9 milhões de votos, e pedem o impeachment de Dino."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Fux suspende decisão de Dino e mantém diplomação de Deltan Dallagnol no Senado",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/fux-suspende-decisao-de-dino-e-mantem-diplomacao-de-deltan-dallagnol-no-senado.shtml",
+     "angulo": "Reviravolta no mesmo dia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Flávio Dino tenta um golpe contra Deltan Dallagnol, a lei e o eleitor paranaense",
+     "url": "https://www.gazetadopovo.com.br/opiniao/editoriais/flavio-dino-diplomacao-deltan-dallagnol-golpe/",
+     "angulo": "Editorial contra Dino.",
+     "tipo": "opiniao",
+     "enquadramento": "oposicao",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Fux derruba decisão de Dino e libera diplomação de Deltan Dallagnol como senador eleito",
+     "url": "https://www.brasildefato.com.br/2026/12/16/fux-derruba-decisao-de-dino-e-libera-diplomacao-de-deltan-dallagnol-como-senador-eleito/",
+     "angulo": "Fundamentos da liminar de Dino.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Fux desautoriza Dino e mantém diplomação de Dallagnol",
+     "url": "https://revistaoeste.com/no-ponto/fux-desautoriza-dino-e-mantem-diplomacao-de-dallagnol/",
+     "angulo": "Ordem ao TRE-PR.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol",
+     "url": "https://www.cartacapital.com.br/politica/mendonca-blinda-fux-pede-vista-e-mantem-ordem-para-diplomar-deltan-dallagnol/",
+     "angulo": "Vê manobra de Mendonça para proteger Fux.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "STF tem nova guerra de liminares com embate entre turmas por diplomação de Dallagnol",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/stf-tem-nova-guerra-de-liminares-com-embate-entre-turmas-por-diplomacao-de-dallagnol/",
+     "angulo": "Embate entre as turmas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Dino alfineta Nunes Marques e resgata histórico de ilegalidades da Lava Jato ao barrar diplomação de Dallagnol",
+     "url": "https://revistaforum.com.br/politica/dino-alfineta-nunes-marques-diplomacao-dallagnol/",
+     "angulo": "Destaca críticas de Dino à Lava Jato e ao TSE.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Novo pedirá impeachment de Dino após ministro impedir posse de Deltan",
+     "url": "https://oantagonista.com.br/brasil/novo-pedira-impeachment-de-dino-apos-ministro-impedir-posse-de-deltan/",
+     "angulo": "Reação do Novo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Disputa judicial sobre Deltan Dallagnol vai da campanha suspensa à diplomação liberada; veja a cronologia",
+     "url": "https://g1.globo.com/pr/parana/noticia/2026/12/16/disputa-judicial-sobre-deltan-dallagnol-cronologia.ghtml",
+     "angulo": "Cronologia do caso.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Marinho acusa Dino de usurpar o TSE e desrespeitar votos populares ao barrar diplomação de Deltan",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/marinho-acusa-dino-de-usurpar-o-tse-e-desrespeitar-votos-populares-ao-barrar-diplomacao-de-deltan",
+     "angulo": "Reação do líder da oposição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Fux acusa Dino de invadir competências no STF e mantém diplomação de Dallagnol",
+     "url": "https://iclnoticias.com.br/fux-dino-diplomacao-deltan-dallagnol/",
+     "angulo": "Teor da decisão de Fux.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "TRE do Paraná diz que vai cumprir decisão de Fux e diplomar Deltan",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/16/tre-do-parana-diz-que-vai-cumprir-decisao-de-fux-e-diplomar-deltan.ghtml",
+     "angulo": "TRE-PR cumprirá a decisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "senado-aprova-regulacao-concorrencial-das-big-techs-por-39-a-34",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Senado aprova por 39 a 34 regulação concorrencial das big techs, que vai à sanção",
+   "lide": "O PL dos Mercados Digitais dá ao Cade poder de impor regras preventivas a grandes plataformas e não trata de moderação de conteúdo. Empresas do setor criticaram a aprovação; organizações civis comemoraram.",
+   "contexto": "Na terça-feira (15), o presidente em exercício, Geraldo Alckmin, sancionou sem vetos a lei que cria a Cide-Digital, tributo de 5% sobre a receita de grandes plataformas, parte do pacote fiscal do governo.",
+   "fatos": [
+    {
+     "texto": "O Senado aprovou na quarta-feira (16), por 39 votos a 34, o PL 4.675/2025, que regula a concorrência nos mercados digitais; o texto já passara pela Câmara e vai à sanção.",
+     "base": "4 fontes independentes (Folha, Valor, Congresso em Foco, Exame) e Agência Senado"
+    },
+    {
+     "texto": "O relator, senador Veneziano Vital do Rêgo (MDB-PB), manteve o texto aprovado pela Câmara.",
+     "base": "3 fontes independentes (Valor, InfoMoney, Estadão)"
+    },
+    {
+     "texto": "O projeto cria no Cade uma área para supervisionar grandes plataformas digitais, que poderão receber obrigações preventivas e multas.",
+     "base": "3 fontes independentes (DCM, Brasil 247, CNN Brasil)"
+    },
+    {
+     "texto": "As regras valem para plataformas com faturamento acima de R$ 5 bilhões no Brasil ou R$ 50 bilhões no exterior.",
+     "base": "Exame"
+    },
+    {
+     "texto": "O texto não trata de moderação de conteúdo.",
+     "base": "2 fontes independentes (g1, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "As big techs têm controlado a inovação, e a nova lei vai permitir atuação preventiva do Cade.",
+     "quem": "Diogo Thomson, presidente do Cade, ao Globo"
+    },
+    {
+     "texto": "A tramitação foi rápida demais e concentra poderes no governo.",
+     "quem": "Oposição no Senado, segundo a Gazeta do Povo"
+    },
+    {
+     "texto": "O avanço acelerado de projetos de regulação e tributação traz riscos ao futuro digital do Brasil.",
+     "quem": "Google, em nota citada pelo Brasil 247"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "A regulação amplia a concorrência, protege startups e consumidores e põe limites ao poder das grandes plataformas.",
+    "oposicao": "Projeto aprovado às pressas, que dá poder excessivo ao governo e gera insegurança jurídica para investimentos."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Senado aprova regulação concorrencial para big techs e amplia poderes do Cade",
+     "url": "https://c-level.folha.uol.com.br/negocios/2026/12/senado-aprova-regulacao-concorrencial-para-big-techs-e-amplia-poderes-do-cade.shtml",
+     "angulo": "Poderes do Cade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Senado aprova regulamentação econômica das big techs",
+     "url": "https://www.gazetadopovo.com.br/republica/senado-aprova-regulamentacao-economica-das-big-techs/",
+     "angulo": "Destaca críticas da oposição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Senado aprova ampliação dos poderes do Cade sobre as big techs em votação apertada",
+     "url": "https://www.brasil247.com/geral/senado-aprova-ampliacao-dos-poderes-do-cade-sobre-as-big-techs-em-votacao-apertada/",
+     "angulo": "Placar apertado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Senado amplia poder do Cade sobre big techs e cria novas regras para mercados digitais",
+     "url": "https://exame.com/brasil/senado-amplia-poder-do-cade-sobre-big-techs-e-cria-novas-regras-para-mercados-digitais/",
+     "angulo": "Critério de faturamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Empresas de tecnologia lamentam aprovação de lei de mercados digitais; organizações civis celebram",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/16/empresas-de-tecnologia-lamentam-aprovacao-de-lei-de-mercados-digitais-organizacoes-civis-celebram.ghtml",
+     "angulo": "Reação de empresas e da sociedade civil.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Senado Federal aprova texto-base do PL que regulamenta big techs",
+     "url": "https://jovempan.com.br/politica/senado-federal-aprova-texto-base-do-pl-que-regulamenta-big-techs/",
+     "angulo": "Próximo passo: sanção.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Senado aprova regras para big techs e amplia poder do CADE sobre plataformas",
+     "url": "https://www.diariodocentrodomundo.com.br/senado-aprova-regras-big-techs-cade/",
+     "angulo": "Nova área no Cade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Senado aprova projeto que cria regras para big techs; texto vai à sanção",
+     "url": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-cria-regras-para-big-techs/",
+     "angulo": "Sem moderação de conteúdo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Senado aprova PL das big techs, que regula concorrência no setor",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-texto-base-do-projeto-que-regulamenta-concorrencia-de-big-techs.ghtml",
+     "angulo": "Competência do Cade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Senado aprova projeto que amplia poderes do Cade sobre big techs; texto vai à sanção",
+     "url": "https://www.estadao.com.br/economia/senado-aprova-pl-de-mercados-digitais-que-amplia-poderes-do-cade-sobre-big-techs-texto-vai-a-sancao/",
+     "angulo": "Aprovado sem alterações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Em nota, Google aponta riscos para o futuro digital do Brasil",
+     "url": "https://www.brasil247.com/midia/em-nota-google-aponta-riscos-para-o-futuro-digital-do-brasil/",
+     "angulo": "Posição do Google.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "agenciasenado",
+     "titulo": "Regulamentação dos mercados digitais vai à sanção",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/regulamentacao-dos-mercados-digitais-vai-a-sancao",
+     "angulo": "Texto oficial do Senado.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "toffoli-nega-adiar-reforma-tributaria-que-comeca-em-1-de-janeiro",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Toffoli nega pedido para adiar a reforma tributária, que começa em 1º de janeiro",
+   "lide": "O ministro rejeitou ações de entidades empresariais contra o cronograma da CBS e do IBS; o plenário virtual do STF começa a analisar a decisão nesta quinta. No mesmo dia, o Senado aprovou, contra a posição do governo, projeto que permite ao produtor rural adiar o pagamento dos novos tributos.",
+   "fatos": [
+    {
+     "texto": "O ministro Dias Toffoli, do STF, negou ações de entidades empresariais e manteve o cronograma da reforma tributária do consumo.",
+     "base": "4 fontes independentes (Folha, Estadão, Gazeta do Povo, CartaCapital) e Agência Brasil"
+    },
+    {
+     "texto": "A decisão será submetida a referendo do plenário virtual a partir das 11h desta quinta-feira (17).",
+     "base": "Jota; o Estadão confirma que a decisão precisa de referendo"
+    },
+    {
+     "texto": "A CBS, que substitui PIS e Cofins, começa a valer em 1º de janeiro de 2027.",
+     "base": "2 fontes independentes (Estadão, Gazeta do Povo)"
+    },
+    {
+     "texto": "O Senado aprovou na quarta-feira (16), por 48 votos a 8, o PLP 342/2026, que permite adiar o recolhimento de IBS e CBS na venda de produtos agropecuários in natura; o texto vai à Câmara.",
+     "base": "2 fontes independentes (Estadão, O Globo) e Agência Senado"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "77% dos industriais defendem adiar a implementação da CBS.",
+     "quem": "Pesquisa da CNI, citada pela Conexão Política"
+    },
+    {
+     "texto": "A alíquota de 10,5% da CBS fixada pelo Senado é insuficiente para a arrecadação prevista no Orçamento de 2027.",
+     "quem": "Governo federal, segundo a Folha"
+    },
+    {
+     "texto": "A reforma pode elevar em 59% a carga tributária do comércio e em 43,2% a dos serviços.",
+     "quem": "Estudo da Asis Tax Tech, citado pela Revista Oeste"
+    },
+    {
+     "texto": "Nenhuma empresa está totalmente preparada para a reforma tributária.",
+     "quem": "Diretor da construtora Tenda, ao Estadão"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Cronograma mantido; a Receita promete ajudar quem não estiver preparado e é contra adiar tributos do agro.",
+    "oposicao": "Empresários e a bancada do agro dizem que falta tempo de adaptação e que a carga pode subir."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-10",
+    "id": "senado-aprova-cbs-de-10-5-em-2027-abaixo-dos-11-3-do-tcu",
+    "titulo": "Senado aprova alíquota de 10,5% para a CBS em 2027, abaixo dos 11,3% calculados pelo TCU"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Toffoli nega ações e mantém cronograma para início da reforma tributária",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/toffoli-nega-acoes-e-mantem-cronograma-para-inicio-da-reforma-tributaria.shtml",
+     "angulo": "Decisão de Toffoli.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Toffoli nega adiamento da reforma tributária e mantém início para 2027",
+     "url": "https://www.gazetadopovo.com.br/republica/toffoli-nega-adiamento-reforma-tributaria-mantem-inicio-2027/",
+     "angulo": "Início em 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Toffoli nega apelo de setor empresarial e mantém cronograma da reforma tributária",
+     "url": "https://www.cartacapital.com.br/justica/toffoli-nega-apelo-de-setor-empresarial-e-mantem-cronograma-da-reforma-tributaria/",
+     "angulo": "Críticas das entidades empresariais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários; governo é contra",
+     "url": "https://www.estadao.com.br/economia/agronegocios/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios-governo-e-contra/",
+     "angulo": "Governo é contra o adiamento para o agro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Dias Toffoli nega liminar para adiar cobrança da CBS e do IBS em 2027",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-nega-liminar-para-adiar-cobranca-da-cbs-e-do-ibs-em-2027",
+     "angulo": "Referendo no plenário virtual.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Reforma tributária pode aumentar carga em 59% para o comércio, mostra pesquisa",
+     "url": "https://revistaoeste.com/economia/reforma-tributaria-carga-comercio/",
+     "angulo": "Estudo sobre carga do comércio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Senado aprova projeto que permite a produtores rurais adiar pagamento de impostos da reforma tributária",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/16/senado-aprova-projeto-que-permite-a-produtores-rurais-adiar-pagamento-de-impostos-da-reforma-tributaria.ghtml",
+     "angulo": "Autoria e tramitação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "conexaopolitica",
+     "titulo": "Sob risco de prejuízos à produção e às vendas, 77% dos industriais defendem adiamento da reforma tributária",
+     "url": "https://www.conexaopolitica.com.br/politica/sob-risco-de-prejuizos-a-producao-e-as-vendas-77-dos-industriais-defendem-adiamento-da-reforma-tributaria/",
+     "angulo": "Pesquisa da CNI.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Governo vê alíquota de 10,5% da CBS como insuficiente para garantir meta de arrecadação",
+     "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/governo-ve-aliquota-de-105-da-cbs-como-insuficiente-para-garantir-meta-de-arrecadacao.shtml",
+     "angulo": "Alíquota e arrecadação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Toffoli rejeita pedidos de adiamento e mantém cronograma da reforma tributária",
+     "url": "https://jovempan.com.br/politica/toffoli-rejeita-pedidos-de-adiamento-e-mantem-cronograma-da-reforma-tributaria/",
+     "angulo": "Cronograma mantido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Entenda o que muda no Simples Nacional com a reforma tributária em 2027",
+     "url": "https://www.brasil247.com/empreender/entenda-o-que-muda-no-simples-nacional-com-a-reforma-tributaria-em-2027/",
+     "angulo": "Efeitos no Simples.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "agenciacamara",
+     "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
+     "url": "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria",
+     "angulo": "Promessa da Receita.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "camara-aprova-punicao-a-bancos-que-negarem-conta-a-politicos",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Câmara aprova punição a bancos que negarem conta ou crédito a políticos, inclusive investigados",
+   "lide": "O projeto passou por 410 votos a 19 e vai à sanção. Os deputados devolveram ao texto os investigados e réus sem condenação definitiva, que o Senado havia excluído; a Febraban diz que a regra enfraquece o combate à lavagem de dinheiro.",
+   "fatos": [
+    {
+     "texto": "A Câmara aprovou na quarta-feira (16), por 410 votos a 19, o PL 2730/2023, que pune instituições financeiras que recusem conta ou crédito a pessoas politicamente expostas por causa dessa condição; o texto vai à sanção.",
+     "base": "4 fontes independentes (O Globo, Band, Poder360, Agência Brasil)"
+    },
+    {
+     "texto": "O relator, deputado Elmar Nascimento, rejeitou a mudança do Senado que excluía réus e investigados da proteção.",
+     "base": "3 fontes independentes (CNN Brasil, O Globo, Poder360)"
+    },
+    {
+     "texto": "Os bancos terão cinco dias úteis para justificar a recusa, sob multa diária de R$ 10 mil.",
+     "base": "3 fontes independentes (Exame, Band, SBT)"
+    },
+    {
+     "texto": "O Senado havia aprovado o projeto na terça-feira (15), por 42 votos a 30.",
+     "base": "Diário do Poder"
+    },
+    {
+     "texto": "A Febraban criticou o trecho que inclui investigados, dizendo que ele enfraquece o combate a fraudes e à lavagem de dinheiro.",
+     "base": "2 fontes independentes (CNN Brasil, Folha)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O projeto amplia benefícios a investigados.",
+     "quem": "Folha (título)"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A Câmara aprovou as mudanças do Senado ao projeto",
+     "rotulo": "Distorcido",
+     "explicacao": "O título do Terra diz isso, mas a Câmara rejeitou a principal mudança do Senado, a exclusão de réus e investigados, segundo O Globo, CNN Brasil e Poder360.",
+     "onde_circula": "título do Terra",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Câmara aprova punição a bancos que restringirem serviços a políticos e amplia benefício a investigados",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-punicao-a-bancos-que-restringirem-servicos-a-politicos-e-parentes.shtml",
+     "angulo": "Amplia benefício a investigados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Câmara aprova projeto que pune bancos por recusar serviços a políticos e investigados",
+     "url": "https://www.gazetadopovo.com.br/economia/camara-aprova-projeto-que-pune-bancos-por-recusar-servicos-a-politicos-e-investigados/",
+     "angulo": "Obrigação de justificar a recusa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Congresso aprova projeto que pune a ‘discriminação’ de bancos contra políticos",
+     "url": "https://www.cartacapital.com.br/politica/congresso-aprova-projeto-que-pune-a-discriminacao-de-bancos-contra-politicos/",
+     "angulo": "Põe 'discriminação' entre aspas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Câmara altera texto do Senado e volta a prever punição a bancos que recusarem serviços a políticos investigados",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/16/camara-altera-texto-do-senado-e-volta-a-prever-punicao-a-bancos-que-recusarem-servicos-a-politicos-investigados.ghtml",
+     "angulo": "Câmara retoma a inclusão de investigados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Câmara aprova projeto que proíbe bancos de negar serviços a políticos",
+     "url": "https://oantagonista.com.br/brasil/camara-aprova-projeto-que-proibe-bancos-de-negar-servicos-a-politicos/",
+     "angulo": "Inclui investigados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Febraban critica projeto que obriga bancos a manter contas de investigados",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/febraban-critica-projeto-que-obriga-bancos-a-manter-contas-de-investigados/",
+     "angulo": "Crítica dos bancos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Câmara aprova projeto que impede bancos de negar crédito a políticos investigados",
+     "url": "https://www.diariodocentrodomundo.com.br/camara-aprova-credito-politicos-investigados/",
+     "angulo": "Destaca os investigados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Saiba como cada deputado votou para proibir que bancos barrem políticos",
+     "url": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-para-proibir-que-bancos-barrem-politicos/",
+     "angulo": "Votos por deputado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Câmara aprova multa a bancos que negarem serviços a políticos investigados; texto vai à sanção",
+     "url": "https://exame.com/brasil/camara-aprova-multa-a-bancos-que-negarem-servicos-a-politicos-investigados-texto-vai-a-sancao/",
+     "angulo": "Multa e prazo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Senado aprova projeto que proíbe bancos de negar conta a políticos apenas pelo cargo",
+     "url": "https://diariodopoder.com.br/politica/e02-politica/senado-aprova-projeto-que-proibe-bancos-de-negar-conta-a-politicos-apenas-pelo-cargo",
+     "angulo": "Votação no Senado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "terra",
+     "titulo": "Câmara aprova mudanças do Senado ao PL que pune bancos por discriminar políticos",
+     "url": "https://www.terra.com.br/noticias/brasil/politica/camara-aprova-mudancas-do-senado-ao-pl-que-pune-bancos-por-discriminar-politicos,833357cc1cd260229de4397ce01c54cds3z0clfn.html",
+     "angulo": "Título contradiz o texto aprovado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Câmara aprova PL que proíbe recusa de abertura de conta a políticos",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos",
+     "angulo": "Número do projeto e regra.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "disparo-de-israel-mata-quatro-capacetes-azuis-da-onu-na-siria",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Disparo de artilharia de Israel mata quatro capacetes azuis da ONU no sul da Síria",
+   "lide": "Os mortos eram militares do Nepal na missão que monitora a zona de separação entre Israel e Síria. Israel disse que o tiro foi 'inadvertido' e pediu desculpas; o Nepal exige investigação.",
+   "fatos": [
+    {
+     "texto": "Um disparo de artilharia israelense atingiu na quarta-feira (16) um posto da ONU perto do Monte Hermon, no sul da Síria, e matou quatro capacetes azuis nepaleses.",
+     "base": "4 fontes independentes (Fox News, The Guardian, The New York Times, Gazeta do Povo)"
+    },
+    {
+     "texto": "O ataque deixou cerca de dez a doze feridos.",
+     "base": "3 fontes independentes (Folha, Estadão, The Guardian)"
+    },
+    {
+     "texto": "O Exército de Israel disse que atingiu a instalação 'inadvertidamente'; o primeiro-ministro Gadi Eisenkot lamentou e ordenou investigação.",
+     "base": "3 fontes independentes (The New York Times, The Guardian, Gazeta do Povo)"
+    },
+    {
+     "texto": "O governo da Síria condenou o que chamou de ataque 'descarado' contra a instalação da ONU.",
+     "base": "2 fontes independentes (Opera Mundi, The Guardian)"
+    },
+    {
+     "texto": "O Nepal pediu investigação sobre o ataque.",
+     "base": "2 fontes independentes (Gazeta do Povo, Al Jazeera)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O ataque levanta dúvidas sobre o futuro da missão de paz na Síria.",
+     "quem": "Al Jazeera"
+    },
+    {
+     "texto": "Israel escala a tensão com a Síria.",
+     "quem": "Metrópoles"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Número de capacetes azuis mortos",
+     "rotulo": "Falta contexto",
+     "explicacao": "As primeiras notícias, com base em Guterres, falavam em dois mortos (Folha, Estadão); a Euronews chegou a citar três. O balanço subiu para quatro depois que o Exército israelense confirmou a quarta morte.",
+     "onde_circula": "títulos da imprensa na quarta-feira",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-14",
+    "id": "governo-eisenkot-cria-comissao-sobre-7-de-outubro",
+    "titulo": "Governo Eisenkot cria comissão sobre o 7 de Outubro; chanceler Lapid chama Gaza de 'tragédia humana'"
+   },
+   "materias": [
+    {
+     "fonte": "foxnews",
+     "titulo": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+     "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+     "angulo": "Tiro 'por engano' e investigação militar (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Síria acusa Israel por lançar ataque ‘descarado’ contra instalação da ONU",
+     "url": "https://operamundi.uol.com.br/oriente-medio/siria-acusa-israel-por-lancar-ataque-descarado-contra-instalacao-da-onu/",
+     "angulo": "Versão do governo sírio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Sobe para quatro o número de capacetes azuis mortos por disparo de Israel na Síria",
+     "url": "https://www.gazetadopovo.com.br/mundo/sobe-para-quatro-o-numero-de-capacetes-azuis-mortos-por-disparo-de-israel-na-siria/",
+     "angulo": "Confirmação da quarta morte.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+     "angulo": "Reação síria e ordem de investigação (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Dois soldados de paz da ONU são mortos e 12 ficam feridos por disparos de Israel na Síria",
+     "url": "https://www.estadao.com.br/internacional/dois-soldados-de-paz-da-onu-sao-mortos-e-12-ficam-feridos-por-disparos-de-israel-na-siria-npr/",
+     "angulo": "Anúncio de Guterres.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+     "angulo": "Eisenkot lamenta (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Israeli attack on UN troops raises questions over Syria mission",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+     "angulo": "Futuro da missão (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Nepal exige investigação sobre ataque israelense que matou quatro capacetes azuis na Síria",
+     "url": "https://www.gazetadopovo.com.br/mundo/nepal-exige-investigacao-sobre-ataque-israelense-que-matou-quatro-capacetes-azuis-na-siria/",
+     "angulo": "Pedido do Nepal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
+     "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
+     "angulo": "Contexto da zona-tampão de 1974 (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Bombardeio de Israel mata dois membros de força de paz da ONU na Síria",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/bombardeio-de-israel-mata-dois-membros-de-forca-de-paz-da-onu-na-siria.shtml",
+     "angulo": "Primeiro balanço da ONU.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Israel diz que matou ‘por engano’ quatro soldados da ONU na Síria",
+     "url": "https://operamundi.uol.com.br/oriente-medio/israel-fala-em-engano-apos-ataque-que-matou-quatro-soldados-da-onu-na-siria/",
+     "angulo": "Versão israelense.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Israel escala tensão com a Síria após matar 2 soldados da ONU no país",
+     "url": "https://www.metropoles.com/mundo/israel-escala-tensao-com-a-siria-apos-matar-2-soldados-da-onu-no-pais",
+     "angulo": "Escalada com a Síria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "trump-veta-lei-que-obrigaria-divulgar-mais-arquivos-do-caso-epstein",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Trump veta lei que obrigaria o governo a divulgar mais arquivos do caso Epstein",
+   "lide": "O veto saiu minutos antes do prazo em que o projeto, aprovado com ampla maioria e apoio dos dois partidos, viraria lei automaticamente. A Câmara dos EUA marcou para esta quinta a votação para derrubá-lo.",
+   "fatos": [
+    {
+     "texto": "Donald Trump vetou na noite de quarta-feira (16) o Epstein Files Transparency Act II, que obrigaria o Departamento de Justiça a divulgar mais documentos sobre Jeffrey Epstein.",
+     "base": "4 fontes independentes (Estadão, Gazeta do Povo, Bloomberg, New York Post) e mensagem de veto lida no plenário da Câmara"
+    },
+    {
+     "texto": "O veto foi lido no plenário da Câmara cerca de 20 minutos antes do prazo a partir do qual o projeto viraria lei sem a assinatura do presidente.",
+     "base": "2 fontes independentes (New York Post, Gazeta do Povo)"
+    },
+    {
+     "texto": "O projeto foi aprovado por ampla maioria no Congresso, com votos de democratas e republicanos.",
+     "base": "3 fontes independentes (CNN Brasil, Brasil 247, Gazeta do Povo)"
+    },
+    {
+     "texto": "A Câmara dos Representantes marcou para esta quinta-feira (17), às 9h locais, a votação para derrubar o veto.",
+     "base": "O Globo; Le Monde também noticia a votação"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O caso Epstein é 'notícia de ontem'.",
+     "quem": "Donald Trump, segundo a Bloomberg"
+    },
+    {
+     "texto": "É a segunda vez que Trump se recusa a ceder às cobranças de democratas e republicanos por transparência sobre Epstein, de quem foi amigo.",
+     "quem": "g1"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "nypost",
+     "titulo": "Trump vetoes new Epstein files bill minutes before it was set to become law",
+     "url": "https://nypost.com/2026/12/17/us-news/trump-vetoes-new-epstein-files-bill-minutes-before-it-was-set-to-become-law/",
+     "angulo": "Veto 20 minutos antes do prazo (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Trump veta projeto que ampliaria acesso aos arquivos do caso Epstein",
+     "url": "https://www.brasil247.com/mundo/trump-veta-projeto-que-ampliaria-acesso-aos-arquivos-do-caso-epstein/",
+     "angulo": "Possível confronto com o Congresso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Trump veta lei que obrigava Departamento de Justiça a divulgar mais documentos sobre Epstein",
+     "url": "https://www.gazetadopovo.com.br/mundo/trump-veta-lei-que-obrigava-departamento-de-justica-a-divulgar-mais-documentos-sobre-epstein/",
+     "angulo": "Projeto bipartidário.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Trump Vetoes Epstein Bill, Calls It 'Yesterday's News'",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-17/trump-vetoes-epstein-bill-calls-it-yesterday-s-news-video",
+     "angulo": "Justificativa de Trump (em inglês: Trump chama o caso de 'notícia de ontem').",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Câmara dos EUA vai votar para reverter veto de Trump a lei sobre divulgação dos arquivos de Epstein",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/17/camara-dos-eua-vota-para-reverter-veto-de-trump-a-lei-sobre-divulgacao-dos-arquivos-de-epstein.ghtml",
+     "angulo": "Votação para derrubar o veto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Trump defends decision to veto Epstein bill",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+     "angulo": "Defesa do veto (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Trump veta lei que obrigaria a divulgação de mais documentos ligados ao caso Jeffrey Epstein",
+     "url": "https://www.estadao.com.br/internacional/trump-veta-lei-que-obrigaria-divulgacao-de-mais-documentos-ligados-ao-caso-jeffrey-epstein-npr/",
+     "angulo": "Mensagem de veto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Trump veta projeto que obrigaria divulgação de mais arquivos sobre Epstein",
+     "url": "https://www.cnnbrasil.com.br/internacional/trump-veta-projeto-que-obrigaria-divulgacao-de-mais-arquivos-sobre-epstein/",
+     "angulo": "Congresso pode derrubar o veto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Affaire Epstein : Donald Trump bloque une loi pour davantage de transparence, la Chambre des représentants va voter pour passer outre ce veto",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+     "angulo": "Câmara vai votar para derrubar o veto (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Trump vetoes bill to release more Epstein files",
+     "url": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
+     "angulo": "Veto (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "Trump vetoes bill calling for release of more Epstein files",
+     "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+     "angulo": "Resumo do veto (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor",
+     "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
+     "angulo": "Veto minutos antes do prazo (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "anvisa-suspende-importacao-de-insumos-para-canetas-manipuladas",
+   "editoria": "Saúde",
+   "escopo": "brasil",
+   "titulo": "Anvisa suspende por 270 dias a importação de insumos para canetas emagrecedoras manipuladas",
+   "lide": "A medida atinge semaglutida e tirzepatida usadas por farmácias de manipulação; as canetas industrializadas continuam à venda. A decisão vem depois de perícia da PF encontrar emagrecedores manipulados sem princípio ativo e em meio a denúncias envolvendo um diretor da agência.",
+   "fatos": [
+    {
+     "texto": "A Diretoria Colegiada da Anvisa suspendeu na quarta-feira (16), em caráter cautelar, por 270 dias, a importação de insumos farmacêuticos ativos para manipulação de canetas emagrecedoras.",
+     "base": "4 fontes independentes (Folha, O Globo, CNN Brasil, Metrópoles) e Agência Brasil"
+    },
+    {
+     "texto": "Farmácias ainda podem usar estoques de insumos já liberados pela agência; as canetas industrializadas continuam à venda.",
+     "base": "3 fontes independentes (CNN Brasil, Metrópoles, CartaCapital)"
+    },
+    {
+     "texto": "Perícia da Polícia Federal encontrou emagrecedores manipulados sem princípio ativo detectável ou com composição diferente da informada no rótulo.",
+     "base": "3 fontes independentes (Folha, SBT, InfoMoney)"
+    },
+    {
+     "texto": "O diretor-presidente da Anvisa, Leandro Safatle, disse que trabalha para esclarecer denúncias recentes e preservar a credibilidade da agência.",
+     "base": "2 fontes independentes (g1, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A agência pretende revisar as regras sanitárias para a produção desses medicamentos antes do fim da suspensão.",
+     "quem": "Anvisa, segundo SBT e Metrópoles"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "Não encontrado nos feeds nem na busca de hoje (Gazeta do Povo, Revista Oeste, Jovem Pan, O Antagonista, Pleno News) material da direita sobre a suspensão; a cobertura veio de veículos de centro e de esquerda (CartaCapital, ICL).",
+   "continua": {
+    "data": "2026-12-08",
+    "id": "anvisa-tira-fiscalizacao-de-diretor-investigado-pela-pf",
+    "titulo": "Anvisa tira fiscalização de diretor investigado pela PF por suspeita de favorecer fabricantes de canetas"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
+     "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/anvisa-suspende-importacao-de-insumos-para-manipulacao-de-canetas-emagrecedoras.shtml",
+     "angulo": "Decisão cautelar de 270 dias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+     "url": "https://www.cartacapital.com.br/saude/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras/",
+     "angulo": "Canetas industrializadas seguem à venda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Anvisa rejeita regras e suspende importação para canetas manipuladas",
+     "url": "https://www.cnnbrasil.com.br/saude/anvisa-rejeita-regras-e-suspende-importacao-para-canetas-manipuladas/",
+     "angulo": "Estoques liberados podem ser usados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Anvisa suspende importação de insumos para GLP-1 manipulado por 270 dias",
+     "url": "https://www.metropoles.com/saude/anvisa-suspende-importacao-de-insumos-para-glp-1-manipulado-por-270-dias",
+     "angulo": "Votação na diretoria e cargas pendentes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Polícia Federal identifica emagrecedores manipulados sem nenhum princípio ativo",
+     "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/policia-federal-identifica-emagrecedores-manipulados-sem-nenhum-principio-ativo.shtml",
+     "angulo": "Perícia da PF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Perícia da PF e Anvisa encontra canetas emagrecedoras sem princípio ativo",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/pericia-da-pf-e-anvisa-encontra-canetas-emagrecedoras-sem-principio-ativo",
+     "angulo": "Produtos sem substância ativa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Presidente da Anvisa diz que trabalha para 'preservar credibilidade' após denúncias sobre canetas emagrecedoras",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/16/denuncias-dos-ultimos-dias-serao-apuradas-diz-diretor-da-anvisa.ghtml",
+     "angulo": "Denúncias sobre a agência.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Anvisa suspende por 270 dias importação de insumos usados em canetas emagrecedoras manipuladas",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/16/anvisa-suspende-por-270-dias-importacao-de-insumos-usados-em-canetas-emagrecedoras-manipuladas.ghtml",
+     "angulo": "Fluxo de embarques.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Anvisa suspende importação de insumos para canetas emagrecedoras",
+     "url": "https://iclnoticias.com.br/anvisa-manipulacao-canetas-emagrecedoras/",
+     "angulo": "Republica a Folhapress.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
+     "url": "https://www.jota.info/saude/anvisa-suspende-importacao-de-insumos-para-manipulacao-de-canetas-emagrecedoras",
+     "angulo": "Agonistas de GLP-1.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Anvisa suspende importação de insumos para canetas emagrecedoras manipuladas",
+     "url": "https://www.infomoney.com.br/saude/anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras-manipuladas/",
+     "angulo": "Segurança após perícia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras",
+     "angulo": "Insumos que imitam o GLP-1.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "senado-adia-de-novo-votacao-da-pec-do-fim-da-reeleicao",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Senado adia de novo a votação da PEC do fim da reeleição; governo pede mais debate",
+   "lide": "A votação prevista para quarta-feira (16) não ocorreu: o governo pediu mais debate e senadores discutem emendas, como a que deixaria prefeitos até 14 anos no cargo. O relator diz que a PEC pode ir ao plenário nesta quinta; na Câmara, Hugo Motta disse que não há tempo para votá-la neste ano, segundo O Globo.",
+   "fatos": [
+    {
+     "texto": "O Senado adiou a votação da PEC do fim da reeleição, prevista para quarta-feira (16).",
+     "base": "2 fontes independentes (Estadão, Veja)"
+    },
+    {
+     "texto": "O governo federal resiste a votar a PEC nesta semana e avalia que o tema precisa de mais discussão.",
+     "base": "3 fontes independentes (CNN Brasil, Brasil 247, Veja)"
+    },
+    {
+     "texto": "Uma emenda do senador Ciro Nogueira (PP-PI) permitiria a prefeitos eleitos em 2024 disputar novo mandato de seis anos em 2028, o que somaria até 14 anos no cargo.",
+     "base": "2 fontes independentes (Estadão, DCM)"
+    },
+    {
+     "texto": "Parte do Senado quer rever a redução do mandato de senadores de oito para cinco anos prevista no texto da CCJ.",
+     "base": "2 fontes independentes (Congresso em Foco, SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Câmara não deve votar a PEC neste ano, por falta de tempo no calendário.",
+     "quem": "Hugo Motta, presidente da Câmara, segundo O Globo"
+    },
+    {
+     "texto": "A PEC pode ser votada nesta quinta-feira (17); senadores deveriam ter mandato de dez anos.",
+     "quem": "Marcelo Castro (MDB-PI), relator, ao SBT"
+    },
+    {
+     "texto": "A PEC pode ficar para 2027.",
+     "quem": "O Antagonista"
+    },
+    {
+     "texto": "O fim da legislatura leva o Centrão a tentar aprovar, no atropelo, pautas que teriam dificuldade no novo Congresso.",
+     "quem": "Valor, em análise"
+    },
+    {
+     "texto": "O fim da reeleição é positivo, mas há 'alguma coisa por trás' do momento da votação.",
+     "quem": "Diretor da Paraná Pesquisas, à Veja"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O Planalto pede mais debate antes de mudar regras eleitorais no fim da legislatura.",
+    "oposicao": "Senadores de oposição apoiam o fim da reeleição, mas pediram tempo para discutir mandatos e calendário eleitoral."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": "Não encontrado nos feeds nem na busca de hoje (Gazeta do Povo, Revista Oeste, Jovem Pan, Diário do Poder, Pleno News) material da direita sobre o adiamento desta semana; a cobertura veio de veículos de centro, centro-direita (Estadão, Veja, O Antagonista, SBT) e esquerda (Brasil 247, DCM).",
+   "continua": {
+    "data": "2026-12-16",
+    "id": "senado-pode-votar-hoje-pec-que-acaba-com-reeleicao-no-executivo",
+    "titulo": "Senado pode votar nesta quarta a PEC que acaba com a reeleição para cargos do Executivo"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Prefeitos podem ocupar cargos por 14 anos com emenda à PEC que acaba com reeleição",
+     "url": "https://www.estadao.com.br/politica/prefeitos-podem-ocupar-cargos-por-14-anos-com-emenda-a-pec-que-acaba-com-reeleicao-nprp/",
+     "angulo": "Emenda que favorece prefeitos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Governo Lula resiste a votar PEC do fim da reeleição no Senado",
+     "url": "https://www.brasil247.com/poder/governo-lula-resiste-a-votar-pec-do-fim-da-reeleicao-no-senado/",
+     "angulo": "Resistência do Planalto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "PEC do fim da reeleição pode ficar para 2027",
+     "url": "https://oantagonista.com.br/brasil/pec-do-fim-da-reeleicao-pode-ficar-para-2027/",
+     "angulo": "Ausência do relator e risco de adiamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Motta diz que Câmara não deve votar fim da reeleição neste ano",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/16/motta-diz-que-camara-nao-deve-votar-fim-da-reeleicao-neste-ano.ghtml",
+     "angulo": "Calendário da Câmara.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Emenda no Senado pode manter Ricardo Nunes na Prefeitura de SP até 2034; entenda",
+     "url": "https://www.diariodocentrodomundo.com.br/emenda-no-senado-pode-manter-ricardo-nunes-na-prefeitura-de-sp-ate-2034-entenda/",
+     "angulo": "Efeito da emenda em São Paulo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Resistência do governo deve adiar planos de Alcolumbre votar PEC do fim da reeleição",
+     "url": "https://veja.abril.com.br/politica/resistencia-do-governo-deve-adiar-planos-de-alcolumbre-votar-pec-do-fim-da-reeleicao/",
+     "angulo": "Avaliação do Planalto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "PEC do fim da reeleição pode ser votada nesta quinta, diz relator",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/pec-do-fim-da-reeleicao-pode-ser-votada-nesta-quinta-diz-relator",
+     "angulo": "Relator defende mandato de dez anos para senadores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "PEC do fim da reeleição abre espaço para ciclos políticos mais longos no Congresso",
+     "url": "https://valor.globo.com/politica/pergunte-aos-dados/post/2026/12/pec-do-fim-da-reeleicao-abre-espaco-para-ciclos-politicos-mais-longos-no-congresso.ghtml",
+     "angulo": "Análise sobre ciclos políticos.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Governo resiste a votar PEC do fim da reeleição nesta semana",
+     "url": "https://www.cnnbrasil.com.br/politica/governo-resiste-a-votar-pec-do-fim-da-reeleicao-nesta-semana/",
+     "angulo": "Fontes do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "PEC do fim da reeleição pode elevar mandato de senadores a dez anos",
+     "url": "https://www.congressoemfoco.com.br/noticia/132518/pec-do-fim-da-reeleicao-pode-elevar-mandato-de-senadores-a-dez-anos",
+     "angulo": "Mandato de senadores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Senado pode votar PEC do fim da reeleição que prevê mandatos de cinco anos e unifica eleições; veja ponto a ponto",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/17/senado-pode-votar-pec-do-fim-da-reeleicao-que-preve-mandatos-de-cinco-anos-e-unifica-eleicoes-veja-ponto-a-ponto.ghtml",
+     "angulo": "O que muda, ponto a ponto.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Diretor do Paraná Pesquisas diz que fim da reeleição é positivo, mas questiona momento da votação: ‘Tem alguma coisa por trás disso’",
+     "url": "https://veja.abril.com.br/politica/diretor-do-parana-pesquisas-diz-que-fim-da-reeleicao-e-positivo-mas-questiona-momento-da-votacao-tem-alguma-coisa-por-tras-disso/",
+     "angulo": "Questiona o momento da votação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "eua-planejam-enviar-militares-a-guantanamo-e-cuba-indulta-709-presos",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "EUA planejam enviar centenas de militares a Guantánamo; Cuba indulta 709 presos",
+   "lide": "Segundo NBC e CBS, os militares fariam exercícios de treinamento na base americana em Cuba; nenhuma operação foi ordenada, e o Pentágono não negou. Havana anunciou indulto de Natal após diálogo com o Vaticano, e ONGs contam ao menos 11 presos políticos soltos.",
+   "fatos": [
+    {
+     "texto": "O governo Trump planeja enviar centenas de militares à base de Guantánamo para exercícios de treinamento nas próximas semanas, segundo autoridades ouvidas pela NBC News e pela CBS.",
+     "base": "4 fontes independentes (Estadão, g1, Gazeta do Povo, DCM), citando NBC e CBS"
+    },
+    {
+     "texto": "O Pentágono não negou as informações sobre o reforço de tropas.",
+     "base": "Al Jazeera; a Gazeta do Povo registra que nenhuma operação foi ordenada, segundo as fontes"
+    },
+    {
+     "texto": "O governo cubano anunciou indulto a 709 presos antes do Natal, depois de diálogo com o Vaticano.",
+     "base": "4 fontes independentes (Gazeta do Povo, CNN Brasil, Opera Mundi, Al Jazeera)"
+    },
+    {
+     "texto": "ONGs confirmaram a soltura de ao menos 11 a 14 presos políticos até quarta-feira (16).",
+     "base": "2 fontes independentes (Gazeta do Povo, citando Justicia 11J; Estadão, citando Cubalex)"
+    },
+    {
+     "texto": "Díaz-Canel agradeceu a Lula e a Claudia Sheinbaum por criticarem no G20 o cerco energético dos EUA à ilha.",
+     "base": "2 fontes independentes (Opera Mundi, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A campanha de pressão de Trump já tornou o regime e a população cubana dependentes dos EUA para combustível e comida.",
+     "quem": "The New York Times, em reportagem republicada pela Folha"
+    },
+    {
+     "texto": "Trump pode buscar uma intervenção militar em Cuba, repetindo o que ocorreu na Venezuela.",
+     "quem": "DW, em análise"
+    },
+    {
+     "texto": "A política dos EUA para Cuba em 2026 é 'criminalmente agressiva'.",
+     "quem": "Carlos Fernández de Cossío, vice-chanceler cubano, segundo a Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Vídeos mostram cubanos nas ruas pedindo o fim do regime após o ultimato dos EUA",
+     "rotulo": "Falta contexto",
+     "explicacao": "Os vídeos misturam notícias recentes com imagens antigas de protestos; o Estadão Verifica classificou as postagens como enganosas.",
+     "onde_circula": "redes sociais",
+     "checagem": [
+      {
+       "nome": "Estadão Verifica",
+       "url": "https://www.estadao.com.br/estadao-verifica/postagens-usam-imagens-antigas-de-protestos-em-cuba-para-ilustrar-crise-atual/"
+      }
+     ]
+    },
+    {
+     "alegacao": "Vídeo mostra Díaz-Canel desafiando Trump a capturá-lo",
+     "rotulo": "Falso",
+     "explicacao": "É uma deepfake feita com IA a partir de uma gravação de 2024 de Nicolás Maduro; não há declaração semelhante do líder cubano.",
+     "onde_circula": "Facebook e Instagram",
+     "checagem": [
+      {
+       "nome": "Aos Fatos",
+       "url": "https://www.aosfatos.org/noticias/lider-cuba-desafio-trump-deepfake/"
+      }
+     ]
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "Lula denunciou no G20 o uso da energia como arma de pressão contra Cuba e recebeu agradecimento de Díaz-Canel; a Gazeta do Povo chama o líder cubano de 'ditador' ao noticiar o agradecimento.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-14",
+    "id": "diaz-canel-ve-ameaca-real-e-trump-diz-nao-prever-acao-militar-por-ora",
+    "titulo": "Díaz-Canel diz que ameaça militar dos EUA é 'real e crescente'; Trump não prevê ação 'por enquanto'"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Governo Trump planeja enviar centenas de militares a Cuba para exercícios, diz imprensa americana",
+     "url": "https://www.estadao.com.br/internacional/governo-trump-planeja-enviar-centenas-de-militares-a-cuba-para-exercicios-npr/",
+     "angulo": "Plano relatado pela NBC.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Díaz-Canel agradece Lula e Sheinbaum por defenderem Cuba no G20",
+     "url": "https://operamundi.uol.com.br/america-latina/diaz-canel-agradece-lula-e-sheinbaum-por-defenderem-cuba-no-g20-dignidade-latina-continua-viva/",
+     "angulo": "Agradecimento de Havana.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "EUA planejam enviar centenas de soldados a Guantánamo para treinamento, dizem NBC e CBS",
+     "url": "https://www.gazetadopovo.com.br/mundo/eua-planejam-enviar-centenas-de-soldados-a-guantanamo-para-treinamento-dizem-nbc-e-cbs/",
+     "angulo": "Nenhuma operação ordenada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+     "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+     "angulo": "Pentágono não nega (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "EUA preparam exercícios militares em Cuba sob ameaça de Trump",
+     "url": "https://www.diariodocentrodomundo.com.br/trump-planeja-enviar-tropas-guantanamo-cuba/",
+     "angulo": "Exercícios sob ameaça de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+     "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+     "angulo": "Dependência econômica de Cuba (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "ONG confirma soltura de ao menos 11 presos políticos em Cuba após indulto",
+     "url": "https://www.gazetadopovo.com.br/mundo/ong-confirma-soltura-de-ao-menos-11-presos-politicos-em-cuba-apos-indulto/",
+     "angulo": "Presos políticos soltos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula denuncia no G20 uso da energia como arma de pressão contra Cuba",
+     "url": "https://www.brasil247.com/america-latina/lula-denuncia-no-g20-uso-da-energia-como-arma-de-pressao-contra-cuba/",
+     "angulo": "Fala de Lula no G20.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "estadaoverifica",
+     "titulo": "Postagens usam imagens antigas de protestos em Cuba para ilustrar crise atual",
+     "url": "https://www.estadao.com.br/estadao-verifica/postagens-usam-imagens-antigas-de-protestos-em-cuba-para-ilustrar-crise-atual/",
+     "angulo": "Vídeos enganosos.",
+     "tipo": "checagem",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "aosfatos",
+     "titulo": "Vídeo em que líder de Cuba lança desafio a Trump é ‘deepfake’",
+     "url": "https://www.aosfatos.org/noticias/lider-cuba-desafio-trump-deepfake/",
+     "angulo": "Deepfake de Díaz-Canel.",
+     "tipo": "checagem",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Cuba concederá indulto a 709 presos antes do Natal",
+     "url": "https://www.cnnbrasil.com.br/internacional/cuba-concedera-indulto-a-709-presos-antes-do-natal/",
+     "angulo": "Critérios do indulto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    },
+    {
+     "fonte": "dw",
+     "titulo": "Could US President Trump push for military intervention in Cuba?",
+     "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-xml-mrss",
+     "angulo": "Hipótese de intervenção (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-16"
+    }
+   ]
+  }
+ ]
+}

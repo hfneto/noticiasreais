@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-16T08:59:10+00:00",
+ "atualizado_em": "2026-12-17T08:58:07+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-17",
+   "arquivo": "data/edicoes/2026-12-17.json",
+   "historias": 9,
+   "gerado_em": "2026-12-17T05:58:07-03:00",
+   "manchete": "TSE julga elegibilidade de Dallagnol hoje após Fux derrubar decisão de Dino que barrava diplomação"
+  },
   {
    "data": "2026-12-16",
    "arquivo": "data/edicoes/2026-12-16.json",
