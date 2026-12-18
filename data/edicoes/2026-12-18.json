@@ -1,0 +1,1501 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-18",
+ "gerado_em": "2026-12-18T05:56:56-03:00",
+ "historias": [
+  {
+   "id": "tse-forma-maioria-contra-dallagnol-mas-fux-mantem-diplomacao",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "TSE forma maioria para barrar Dallagnol, mas ele é diplomado e Fux derruba nova suspensão",
+   "lide": "Quatro ministros do TSE votaram para negar o registro e anular os votos do senador eleito pelo Paraná, mas um pedido de vista de André Mendonça interrompeu o julgamento e o TRE-PR o diplomou. À noite, Fux derrubou a suspensão da diplomação decidida pelo relator no TSE; Gilmar Mendes pediu sessão extraordinária do STF para conter a guerra de liminares.",
+   "fatos": [
+    {
+     "texto": "O TSE formou maioria de quatro votos para negar o registro de Deltan Dallagnol (Novo-PR) e anular seus votos; André Mendonça pediu vista e suspendeu o julgamento.",
+     "base": "4 fontes independentes (O Globo, Estadão, Folha, Brasil de Fato) e Agência Brasil"
+    },
+    {
+     "texto": "O TRE-PR diplomou Dallagnol senador na tarde de quinta-feira (17), em Curitiba.",
+     "base": "3 fontes independentes (Valor, SBT, Estadão)"
+    },
+    {
+     "texto": "O relator no TSE, Floriano de Azevedo Marques, suspendeu os efeitos da diplomação e a posse de Dallagnol e dos suplentes até o fim do julgamento.",
+     "base": "4 fontes independentes (Folha, Estadão, Veja, Brasil 247)"
+    },
+    {
+     "texto": "Luiz Fux, do STF, reverteu a decisão do relator do TSE e restabeleceu os efeitos do diploma.",
+     "base": "3 fontes independentes (Folha, Exame, CartaCapital) e Agência Brasil"
+    },
+    {
+     "texto": "Flávio Dino deu 24 horas para o TRE-PR explicar por que diplomou Dallagnol.",
+     "base": "4 fontes independentes (Folha, Valor, Gazeta do Povo, CartaCapital)"
+    },
+    {
+     "texto": "Gilmar Mendes pediu ao presidente do STF, Edson Fachin, sessão extraordinária para discutir regra que impeça um ministro de revogar decisão de outro.",
+     "base": "4 fontes independentes (Estadão, CNN Brasil, Valor, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Dallagnol foi 'cassado pelo amigo de Moraes'; a decisão sequestra os votos do Paraná.",
+     "quem": "Deltan Dallagnol, segundo Jovem Pan e O Antagonista"
+    },
+    {
+     "texto": "Dallagnol 'sabia que não podia e concorreu mesmo assim', o que configura estelionato eleitoral.",
+     "quem": "Gleisi Hoffmann, segundo CartaCapital"
+    },
+    {
+     "texto": "Quatro ministros do TSE indicados pelo petismo ignoraram o critério objetivo da Ficha Limpa.",
+     "quem": "Gazeta do Povo, em editorial"
+    },
+    {
+     "texto": "O impasse pode exigir nova eleição e deixar o Paraná com uma vaga aberta no Senado.",
+     "quem": "Folha"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A decisão do TSE teria o objetivo de impedir Dallagnol de participar de um eventual impeachment de Alexandre de Moraes",
+     "rotulo": "Sem evidência",
+     "explicacao": "Dallagnol insinuou isso ao reagir à suspensão, sem apresentar provas, segundo CartaCapital.",
+     "onde_circula": "falas de Dallagnol",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Aliados do governo dizem que Dallagnol concorreu sabendo que era inelegível e que Fux e Mendonça manobraram para diplomá-lo.",
+    "oposicao": "Oposição e Novo falam em 'tapetão' de ministros ligados a Lula contra 2,9 milhões de votos e pedem respeito às urnas."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-17",
+    "id": "tse-julga-dallagnol-apos-fux-derrubar-decisao-de-dino-sobre-diplomacao",
+    "titulo": "TSE julga elegibilidade de Dallagnol hoje após Fux derrubar decisão de Dino que barrava diplomação"
+   },
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "TSE tem maioria para declarar Deltan inelegível, negar registro e anular votos; Mendonça pede vista",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/17/tse-deltan.ghtml",
+     "angulo": "Votos no TSE.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Ministros lulistas do TSE cassam diploma conquistado nas urnas pelo senador Deltan Dallagnol",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/ministros-lulistas-do-tse-cassam-diploma-conquistado-nas-urnas-pelo-senador-deltan-dallagnol",
+     "angulo": "Chama ministros de 'lulistas'.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Ministro relator do TSE suspende diplomação e posse de Dallagnol até que se conclua julgamento",
+     "url": "https://www.brasildefato.com.br/2026/12/17/ministro-relator-do-tse-suspende-diplomacao-e-posse-de-dallagnol-ate-que-se-conclua-julgamento/",
+     "angulo": "Suspensão do relator.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Fux reverte decisão do TSE e devolve diploma de senador a Deltan Dallagnol",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/fux-reverte-decisao-do-tse-e-devolve-diploma-de-senador-a-deltan-dallagnol.shtml",
+     "angulo": "Fux restabelece o diploma.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "TSE repete a vergonha contra Deltan Dallagnol",
+     "url": "https://www.gazetadopovo.com.br/opiniao/editoriais/tse-maioria-indeferimento-candidatura-deltan-dallagnol/",
+     "angulo": "Editorial contra o TSE.",
+     "tipo": "opiniao",
+     "enquadramento": "oposicao",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "‘Sabia que não podia e concorreu mesmo assim’, diz Gleisi sobre Dallagnol após decisão do TSE",
+     "url": "https://www.cartacapital.com.br/politica/sabia-que-nao-podia-e-concorreu-mesmo-assim-diz-gleisi-sobre-dallagnol-apos-decisao-do-tse/",
+     "angulo": "Fala de Gleisi.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Após guerra de liminares, Gilmar propõe que STF impeça que um ministro revogue decisão de outro",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/apos-guerra-de-liminares-gilmar-propoe-que-stf-impeca-que-um-ministro-revogue-decisao-de-outro/",
+     "angulo": "Proposta de Gilmar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Deltan Dallagnol reage à suspensão da diplomação: ‘Fui cassado pelo amigo de Moraes’",
+     "url": "https://jovempan.com.br/politica/deltan-dallagnol-reage-a-suspensao-da-diplomacao-fui-cassado-pelo-amigo-de-moraes/",
+     "angulo": "Reação de Dallagnol.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Ministro do TSE suspende diplomação de Deltan Dallagnol, e Dino cobra explicações do TRE-PR",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/17/ministro-do-tse-suspende-diplomacao-de-deltan-dallagnol.ghtml",
+     "angulo": "Suspensão e cobrança de Dino.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Gilmar manda recado a Fux após manobra que garantiu diplomação de Dallagnol",
+     "url": "https://revistaforum.com.br/politica/gilmar-recad-fux-diplomacao-dallagnol/",
+     "angulo": "Críticas de Gilmar a Fux.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Impasse sobre chapa de Deltan pode exigir nova eleição e deixar Paraná com vaga aberta no Senado",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/impasse-sobre-chapa-de-deltan-pode-exigir-nova-eleicao-e-deixar-parana-com-vaga-aberta-no-senado.shtml",
+     "angulo": "Possível eleição suplementar.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Fux manda restabelecer validade de diplomação de Deltan Dallagnol",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
+     "angulo": "Decisão de Fux.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "congresso-aprova-orcamento-de-2027-com-recorde-em-emendas",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Congresso aprova Orçamento de 2027 com recorde de emendas parlamentares",
+   "lide": "O primeiro Orçamento do quarto mandato de Lula prevê despesas de R$ 7,5 trilhões, salário mínimo de R$ 1.743 e superávit primário de R$ 108,5 bilhões; o texto vai à sanção. As emendas e verbas sob influência de parlamentares podem chegar a R$ 68,7 bilhões, uma semana depois da aprovação do ajuste fiscal.",
+   "fatos": [
+    {
+     "texto": "O Congresso aprovou na quinta-feira (17) o Orçamento de 2027, com despesas de R$ 7,5 trilhões; o texto vai à sanção.",
+     "base": "3 fontes independentes (Brasil 247, Poder360, Metrópoles) e Agência Brasil"
+    },
+    {
+     "texto": "O texto fixa o salário mínimo de 2027 em R$ 1.743.",
+     "base": "2 fontes independentes (Brasil 247, Agência Brasil)"
+    },
+    {
+     "texto": "O relatório do senador Eduardo Braga (MDB-AM) prevê superávit primário de R$ 108,5 bilhões.",
+     "base": "3 fontes independentes (Valor, CartaCapital, Congresso em Foco)"
+    },
+    {
+     "texto": "São R$ 57,4 bilhões em emendas parlamentares, recorde, e outros R$ 11,3 bilhões que parlamentares podem indicar em negociação com o governo, total de até R$ 68,7 bilhões.",
+     "base": "Folha; Valor, Gazeta do Povo e CartaCapital citam o total de R$ 68,7 bilhões"
+    },
+    {
+     "texto": "O relator incorporou pedidos do governo para bancar promessas de campanha de Lula.",
+     "base": "2 fontes independentes (Valor, Metrópoles)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Congresso inflou as emendas e escapou de entregar sua parcela de sacrifício no ajuste fiscal.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "Lula terá de lutar para reduzir as emendas parlamentares.",
+     "quem": "Carlos Zarattini (PT-SP), ao SBT"
+    },
+    {
+     "texto": "O corte de 10% nas emendas previsto no ajuste fiscal ficará para a execução do Orçamento, no ano que vem.",
+     "quem": "Eduardo Braga, relator, segundo O Globo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Crescimento das emendas em relação a 2026",
+     "rotulo": "Contraditório",
+     "explicacao": "O Globo calculou alta de 37,6%; o SBT, de 12,6%. As bases de comparação não são informadas nos resumos.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    },
+    {
+     "alegacao": "O Orçamento tem R$ 68,7 bilhões em emendas",
+     "rotulo": "Falta contexto",
+     "explicacao": "Segundo a Folha, R$ 57,4 bilhões são emendas; os outros R$ 11,3 bilhões são verbas que parlamentares podem indicar em negociação com o governo.",
+     "onde_circula": "títulos da imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Orçamento incorpora o ajuste fiscal, prevê superávit e garante recursos para as promessas de campanha.",
+    "oposicao": "Críticos veem contradição entre o discurso de contenção de gastos e o recorde de emendas e reajustes."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Congresso aprova Orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/congresso-apresenta-orcamento-com-recorde-de-emendas-que-podem-chegar-a-quase-r-69-bilhoes.shtml",
+     "angulo": "Separa emendas de verbas negociadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas",
+     "url": "https://www.gazetadopovo.com.br/republica/comissao-do-congresso-aprova-orcamento-de-2027-com-r-687-bilhoes-em-emendas-e-adia-cortes/",
+     "angulo": "Recorde de emendas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Congresso aprova orçamento de R$ 7,5 trilhões para o primeiro ano do quarto mandato de Lula",
+     "url": "https://www.brasil247.com/poder/congresso-aprova-orcamento-de-r-75-trilhoes-para-o-primeiro-ano-do-quarto-mandato-de-lula/",
+     "angulo": "Saúde, educação e juros da dívida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Congresso infla emendas e escapa de ajuste fiscal",
+     "url": "https://www.estadao.com.br/politica/raquel-landim/congresso-infla-emendas-e-escapa-de-ajuste-fiscal/",
+     "angulo": "Congresso fora do ajuste.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Congresso aprova Orçamento 2027 com emendas recordes e promessas de Lula",
+     "url": "https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula",
+     "angulo": "Verba extra para promessas de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Em meio a contenção de gastos, comissão aprova quase R$ 69 bilhões em emendas parlamentares",
+     "url": "https://revistaoeste.com/politica/emendas-parlamentares-orcamento-2027/",
+     "angulo": "Contraste com a contenção de gastos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas",
+     "url": "https://www.cartacapital.com.br/politica/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas/",
+     "angulo": "Superávit previsto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Orçamento é aprovado com R$ 68,7 bi em emendas",
+     "url": "https://valor.globo.com/impresso/noticia/2026/12/18/orcamento-e-aprovado-com-r-687-bi-em-emendas.ghtml",
+     "angulo": "Desafio da dívida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Relator do Orçamento prevê R$ 68 bilhões em emendas em 2027, 37,6% maior que neste ano",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/relator-do-orcamento-preve-r-68-bilhoes-em-emendas-em-2027-376percent-maior-que-neste-ano.ghtml",
+     "angulo": "Corte de 10% fica para 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Lula terá de lutar para reduzir emendas parlamentares, diz Zarattini",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-tera-de-lutar-para-reduzir-emendas-parlamentares-diz-zarattini",
+     "angulo": "Avaliação do PT.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "CMO aprova Orçamento com previsão de R$ 68,7 bilhões em emendas",
+     "url": "https://www.congressoemfoco.com.br/noticia/132590/cmo-aprova-orcamento-com-previsao-de-r-68-7-bilhoes-em-emendas",
+     "angulo": "Aprovação na comissão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+     "angulo": "Despesas e salário mínimo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "bc-corta-pela-metade-projecao-do-pib-de-2027-para-0-7",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Banco Central corta pela metade a projeção de crescimento do PIB de 2027, para 0,7%",
+   "lide": "Se confirmado, será o pior resultado em sete anos. O Relatório de Política Monetária também prevê inflação acima do teto da meta por mais tempo, e a cúpula do BC defendeu manter a Selic em 13,75%.",
+   "fatos": [
+    {
+     "texto": "O BC reduziu a projeção de crescimento do PIB de 2027 de 1,4% para 0,7%, e a de 2026 de 1,8% para 1,7%.",
+     "base": "4 fontes independentes (g1, Estadão, CNN Brasil, Brasil 247)"
+    },
+    {
+     "texto": "O BC elevou para 100% a probabilidade de a inflação de 2026 ficar acima do teto da meta.",
+     "base": "2 fontes independentes (O Globo, Gazeta do Povo)"
+    },
+    {
+     "texto": "O BC projeta que a inflação em 12 meses supere 6% em fevereiro de 2027.",
+     "base": "2 fontes independentes (SBT, InfoMoney)"
+    },
+    {
+     "texto": "A diretoria do BC defendeu manter a Selic em 13,75% ao ano.",
+     "base": "2 fontes independentes (Folha, InfoMoney)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A maior parte do corte na projeção de 2027 reflete o menor carregamento estatístico herdado de 2026.",
+     "quem": "Banco Central, segundo o Valor"
+    },
+    {
+     "texto": "Subir juros não vai fazer Trump abrir o Estreito de Ormuz nem resolver o El Niño.",
+     "quem": "Gabriel Galípolo, presidente do BC, segundo a Folha"
+    },
+    {
+     "texto": "A pressão da sociedade dificulta o ajuste fiscal.",
+     "quem": "Gabriel Galípolo, segundo Revista Oeste e Diário do Poder"
+    },
+    {
+     "texto": "A entrada em vigor da CBS pode estar entre as causas da piora nas expectativas de inflação.",
+     "quem": "Banco Central, segundo O Globo"
+    },
+    {
+     "texto": "A economia mais fraca abre espaço para corte de juros.",
+     "quem": "O Globo, em análise"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "BC corta projeção de crescimento do PIB para 0,7% em 2027, pior resultado em 7 anos, e prevê mais inflação",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-corta-projecao-de-crescimento-do-pib-para-07percent-em-2027-pior-resultado-em-sete-anos-e-preve-mais-inflacao.ghtml",
+     "angulo": "Pior resultado em sete anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "BC vê disparada da inflação e menor crescimento da economia em 2027",
+     "url": "https://www.gazetadopovo.com.br/economia/bc-disparada-inflacao-menor-crescimento-economia-2027/",
+     "angulo": "Inflação e crescimento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Banco Central reduz projeção de crescimento do PIB para 0,7% em 2027 e prevê mais inflação",
+     "url": "https://www.brasil247.com/economia/banco-central-reduz-projecao-de-crescimento-do-pib-para-07-em-2027-e-preve-mais-inflacao/",
+     "angulo": "Atribui aos juros altos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Inflação tem 100% de chance de estourar a meta este ano e fica ao menos até meados de 2029 acima de 3%, diz BC",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/inflacao-tem-100percent-de-chance-de-estourar-a-meta-este-ano-e-fica-ao-menos-ate-meados-de-2029-acima-de-3percent-diz-bc.ghtml",
+     "angulo": "Inflação acima de 3% até 2029.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "BC corta previsão de crescimento do PIB de 2027 de 1,4% para 0,7%",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/17/banco-central-revisa-projecao-de-crescimento-do-pib-de-2026-de-18percent-para-17percent.ghtml",
+     "angulo": "Carregamento estatístico.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Galípolo: pressão da sociedade dificulta ajuste fiscal",
+     "url": "https://revistaoeste.com/economia/galipolo-pressao-da-sociedade-dificulta-ajuste-fiscal/",
+     "angulo": "Fala de Galípolo sobre o ajuste.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
+     "angulo": "Defesa da Selic parada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "BC corta pela metade a previsão de crescimento do PIB em 2027",
+     "url": "https://www.cartacapital.com.br/economia/bc-corta-pela-metade-a-previsao-de-crescimento-do-pib-em-2027/",
+     "angulo": "Corte na previsão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Banco Central prevê inflação acima do teto da meta até 2028",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/banco-central-inflacao-acima-teto-meta-2028",
+     "angulo": "Inflação acima de 6% em fevereiro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "BC corta de 1,4% para 0,7% estimativa de crescimento do PIB em 2027",
+     "url": "https://jovempan.com.br/economia/bc-corta-de-14-para-07-estimativa-de-crescimento-do-pib-em-2027/",
+     "angulo": "Corte na estimativa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "BC considera cenário de Selic mantida em 13,75% pelo menos até agosto de 2027",
+     "url": "https://www.infomoney.com.br/mercados/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/",
+     "angulo": "Cenário de juros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "BC corta pela metade projeção para o crescimento do PIB brasileiro em 2027",
+     "url": "https://www.estadao.com.br/economia/bc-corta-projecao-crescimento-pib-2027/",
+     "angulo": "Projeção do PIB.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "congresso-derruba-vetos-de-lula-e-libera-reajustes-a-servidores",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Congresso derruba vetos de Lula e libera reajustes a servidores do Judiciário, Senado, MPU e TCU",
+   "lide": "Em acordo com o governo, deputados e senadores restabeleceram aumentos salariais menos de uma semana depois de promulgar o ajuste fiscal. Também caíram vetos sobre porte de armas para policiais e repasse de emendas a municípios que não prestaram contas.",
+   "fatos": [
+    {
+     "texto": "Na última sessão conjunta do ano, o Congresso analisou 36 vetos: manteve 17 integralmente, rejeitou 7 por inteiro e derrubou trechos de outros 12; quatro foram adiados.",
+     "base": "Agência Senado"
+    },
+    {
+     "texto": "Os vetos derrubados restabelecem reajustes para servidores do Judiciário, do Ministério Público da União, do Senado e do TCU.",
+     "base": "4 fontes independentes (Folha, Estadão, Gazeta do Povo, DCM)"
+    },
+    {
+     "texto": "A derrubada dos vetos aos reajustes foi feita em acordo com o governo, e o Congresso manteve as restrições a pagamentos retroativos.",
+     "base": "3 fontes independentes (Estadão, Gazeta do Povo, CNN Brasil)"
+    },
+    {
+     "texto": "O Congresso derrubou o veto que impedia municípios que não prestaram contas de receber emendas parlamentares.",
+     "base": "2 fontes independentes (g1, Brasil de Fato)"
+    },
+    {
+     "texto": "Também caiu o veto a regras de porte de armas para policiais.",
+     "base": "2 fontes independentes (g1, Brasil 247)"
+    },
+    {
+     "texto": "O veto sobre o Auxílio Gás do Povo foi mantido.",
+     "base": "Agência Senado"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O impacto dos reajustes em 2027 é estimado em R$ 2,25 bilhões.",
+     "quem": "DCM"
+    },
+    {
+     "texto": "Os vetos derrubados podem pressionar ainda mais as contas públicas.",
+     "quem": "Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quantos vetos o Congresso derrubou",
+     "rotulo": "Contraditório",
+     "explicacao": "Os títulos variam entre 11, 13, 17, 18 e 19. Segundo a Agência Senado, foram 7 vetos rejeitados por inteiro e 12 derrubados em parte, 19 no total; a diferença vem de contar ou não as derrubadas parciais.",
+     "onde_circula": "títulos de g1, Brasil 247, Brasil de Fato, Poder360 e CNN Brasil",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml",
+     "angulo": "Reajustes logo após o ajuste fiscal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Congresso derruba vetos de Lula a reajustes de servidores após aprovar ajuste fiscal",
+     "url": "https://www.gazetadopovo.com.br/republica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-apos-aprovar-ajuste-fiscal/",
+     "angulo": "Acordo com o governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Com aval do governo, Congresso derruba vetos de Lula a reajustes de servidores",
+     "url": "https://www.diariodocentrodomundo.com.br/congresso-derruba-vetos-lula-reajustes-servidores/",
+     "angulo": "Impacto estimado em 2027.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Congresso derruba vetos a reajustes salariais de servidores uma semana após aprovar ajuste fiscal",
+     "url": "https://www.estadao.com.br/economia/congresso-derruba-vetos-a-reajustes-salariais-de-servidores-uma-semana-apos-aprovar-ajuste-fiscal/",
+     "angulo": "Contradição com o ajuste fiscal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Congresso derruba 13 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
+     "angulo": "Lista de vetos derrubados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Congresso derruba 11 vetos de Lula sobre reajuste no Judiciário e porte de armas",
+     "url": "https://www.brasil247.com/poder/congresso-derruba-11-vetos-de-lula-sobre-reajuste-no-judiciario-e-porte-de-armas/",
+     "angulo": "Reajuste e porte de armas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Congresso derruba 19 vetos; um deles retoma reajustes para o Judiciário",
+     "url": "https://www.cnnbrasil.com.br/politica/congresso-derruba-vetos-e-retoma-reajustes-para-o-judiciario-senado-e-tcu/",
+     "angulo": "Parcelas salariais até 2029.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Congresso derruba 17 vetos presidenciais e restabelece medidas, incluindo reajustes de servidores",
+     "url": "https://www.brasildefato.com.br/2026/12/17/congresso-derruba-17-vetos-presidenciais-e-restabelece-medidas-incluindo-reajustes-de-servidores/",
+     "angulo": "Vetos mantidos e derrubados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
+     "angulo": "Emendas sem prestação de contas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Congresso derruba 18 vetos de Lula total ou parcialmente",
+     "url": "https://www.poder360.com.br/poder-congresso/congresso-derruba-18-vetos-de-lula-total-ou-parcialmente/",
+     "angulo": "Temas dos vetos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Congresso derruba veto a lei que flexibiliza CLT para contratação de jovens",
+     "url": "https://www.infomoney.com.br/politica/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens/",
+     "angulo": "Contratação de jovens.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "agenciasenado",
+     "titulo": "Congresso mantém vetos sobre Auxílio Gás, saúde e turismo",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vetos-sobre-auxilio-gas-saude-e-turismo-sao-mantidos-pelo-congresso",
+     "angulo": "Balanço oficial da sessão.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "congresso-dos-eua-derruba-veto-de-trump-a-lei-dos-arquivos-epstein",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Congresso dos EUA derruba veto de Trump e lei dos arquivos de Epstein entra em vigor",
+   "lide": "A Câmara votou por 415 a 5 e o Senado por 98 a 1, com apoio maciço de republicanos; é a primeira derrubada de veto no segundo mandato de Trump. O Departamento de Justiça diz que vai contestar a lei nos tribunais.",
+   "fatos": [
+    {
+     "texto": "A Câmara dos Representantes derrubou o veto de Trump por 415 votos a 5.",
+     "base": "4 fontes independentes (Al Jazeera, Metrópoles, Jovem Pan, Revista Fórum)"
+    },
+    {
+     "texto": "O Senado também derrubou o veto, por 98 a 1, e a lei entrou em vigor.",
+     "base": "3 fontes independentes (Clarín, Bloomberg, Gazeta do Povo)"
+    },
+    {
+     "texto": "É a primeira derrubada de um veto presidencial no segundo mandato de Trump.",
+     "base": "2 fontes independentes (g1, Axios)"
+    },
+    {
+     "texto": "Trump disse que não tem 'nada a esconder' e que os parlamentares tiveram medo de apoiar o veto.",
+     "base": "3 fontes independentes (g1, Gazeta do Povo, BBC)"
+    },
+    {
+     "texto": "O procurador-geral Todd Blanche disse que o Departamento de Justiça vai contestar a lei na Justiça.",
+     "base": "3 fontes independentes (Axios, Bloomberg, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O resultado mostra a influência reduzida de Trump em Washington.",
+     "quem": "DW"
+    },
+    {
+     "texto": "O veto foi um ato de masoquismo político.",
+     "quem": "The Guardian, em análise"
+    },
+    {
+     "texto": "Mais de 2 milhões de arquivos sobre Epstein ainda não foram divulgados.",
+     "quem": "Análise citada pela Folha"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Trump pode vetar a lei 'uma e outra vez' se o Congresso derrubar o veto",
+     "rotulo": "Falso",
+     "explicacao": "Derrubado o veto por dois terços das duas Casas, a lei entra em vigor sem a assinatura do presidente; a AFP registrou que Trump não tem poder constitucional para vetá-la de novo.",
+     "onde_circula": "Truth Social, publicação de Trump",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-17",
+    "id": "trump-veta-lei-que-obrigaria-divulgar-mais-arquivos-do-caso-epstein",
+    "titulo": "Trump veta lei que obrigaria o governo a divulgar mais arquivos do caso Epstein"
+   },
+   "materias": [
+    {
+     "fonte": "bloomberg",
+     "titulo": "Congress Overrides Epstein Veto in Major GOP Rebuff to Trump",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/congress-overrides-epstein-veto-in-major-gop-rebuff-to-trump",
+     "angulo": "Derrota republicana a Trump (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Senado também derruba veto de Trump, e lei dos arquivos de Epstein entra em vigor",
+     "url": "https://www.gazetadopovo.com.br/mundo/senado-tambem-derruba-veto-de-trump-e-lei-dos-arquivos-de-epstein-entra-em-vigor/",
+     "angulo": "Lei entra em vigor.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Câmara dos EUA impõe derrota a Trump e derruba veto à divulgação sobre caso Epstein",
+     "url": "https://revistaforum.com.br/global/camara-eua-derruba-veto-trump-epstein/",
+     "angulo": "Derrota contundente.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "O tamanho da derrota de Trump: só 6 de 262 republicanos votaram por manter veto no caso Epstein",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/17/caso-epstein-mais-de-200-deputados-republicanos-votaram-para-derrubar-veto-trump.ghtml",
+     "angulo": "Republicanos contra o veto.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "House Democrat Summer Lee Declares ‘Trump Is a Pedophile’ After Veto of Epstein Bill",
+     "url": "https://www.breitbart.com/politics/2026/12/17/democrat-rep-summer-lee-targets-trump-in-call-for-release-of-more-epstein-files-accountability-and-justice-are-coming/",
+     "angulo": "Foca em ataque de deputada democrata a Trump (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "axios",
+     "titulo": "DOJ will sue if Congress overrides Epstein file veto, AG Blanche says",
+     "url": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-todd-blanche",
+     "angulo": "Contestação judicial (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Trump’s Epstein veto was political masochism – and Republicans are no longer joining",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+     "angulo": "Análise do veto (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "El Congreso de EE.UU. anuló el veto de Donald Trump a la ley que obligaba a publicar nuevos archivos sobre Epstein",
+     "url": "https://www.clarin.com/mundo/congreso-eeuu-anulo-veto-donald-trump-ley-obligaba-publicar-nuevos-archivos-epstein_0_18tNGvUvzi.html",
+     "angulo": "Placar nas duas Casas (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Trump minimiza derrota no Congresso sobre caso Epstein e diz que republicanos tiveram medo de apoiar veto: 'Não tenho nada a esconder'",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/17/trump-minimiza-derrota-no-congresso-sobre-caso-epstein-e-diz-que-republicanos-tiveram-medo-de-apoiar-veto-nao-tenho-nada-a-esconder.ghtml",
+     "angulo": "Reação de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Trump claims will veto Epstein bill 'again and again'",
+     "url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+     "angulo": "Promessa sem base constitucional (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "dw",
+     "titulo": "US Congress overrides Trump's veto of Epstein files bill",
+     "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-xml-mrss",
+     "angulo": "Influência reduzida (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Análise: Veto de Trump no caso Epstein mostra modo “destruição total”",
+     "url": "https://www.cnnbrasil.com.br/internacional/analise-veto-de-trump-no-caso-epstein-mostra-modo-destruicao-total/",
+     "angulo": "Modo 'destruição total'.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "moraes-reduz-penas-de-37-condenados-do-8-de-janeiro-pela-dosimetria",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Moraes reduz penas de 37 condenados do 8 de Janeiro com base na Lei da Dosimetria",
+   "lide": "O ministro começou a recalcular as penas dois dias depois de o STF validar a lei, priorizando réus presos e condenações menores, e adotou a redução mínima prevista. A defesa de Bolsonaro pediu que a pena dele caia de 27 anos e 3 meses para 22 anos e 1 mês.",
+   "fatos": [
+    {
+     "texto": "Alexandre de Moraes determinou na quinta-feira (17) a redução das penas de 37 condenados pelos atos de 8 de janeiro de 2023, aplicando a Lei da Dosimetria.",
+     "base": "4 fontes independentes (g1, CNN Brasil, Revista Fórum, Band)"
+    },
+    {
+     "texto": "Moraes priorizou réus presos e condenados a penas menores.",
+     "base": "3 fontes independentes (Folha, Jovem Pan, CNN Brasil)"
+    },
+    {
+     "texto": "Nas 37 decisões, o ministro adotou os parâmetros menos benéficos aos condenados previstos na lei.",
+     "base": "2 fontes independentes (Metrópoles, Gazeta do Povo)"
+    },
+    {
+     "texto": "A defesa de Jair Bolsonaro pediu a redução da pena de 27 anos e 3 meses para 22 anos, 1 mês e 10 dias, e a antecipação do regime semiaberto.",
+     "base": "4 fontes independentes (Folha, Estadão, O Antagonista, Revista Fórum)"
+    },
+    {
+     "texto": "As defesas de Walter Braga Netto e Anderson Torres também pediram redução das penas.",
+     "base": "3 fontes independentes (g1, IstoÉ, Estadão)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A pena de Bolsonaro deve ser analisada por último.",
+     "quem": "Folha e Brasil 247"
+    },
+    {
+     "texto": "Bolsonaro pediu redução de 5 anos, mas Moraes pode conceder menos de 3.",
+     "quem": "Gazeta do Povo"
+    },
+    {
+     "texto": "Sem trabalhar e estudar, Bolsonaro pode ficar até um ano a mais no regime fechado.",
+     "quem": "Folhapress, republicada pelo ICL"
+    },
+    {
+     "texto": "549 réus da trama golpista podem ser beneficiados.",
+     "quem": "Associação dos Familiares, segundo a Veja"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-16",
+    "id": "stf-valida-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro",
+    "titulo": "STF valida Lei da Dosimetria, que pode reduzir penas de Bolsonaro e condenados do 8 de Janeiro"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Após aval à Lei da Dosimetria, Moraes revisa pena de 37 condenados pelo 8 de janeiro",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/17/apos-aval-a-lei-da-dosimetria-moraes-revisa-pena-de-37-condenados-pelo-8-de-janeiro.ghtml",
+     "angulo": "Revisão de 37 penas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Moraes começa a aplicar lei da dosimetria, mas adota menor redução possível",
+     "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-comeca-a-aplicar-a-lei-da-dosimetria-mas-adota-menor-reducao-possivel/",
+     "angulo": "Critério mínimo de redução.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Dosimetria: Moraes reduz as penas de 37 condenados por tentativa de golpe",
+     "url": "https://revistaforum.com.br/politica/dosimetria-moraes-reduz-penas-condenados-golpe/",
+     "angulo": "Início prático da revisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Moraes adota redução mínima de pena ao beneficiar 37 condenados do 8/1",
+     "url": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-adota-reducao-minima-de-pena-ao-beneficiar-37-condenados-do-8-1",
+     "angulo": "Levantamento das 37 decisões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Moraes prioriza penas menores ao aplicar Lei da Dosimetria e deve analisar a de Bolsonaro por último",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-prioriza-penas-menores-ao-aplicar-lei-da-dosimetria-e-deve-analisar-a-de-bolsonaro-por-ultimo.shtml",
+     "angulo": "Bolsonaro deve ficar por último.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Bolsonaro pede ao STF redução de pena para 22 anos após validação da Lei da Dosimetria",
+     "url": "https://www.brasildefato.com.br/2026/12/17/bolsonaro-pede-ao-stf-reducao-de-pena-para-22-anos-apos-validacao-da-lei-da-dosimetria/",
+     "angulo": "Pedido da defesa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Nos EUA, Flávio Bolsonaro está entre os advogados que assinam pedido para reduzir pena do pai",
+     "url": "https://jovempan.com.br/colunistas/bruno-pinheiro/nos-eua-flavio-bolsonaro-esta-entre-os-advogados-que-assinam-pedido-para-reduzir-pena-do-pai/",
+     "angulo": "Flávio assina o pedido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Lei da Dosimetria: três condenados pela trama golpista já pediram recálculo da pena",
+     "url": "https://www.estadao.com.br/politica/lei-da-dosimetria-tres-condenados-pela-trama-golpista-ja-pediram-recalculo-da-pena-nprp/",
+     "angulo": "Pedidos do núcleo crucial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Moraes reduz pena de réu do 8/1 que furtou bola autografada por Neymar",
+     "url": "https://www.congressoemfoco.com.br/noticia/132603/moraes-reduz-pena-de-reu-do-8-1-que-furtou-bola-autografada-por-neymar",
+     "angulo": "Exemplo de redução.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Moraes reduz penas de 37 condenados pelo 8/1 após STF validar Dosimetria",
+     "url": "https://www.cnnbrasil.com.br/politica/moraes-reduz-penas-de-37-condenados-pelo-8-1-apos-stf-validar-dosimetria/",
+     "angulo": "Prioridades da revisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Bolsonaro pede redução de 5 anos na pena, mas Moraes pode conceder menos de 3; entenda",
+     "url": "https://www.gazetadopovo.com.br/republica/bolsonaro-pede-reducao-de-5-anos-na-pena-mas-moraes-pode-conceder-menos-de-3-entenda/",
+     "angulo": "Projeção para Bolsonaro.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Com base na Lei da Dosimetria, Alexandre de Moraes reduz pena de condenado do 8 de Janeiro",
+     "url": "https://veja.abril.com.br/politica/com-base-na-lei-da-dosimetria-alexandre-de-moraes-reduz-pena-de-condenado-do-8-de-janeiro/",
+     "angulo": "Potenciais beneficiados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "chuvas-deixam-2-1-mil-desalojados-em-sp-e-uma-morta-no-rj",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Chuvas deixam mais de 2,1 mil desalojados em São Paulo e uma morta no Rio",
+   "lide": "O temporal fez o Rio Tietê transbordar e deixou bairros da zona leste da capital paulista debaixo d'água; no Rio, 21 municípios seguem em alerta. O prefeito Ricardo Nunes atribuiu o caos ao El Niño.",
+   "fatos": [
+    {
+     "texto": "As chuvas deixaram mais de 2,1 mil pessoas desalojadas e mais de 80 desabrigadas no estado de São Paulo.",
+     "base": "4 fontes independentes (Brasil 247, Jovem Pan, CartaCapital, ICL)"
+    },
+    {
+     "texto": "A capital paulista registrou 123 milímetros de chuva em 72 horas, volume esperado para 20 dias de dezembro, e o Tietê transbordou.",
+     "base": "g1; Folha e Revista Fórum registram o transbordamento do Tietê"
+    },
+    {
+     "texto": "O Jardim Pantanal, na zona leste de São Paulo, seguia alagado na manhã de quinta-feira (17).",
+     "base": "3 fontes independentes (g1, Folha, Jovem Pan)"
+    },
+    {
+     "texto": "No estado do Rio, uma mulher morreu no desabamento de uma casa em Barra do Piraí, e 21 municípios seguem sob alto risco hidrológico.",
+     "base": "4 fontes independentes (O Globo, CNN Brasil, SBT, IstoÉ)"
+    },
+    {
+     "texto": "Enquanto a cidade alagava, a Câmara Municipal de São Paulo aprovou a volta do uso obrigatório de gravata no plenário.",
+     "base": "4 fontes independentes (g1, CNN Brasil, Brasil de Fato, Terra)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O caos foi provocado pelo El Niño, e a prefeitura dobrou os investimentos em drenagem.",
+     "quem": "Ricardo Nunes, prefeito de São Paulo, segundo a Jovem Pan"
+    },
+    {
+     "texto": "O volume anual de chuvas aumentou, e a prefeitura precisa agir.",
+     "quem": "Analista ouvido pela CNN Brasil"
+    },
+    {
+     "texto": "O El Niño dividiu o país entre chuva recorde em 971 cidades e seca extrema em 145.",
+     "quem": "Levantamento do Cemaden, segundo o DCM"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Jardim Pantanal amanhece debaixo d'água em SP após temporal que fez Rio Tietê transbordar; acompanhe",
+     "url": "https://g1.globo.com/sp/sao-paulo/ao-vivo/chuva-sp-quinta-feira-17-de-dezembro.ghtml",
+     "angulo": "Volume de chuva e Tietê.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Nunes atribui caos em SP ao El Niño e diz que dobrou investimentos em drenagem",
+     "url": "https://jovempan.com.br/brasil/nunes-atribui-caos-em-sp-ao-el-nino-e-diz-que-dobrou-investimentos-em-drenagem/",
+     "angulo": "Versão da prefeitura.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Chuvas deixam mais de 2,1 mil pessoas desalojadas e 80 desabrigadas em São Paulo",
+     "url": "https://www.brasil247.com/sudeste/chuvas-deixam-mais-de-21-mil-pessoas-desalojadas-e-80-desabrigadas-em-sao-paulo/",
+     "angulo": "Balanço no estado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Jardim Pantanal, na zona leste de SP, segue alagado; moradora se refugia em igreja após ter casa atingida",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/ruas-do-jardim-pantanal-na-zona-leste-de-sp-seguem-alagadas-nesta-quinta-17.shtml",
+     "angulo": "Falta de assistência a moradores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Chuva causa uma morte em Barra do Piraí e deixa 21 municípios em alerta",
+     "url": "https://oglobo.globo.com/rio/noticia/2026/12/17/chuva-causa-uma-morte-em-barra-do-pirai-e-deixa-21-municipios-em-alerta.ghtml",
+     "angulo": "Morte no RJ e alertas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "São Paulo alagada; e Pavanato defende uso de gravata no plenário da Câmara",
+     "url": "https://revistaforum.com.br/politica/sao-paulo-alagada-e-pavanato-defende-uso-de-gravata-no-plenario-da-camara/",
+     "angulo": "Crítica aos vereadores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Chuvas intensas em SP: entenda o que provocou os temporais",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuvas-intensas-em-sp-entenda-o-que-provocou-os-temporais/",
+     "angulo": "Causas dos temporais.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "SP ainda tem ruas alagadas e moradores ilhados após chuva que travou a cidade",
+     "url": "https://jovempan.com.br/brasil/sp-ainda-tem-ruas-alagadas-e-moradores-ilhados-apos-chuva-que-travou-a-cidade/",
+     "angulo": "Moradores ilhados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
+     "url": "https://www.cartacapital.com.br/sociedade/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas/",
+     "angulo": "Desabrigados em abrigos públicos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "RJ: mulher morre após desabamento; segue alerta de novos temporais",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/rj-mulher-morre-apos-desabamento-segue-alerta-de-novos-temporais",
+     "angulo": "Alerta de novos temporais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Chuva recorde ou seca histórica: El Niño divide 971 cidades do Brasil",
+     "url": "https://www.diariodocentrodomundo.com.br/chuva-recorde-ou-seca-historica-el-nino-divide-971-cidades-do-brasil/",
+     "angulo": "Dados do Cemaden.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Câmara de SP aprova volta da gravata obrigatória em dia de caos na cidade",
+     "url": "https://www.cnnbrasil.com.br/politica/camara-de-sp-aprova-volta-da-gravata-obrigatoria-em-dia-de-caos-na-cidade/",
+     "angulo": "Sessão em dia de caos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "lula-escolhe-elias-rosa-para-a-defesa-e-mantem-padilha-na-saude",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Lula escolhe Márcio Elias Rosa, aliado de Alckmin, para a Defesa e mantém Padilha na Saúde",
+   "lide": "O atual ministro do Desenvolvimento substituirá José Múcio a partir de janeiro, no início do quarto mandato. Lula disse que a nova equipe ministerial está '99% decidida'.",
+   "fatos": [
+    {
+     "texto": "Lula confirmou na quinta-feira (17) que Márcio Elias Rosa, hoje ministro do Desenvolvimento, Indústria, Comércio e Serviços, assumirá o Ministério da Defesa em janeiro de 2027, no lugar de José Múcio.",
+     "base": "4 fontes independentes (Folha, Gazeta do Povo, Valor, Brasil de Fato)"
+    },
+    {
+     "texto": "Elias Rosa é aliado do vice-presidente Geraldo Alckmin e ex-procurador-geral de Justiça de São Paulo.",
+     "base": "3 fontes independentes (Folha, Jovem Pan, O Globo)"
+    },
+    {
+     "texto": "Lula confirmou a permanência de Alexandre Padilha no Ministério da Saúde e disse que a equipe ministerial está '99% decidida'.",
+     "base": "3 fontes independentes (Folha, Congresso em Foco, Gazeta do Povo) e Agência Brasil"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A escolha foi bem recebida pelas Forças Armadas.",
+     "quem": "g1"
+    },
+    {
+     "texto": "A indicação fortalece a agenda de segurança pública do governo.",
+     "quem": "Cientista político ouvido pelo Brasil de Fato"
+    },
+    {
+     "texto": "Elias Rosa é visto como defensor da indústria nacional de defesa.",
+     "quem": "Jota e Brasil 247"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-13",
+    "id": "lula-adia-anuncio-de-ministros-e-promete-projeto-contra-supersalarios",
+    "titulo": "Lula adia anúncio de ministros para depois do G20 e promete projeto contra supersalários"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-marcio-elias-rosa-aliado-de-alckmin-como-ministro-da-defesa.shtml",
+     "angulo": "Múcio quer deixar o governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Lula troca Múcio por Elias Rosa para comandar Defesa no quarto mandato",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-troca-mucio-elias-rosa-comandar-defesa-quarto-mandato/",
+     "angulo": "Troca na Defesa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Lula confirma Márcio Elias Rosa para o Ministério da Defesa a partir de 2027",
+     "url": "https://www.brasildefato.com.br/2026/12/17/lula-confirma-marcio-elias-rosa-para-o-ministerio-da-defesa-a-partir-de-2027/",
+     "angulo": "Anúncio oficial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Quem é Márcio Elias Rosa, escolhido por Lula para o Ministério da Defesa",
+     "url": "https://jovempan.com.br/politica/quem-e-marcio-elias-rosa-escolhido-por-lula-para-o-ministerio-da-defesa/",
+     "angulo": "Perfil do novo ministro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Novo ministro da Defesa é celebrado pelas Forças Armadas",
+     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml",
+     "angulo": "Reação das Forças Armadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Governo Lula 4 aposta em Márcio Elias Rosa para fortalecer a indústria nacional de defesa",
+     "url": "https://www.brasil247.com/poder/governo-lula-4-aposta-em-marcio-elias-rosa-para-fortalecer-a-industria-nacional-de-defesa/",
+     "angulo": "Indústria de defesa.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Quem é Márcio Elias Rosa, aliado de Alckmin que assumirá o Ministério da Defesa no governo Lula",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-aliado-de-alckmin-que-assumira-o-ministerio-da-defesa-no-governo-lula.ghtml",
+     "angulo": "Carreira longe dos quartéis.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Lula anuncia permanência de Padilha na Saúde e diz que equipe está 99% decidida",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-equipe-esta-99-decidida.shtml",
+     "angulo": "Equipe 99% decidida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Lula confirma que Padilha continuará à frente do Ministério da Saúde",
+     "url": "https://www.congressoemfoco.com.br/noticia/132572/lula-confirma-que-padilha-continuara-a-frente-do-ministerio-da-saude",
+     "angulo": "Padilha fica na Saúde.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Lula convida braço-direito de Geraldo Alckmin para comandar Ministério da Defesa",
+     "url": "https://veja.abril.com.br/brasil/lula-convida-braco-direito-de-geraldo-alckmin-para-comandar-ministerio-da-defesa/",
+     "angulo": "Ligação com Alckmin.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Governo anuncia Elias Rosa para Defesa no quarto mandato de Lula",
+     "url": "https://operamundi.uol.com.br/brasil/governo-anuncia-marcio-fernando-elias-rosa-para-defesa-no-quarto-mandato-de-lula/",
+     "angulo": "Anúncio oficial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude",
+     "angulo": "Fala de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "senado-das-filipinas-destitui-a-vice-presidente-sara-duterte",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Senado das Filipinas destitui a vice-presidente Sara Duterte e a torna inelegível",
+   "lide": "Condenada por patrimônio de origem não explicada, a filha do ex-presidente Rodrigo Duterte perde o cargo e não poderá disputar a eleição presidencial de 2028, na qual era favorita. Ela disse que aceita o veredicto.",
+   "fatos": [
+    {
+     "texto": "O Senado filipino, atuando como tribunal de impeachment, condenou na quinta-feira (17) a vice-presidente Sara Duterte por acumular patrimônio de origem não explicada.",
+     "base": "4 fontes independentes (NPR, AFP, Folha, The Washington Post)"
+    },
+    {
+     "texto": "A condenação a remove do cargo e a proíbe de ocupar cargos públicos, o que a impede de disputar a Presidência em 2028.",
+     "base": "4 fontes independentes (g1, CNN Brasil, BBC, The Guardian)"
+    },
+    {
+     "texto": "Sara Duterte disse que aceita o veredicto.",
+     "base": "2 fontes independentes (BBC, Bloomberg)"
+    },
+    {
+     "texto": "O presidente Ferdinand Marcos Jr. pediu calma e respeito à decisão do Senado.",
+     "base": "Bloomberg; The Guardian registra o envio de milhares de policiais de choque para a votação"
+    },
+    {
+     "texto": "Ela é filha do ex-presidente Rodrigo Duterte, réu no Tribunal Penal Internacional por crimes contra a humanidade.",
+     "base": "2 fontes independentes (CartaCapital, O Globo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A destituição da ex-aliada que virou inimiga de Marcos redesenha a eleição de 2028.",
+     "quem": "Le Monde"
+    },
+    {
+     "texto": "O processo começou com ameaças públicas de Duterte de mandar matar o presidente Marcos.",
+     "quem": "Breitbart"
+    },
+    {
+     "texto": "A condenação aprofunda a rivalidade entre as duas dinastias políticas mais poderosas do país.",
+     "quem": "The New York Times e Bloomberg"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Placar da votação no Senado",
+     "rotulo": "Contraditório",
+     "explicacao": "A Al Jazeera informou em um texto 15 votos de 20 senadores e, em outro, 14 de 20 presentes.",
+     "onde_circula": "Al Jazeera",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "npr",
+     "titulo": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "angulo": "Condenação por patrimônio não explicado (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Senado das Filipinas destitui a vice-presidente Sara Duterte",
+     "url": "https://www.cartacapital.com.br/mundo/senado-das-filipinas-destitui-a-vice-presidente-sara-duterte/",
+     "angulo": "Pai julgado em Haia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Philippine VP Sara Duterte Impeached and Banned from Politics After Death Threats to President",
+     "url": "https://www.breitbart.com/asia/2026/12/17/philippine-vp-sara-duterte-impeached-and-banned-from-politics-after-death-threats-to-president/",
+     "angulo": "Liga o caso às ameaças a Marcos (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/17/filipinas-aprova-impeachment-da-vice-presidente-sara-duterte.ghtml",
+     "angulo": "Inabilitação permanente.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+     "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+     "angulo": "Fim da candidatura de 2028 (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Duterte aceita o veredicto (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Philippine Senate Votes to Oust Vice President Duterte, Bar Her From Politics",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/duterte-poised-to-be-ousted-as-philippine-vice-president-barred-from-politics",
+     "angulo": "Apelo de Marcos por calma (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/senado-das-filipinas-aprova-impeachment-da-vice-presidente-sara-duterte.shtml",
+     "angulo": "Golpe para a herdeira de uma dinastia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Le sénat philippin destitue et rend inéligible la vice-présidente Sara Duterte",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html",
+     "angulo": "Efeito na eleição de 2028 (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Vice-presidente das Filipinas sofre impeachment em meio a racha entre famílias de ex-ditador e preso pelo TPI",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/17/vice-presidente-das-filipinas-sofre-impeachment-em-meio-a-racha-entre-familias-de-ex-ditador-e-preso-pelo-tpi.ghtml",
+     "angulo": "Racha entre famílias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Philippine Senate votes to impeach Vice President Sara Duterte",
+     "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+     "angulo": "Placar (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "El Senado de Filipinas destituye a Sara Duterte como vicepresidenta y no se podrá presentar a las elecciones de 2028",
+     "url": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
+     "angulo": "Favorita para suceder Marcos (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-17"
+    }
+   ]
+  }
+ ]
+}

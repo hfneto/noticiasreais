@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-17T08:58:07+00:00",
+ "atualizado_em": "2026-12-18T08:56:57+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-18",
+   "arquivo": "data/edicoes/2026-12-18.json",
+   "historias": 9,
+   "gerado_em": "2026-12-18T05:56:56-03:00",
+   "manchete": "TSE forma maioria para barrar Dallagnol, mas ele é diplomado e Fux derruba nova suspensão"
+  },
   {
    "data": "2026-12-17",
    "arquivo": "data/edicoes/2026-12-17.json",
