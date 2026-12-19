@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-18T08:56:57+00:00",
+ "atualizado_em": "2026-12-19T09:00:43+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-19",
+   "arquivo": "data/edicoes/2026-12-19.json",
+   "historias": 9,
+   "gerado_em": "2026-12-19T06:00:43-03:00",
+   "manchete": "Fux homologa acordo entre União e DF para salvar o BRB com empréstimo de R$ 3 bilhões da Caixa"
+  },
   {
    "data": "2026-12-18",
    "arquivo": "data/edicoes/2026-12-18.json",

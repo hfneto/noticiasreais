@@ -1,0 +1,1445 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-19",
+ "gerado_em": "2026-12-19T06:00:43-03:00",
+ "historias": [
+  {
+   "id": "fux-homologa-acordo-para-salvar-o-brb-com-r-3-bi-da-caixa",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Fux homologa acordo entre União e DF para salvar o BRB com empréstimo de R$ 3 bilhões da Caixa",
+   "lide": "O banco público do DF, que tem rombo bilionário após operações com o Banco Master, recebe linha de liquidez de dez anos e transfere passivos para uma nova estatal. A União não assume dívidas do banco.",
+   "fatos": [
+    {
+     "texto": "O ministro Luiz Fux, do STF, homologou na sexta-feira (18) o acordo entre a União e o governo do Distrito Federal para socorrer o BRB.",
+     "base": "4 fontes independentes (Folha, Gazeta do Povo, CartaCapital, Congresso em Foco)"
+    },
+    {
+     "texto": "O acordo prevê empréstimo de R$ 3 bilhões da Caixa ao BRB, com prazo de dez anos.",
+     "base": "3 fontes independentes (Folha, Exame, CartaCapital)"
+    },
+    {
+     "texto": "A linha de liquidez será remunerada a 100% da taxa média do CDI.",
+     "base": "Exame"
+    },
+    {
+     "texto": "O DF terá de criar uma empresa pública para absorver ativos ligados ao Banco Master e passivos de depósitos judiciais, estimados em R$ 24 bilhões.",
+     "base": "4 fontes independentes (Jota, Metrópoles, DCM, CNN Brasil)"
+    },
+    {
+     "texto": "A PGR disse ao STF que não se opõe ao acordo.",
+     "base": "3 fontes independentes (Metrópoles, Jovem Pan, Brasil 247)"
+    },
+    {
+     "texto": "O acordo não prevê que a União assuma dívidas do banco nem a federalização do BRB.",
+     "base": "2 fontes independentes (CartaCapital, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A empresa e o fundo previstos no acordo precisam de lei distrital.",
+     "quem": "Câmara Legislativa do DF, segundo o Metrópoles"
+    },
+    {
+     "texto": "Há dificuldades no acordo, e é preciso mais prazo para analisá-lo.",
+     "quem": "Tribunal de Justiça da Bahia, segundo o Valor"
+    },
+    {
+     "texto": "O rombo ocorreu na gestão do bolsonarista Ibaneis Rocha.",
+     "quem": "Revista Fórum"
+    },
+    {
+     "texto": "Vorcaro diz ser credor do BRB e pede para participar da conciliação.",
+     "quem": "Defesa de Daniel Vorcaro, segundo O Globo e Brasil 247"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Fux valida acordo entre DF e governo federal para salvar BRB",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/fux-valida-acordo-entre-df-e-governo-federal-para-salvar-brb.shtml",
+     "angulo": "Homologação no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Fux homologa acordo para socorrer BRB que prevê linha de crédito de R$ 3 bilhões",
+     "url": "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/",
+     "angulo": "Reestruturação e nova estatal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Governo Lula socorre BRB com R$ 3 bilhões após rombo bilionário na gestão do bolsonarista Ibaneis",
+     "url": "https://revistaforum.com.br/revista-forum/governo-federal-brb/",
+     "angulo": "Atribui o rombo à gestão Ibaneis.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Acordo entre União e BRB prevê empréstimo de R$ 3 bilhões da Caixa",
+     "url": "https://exame.com/brasil/fux-homologa-acordo-para-salvar-brb-e-manter-banco-sob-controle-do-df/",
+     "angulo": "Custo e prazo do empréstimo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "STF: Fux homologa acordo de Celina com a União para socorrer o BRB",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/distrito-federal/e01-distrito-federal/stf-fux-homologa-acordo-de-celina-com-uniao-para-reorganizar-o-brb",
+     "angulo": "Destaca o governo distrital.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Fux homologa acordo entre União e BRB e prevê empresa pública do DF para passivos ‘problemáticos’",
+     "url": "https://www.jota.info/stf/do-supremo/fux-homologa-acordo-entre-uniao-e-brb-e-preve-empresa-publica-do-df-para-passivos-problematicos",
+     "angulo": "Passivos de depósitos judiciais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Fux homologa acordo que prevê empréstimo de R$ 3 bilhões da Caixa para socorrer o BRB",
+     "url": "https://www.cartacapital.com.br/economia/fux-homologa-acordo-que-preve-emprestimo-de-r-3-bilhoes-da-caixa-para-socorrer-o-brb/",
+     "angulo": "União não assume dívidas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Empresa e fundo previstos em acordo do BRB precisam de lei, diz CLDF",
+     "url": "https://www.metropoles.com/colunas/grande-angular/empresa-e-fundo-previstos-em-acordo-do-brb-precisam-de-lei-diz-cldf",
+     "angulo": "Exigência de lei distrital.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Fux homologa acordo para tentar salvar BRB com empréstimo de R$ 3 bilhões da Caixa",
+     "url": "https://www.diariodocentrodomundo.com.br/fux-homologa-acordo-para-tentar-salvar-brb-com-emprestimo-de-r-3-bilhoes-da-caixa/",
+     "angulo": "Nova empresa pública.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "PGR diz ao STF que não se opõe a acordo entre União e DF para socorrer o BRB",
+     "url": "https://jovempan.com.br/politica/pgr-diz-ao-stf-que-nao-se-opoe-a-acordo-entre-uniao-e-df-para-socorrer-o-brb/",
+     "angulo": "Posição da PGR.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "TJ da Bahia vê dificuldades em acordo sobre BRB e pede ao STF mais prazo para analisar caso",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/18/tj-da-bahia-ve-dificuldades-em-acordo-sobre-brb-e-pede-ao-stf-mais-prazo-para-analisar-caso.ghtml",
+     "angulo": "Ressalvas de tribunais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Após desfalque do Master no BRB, Vorcaro diz ser credor do banco estatal e pede para participar de conciliação",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/18/apos-desfalque-do-master-no-brb-vorcaro-diz-ser-credor-do-banco-estatal-e-pede-para-participar-de-conciliacao.ghtml",
+     "angulo": "Pedido de Vorcaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "mendonca-bloqueia-bens-de-ibaneis-e-rueda-e-pf-prende-leo-valverde",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Mendonça bloqueia bens de Ibaneis e Rueda, e PF prende suposto operador do ex-governador",
+   "lide": "O relator do caso Master no STF mandou bloquear contas, aplicações e bens do ex-governador do DF e do presidente do União Brasil, suspeitos de intermediar a venda de títulos do Master ao BRB. O empresário Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro, se entregou à PF.",
+   "fatos": [
+    {
+     "texto": "O ministro André Mendonça determinou o bloqueio de contas bancárias, aplicações financeiras e bens de Ibaneis Rocha (MDB) e de Antônio Rueda, presidente do União Brasil e deputado federal eleito.",
+     "base": "4 fontes independentes (Folha, Estadão, Gazeta do Povo, Revista Oeste) e Agência Brasil"
+    },
+    {
+     "texto": "A PF apura se Rueda recebeu R$ 15,4 milhões, por meio de um escritório, por intermediar encontro entre Vorcaro e a cúpula do BRB.",
+     "base": "2 fontes independentes (Gazeta do Povo, Band)"
+    },
+    {
+     "texto": "O empresário Leonardo Valverde, apontado pela PF como elo entre Ibaneis e Vorcaro, se entregou e foi preso na noite de quinta-feira (17), em Brasília.",
+     "base": "4 fontes independentes (Folha, Gazeta do Povo, DCM, InfoMoney) e Agência Brasil"
+    },
+    {
+     "texto": "Segundo a PF, Valverde deixou o Brasil em maio rumo aos EUA e adiou a volta seis vezes.",
+     "base": "2 fontes independentes (Folha, Metrópoles)"
+    },
+    {
+     "texto": "Os bloqueios contra investigados da Operação Compliance Zero chegam a quase R$ 1 bilhão.",
+     "base": "3 fontes independentes (Brasil 247, DCM, A Tarde)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A prisão de Ibaneis é iminente.",
+     "quem": "Brasil 247"
+    },
+    {
+     "texto": "Valverde teria recebido R$ 80 milhões de propina de Vorcaro.",
+     "quem": "Revista Fórum, citando a investigação"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Data da decisão de bloqueio",
+     "rotulo": "Contraditório",
+     "explicacao": "O SBT diz que Mendonça decidiu em 15 de dezembro; o Valor diz que a decisão é desta sexta-feira (18). A diferença pode ser entre a data da decisão e a da divulgação.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-16",
+    "id": "pf-faz-buscas-contra-ibaneis-rocha-em-nova-fase-do-caso-master",
+    "titulo": "PF faz buscas contra Ibaneis Rocha em nova fase do caso Master; ex-governador fica proibido de deixar o país"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Mendonça bloqueia bens de Ibaneis e Rueda em primeiro ato após reassumir relatoria do caso Master",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/mendonca-bloqueia-bens-de-ibaneis-e-rueda-em-primeiro-ato-apos-reassumir-relatoria-do-caso-master/",
+     "angulo": "Primeiro ato após reassumir a relatoria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Mendonça bloqueia bens de Ibaneis e presidente do União Brasil por suspeita de ligação com Master",
+     "url": "https://www.gazetadopovo.com.br/republica/mendonca-bloqueia-bens-ibaneis-rueda-suspeita-ligacao-master/",
+     "angulo": "Suspeita sobre Rueda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "André Mendonça determina bloqueio de bens de Ibaneis Rocha e Antônio Rueda",
+     "url": "https://revistaforum.com.br/politica/andre-mendonca-determina-bloqueio-de-bens-de-ibaneis-rocha-e-antonio-rueda/",
+     "angulo": "Passaportes de Ibaneis apreendidos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "STF determina bloqueio de bens de Ibaneis e Rueda no caso Master",
+     "url": "https://revistaoeste.com/politica/stf-determina-bloqueio-de-bens-de-ibaneis-e-rueda-no-caso-master/",
+     "angulo": "Contas e aplicações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Empresário preso sob suspeita de ser operador de Ibaneis adiou volta ao Brasil seis vezes, diz PF",
+     "url": "https://c-level.folha.uol.com.br/financas/2026/12/pf-diz-que-empresario-suspeito-de-ser-operador-de-ibaneis-saiu-do-brasil-em-maio-e-nunca-mais-voltou.shtml",
+     "angulo": "Viagens de Valverde.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Valverde preso: agora só falta encarcerar Ibaneis Rocha",
+     "url": "https://www.brasil247.com/blog/valverde-preso-agora-so-falta-encarcerar-ibaneis-rocha/",
+     "angulo": "Cobra a prisão de Ibaneis.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "band",
+     "titulo": "STF bloqueia bens de Ibaneis e Rueda em caso Banco Master-BRB",
+     "url": "https://www.band.com.br/politica/stf-bloqueia-bens-de-ibaneis-e-rueda-em-caso-banco-master-brb",
+     "angulo": "R$ 15,4 milhões ao escritório.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Elo entre Ibaneis Rocha e Vorcaro se entrega à Justiça",
+     "url": "https://www.diariodocentrodomundo.com.br/leonardo-valverde-preso-investigacao-banco-master/",
+     "angulo": "Valverde se entrega.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Mendonça determina bloqueio de bens de Ibaneis e Rueda no caso Master",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/mendonca-determina-bloqueio-de-bens-de-ibaneis-e-rueda-no-caso-master",
+     "angulo": "Data da decisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Mendonça manda bloquear contas de Ibaneis e Rueda",
+     "url": "https://oantagonista.com.br/brasil/mendonca-manda-bloquear-contas-de-ibaneis-e-rueda/",
+     "angulo": "Alcance do bloqueio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Entenda supostas ações de Léo Valverde em esquema envolvendo BRB",
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/18/supostas-acoes-de-leo-valverde-brb.ghtml",
+     "angulo": "Papel de Valverde.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Mendonça determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/18/mendonca-determina-bloqueio-de-bens-de-ibaneis-rocha-e-antonio-rueda.ghtml",
+     "angulo": "Decisão de sexta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "fachin-pede-fim-da-guerra-de-liminares-e-prazo-para-codigo-de-etica",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Fachin pede fim da guerra de liminares sobre Dallagnol e dá 90 dias para código de ética do STF",
+   "lide": "Em carta aos colegas, o presidente do STF pediu que evitem novas decisões individuais sobre a diplomação de Deltan Dallagnol e cobrou do TSE a conclusão do julgamento. No encerramento do ano judiciário, falou em 'ano de asperezas' e decidiu não passar a presidência a Moraes no recesso.",
+   "fatos": [
+    {
+     "texto": "Edson Fachin pediu aos ministros do STF, em carta, que se abstenham de decisões individuais sobre a candidatura de Deltan Dallagnol.",
+     "base": "4 fontes independentes (Folha, g1, Estadão, Gazeta do Povo)"
+    },
+    {
+     "texto": "Fachin pediu ao TSE uma sessão virtual de urgência para concluir o julgamento sobre a candidatura de Dallagnol.",
+     "base": "3 fontes independentes (Congresso em Foco, Jota, DCM) e Agência Brasil"
+    },
+    {
+     "texto": "Fachin disse ter recebido de Cármen Lúcia um estudo para o código de ética dos ministros e deu 90 dias para os colegas se manifestarem.",
+     "base": "4 fontes independentes (O Globo, CNN Brasil, Revista Oeste, Band)"
+    },
+    {
+     "texto": "Fachin decidiu ficar no comando do STF durante todo o recesso, até o fim de janeiro, sem passar a presidência temporária ao vice, Alexandre de Moraes.",
+     "base": "Folha"
+    },
+    {
+     "texto": "Fachin chamou 2026 de 'ano de asperezas' no STF.",
+     "base": "3 fontes independentes (Folha, g1, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A guerra de liminares compromete a seriedade do STF, que precisa de regras para se proteger de 'aventuras'.",
+     "quem": "Gilmar Mendes, segundo Jovem Pan e DCM"
+    },
+    {
+     "texto": "Fachin tomou lado ao se omitir no caso Deltan e se limitar a uma carta.",
+     "quem": "Sakamoto, em texto publicado no DCM"
+    },
+    {
+     "texto": "Fachin e Cármen adiaram o código de ética, um ano depois da proposta da OAB.",
+     "quem": "Estadão"
+    },
+    {
+     "texto": "A disputa pode levar a novas eleições para o Senado no Paraná.",
+     "quem": "Revista Fórum"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-18",
+    "id": "tse-forma-maioria-contra-dallagnol-mas-fux-mantem-diplomacao",
+    "titulo": "TSE forma maioria para barrar Dallagnol, mas ele é diplomado e Fux derruba nova suspensão"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Fachin pede trégua, dá 90 dias para análise de código de ética e deixa Moraes sem comando do STF no recesso",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/fachin-pede-fim-de-guerra-de-decisoes-sobre-deltan-e-cobra-fim-de-julgamento-no-tse.shtml",
+     "angulo": "Trégua, código e recesso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Fachin cobra fim da guerra de liminares sobre Deltan e avisa que poderá intervir",
+     "url": "https://www.gazetadopovo.com.br/republica/fachin-cobra-fim-da-guerra-de-liminares-no-caso-deltan-e-avisa-que-podera-intervir/",
+     "angulo": "Fachin pode intervir.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Sakamoto: Fachin toma lado ao se omitir no caso Deltan e se limitar à ‘carta’",
+     "url": "https://www.diariodocentrodomundo.com.br/sakamoto-fachin-toma-lado-ao-se-omitir-no-caso-deltan-e-se-limitar-a-carta/",
+     "angulo": "Crítica à omissão de Fachin.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Fachin e Cármen adiam código de ética por 90 dias para ‘reflexão’, um ano após proposta da OAB",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-diz-ter-recebido-estudo-preparatorio-sobre-codigo-de-etica-de-carmen-lucia/",
+     "angulo": "Atraso do código.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Fachin propõe 90 dias para ministros analisarem Código de Ética do STF",
+     "url": "https://revistaoeste.com/politica/fachin-propoe-prazo-de-90-dias-para-ministros-analisarem-codigo-de-conduta-do-stf/",
+     "angulo": "Prazo para o código.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Deltan Dallagnol: guerra de liminares no STF e TSE pode provocar novas eleições no Paraná",
+     "url": "https://revistaforum.com.br/politica/deltan-dallagnol-guerra-de-liminares-no-stf-e-tse-pode-provocar-novas-eleicoes-no-parana/",
+     "angulo": "Risco de nova eleição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Após caso Deltan, Fachin pede em carta que ministros evitem decisões individuais",
+     "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/18/apos-caso-deltan-fachin-pede-em-carta-que-ministros-evitem-decisoes-individuais.ghtml",
+     "angulo": "Carta aos ministros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Gilmar cobra mudanças no STF para proteger tribunal de ‘aventuras’",
+     "url": "https://jovempan.com.br/colunistas/bruno-pinheiro/gilmar-cobra-mudancas-no-stf-para-proteger-tribunal-de-aventuras/",
+     "angulo": "Proposta de Gilmar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Com STF em guerra, Fachin assume comando integral da Corte no recesso e dispensa revezamento com Moraes",
+     "url": "https://www.brasil247.com/brasil/com-stf-em-guerra-fachin-assume-comando-integral-da-corte-no-recesso-e-dispensa-revezamento-com-moraes/",
+     "angulo": "Presidência no recesso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Cármen apresenta Código de Ética e Fachin dá prazo de 90 dias para análise",
+     "url": "https://www.cnnbrasil.com.br/politica/carmen-apresenta-codigo-de-etica-e-fachin-da-prazo-de-90-dias-para-analise/",
+     "angulo": "Entrega do texto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Fachin clama TSE por conclusão de julgamento de Deltan antes de adotar providências",
+     "url": "https://www.jota.info/stf/do-supremo/fachin-clama-tse-por-conclusao-de-julgamento-de-deltan-antes-de-adotar-providencias",
+     "angulo": "Providências possíveis.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Fachin comandará STF em todo o recesso e não entregará a Moraes presidência temporária",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/fachin-comandara-stf-em-todo-o-recesso-e-nao-entregara-a-moraes-presidencia-temporaria.shtml",
+     "angulo": "Presidência no recesso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "governo-confirma-salario-minimo-de-r-1-743-em-2027",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro, alta de 7,52%",
+   "lide": "O piso sobe R$ 122 em relação aos atuais R$ 1.621, com ganho real de cerca de 2,5% acima da inflação medida pelo INPC. O valor ainda depende de decreto presidencial, previsto para antes do Natal, e será pago a partir de fevereiro.",
+   "fatos": [
+    {
+     "texto": "O Ministério do Planejamento e Orçamento confirmou na sexta-feira (18) que o salário mínimo será de R$ 1.743 a partir de janeiro de 2027.",
+     "base": "4 fontes independentes (g1, CNN Brasil, ICL, A Tarde)"
+    },
+    {
+     "texto": "O aumento é de R$ 122, ou 7,52%, sobre o valor atual de R$ 1.621.",
+     "base": "4 fontes independentes (g1, Folha, DCM, Band)"
+    },
+    {
+     "texto": "O cálculo usa o INPC de 12 meses até novembro, de 4,89%, mais ganho real de 2,5%.",
+     "base": "2 fontes independentes (Jovem Pan, Brasil de Fato)"
+    },
+    {
+     "texto": "O valor depende de decreto presidencial, e o novo piso será pago a partir de fevereiro.",
+     "base": "3 fontes independentes (Estadão, Band, DCM)"
+    },
+    {
+     "texto": "O reajuste afeta aposentadorias, abono e outros benefícios atrelados ao mínimo.",
+     "base": "2 fontes independentes (Exame, g1)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O reajuste beneficia diretamente 62,6 milhões de brasileiros.",
+     "quem": "Revista Fórum"
+    },
+    {
+     "texto": "O reajuste vem depois da escala 5x2, que elevou o valor pago por hora trabalhada.",
+     "quem": "SBT"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
+     "angulo": "Decreto antes do Natal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Governo informa que salário mínimo deve ser de R$ 1.743 a partir de janeiro",
+     "url": "https://jovempan.com.br/economia/governo-informa-que-salario-minimo-deve-ser-de-r-1-743-a-partir-de-janeiro/",
+     "angulo": "Inflação e ganho real.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Efeito Lula: salário mínimo tem reajuste de 7,52%, mais uma vez acima da inflação",
+     "url": "https://revistaforum.com.br/economia/efeito-lula-salario-minimo-tem-reajuste-de-752-mais-uma-vez-acima-da-inflacao/",
+     "angulo": "Atribui o ganho real a Lula.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-deve-ser-de-r-1743-em-2027-com-aumento-de-r-122.shtml",
+     "angulo": "Aumento nominal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Governo confirma salário mínimo de R$ 1.743 em 2027, com reajuste de 7,52%",
+     "url": "https://iclnoticias.com.br/economia/governo-confirma-salario-minimo/",
+     "angulo": "Reajuste de 7,52%.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Salário mínimo será de R$ 1.743 em 2027, com alta de 7,5% e ganho real de 2,5%",
+     "url": "https://www.brasildefato.com.br/2026/12/18/salario-minimo-sera-de-r-1743-em-2027-com-ganho-real-de-25/",
+     "angulo": "Ganho real de 2,5%.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Com INPC de novembro, salário mínimo iria a R$ 1.743, mas definição depende de decreto, diz governo",
+     "url": "https://www.estadao.com.br/economia/mpo-com-inpc-de-novembro-salario-minimo-iria-a-r-1743-mas-definicao-depende-de-decreto-npr/",
+     "angulo": "Ressalva do decreto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Salário mínimo de 2027 muda aposentadorias e abono; veja regras",
+     "url": "https://exame.com/brasil/salario-minimo-de-2027-muda-aposentadorias-e-abono-veja-regras/",
+     "angulo": "Efeito em benefícios.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027",
+     "url": "https://www.cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027/",
+     "angulo": "Confirmação oficial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Governo confirma aumento de 7,52% no salário mínimo; saiba novo valor",
+     "url": "https://www.diariodocentrodomundo.com.br/governo-confirma-aumento-de-752-no-salario-minimo-saiba-novo-valor/",
+     "angulo": "Pagamento em fevereiro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Salário mínimo será de R$ 1.743 a partir de janeiro, anuncia governo",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro",
+     "angulo": "Relação com a escala 5x2.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Salário mínimo terá aumento para R$ 1.743 a partir de janeiro de 2027",
+     "url": "https://www.band.com.br/economia/salario-minimo-tera-aumento-para-r-1-743-a-partir-de-janeiro-de-2027",
+     "angulo": "Decreto previsto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos",
+   "editoria": "Saúde",
+   "escopo": "brasil",
+   "titulo": "IBGE: 4 milhões de brasileiras sofreram a primeira violência sexual até os 9 anos",
+   "lide": "A Pesquisa Nacional de Demografia e Saúde 2023, feita com o Ministério da Saúde, estima que 6,7 milhões de mulheres de 15 a 49 anos foram vítimas de violência sexual pela primeira vez antes dos 14 anos. A violência psicológica é a forma mais frequente e costuma ser praticada por pessoas próximas.",
+   "fatos": [
+    {
+     "texto": "Segundo a PNDS 2023 do IBGE, 4 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual até os 9 anos, e outras 2,7 milhões entre os 10 e os 13 anos.",
+     "base": "Pesquisa do IBGE, noticiada por Agência Brasil, Folha, Jovem Pan e CartaCapital"
+    },
+    {
+     "texto": "10,9 milhões de mulheres de 15 a 49 anos relataram ter sofrido violência psicológica, física ou sexual nos 12 meses anteriores à entrevista.",
+     "base": "Pesquisa do IBGE, segundo a Folha"
+    },
+    {
+     "texto": "A violência psicológica é a forma de agressão mais frequente, em geral recorrente e praticada por pessoas próximas.",
+     "base": "Pesquisa do IBGE, segundo Brasil de Fato e SBT"
+    },
+    {
+     "texto": "No Distrito Federal, 27,5% das vítimas de violência praticada por maridos ou companheiros procuraram a polícia, a maior proporção do país.",
+     "base": "Pesquisa do IBGE, segundo o Metrópoles"
+    },
+    {
+     "texto": "A proporção de mulheres que avaliam a própria saúde mental como ruim ou muito ruim é mais que o dobro da dos homens.",
+     "base": "Pesquisa do IBGE, segundo O Globo"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [
+    {
+     "alegacao": "6,7 milhões de mulheres sofreram violência sexual antes dos 13 anos",
+     "rotulo": "Falta contexto",
+     "explicacao": "O dado do IBGE soma as vítimas até os 9 anos (4 milhões) e entre 10 e 13 anos (2,7 milhões), ou seja, antes dos 14. O título da CNN Brasil fala em 'antes dos 13'; o do SBT arredonda para 6 milhões.",
+     "onde_circula": "títulos de CNN Brasil e SBT",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
+     "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos",
+     "angulo": "Faixas etárias da primeira violência.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Ao menos 6,7 milhões de brasileiras sofreram abuso sexual antes dos 14 anos, diz IBGE",
+     "url": "https://jovempan.com.br/brasil/ao-menos-67-milhoes-de-brasileiras-sofreram-abuso-sexual-antes-dos-14-anos-diz-ibge/",
+     "angulo": "Quase uma em cada cinco mulheres.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
+     "url": "https://www.cartacapital.com.br/sociedade/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos/",
+     "angulo": "Proporção de vítimas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Pelo menos 6,7 milhões de mulheres sofrem violência sexual pela 1ª vez antes dos 14 anos, diz IBGE",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/pelo-menos-67-milhoes-de-mulheres-sofrem-violencia-sexual-pela-1a-vez-antes-dos-14-anos-diz-ibge.shtml",
+     "angulo": "Violência antes dos 14 anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Violência psicológica e recorrente: o que revela a pesquisa do IBGE sobre as agressões contra mulheres",
+     "url": "https://www.brasildefato.com.br/2026/12/18/violencia-psicologica-e-recorrente-o-que-revela-a-pesquisa-do-ibge-sobre-as-agressoes-contra-mulheres/",
+     "angulo": "Agressores próximos.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "IBGE: 6,7 milhões de mulheres sofreram violência sexual antes dos 13 anos",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil/ibge-67-milhoes-de-mulheres-sofreram-violencia-sexual-antes-dos-13-anos/",
+     "angulo": "Título fala em antes dos 13 anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Quase 20% das mulheres afirmam ter sofrido violência psicológica, física ou sexual em um ano, diz IBGE",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/quase-20-das-mulheres-afirmam-ter-sofrido-violencia-psicologica-fisica-ou-sexual-em-um-ano-diz-ibge.shtml",
+     "angulo": "Violência nos últimos 12 meses.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "DF lidera ranking de mulheres vítimas de violência que procuraram a polícia",
+     "url": "https://www.metropoles.com/distrito-federal/df-lidera-ranking-de-mulheres-vitimas-de-violencia-que-procuraram-a-policia",
+     "angulo": "Busca por apoio policial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Mulheres consideram a saúde mental ruim ou muito ruim mais que o dobro das vezes que homens, segundo IBGE",
+     "url": "https://oglobo.globo.com/saude/noticia/2026/12/18/ibge-proporcao-de-mulheres-que-classifica-a-saude-mental-como-ruim-ou-muito-ruim-e-mais-que-o-dobro-da-de-homens.ghtml",
+     "angulo": "Saúde mental.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Quatro milhões de brasileiras sofreram violência sexual antes dos 9 anos, aponta IBGE",
+     "url": "https://veja.abril.com.br/brasil/quatro-milhoes-de-brasileiras-sofreram-violencia-sexual-antes-dos-9-anos-aponta-ibge/",
+     "angulo": "Episódios repetidos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "IBGE: 6,7 milhões de mulheres sofreram violência sexual na infância",
+     "url": "https://www.brasil247.com/saude/ibge-67-milhoes-de-mulheres-sofreram-violencia-sexual-na-infancia/",
+     "angulo": "Parceria com o Ministério da Saúde.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "IBGE: 6 milhões de mulheres sofreram a 1ª agressão sexual antes dos 14 anos",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/ibge-6-milhoes-de-mulheres-sofreram-a-1-agressao-sexual-antes-dos-14-anos",
+     "angulo": "Arredonda o total.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal",
+   "lide": "A investigação foi aberta em 2020, depois que Sergio Moro deixou o Ministério da Justiça acusando o então presidente de tentar interferir na PF. O ministro seguiu pedido da PGR, que não viu novas provas; a decisão também encerra a apuração sobre Moro por denunciação caluniosa.",
+   "fatos": [
+    {
+     "texto": "Alexandre de Moraes determinou na sexta-feira (18) o arquivamento do inquérito sobre suposta interferência de Jair Bolsonaro na Polícia Federal.",
+     "base": "4 fontes independentes (Folha, Estadão, Gazeta do Povo, CartaCapital) e Agência Brasil"
+    },
+    {
+     "texto": "A decisão atende a pedido da PGR, que não identificou novos elementos nas diligências da PF.",
+     "base": "3 fontes independentes (CNN Brasil, Valor, Revista Fórum)"
+    },
+    {
+     "texto": "A decisão também encerra a apuração sobre Sergio Moro por denunciação caluniosa.",
+     "base": "CNN Brasil"
+    },
+    {
+     "texto": "O inquérito foi aberto em 2020, após Moro deixar o governo acusando Bolsonaro de tentar interferir na PF com a troca do diretor-geral Maurício Valeixo.",
+     "base": "3 fontes independentes (SBT, Gazeta do Povo, DCM)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A PGR apontou duplicidade de investigações.",
+     "quem": "PGR, segundo o Poder360"
+    },
+    {
+     "texto": "A PGR já havia defendido o arquivamento em setembro de 2022, sob Augusto Aras.",
+     "quem": "Jovem Pan"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na PF por falta de provas",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf-por-falta-de-provas.shtml",
+     "angulo": "Falta de provas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na PF",
+     "url": "https://www.gazetadopovo.com.br/republica/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
+     "angulo": "Origem nas acusações de Moro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
+     "url": "https://www.cartacapital.com.br/justica/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf/",
+     "angulo": "Recomendação da PGR.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Moraes arquiva inquérito que investigava Bolsonaro por interferência indevida na Polícia Federal",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/moraes-arquiva-inquerito-que-investigava-bolsonaro-por-interferencia-indevida-na-policia-federal/",
+     "angulo": "Decisão de sexta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Moraes arquiva inquérito sobre suposta intervenção de Bolsonaro na PF",
+     "url": "https://jovempan.com.br/colunistas/bruno-pinheiro/moraes-arquiva-inquerito-sobre-suposta-intervencao-de-bolsonaro-na-pf/",
+     "angulo": "Pedido antigo da PGR.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Por que Moraes arquivou inquérito sobre interferência de Bolsonaro na PF",
+     "url": "https://revistaforum.com.br/politica/moraes-inquerito-bolsonaro-pf/",
+     "angulo": "Motivos do arquivamento.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Moraes arquiva inquérito sobre suposta interferência de Bolsonaro na PF",
+     "url": "https://www.cnnbrasil.com.br/politica/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
+     "angulo": "Apuração sobre Moro encerrada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Moraes manda arquivar inquérito sobre suposta interferência de Bolsonaro na PF",
+     "url": "https://oantagonista.com.br/brasil/moraes-manda-arquivar-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
+     "angulo": "Origem do inquérito.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Moraes arquiva inquérito que apurava intervenção de Bolsonaro na PF",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-arquiva-inquerito-que-apurava-intervencao-de-bolsonaro-na-pf",
+     "angulo": "Troca de Valeixo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Moraes arquiva investigação contra Bolsonaro por interferência na PF",
+     "url": "https://www.diariodocentrodomundo.com.br/moraes-arquiva-investigacao-contra-bolsonaro-por-interferencia-na-pf/",
+     "angulo": "Acusações de Moro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
+     "url": "https://www.poder360.com.br/poder-justica/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf/",
+     "angulo": "Duplicidade de investigações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Moraes arquiva investigação sobre interferência de Bolsonaro na PF",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/18/moraes-arquiva-investigao-sobre-interferncia-de-bolsonaro-na-pf.ghtml",
+     "angulo": "Favorecimento a familiares.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "eua-planejam-possivel-operacao-militar-em-cuba-e-ampliam-sancoes",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "EUA fazem planejamento militar para possível operação em Cuba e ampliam sanções à ilha",
+   "lide": "Segundo a CNN, militares americanos discutem planos para uma ação em Cuba, ainda sem objetivo nem prazo definidos; Havana diz ter reforçado as defesas. O governo cubano estima queda de 12% do PIB em 2026, e Washington sancionou importadoras de painéis solares chineses.",
+   "fatos": [
+    {
+     "texto": "Autoridades militares dos EUA conduzem planejamento de alto nível para uma possível operação em Cuba, sem objetivos e cronograma definidos, segundo a CNN.",
+     "base": "4 fontes independentes (Estadão, O Globo, g1, La Nación), citando a CNN"
+    },
+    {
+     "texto": "O Departamento de Estado sancionou cinco pessoas e 11 entidades ligadas a Cuba, entre elas importadoras de painéis solares chineses e um banco com sede no Reino Unido.",
+     "base": "4 fontes independentes (Fox News, Gazeta do Povo, Bloomberg, Clarín)"
+    },
+    {
+     "texto": "O ministro da Economia de Cuba, Joaquín Alonso Vázquez, estimou queda de cerca de 12% do PIB cubano em 2026.",
+     "base": "3 fontes independentes (Folha, Estadão, Veja)"
+    },
+    {
+     "texto": "Cuba disse ter reforçado suas defesas diante do aumento de voos de reconhecimento militar dos EUA.",
+     "base": "3 fontes independentes (CNN Brasil, g1, La Nación)"
+    },
+    {
+     "texto": "Trump disse que algo 'muito dramático' vai acontecer em Cuba.",
+     "base": "2 fontes independentes (CartaCapital, La Nación)"
+    },
+    {
+     "texto": "O governo cubano negou que integrantes tenham pedido ajuda aos EUA para deixar o país.",
+     "base": "CNN Brasil; a Veja registrou a informação negada, atribuída a uma agência"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Ameaças e pressão econômica não substituem o diálogo real.",
+     "quem": "Bruno Rodríguez, chanceler cubano, segundo a Gazeta do Povo"
+    },
+    {
+     "texto": "A sociedade cubana não colapsou como esperado, e a solidariedade internacional cresce.",
+     "quem": "Outras Palavras"
+    },
+    {
+     "texto": "O Brasil seria um lugar mais agradável que a Turquia para o exílio de líderes cubanos.",
+     "quem": "Martin De Luca, advogado de Trump, ironizando Lula, segundo a Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A ação militar dos EUA contra Cuba pode ocorrer antes do Ano Novo",
+     "rotulo": "Em apuração",
+     "explicacao": "A Opera Mundi cita a revista The Atlantic, com base em fontes anônimas; segundo a CNN, os objetivos e o cronograma da operação ainda não estão definidos.",
+     "onde_circula": "Opera Mundi",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "Um advogado de Trump ironizou Lula depois de notícia de que o Brasil teria oferecido exílio a líderes cubanos, segundo a Gazeta do Povo.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-17",
+    "id": "eua-planejam-enviar-militares-a-guantanamo-e-cuba-indulta-709-presos",
+    "titulo": "EUA planejam enviar centenas de militares a Guantánamo; Cuba indulta 709 presos"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "EUA realizam planejamento militar de alto nível para possível operação em Cuba, diz TV",
+     "url": "https://www.estadao.com.br/internacional/eua-realizam-planejamento-militar-alto-nivel-possivel-operacao-cuba-npr/",
+     "angulo": "Planejamento segundo a CNN.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
+     "url": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+     "angulo": "Novas sanções (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Ação militar dos EUA contra Cuba pode ocorrer antes do Ano Novo, diz jornal",
+     "url": "https://operamundi.uol.com.br/america-latina/acao-militar-dos-eua-contra-cuba-pode-ocorrer-antes-do-ano-novo-diz-jornal/",
+     "angulo": "Prazo atribuído a fontes anônimas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "EUA sancionam 5 pessoas e 11 entidades ligadas a Cuba; Havana projeta PIB 2% maior em 2027",
+     "url": "https://www.gazetadopovo.com.br/mundo/eua-sancionam-5-pessoas-e-11-entidades-ligadas-a-cuba-havana-projeta-pib-2-maior-em-2027/",
+     "angulo": "Sanções e PIB.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Cuba estima queda de 12% do PIB em 2026 impactado por pressão dos EUA",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/cuba-estima-queda-de-12-do-pib-em-2026-impactado-por-pressao-dos-eua.shtml",
+     "angulo": "Estimativa do governo cubano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Trump diz que acontecerá ‘algo muito dramático’ em Cuba",
+     "url": "https://www.cartacapital.com.br/mundo/trump-diz-que-acontecera-algo-muito-dramatico-em-cuba/",
+     "angulo": "Fala de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml",
+     "angulo": "Plano e reação de Havana.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/new-us-sanctions-target-cuba-s-reliance-on-chinese-solar-panels",
+     "angulo": "Alvo nos painéis solares (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Advogado de Trump ironiza Lula após jornal apontar oferta de exílio a líderes de Cuba: “Fará se sentirem em casa”",
+     "url": "https://www.gazetadopovo.com.br/mundo/advogado-trump-ironiza-lula-apos-jornal-apontar-oferta-exilio-lideres-cuba/",
+     "angulo": "Ironia com Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "outraspalavras",
+     "titulo": "Como Cuba resiste ao cerco e às ameaças",
+     "url": "https://outraspalavras.net/crise-civilizatoria/como-cuba-resiste-ao-cerco-e-as-ameacas/",
+     "angulo": "Relato de brigadista.",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Cuba nega relatos de que autoridades pediram ajuda para fugir do país",
+     "url": "https://www.cnnbrasil.com.br/internacional/cuba-nega-relatos-de-que-autoridades-pediram-ajuda-para-fugir-do-pais/",
+     "angulo": "Negativa de Havana.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Sob pressão dos EUA, economia cubana terá em 2026 queda maior que na pandemia",
+     "url": "https://veja.abril.com.br/mundo/sob-pressao-dos-eua-economia-cubana-tera-em-2026-queda-maior-que-na-pandemia/",
+     "angulo": "Pior que na pandemia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "boulos-e-erika-hilton-se-filiam-ao-pt-e-lula-chama-emendas-de-assalto",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Boulos e Erika Hilton deixam o PSOL e se filiam ao PT em ato com Lula",
+   "lide": "No evento em São Bernardo do Campo, Lula associou o aumento das emendas parlamentares a um 'assalto', disse que o tema pode ser a primeira briga do novo mandato e defendeu o fim do Fundo Eleitoral. Erika Hilton anunciou que quer disputar as prévias do PT para a Prefeitura de São Paulo.",
+   "fatos": [
+    {
+     "texto": "Guilherme Boulos, Erika Hilton e outros integrantes do PSOL se filiaram ao PT na sexta-feira (18), em ato com Lula em São Bernardo do Campo.",
+     "base": "4 fontes independentes (g1, CartaCapital, CNN Brasil, O Antagonista)"
+    },
+    {
+     "texto": "Lula associou o aumento das emendas parlamentares a um 'assalto' e disse que o tema pode ser a primeira briga do novo mandato.",
+     "base": "3 fontes independentes (Folha, CartaCapital, DCM)"
+    },
+    {
+     "texto": "Lula defendeu o fim do Fundo Eleitoral.",
+     "base": "Congresso em Foco"
+    },
+    {
+     "texto": "Erika Hilton disse que vai disputar as prévias do PT para a Prefeitura de São Paulo e buscar apoio de Lula.",
+     "base": "4 fontes independentes (Estadão, Brasil de Fato, O Antagonista, DCM)"
+    },
+    {
+     "texto": "O presidente do PT, Edinho Silva, chamou de 'erro político' a recusa do PSOL a uma federação com o PT.",
+     "base": "2 fontes independentes (A Tarde, Brasil 247)"
+    },
+    {
+     "texto": "No evento, Lula anunciou o deputado Alencar Santana como líder do governo na Câmara.",
+     "base": "CNN Brasil"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A esquerda deve buscar conservadores e quem não está 'convertido'.",
+     "quem": "Guilherme Boulos, segundo Valor e SBT"
+    },
+    {
+     "texto": "As divergências passadas com o PT ocorriam porque o grupo queria um partido 'mais à esquerda'.",
+     "quem": "Guilherme Boulos, segundo Jovem Pan e Terra"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Ao lado de Lula, Guilherme Boulos e Erika Hilton oficializam filiação ao PT em evento em São Bernardo do Campo",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/ao-lado-de-lula-guilherme-boulos-e-erika-hilton-oficializam-filiacao-ao-pt-em-evento-em-sao-bernardo-do-campo.ghtml",
+     "angulo": "Ato em São Bernardo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Boulos: Divergências passadas com PT ocorriam porque queríamos um partido ‘mais à esquerda’",
+     "url": "https://jovempan.com.br/politica/boulos-divergencias-passadas-com-pt-ocorriam-porque-queriamos-um-partido-mais-a-esquerda/",
+     "angulo": "Explicação de Boulos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Lula associa emendas a 'assalto', promete briga e diz que Boulos chega ao PT em 'primeira classe'",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml",
+     "angulo": "Fala de Lula sobre emendas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Boulos e Erika Hilton vão se filiar ao PT em ato com Lula",
+     "url": "https://revistaoeste.com/politica/boulos-e-erika-hilton-vao-se-filiar-ao-pt-em-ato-com-lula/",
+     "angulo": "Anúncio do ato.",
+     "tipo": "noticia",
+     "enquadramento": "neutro"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Lula critica R$ 68 bilhões para emendas em orçamento: ‘vamos ter que enfrentar’",
+     "url": "https://www.cartacapital.com.br/politica/lula-critica-r-68-bilhoes-para-emendas-em-orcamento-vamos-ter-que-enfrentar/",
+     "angulo": "Crítica às emendas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Erika Hilton diz que quer disputar prefeitura de SP: ‘coloco meu nome à disposição do PT’",
+     "url": "https://www.brasildefato.com.br/2026/12/18/erika-hilton-diz-que-quer-disputar-prefeitura-de-sp-coloco-meu-nome-a-disposicao-do-pt/",
+     "angulo": "Pretensão à prefeitura.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Na filiação de Boulos e Erika, Lula defende fim do Fundo Eleitoral",
+     "url": "https://www.congressoemfoco.com.br/noticia/132659/na-filiacao-de-boulos-e-erika-lula-defende-fim-do-fundo-eleitoral",
+     "angulo": "Fim do Fundo Eleitoral.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "“Não vou cuspir no prato em que comi”, diz Boulos ao trocar PSOL e PT",
+     "url": "https://www.diariodocentrodomundo.com.br/boulos-deixa-psol-pt-evita-ataques-antiga-sigla/",
+     "angulo": "Boulos sobre o PSOL.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Presidente do PT critica PSOL após recusa de federação: \"Erro político\"",
+     "url": "https://atarde.com.br/politica/presidente-do-pt-critica-psol-apos-recusa-de-federacao-com-pt-erro-politico-1413182",
+     "angulo": "Crítica de Edinho Silva.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Esquerda deve buscar conservadores e quem não está 'convertido', diz Boulos ao se filiar no PT",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/18/esquerda-deve-buscar-conservadores-e-quem-nao-esta-convertido-diz-boulos-ao-se-filiar-no-pt.ghtml",
+     "angulo": "Estratégia de Boulos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Lula anuncia deputado Alencar Santana como líder do governo na Câmara",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-anuncia-deputado-alencar-santana-como-lider-do-governo/",
+     "angulo": "Novo líder do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Boulos e outros 14 ex-Psol se filiam ao PT em ato com Lula",
+     "url": "https://www.poder360.com.br/poder-partidos-politicos/boulos-e-outros-14-ex-psol-se-filiam-ao-pt-em-ato-com-lula/",
+     "angulo": "Saída do grupo Revolução Solidária.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "mangione-e-condenado-a-35-anos-pela-morte-de-ceo-da-unitedhealthcare",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Luigi Mangione é condenado a mais de 35 anos de prisão pela morte do CEO da UnitedHealthcare",
+   "lide": "A Justiça Federal dos EUA, em Nova York, rejeitou o pedido da promotoria de prisão perpétua; a defesa queria 25 anos. Mangione pediu desculpas à família de Brian Thompson e ainda responde a processo na Justiça estadual.",
+   "fatos": [
+    {
+     "texto": "A Justiça Federal dos EUA condenou Luigi Mangione, de 28 anos, na sexta-feira (18), a mais de 35 anos de prisão pelo assassinato de Brian Thompson, CEO da UnitedHealthcare, em dezembro de 2024.",
+     "base": "4 fontes independentes (Folha, Estadão, AFP, New York Post)"
+    },
+    {
+     "texto": "A promotoria pedia prisão perpétua; a defesa tentava limitar a pena a 25 anos.",
+     "base": "2 fontes independentes (Veja, CNN Brasil)"
+    },
+    {
+     "texto": "Mangione pediu desculpas à família da vítima durante a audiência.",
+     "base": "3 fontes independentes (Estadão, Band, El País)"
+    },
+    {
+     "texto": "Mangione havia se declarado culpado em agosto e ainda responde a processo na Justiça estadual de Nova York.",
+     "base": "2 fontes independentes (BBC Brasil, Veja)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O caso alimentou o debate sobre a revolta do público contra o setor de saúde dos EUA.",
+     "quem": "Al Jazeera"
+    },
+    {
+     "texto": "Mangione não matou um símbolo, e sim um pai.",
+     "quem": "Família de Brian Thompson, segundo o New York Post"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Tamanho exato da pena",
+     "rotulo": "Contraditório",
+     "explicacao": "g1 e Estadão informam 35 anos e 5 meses; o SBT, 35 anos e 4 meses; outros veículos arredondam para 35 anos.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "nypost",
+     "titulo": "Luigi Mangione sentenced to 35 years in prison for execution of UnitedHealthcare CEO Brian Thompson",
+     "url": "https://nypost.com/2026/12/18/us-news/luigi-mangione-sentenced-for-nyc-execution-of-unitedhealthcare-ceo-brian-thompson/",
+     "angulo": "Chama o crime de assassinato político (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Luigi Mangione, assassino de executivo de seguradora de saúde nos EUA, pega 35 anos de prisão",
+     "url": "https://www.cartacapital.com.br/mundo/luigi-mangione-assassino-de-executivo-de-seguradora-de-saude-nos-eua-pega-35-anos-de-prisao/",
+     "angulo": "Condenação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Luigi Mangione é condenado a 35 anos de prisão por matar CEO de seguradora de saúde",
+     "url": "https://www.gazetadopovo.com.br/mundo/luigi-mangione-sentenca-assassinato-ceo-seguradora-saude/",
+     "angulo": "Sentença federal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+     "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+     "angulo": "Debate sobre o setor de saúde (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "35 años de cárcel para Luigi Mangione por matar al CEO de una aseguradora de salud",
+     "url": "https://www.pagina12.com.ar/2026/12/18/35-anos-de-carcel-para-luigi-mangione-por-matar-al-ceo-de-una-aseguradora-de-salud/",
+     "angulo": "Condenação (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Luigi Mangione to Face Manhattan Federal Court for Sentencing over 'Targeted Assassination'",
+     "url": "https://www.breitbart.com/crime/2026/12/18/luigi-mangione-to-face-manhattan-federal-court-for-sentencing-over-targeted-assassination/",
+     "angulo": "Pedido de prisão perpétua (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Luigi Mangione é condenado a 35 anos de prisão por matar CEO de plano de saúde",
+     "url": "https://veja.abril.com.br/mundo/luigi-mangione-e-condenado-a-35-anos-de-prisao-por-matar-ceo-de-plano-de-saude/",
+     "angulo": "Pedidos da acusação e da defesa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-e-condenado-a-mais-de-35-anos-de-prisao-pelo-assassinato-do-ceo.ghtml",
+     "angulo": "Pena de 35 anos e 5 meses.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+     "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+     "angulo": "Fala de Mangione na audiência (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Brian Thompson’s family reveals anguish at vilification of victim: Luigi Mangione ‘did not murder a symbol’",
+     "url": "https://nypost.com/2026/12/18/us-news/brian-thompsons-family-reveals-anguish-at-vilification-of-victim-luigi-mangione-did-not-murder-a-symbol/",
+     "angulo": "Família da vítima (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+     "angulo": "Fim de uma saga de dois anos (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Luigi Mangione recebe pena de 35 anos de prisão nos EUA por homicídio",
+     "url": "https://www.brasil247.com/mundo/luigi-mangione-recebe-pena-de-35-anos-de-prisao-nos-eua-por-homicidio/",
+     "angulo": "Pena de 35 anos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    }
+   ]
+  }
+ ]
+}
