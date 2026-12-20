@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-19T09:00:43+00:00",
+ "atualizado_em": "2026-12-20T09:00:20+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-20",
+   "arquivo": "data/edicoes/2026-12-20.json",
+   "historias": 9,
+   "gerado_em": "2026-12-20T06:00:20-03:00",
+   "manchete": "Governo propõe ao STF adiar para março o início da reforma tributária"
+  },
   {
    "data": "2026-12-19",
    "arquivo": "data/edicoes/2026-12-19.json",

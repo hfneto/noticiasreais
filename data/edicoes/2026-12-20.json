@@ -1,0 +1,1388 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-20",
+ "gerado_em": "2026-12-20T06:00:20-03:00",
+ "historias": [
+  {
+   "id": "governo-propoe-adiar-inicio-da-reforma-tributaria-para-marco",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Governo propõe ao STF adiar para março o início da reforma tributária",
+   "lide": "A Fazenda, a AGU e o comitê dos estados acolheram pedido das confederações empresariais e vão propor que CBS, IBS e Imposto Seletivo comecem em 1º de março, e não em janeiro. A mudança depende de homologação do STF, que dois dias antes havia mantido o cronograma por 7 a 3.",
+   "fatos": [
+    {
+     "texto": "O Ministério da Fazenda anunciou no sábado (19) que vai propor ao STF adiar de 1º de janeiro para 1º de março o início da cobrança dos novos tributos da reforma tributária.",
+     "base": "4 fontes independentes (Folha, Estadão, O Globo, Revista Oeste) e Agência Brasil"
+    },
+    {
+     "texto": "A proposta foi feita com a AGU e o Comitê Gestor do IBS, que representa os estados, a pedido das confederações empresariais.",
+     "base": "3 fontes independentes (g1, Revista Oeste, Brasil 247)"
+    },
+    {
+     "texto": "Pelo acordo, PIS, Cofins, IPI e IOF-Seguros continuam em vigor em janeiro e fevereiro.",
+     "base": "2 fontes independentes (CartaCapital, Exame)"
+    },
+    {
+     "texto": "A mudança depende de homologação do STF; até lá, o calendário atual segue valendo.",
+     "base": "3 fontes independentes (CNN Brasil, Band, Jovem Pan)"
+    },
+    {
+     "texto": "Na quinta-feira (18), o STF havia rejeitado o pedido das confederações para adiar a reforma, por 7 votos a 3.",
+     "base": "2 fontes independentes (Jovem Pan, Metrópoles)"
+    },
+    {
+     "texto": "CNI, CNC, CNA e CNT elogiaram a proposta; as entidades defendiam prorrogação de seis meses.",
+     "base": "3 fontes independentes (Poder360, Exame, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O prazo adicional pode ser usado para uma ampla campanha de informação.",
+     "quem": "Bernard Appy, ex-secretário extraordinário da reforma tributária, ao Valor"
+    },
+    {
+     "texto": "O governo recuou depois da pressão das empresas.",
+     "quem": "O Globo e Terra Brasil Notícias"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Gesto de diálogo com o setor produtivo, sem suspender tributos, para garantir uma transição segura.",
+    "oposicao": "Recuo do governo depois de semanas de pressão de empresas que diziam não estar preparadas."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-17",
+    "id": "toffoli-nega-adiar-reforma-tributaria-que-comeca-em-1-de-janeiro",
+    "titulo": "Toffoli nega pedido para adiar a reforma tributária, que começa em 1º de janeiro"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Governo fecha acordo para adiar por 2 meses começo da reforma tributária",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
+     "angulo": "Acordo a ser levado ao STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Governo anuncia acordo para adiar novos impostos da reforma tributária",
+     "url": "https://revistaoeste.com/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria/",
+     "angulo": "Nota conjunta da Fazenda, AGU e estados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Confederações empresariais elogiam governo Lula por adiar implementação da reforma tributária",
+     "url": "https://www.brasil247.com/economia/confederacoes-empresariais-elogiam-governo-lula-por-adiar-implementacao-da-reforma-tributaria/",
+     "angulo": "Elogio das confederações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Governo recua e aceita adiar Reforma Tributária para março, após acordo com confederações",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/19/governo-anuncia-acordo-para-adiar-entrada-em-vigor-do-cbs-para-marco.ghtml",
+     "angulo": "Chama a decisão de recuo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Governo propõe adiar para março novos impostos da Reforma Tributária",
+     "url": "https://www.cartacapital.com.br/economia/governo-propoe-adiar-para-marco-novos-impostos-da-reforma-tributaria/",
+     "angulo": "Tributos mantidos por dois meses.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Governo propõe adiar início da reforma tributária para março de 2027",
+     "url": "https://www.gazetadopovo.com.br/economia/governo-propoe-adiar-reforma-tributaria-marco-2027/",
+     "angulo": "Não é suspensão de tributos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "A mudança que o governo Lula vai propor ao STF na reforma tributária",
+     "url": "https://revistaforum.com.br/economia/governo-lula-stf-reforma-tributaria/",
+     "angulo": "Um dia após decisão do STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Quais argumentos as empresas usaram para convencer o governo a adiar a reforma tributária?",
+     "url": "https://jovempan.com.br/politica/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria/",
+     "angulo": "Placar de 7 a 3 no STF.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Prazo adicional para reforma tributária pode ser usado para ampla campanha de informação, diz Appy",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-adicional-para-reforma-tributria-pode-ser-usado-para-ampla-campanha-de-informao-diz-appy.ghtml",
+     "angulo": "Avaliação de Appy.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Reforma tributária: setor produtivo apoia prazo extra para empresas se adaptarem",
+     "url": "https://exame.com/brasil/reforma-tributaria-setor-produtivo-apoia-prazo-extra-para-empresas-se-adaptarem/",
+     "angulo": "Entidades queriam seis meses.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Governo propõe acordo para adiar início de novos impostos da reforma tributária para março",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
+     "angulo": "Calendário segue até a decisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Governo aceita aumentar período de testes da reforma tributária",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+     "angulo": "Nota da Fazenda.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "stf-condena-tagliaferro-ex-assessor-de-moraes-no-tse-a-11-anos",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "STF condena Eduardo Tagliaferro, ex-assessor de Moraes no TSE, a 11 anos e 4 meses de prisão",
+   "lide": "A Primeira Turma condenou o ex-chefe da assessoria de combate à desinformação do TSE pelo vazamento de mensagens do gabinete de Moraes e por tentar interferir nas investigações da trama golpista. Tagliaferro está na Itália e passa a ser considerado foragido.",
+   "fatos": [
+    {
+     "texto": "A Primeira Turma do STF condenou Eduardo Tagliaferro a 11 anos e 4 meses de prisão, em julgamento no plenário virtual concluído na sexta-feira (18).",
+     "base": "4 fontes independentes (Folha, Estadão, O Globo, Revista Oeste) e Agência Brasil"
+    },
+    {
+     "texto": "Ele foi condenado por quatro crimes, entre eles violação de sigilo pelo vazamento de mensagens de integrantes do gabinete de Moraes e obstrução de investigação.",
+     "base": "3 fontes independentes (Folha, SBT, Band)"
+    },
+    {
+     "texto": "O relator, Alexandre de Moraes, votou pela condenação e foi seguido por Flávio Dino e Cristiano Zanin.",
+     "base": "Jovem Pan; Congresso em Foco registra a condenação pelo colegiado"
+    },
+    {
+     "texto": "A maior parte da pena se refere ao crime de tentativa de abolição violenta do Estado Democrático de Direito.",
+     "base": "2 fontes independentes (Gazeta do Povo, SBT)"
+    },
+    {
+     "texto": "O regime inicial é fechado; Tagliaferro está na Itália e passa a ser considerado foragido.",
+     "base": "2 fontes independentes (DCM, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A defesa contesta as provas.",
+     "quem": "Defesa de Tagliaferro, segundo Terra Brasil Notícias"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "A condenação foi unânime",
+     "rotulo": "Contraditório",
+     "explicacao": "A Revista Fórum diz que a decisão foi por unanimidade; a Revista Oeste informa três votos pela condenação e um contrário.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "STF condena ex-assessor de Moraes no TSE a 11 anos e 4 meses de prisão",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml",
+     "angulo": "Crimes e pena.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "1ª Turma do STF condena Tagliaferro a 11 anos e 4 meses de prisão",
+     "url": "https://revistaoeste.com/politica/1a-turma-do-stf-condena-tagliaferro-a-11-anos-e-4-meses-de-prisao/",
+     "angulo": "Placar de 3 a 1.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Por unanimidade, STF condena Tagliaferro por interferência nas investigações da trama golpista",
+     "url": "https://revistaforum.com.br/politica/stf-condena-tagliaferro/",
+     "angulo": "Interferência na investigação do golpe.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Eduardo Tagliaferro, ex-assessor de Moraes, é condenado a 11 anos de prisão",
+     "url": "https://www.gazetadopovo.com.br/republica/eduardo-tagliaferro-ex-assessor-de-moraes-e-condenado-a-11-anos-de-prisao/",
+     "angulo": "Pena por suposta abolição do Estado de Direito.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE a 11 anos e 4 meses",
+     "url": "https://www.estadao.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
+     "angulo": "Vazamento à imprensa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "STF condena Eduardo Tagliaferro a 11 anos e 4 meses por vazamento de mensagens",
+     "url": "https://www.diariodocentrodomundo.com.br/stf-condena-eduardo-tagliaferro-11-anos-vazamento-mensagens/",
+     "angulo": "Regime fechado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE",
+     "url": "https://jovempan.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
+     "angulo": "Votos dos ministros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Primeira Turma do STF condena ex-assessor de Moraes a mais de 11 anos de prisão por vazar informações sigilosas",
+     "url": "https://www.cnnbrasil.com.br/politica/primeira-turma-do-stf-condena-ex-assessor-de-moraes-a-mais-de-11-anos-de-prisao-por-vazar-informacoes-sigilosas/",
+     "angulo": "Tagliaferro foragido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Primeira Turma do STF forma maioria para condenar Eduardo Tagliaferro a 11 anos de prisão",
+     "url": "https://terrabrasilnoticias.com/2026/12/primeira-turma-do-stf-forma-maioria-para-condenar-eduardo-tagliaferro-a-11-anos-de-prisao/",
+     "angulo": "Defesa contesta provas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "STF condena ex-assessor de Moraes, Eduardo Tagliaferro, a 11 anos de prisão",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/stf-condena-ex-assessor-de-moraes-eduardo-tagliaferro-a-11-anos-de-prisao",
+     "angulo": "Cargo que ocupava.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "1ª Turma do STF condena Tagliaferro a 11 anos e quatro meses de prisão",
+     "url": "https://www.congressoemfoco.com.br/noticia/132661/1-turma-do-stf-condena-tagliaferro-a-11-anos-e-quatro-meses-de-prisao",
+     "angulo": "Crimes reconhecidos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+     "angulo": "Vazamento de informações sigilosas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "stf-aprova-sumula-vinculante-contra-pautas-bomba",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "STF aprova súmula vinculante que barra 'pautas-bomba' sem previsão de custeio",
+   "lide": "A proposta do ministro Gilmar Mendes torna inconstitucionais leis que criem despesas ou renúncias de receita sem estimativa de impacto e compensação, e vale para União, estados e municípios. O governo federal defendeu a regra.",
+   "fatos": [
+    {
+     "texto": "O STF aprovou na sexta-feira (18), em plenário virtual, a Proposta de Súmula Vinculante 150, apresentada por Gilmar Mendes, contra as chamadas pautas-bomba.",
+     "base": "4 fontes independentes (Estadão, Valor, Revista Fórum, Gazeta do Povo)"
+    },
+    {
+     "texto": "A súmula impede a aprovação de leis que criem ou aumentem despesas, ou reduzam receitas, sem estimativa de impacto e medidas de compensação.",
+     "base": "3 fontes independentes (Gazeta do Povo, DCM, Valor)"
+    },
+    {
+     "texto": "A regra vale para o Congresso, as assembleias legislativas e as câmaras municipais.",
+     "base": "2 fontes independentes (Revista Fórum, Valor)"
+    },
+    {
+     "texto": "O governo federal defendeu as regras propostas por Gilmar Mendes.",
+     "base": "Poder360"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A decisão coloca em xeque as pautas-bomba do Congresso.",
+     "quem": "Revista Fórum"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Placar da votação",
+     "rotulo": "Contraditório",
+     "explicacao": "Folha e DCM noticiaram oito votos, a Revista Fórum nove, e Valor e Estadão informaram aprovação por unanimidade; os números refletem momentos diferentes do julgamento virtual.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
+     "url": "https://www.estadao.com.br/economia/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso-npr/",
+     "angulo": "Aprovação por unanimidade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "STF aprova regra que proíbe “pautas-bomba” no Congresso sem previsão orçamentária",
+     "url": "https://www.gazetadopovo.com.br/republica/stf-aprova-regra-proibe-pautas-bomba-congresso-sem-previsao-orcamentaria/",
+     "angulo": "Compensação obrigatória.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "A decisão do STF que coloca as pautas-bomba do Congresso em xeque",
+     "url": "https://revistaforum.com.br/politica/stf-pautas-bomba-congresso/",
+     "angulo": "Alcance da súmula.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "STF tem maioria para aprovar proposta de Gilmar Mendes que barra pautas-bomba",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-oito-votos-para-aprovar-proposta-de-gilmar-mendes-que-barra-pautas-bomba.shtml",
+     "angulo": "Oito votos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "STF aprova, por unanimidade, proposta para conter pautas-bomba",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/18/stf-aprova-por-unanimidade-proposta-para-conter-pautas-bomba.ghtml",
+     "angulo": "Vale para estados e municípios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "STF forma maioria para barrar ‘pautas-bomba’ do Congresso",
+     "url": "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-barrar-pautas-bomba-do-congresso/",
+     "angulo": "Origem da proposta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "STF tem maioria para aprovar proposta de Gilmar que barra pautas-bomba",
+     "url": "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-aprovar-proposta-de-gilmar-que-barra-pautas-bomba/",
+     "angulo": "Apoio do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Projeto de Gilmar contra “pautas-bomba” tem maioria formada no STF; entenda",
+     "url": "https://www.diariodocentrodomundo.com.br/stf-maioria-barrar-pautas-bomba-sem-fonte-receita/",
+     "angulo": "Impacto e compensação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
+     "url": "https://www.infomoney.com.br/politica/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso/",
+     "angulo": "Proposta do decano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "dosimetria-moraes-reduz-mais-40-penas-e-total-chega-a-107",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Moraes reduz mais 40 penas do 8 de Janeiro, e recálculos pela Lei da Dosimetria chegam a 107",
+   "lide": "Entre os beneficiados está Maria de Fátima Jacinto, a 'Fátima de Tubarão', cuja pena caiu de 17 anos para 11 anos e 6 meses. Moraes também autorizou Bolsonaro, em prisão domiciliar, a receber nove familiares na noite de Natal.",
+   "fatos": [
+    {
+     "texto": "Alexandre de Moraes assinou no sábado (19) mais 40 decisões que reduzem penas de condenados por atos golpistas, e o total de recálculos desde quinta-feira chegou a 107.",
+     "base": "4 fontes independentes (O Globo, Gazeta do Povo, Brasil de Fato, CNN Brasil) e Agência Brasil"
+    },
+    {
+     "texto": "A pena de Maria de Fátima Jacinto, a 'Fátima de Tubarão', caiu de 17 anos para 11 anos e 6 meses.",
+     "base": "3 fontes independentes (CNN Brasil, Brasil 247, O Globo)"
+    },
+    {
+     "texto": "Moraes autorizou Bolsonaro a receber nove familiares na noite de 24 de dezembro, entre eles Jair Renan e os pais de Michelle Bolsonaro.",
+     "base": "3 fontes independentes (CNN Brasil, Revista Oeste, Jovem Pan)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [
+    {
+     "alegacao": "Sobe para 100 o número de penas alteradas",
+     "rotulo": "Falta contexto",
+     "explicacao": "O título da Band fala em 100, mas o próprio texto e os demais veículos informam 107 recálculos.",
+     "onde_circula": "título da Band",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-18",
+    "id": "moraes-reduz-penas-de-37-condenados-do-8-de-janeiro-pela-dosimetria",
+    "titulo": "Moraes reduz penas de 37 condenados do 8 de Janeiro com base na Lei da Dosimetria"
+   },
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Moraes reduz penas de mais 40 condenados por atos golpistas, e total chega a 107",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/19/moraes-reduz-penas-de-mais-40-condenados-por-atos-golpistas-e-total-chega-a-107.ghtml",
+     "angulo": "Total de 107 recálculos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Moraes já recalculou a pena de 107 condenados pelos atos de 8 de janeiro de 2023",
+     "url": "https://www.gazetadopovo.com.br/republica/moraes-recalculou-pena-107-condenados-atos-8-de-janeiro/",
+     "angulo": "Início na quinta-feira.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Lei da Dosimetria: chega a 107 o número de penas recalculadas após decisão do STF",
+     "url": "https://www.brasildefato.com.br/2026/12/19/lei-da-dosimetria-chega-a-107-o-numero-de-penas-recalculadas-apos-decisao-do-stf/",
+     "angulo": "Penas recalculadas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Moraes libera visita de Jair Renan a Bolsonaro no Natal",
+     "url": "https://revistaoeste.com/politica/moraes-libera-visita-de-jair-renan-a-bolsonaro-no-natal/",
+     "angulo": "Visitas de Natal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Dosimetria: Moraes reduz pena de Fátima de Tubarão de 17 anos para 11 anos e 6 meses",
+     "url": "https://www.cnnbrasil.com.br/politica/dosimetria-moraes-reduz-pena-de-fatima-de-tubarao-de-17-anos-para-11-anos-e-6-meses/",
+     "angulo": "Caso Fátima de Tubarão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro",
+     "url": "https://jovempan.com.br/politica/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro/",
+     "angulo": "Mais 40 decisões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "STF soma 107 recálculos de penas pela Lei da Dosimetria",
+     "url": "https://www.brasil247.com/brasil/stf-soma-107-recalculos-de-penas-pela-lei-da-dosimetria/",
+     "angulo": "Soma dos recálculos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Moraes reduz penas de Fátima de Tubarão e mais de 40 condenados pelo 8 de Janeiro no STF",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml",
+     "angulo": "Casos conhecidos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro",
+     "url": "https://oantagonista.com.br/brasil/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro/",
+     "angulo": "Decisões de sábado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Bolsonaro pede a Moares para receber família de Michelle e Jair Renan na ceia de Natal",
+     "url": "https://www.cartacapital.com.br/justica/bolsonaro-pede-a-moares-para-receber-familia-de-michelle-e-jair-renan-na-ceia-de-natal/",
+     "angulo": "Pedido de Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Sobe para 100 o número de penas alteradas do 8/1 após Lei da Dosimetria",
+     "url": "https://www.band.com.br/politica/sobe-para-100-o-numero-de-penas-alteradas-do-8-1-apos-lei-da-dosimetria",
+     "angulo": "Título fala em 100.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Moraes autoriza Bolsonaro a receber familiares em casa na véspera de Natal",
+     "url": "https://www.cnnbrasil.com.br/politica/moraes-autoriza-bolsonaro-a-receber-familiares-em-casa-na-vespera-de-natal/",
+     "angulo": "Autorização de visitas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "netanyahu-leva-milhares-as-ruas-contra-governo-eisenkot",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Netanyahu leva milhares às ruas contra o governo Eisenkot, e protesto em Tel Aviv termina em confronto",
+   "lide": "No maior ato contra o novo primeiro-ministro desde a posse, manifestantes bloquearam uma rodovia e entraram em confronto com a polícia; Netanyahu pediu que lutem contra o governo 'nas ruas e em toda parte'. Em Gaza, ataques israelenses mataram ao menos 11 pessoas, e os EUA aprovaram venda de até US$ 7 bilhões em armas a Israel.",
+   "fatos": [
+    {
+     "texto": "Milhares de pessoas protestaram no sábado (19) em Tel Aviv contra o governo de Gadi Eisenkot, no maior ato desde sua posse, e bloquearam uma rodovia.",
+     "base": "4 fontes independentes (Folha, AFP, NPR, g1)"
+    },
+    {
+     "texto": "O ex-primeiro-ministro Benjamin Netanyahu pediu aos manifestantes que lutem contra o novo governo 'nas ruas e em toda parte'.",
+     "base": "3 fontes independentes (AFP, The Guardian, DCM)"
+    },
+    {
+     "texto": "Houve confrontos com a polícia, e policiais ficaram feridos.",
+     "base": "4 fontes independentes (Folha, The Guardian, g1, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "O ex-ministro Itamar Ben-Gvir foi atingido por um jato d'água da polícia durante o protesto.",
+     "base": "Poder360"
+    },
+    {
+     "texto": "Ataques israelenses mataram ao menos 11 pessoas em Gaza no sábado, segundo equipes de resgate e hospitais; o Hamas acusou Eisenkot de ignorar o cessar-fogo.",
+     "base": "2 fontes independentes (Estadão, O Globo)"
+    },
+    {
+     "texto": "O governo dos EUA aprovou a venda de até US$ 7 bilhões em armas a Israel, dias antes de uma visita de Eisenkot a Trump.",
+     "base": "2 fontes independentes (Gazeta do Povo, SBT)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Netanyahu é 'genocida e golpista' e contesta a legitimidade do novo governo.",
+     "quem": "DCM, no título"
+    },
+    {
+     "texto": "O pacote de armas, com 40 mil bombas de 900 kg, merece críticas.",
+     "quem": "Democratas dos EUA, segundo a Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Número de policiais feridos",
+     "rotulo": "Contraditório",
+     "explicacao": "O g1 fala em seis policiais feridos, o Terra Brasil Notícias em dez e The Guardian e Euronews em 29, conforme o momento do balanço.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    },
+    {
+     "alegacao": "Número de mortos em Gaza no sábado",
+     "rotulo": "Contraditório",
+     "explicacao": "A Gazeta do Povo registrou oito mortos; Estadão e O Globo, horas depois, ao menos 11.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-14",
+    "id": "governo-eisenkot-cria-comissao-sobre-7-de-outubro",
+    "titulo": "Governo Eisenkot cria comissão sobre o 7 de Outubro; chanceler Lapid chama Gaza de 'tragédia humana'"
+   },
+   "materias": [
+    {
+     "fonte": "afp",
+     "titulo": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+     "angulo": "Convocação de Netanyahu (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "EUA aprovam venda de armas a Israel de até US$ 7 bilhões dias antes de visita de Eisenkot a Trump",
+     "url": "https://www.gazetadopovo.com.br/mundo/eua-aprovam-venda-de-armas-a-israel-de-ate-us-7-bilhoes-dias-antes-de-visita-de-eisenkot-a-trump/",
+     "angulo": "Venda de armas e críticas democratas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Genocida e golpista: Netanyahu promete “lutar nas ruas” contra novo governo de Israel",
+     "url": "https://www.diariodocentrodomundo.com.br/genocida-e-golpista-netanyahu-promete-lutar-nas-ruas-contra-novo-governo-de-israel/",
+     "angulo": "Chama Netanyahu de genocida e golpista.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
+     "angulo": "Protestos violentos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+     "angulo": "Pedras e fogos contra a polícia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Protesto contra governo de Eisenkot reúne milhares e deixa 10 policiais feridos em Israel",
+     "url": "https://terrabrasilnoticias.com/2026/12/protesto-contra-governo-de-eisenkot-reune-milhares-e-deixa-10-policiais-feridos-em-israel/",
+     "angulo": "Dez policiais feridos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Faixa de Gaza tem 11 mortos, e Hamas acusa novo primeiro-ministro de Israel de ignorar trégua",
+     "url": "https://www.estadao.com.br/internacional/faixa-de-gaza-tem-11-mortos-e-hamas-acusa-novo-primeiro-ministro-de-israel-de-ignorar-tregua-npr/",
+     "angulo": "Acusação do Hamas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "npr",
+     "titulo": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+     "angulo": "Maior protesto desde a posse (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Milhares protestam em Israel contra novo governo; seis policiais ficam feridos",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/19/milhares-protestam-em-israel-contra-novo-governo-seis-policiais-ficam-feridos.ghtml",
+     "angulo": "Bloqueios em Tel Aviv e Jerusalém.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Ex-ministro de Israel é derrubado por jato de água da polícia em protesto",
+     "url": "https://www.poder360.com.br/poder-internacional/ex-ministro-de-israel-e-derrubado-por-jato-de-agua-da-policia-em-protesto/",
+     "angulo": "Ben-Gvir atingido por jato d'água.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "Israel: violenta protesta contra Eisenkot",
+     "url": "https://www.pagina12.com.ar/2026/12/19/israel-violenta-protesta-contra-eisenkot/",
+     "angulo": "Protesto violento (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Eisenkot enfrenta pressão nas ruas antes de encontro com Trump",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/eisenkot-enfrenta-pressao-nas-ruas-antes-de-encontro-com-trump",
+     "angulo": "Pressão antes de encontro com Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "diaz-canel-promete-inferno-na-terra-a-eventuais-invasores-de-cuba",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Díaz-Canel promete 'inferno na Terra' a quem invadir Cuba; Rubio diz que mudança 'tomará tempo'",
+   "lide": "O presidente cubano disse que a ilha não quer confronto e que não há fundamento para uma invasão, depois de relatos de que os EUA planejam uma possível operação militar. Do lado americano, Mike Waltz disse que os cubanos estariam 'muito melhores' com uma intervenção.",
+   "fatos": [
+    {
+     "texto": "Miguel Díaz-Canel disse no sábado (19) que Cuba será um 'inferno na Terra' para eventuais invasores e que o país não quer confronto com os EUA.",
+     "base": "4 fontes independentes (Folha, Exame, Al Jazeera, Clarín)"
+    },
+    {
+     "texto": "No encerramento da Assembleia Nacional, Díaz-Canel afirmou que os EUA não têm fundamento para invadir Cuba.",
+     "base": "Gazeta do Povo; Exame e Folha registram o mesmo discurso"
+    },
+    {
+     "texto": "Mike Waltz disse que os cubanos estariam 'muito melhores' com uma intervenção dos EUA.",
+     "base": "2 fontes independentes (CNN Brasil, El País)"
+    },
+    {
+     "texto": "O secretário de Estado Marco Rubio disse à Fox News que a mudança em Cuba 'tomará tempo' e não será um evento isolado.",
+     "base": "Gazeta do Povo"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Cuba intensificou preparativos militares e mobiliza reservistas para uma possível invasão.",
+     "quem": "Newsweek, segundo o DCM"
+    },
+    {
+     "texto": "A possível intervenção, inspirada na captura de Maduro, tem cenário complexo e perigoso.",
+     "quem": "O Globo, em análise"
+    },
+    {
+     "texto": "Há uma guerra cognitiva em curso contra Cuba.",
+     "quem": "Página/12"
+    },
+    {
+     "texto": "A China vai reagir às sanções americanas contra Cuba.",
+     "quem": "Embaixador chinês em Havana, segundo a Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Cargo de Mike Waltz",
+     "rotulo": "Contraditório",
+     "explicacao": "A CNN Brasil o apresenta como próximo porta-voz da Casa Branca; a Gazeta do Povo, como embaixador na ONU.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "O Itamaraty negou que o Brasil tenha oferecido asilo a líderes cubanos e chamou as acusações de infundadas, segundo o Brasil 247.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-19",
+    "id": "eua-planejam-possivel-operacao-militar-em-cuba-e-ampliam-sancoes",
+    "titulo": "EUA fazem planejamento militar para possível operação em Cuba e ampliam sanções à ilha"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Presidente de Cuba diz que transformará país em 'inferno na Terra' para eventuais invasores",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/presidente-de-cuba-diz-que-transformara-pais-em-inferno-na-terra-para-eventuais-invasores.shtml",
+     "angulo": "Promessa de 'inferno na Terra'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Rubio diz que mudança em Cuba “tomará tempo”; Waltz cita caso Maduro e fala em ação “não só militar”",
+     "url": "https://www.gazetadopovo.com.br/mundo/rubio-diz-que-mudanca-em-cuba-tomara-tempo-waltz-cita-caso-maduro-e-fala-em-acao-nao-so-militar/",
+     "angulo": "Rubio e Waltz.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "“Não é a Venezuela”: Cuba prepara militares e reservistas para invasão dos EUA",
+     "url": "https://www.diariodocentrodomundo.com.br/nao-e-a-venezuela-cuba-prepara-militares-e-reservistas-para-invasao-dos-eua/",
+     "angulo": "Preparativos militares cubanos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Cubanos estarão “muito melhores” com intervenção dos EUA, diz futuro secretário de Trump",
+     "url": "https://www.cnnbrasil.com.br/internacional/cubanos-estarao-muito-melhores-com-intervencao-dos-eua-diz-futuro-secretario-de-trump/",
+     "angulo": "Fala de Waltz.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Itamaraty nega que o Brasil tenha oferecido asilo a líderes cubanos",
+     "url": "https://www.brasil247.com/america-latina/itamaraty-nega-que-o-brasil-tenha-oferecido-asilo-a-lideres-cubanos/",
+     "angulo": "Negativa do Itamaraty.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Cuba não quer confronto com EUA, mas promete 'inferno' a qualquer invasor",
+     "url": "https://exame.com/mundo/cuba-nao-quer-confronto-com-eua-mas-promete-inferno-a-qualquer-invasor/",
+     "angulo": "Cuba não quer confronto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "'Inspirada' na captura de Maduro, possível intervenção dos EUA em Cuba tem cenário complexo e perigoso; entenda",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/19/inspirada-na-captura-de-maduro-possivel-intervencao-em-cuba-dos-eua-tem-cenario-complexo-e-perigoso-entenda.ghtml",
+     "angulo": "Cenário de intervenção.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Díaz-Canel diz que EUA não têm “fundamento” para invadir Cuba; China promete reagir a sanções",
+     "url": "https://www.gazetadopovo.com.br/mundo/diaz-canel-diz-que-eua-nao-tem-fundamento-para-invadir-cuba-china-promete-reagir-a-sancoes/",
+     "angulo": "Discurso na Assembleia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "Fase clave de la guerra cognitiva contra Cuba",
+     "url": "https://www.pagina12.com.ar/2026/12/19/fase-clave-de-la-guerra-cognitiva-contra-cuba/",
+     "angulo": "Guerra cognitiva (em espanhol).",
+     "tipo": "opiniao",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+     "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+     "angulo": "Tensão com os EUA (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Trump prevê mudança dramática em Cuba em menos de dois anos",
+     "url": "https://terrabrasilnoticias.com/2026/12/trump-preve-mudanca-dramatica-em-cuba-em-menos-de-dois-anos/",
+     "angulo": "Previsão de Trump.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "La Casa Blanca agita la idea de una intervención militar en Cuba y afirma que los cubanos estarían “mejor”",
+     "url": "https://elpais.com/us/2026-12-19/la-casa-blanca-agita-la-idea-de-una-intervencion-militar-en-cuba-y-afirma-que-los-cubanos-estarian-mejor.html",
+     "angulo": "Casa Branca e intervenção (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "franca-prende-centenas-em-novos-protestos-contra-o-custo-de-vida",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "França mobiliza 70 mil policiais e prende centenas em novos protestos contra o custo de vida",
+   "lide": "Cerca de 73 mil pessoas foram às ruas no último sábado antes do Natal, menos que nos fins de semana anteriores; autoridades proibiram atos em várias cidades e usaram gás lacrimogêneo. Na véspera, o primeiro-ministro Sébastien Lecornu sobreviveu a moções de censura e garantiu o orçamento de 2027.",
+   "fatos": [
+    {
+     "texto": "O governo francês mobilizou 70 mil policiais no sábado (19) para conter uma nova rodada de protestos contra o custo de vida.",
+     "base": "4 fontes independentes (AFP, g1, Valor, Opera Mundi)"
+    },
+    {
+     "texto": "Segundo o Ministério do Interior, cerca de 73 mil pessoas participaram dos protestos no país.",
+     "base": "4 fontes independentes (g1, SBT, A Tarde, The Washington Post)"
+    },
+    {
+     "texto": "Autoridades proibiram manifestações em várias cidades, incluindo uma marcha em Paris, e a polícia usou gás lacrimogêneo.",
+     "base": "3 fontes independentes (AFP, The Guardian, Folha)"
+    },
+    {
+     "texto": "O primeiro-ministro Sébastien Lecornu sobreviveu a moções de censura na sexta-feira (18) e garantiu a aprovação do orçamento de 2027.",
+     "base": "2 fontes independentes (The New York Times, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "Os protestos começaram em outubro, liderados por estudantes que pediam melhorias no ensino.",
+     "base": "2 fontes independentes (g1, AFP)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Um sistema de isenções fiscais sobre a folha de pagamento cria uma 'armadilha de baixos salários' que alimenta a raiva.",
+     "quem": "Sindicatos e economistas, segundo o Valor"
+    },
+    {
+     "texto": "A adesão foi muito menor que nos fins de semana anteriores.",
+     "quem": "Jovem Pan"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Número de detidos",
+     "rotulo": "Contraditório",
+     "explicacao": "Folha, g1, SBT e Fox News falam em 662 detidos, número provisório do Ministério do Interior; Poder360 e Jovem Pan em 370; a Band em quase 700.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Polícia da França prende 662 durante protestos contra aumento do custo de vida",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/policia-da-franca-prende-370-durante-protestos-contra-aumento-do-custo-de-vida.shtml",
+     "angulo": "Detenções e gás lacrimogêneo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "França enfrenta novo dia de protestos; governo mobiliza 70 mil agentes",
+     "url": "https://revistaoeste.com/mundo/franca-enfrenta-novo-dia-de-protestos-governo-mobiliza-70-mil-agentes/",
+     "angulo": "Coletes amarelos e estudantes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "França mobiliza 70 mil policiais em protestos contra custo de vida",
+     "url": "https://operamundi.uol.com.br/europa/franca-mobiliza-70-mil-policiais-em-todo-o-pais-durante-protestos-contra-o-custo-de-vida/",
+     "angulo": "Pautas trabalhistas e educação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+     "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+     "angulo": "Prisões e 5,5 mil em Paris (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Police and courts crack down on France’s pre-Christmas protests",
+     "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+     "angulo": "Proibições judiciais (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Protestos na França deixam 370 presos em todo o país",
+     "url": "https://jovempan.com.br/mundo/protestos-na-franca-deixam-370-presos-em-todo-o-pais/",
+     "angulo": "Adesão menor.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Protestos contra alta do custo de vida reúnem 73 mil pessoas na França",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/19/protestos-contra-alta-do-custo-de-vida-reunem-73-mil-pessoas-na-franca.ghtml",
+     "angulo": "Participação e origem dos protestos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+     "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+     "angulo": "Orçamento de Lecornu (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "‘Armadilha de baixos salários’ alimenta a raiva na França afetada por protestos",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/19/armadilha-de-baixos-salarios-alimenta-a-raiva-na-franca-afetada-por-protestos.ghtml",
+     "angulo": "Causas econômicas.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Police fire tear gas as anti-government protests sweep France",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+     "angulo": "Gás lacrimogêneo (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "França mobiliza 70 mil agentes e restringe protestos contra o aumento do custo de vida",
+     "url": "https://veja.abril.com.br/mundo/franca-mobiliza-70-mil-agentes-e-restringe-protestos-contra-o-aumento-do-custo-de-vida/",
+     "angulo": "Restrições a protestos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "France deploys 70,000 police to stanch protests over high costs",
+     "url": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+     "angulo": "Sem grandes incidentes (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "justica-manda-governo-detalhar-show-de-roger-waters-na-posse",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Justiça manda governo detalhar show de Roger Waters na posse; J&F e Amil patrocinam festival",
+   "lide": "A Justiça Federal do Rio deu prazo até 28 de dezembro para a União informar cenário, figurinos e projeções do show, depois de ação de um vereador e de críticas da Confederação Israelita do Brasil. J&F e Amil fecharam os primeiros patrocínios do festival de 5 de janeiro, por R$ 15 milhões.",
+   "fatos": [
+    {
+     "texto": "A Justiça Federal do Rio determinou que o governo detalhe cenário, figurinos, projeções e outros recursos visuais do show de Roger Waters previsto para a posse de Lula, em 5 de janeiro.",
+     "base": "4 fontes independentes (O Globo, O Antagonista, DCM, CNN Brasil)"
+    },
+    {
+     "texto": "O prazo para a União apresentar as informações vai até 28 de dezembro.",
+     "base": "2 fontes independentes (Brasil 247, DCM)"
+    },
+    {
+     "texto": "A ação foi apresentada por um vereador do Rio, que cita elementos considerados antissemitas em shows anteriores do músico.",
+     "base": "2 fontes independentes (Gazeta do Povo, O Antagonista)"
+    },
+    {
+     "texto": "A Confederação Israelita do Brasil e membros da comunidade judaica criticaram a apresentação.",
+     "base": "CNN Brasil"
+    },
+    {
+     "texto": "A J&F e a Amil fecharam os primeiros contratos de patrocínio do festival da posse, no valor de R$ 15 milhões.",
+     "base": "3 fontes independentes (Folha, Estadão, Terra)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Lula pode anunciar novos ministros e detalhes do festival da posse em live com André Janones.",
+     "quem": "Brasil 247"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "J&F e Amil assinam como primeiras patrocinadoras de shows da posse e pagam R$ 15 mi",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/jf-e-amil-assinam-como-primeiras-patrocinadoras-de-shows-da-posse-e-pagam-r-15-mi.shtml",
+     "angulo": "Patrocínio de R$ 15 milhões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-18"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Vereador aciona Justiça para que União dê detalhes sobre show de Rogers Waters",
+     "url": "https://www.gazetadopovo.com.br/republica/vereador-aciona-justica-para-que-uniao-de-detalhes-sobre-show-de-rogers-waters/",
+     "angulo": "Origem da ação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Justiça cobra governo sobre show de Roger Waters na posse de Lula",
+     "url": "https://www.diariodocentrodomundo.com.br/justica-cobra-governo-sobre-show-de-roger-waters-na-posse-de-lula/",
+     "angulo": "Elementos que devem ser informados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Justiça manda governo Lula dar detalhes de show de Roger Waters na posse",
+     "url": "https://oantagonista.com.br/brasil/justica-manda-governo-lula-dar-detalhes-de-show-de-roger-waters-na-posse/",
+     "angulo": "Ação sobre manifestações no show.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "J&F e Amil assinam contratos de R$ 15 milhões para patrocinar festival da posse de Lula",
+     "url": "https://www.estadao.com.br/economia/jf-e-amil-assinam-contratos-de-r-15-milhoes-para-patrocinar-festival-da-posse-de-lula/",
+     "angulo": "Patrocinadores do festival.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Justiça do Rio fixa prazo para União detalhar show de Roger Waters na posse",
+     "url": "https://www.brasil247.com/poder/justica-do-rio-fixa-prazo-para-uniao-detalhar-show-de-roger-waters-na-posse/",
+     "angulo": "Prazo até 28 de dezembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Justiça cobra detalhes sobre show de Roger Waters na posse de Lula",
+     "url": "https://www.cnnbrasil.com.br/politica/justica-cobra-detalhes-sobre-show-de-roger-waters-na-posse-de-lula/",
+     "angulo": "Críticas da Conib.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Justiça manda governo informar elementos previstos em show de Roger Waters na posse",
+     "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/justica-manda-governo-informar-elementos-previstos-em-show-de-roger-waters-na-posse.ghtml",
+     "angulo": "Decisão da Justiça Federal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Exclusivo: Roger Waters antecipa mensagem para posse de Lula",
+     "url": "https://www.metropoles.com/entretenimento/exclusivo-roger-waters-antecipa-mensagem-para-posse-de-lula",
+     "angulo": "Mensagem do músico.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "terra",
+     "titulo": "J&F e Amil assinam patrocínio de R$ 15 milhões para festival da posse de Lula",
+     "url": "https://www.terra.com.br/noticias/brasil/politica/jf-e-amil-assinam-patrocinio-de-r-15-milhoes-para-festival-da-posse-de-lula,d11b78d726f5ef37a67cc77b120e55dfmruws194.html",
+     "angulo": "Patrocínio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "gabriel-medina-e-tetracampeao-mundial-de-surfe",
+   "editoria": "Esporte",
+   "escopo": "brasil",
+   "titulo": "Gabriel Medina é tetracampeão mundial de surfe e iguala Mark Richards",
+   "lide": "O brasileiro garantiu o título de 2026 ao vencer o australiano Ethan Ewing nas quartas de final de Pipeline, no Havaí, depois de um ano marcado por lesão. Com quatro títulos, só fica atrás de Kelly Slater entre os homens.",
+   "fatos": [
+    {
+     "texto": "Gabriel Medina, de 32 anos, conquistou no sábado (19) seu quarto título mundial de surfe, ao vencer Ethan Ewing por 12,50 a 10,27 nas quartas de final da etapa de Pipeline, no Havaí.",
+     "base": "4 fontes independentes (CartaCapital, A Tarde, Revista Fórum, CNN Brasil) e Agência Brasil"
+    },
+    {
+     "texto": "Com o tetra, Medina iguala o australiano Mark Richards e fica atrás apenas de Kelly Slater no número de títulos.",
+     "base": "4 fontes independentes (Exame, Veja, Jovem Pan, Band)"
+    },
+    {
+     "texto": "É a nona vez nas últimas 12 temporadas que um brasileiro é campeão mundial de surfe.",
+     "base": "Agência Brasil"
+    },
+    {
+     "texto": "O primeiro título de Medina foi em 2014, 12 anos antes; até o mês passado, ele estava havia três anos e meio sem vencer uma etapa da elite.",
+     "base": "2 fontes independentes (Exame, Folha)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Medina se consolidou como o maior surfista brasileiro de todos os tempos.",
+     "quem": "O Globo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Medina é tetracampeão mundial e sobe mais um degrau no olimpo do surfe",
+     "url": "https://www1.folha.uol.com.br/esporte/2026/12/medina-e-tetracampeao-mundial-e-sobe-mais-um-degrau-no-olimpo-do-surfe.shtml",
+     "angulo": "Volta por cima.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Medina conquista o tetracampeonato mundial de surfe",
+     "url": "https://revistaoeste.com/brasil/medina-conquista-o-tetracampeonato-mundial-de-surfe/",
+     "angulo": "Conquista.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Gabriel Medina conquista tetracampeonato mundial de surfe em Pipeline",
+     "url": "https://www.cartacapital.com.br/esporte/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-em-pipeline/",
+     "angulo": "Vitória sobre Ewing.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Gabriel Medina é tetracampeão mundial de surfe, 12 anos após o primeiro título",
+     "url": "https://exame.com/esporte/gabriel-medina-e-tetracampeao-mundial-de-surfe-12-anos-apos-o-primeiro-titulo/",
+     "angulo": "Comparação com Mark Richards.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Gabriel Medina faz história e conquista quarto título mundial de surfe",
+     "url": "https://revistaforum.com.br/esporte/gabriel-medina-quarto-titulo-mundial-surfe/",
+     "angulo": "Placar da bateria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Gabriel Medina conquista o tetracampeonato mundial de surfe no Havaí",
+     "url": "https://jovempan.com.br/esportes/outros-esportes/gabriel-medina-conquista-o-tetracampeonato-mundial-de-surfe-no-havai/",
+     "angulo": "Segundo maior campeão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Medina supera lendas como Andy Irons e Mick Fanning e se torna 2º maior campeão da história do Mundial de Surfe entre os homens",
+     "url": "https://oglobo.globo.com/esportes/noticia/2026/12/19/medina-supera-lendas-como-andy-irons-e-mick-fanning-e-se-torna-2o-maior-campeao-da-historia-do-mundial-de-surfe-entre-os-homens.ghtml",
+     "angulo": "Lugar na história.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Medina precisou superar ano perdido por lesão para conquistar o tetra",
+     "url": "https://www.band.com.br/esportes/mais-esportes/medina-precisou-superar-ano-perdido-por-lesao-para-conquistar-o-tetra",
+     "angulo": "Lesão e recuperação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai",
+     "angulo": "Brasil no topo do surfe.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Gabriel Medina vence Ethan Ewing e conquista o tetracampeonato mundial da WSL",
+     "url": "https://www.diariodocentrodomundo.com.br/gabriel-medina-tetracampeao-mundial-wsl-pipeline/",
+     "angulo": "Título da WSL.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Medina bate australiano e conquista tetracampeonato da WLS em Pipeline",
+     "url": "https://veja.abril.com.br/esporte/medina-bate-australiano-e-conquista-tetracampeonato-da-wls-em-pipeline/",
+     "angulo": "Ranking de campeões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Gabriel Medina vence Ewing nas quartas e é tetracampeão mundial da WSL",
+     "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/gabriel-medina-vence-ewing-nas-quartas-e-e-tetracampeao-mundial-da-wsl/",
+     "angulo": "Título em Pipeline.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    }
+   ]
+  }
+ ]
+}
