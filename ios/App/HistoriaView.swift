@@ -148,6 +148,13 @@ private struct LeituraView: View {
                         }
                     }
 
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("Resumo escrito por IA a partir das matérias acima. Pode conter erros.")
+                            .foregroundStyle(Color.nrMudo)
+                        Link("Apontar um erro", destination: Repositorio.webURL("sobre"))
+                    }
+                    .font(.footnote)
+
                     HStack(spacing: 10) {
                         if indice > 0 {
                             NavigationLink(value: Rota.historia(ref, historias[indice - 1].id)) {

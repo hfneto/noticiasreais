@@ -51,22 +51,26 @@ struct BuscasView: View {
             Section {
                 TextField("Ex.: reforma tributária", text: $termo)
                     .submitLabel(.search)
-                    .onSubmit { Task { await pedir() } }
-                Button {
-                    Task { await pedir() }
-                } label: {
-                    HStack {
-                        Text(temToken ? "Pedir pesquisa completa" : "Pedir pesquisa (precisa do token)")
-                        if enviando { Spacer(); ProgressView() }
+                    .onSubmit { if Papel.dono { Task { await pedir() } } }
+                if Papel.dono {
+                    Button {
+                        Task { await pedir() }
+                    } label: {
+                        HStack {
+                            Text(temToken ? "Pedir pesquisa completa" : "Pedir pesquisa (precisa do token)")
+                            if enviando { Spacer(); ProgressView() }
+                        }
                     }
+                    .disabled(termo.trimmingCharacters(in: .whitespaces).count < 3 || enviando || !temToken)
                 }
-                .disabled(termo.trimmingCharacters(in: .whitespaces).count < 3 || enviando || !temToken)
             } header: {
                 Text("Pesquisar um assunto")
             } footer: {
-                Text(temToken
+                Text(!Papel.dono
+                     ? "Procura nas edições dos últimos 14 dias. As buscas prontas, abaixo, são pesquisas especiais sobre um assunto."
+                     : temToken
                      ? "A pesquisa com todos os lados fica pronta em até 1 hora (entre 7h e 23h)."
-                     : "Só quem cadastrou o token do GitHub em Mais → Ajustes pode pedir pesquisas novas. A busca abaixo procura no que já saiu.")
+                     : "Cadastre o token do GitHub em Mais para pedir pesquisas novas. A busca abaixo procura no que já saiu.")
             }
 
             if !locais.isEmpty {
@@ -82,7 +86,8 @@ struct BuscasView: View {
                 }
             }
 
-            Section("Na fila") {
+            if Papel.dono {
+              Section("Na fila") {
                 if let fila {
                     if fila.isEmpty { Text("Nada na fila.").foregroundStyle(Color.nrMudo) }
                     ForEach(fila) { i in
@@ -95,6 +100,7 @@ struct BuscasView: View {
                 } else {
                     Text("Não consegui consultar a fila agora.").foregroundStyle(Color.nrMudo)
                 }
+              }
             }
 
             Section("Buscas prontas") {
@@ -129,12 +135,13 @@ struct BuscasView: View {
     }
 
     private func atualizarFila() async {
+        guard Papel.dono else { return }
         fila = await GitHub.fila(feitas: Set((modelo.indice?.buscas ?? []).compactMap(\.issue)))
     }
 
     private func pedir() async {
         let t = termo.trimmingCharacters(in: .whitespaces)
-        guard t.count >= 3, temToken else { return }
+        guard Papel.dono, t.count >= 3, temToken else { return }
         enviando = true
         defer { enviando = false }
         do {
@@ -202,7 +209,8 @@ struct AjustesView: View {
                 Text("A edição é gerada por volta das 6h30. Quando o app consegue atualizar antes do aviso, ele traz a manchete.")
             }
 
-            Section {
+            if Papel.dono {
+              Section {
                 if temToken {
                     Label("Token cadastrado", systemImage: "checkmark.seal")
                     Button("Remover token", role: .destructive) {
@@ -224,13 +232,19 @@ struct AjustesView: View {
                 Text("Pedir buscas")
             } footer: {
                 Text("Token fine-grained do GitHub com acesso só ao repositório noticiasreais e permissão Issues: leitura e escrita. Fica guardado no Keychain deste aparelho. Sem ele, o app funciona normalmente, mas não pede pesquisas novas.")
+              }
             }
 
-            Section("Sobre") {
+            Section {
                 NavigationLink("Edições anteriores") { ArquivoView() }
                 NavigationLink("Fontes e vieses", value: Rota.fontes)
                 NavigationLink("Como funciona", value: Rota.metodo)
+                Link("Privacidade, correções e contato", destination: Repositorio.webURL("sobre"))
                 Link("Abrir a versão web", destination: Repositorio.base)
+            } header: {
+                Text("Sobre")
+            } footer: {
+                Text("Os resumos são escritos por IA a partir das matérias linkadas e podem conter erros. Este app não coleta dados: o que você salva e ajusta fica só neste aparelho.")
             }
         }
         .navigationTitle("Mais")
@@ -309,7 +323,11 @@ struct FontesView: View {
             Section {
                 Text("O viés é do veículo (linha editorial predominante), não de cada matéria. Veículos fora da lista são avaliados pela própria matéria e aparecem marcados \"(pela matéria)\".")
                     .font(.footnote).foregroundStyle(Color.nrMudo)
-                Link("Editar a lista no GitHub", destination: URL(string: "https://github.com/\(Repositorio.repo)/edit/main/data/fontes.json")!)
+                if Papel.dono {
+                    Link("Editar a lista no GitHub", destination: URL(string: "https://github.com/\(Repositorio.repo)/edit/main/data/fontes.json")!)
+                } else {
+                    Link("Discorda de uma classificação? Veja como pedir revisão", destination: Repositorio.webURL("sobre"))
+                }
             }
             secao("Brasil", todas.filter { $0.pais == "BR" })
             secao("Internacional", todas.filter { $0.pais != "BR" })
@@ -322,12 +340,13 @@ struct MetodoView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
+                item("Quem escreve", "Toda manhã uma inteligência artificial (o Claude, da Anthropic) pesquisa as principais histórias do dia em veículos de todo o espectro e escreve a edição seguindo o método abaixo. Um validador automático confere o formato, os links e a independência das fontes. Nenhuma pessoa revisa cada edição antes de ela sair: erros apontados são corrigidos depois.")
                 item("Fatos", "Só o que foi confirmado por duas ou mais fontes independentes (de grupos diferentes) ou por documento primário: lei, decisão judicial, dado oficial, vídeo do evento. Cada fato diz sua base.")
                 item("Inferências e opiniões", "Interpretações, previsões, motivações atribuídas e projeções de analistas, sempre com quem diz.")
                 item("Em disputa", "Alegações que circulam e não se sustentam, com rótulos no padrão das agências de checagem brasileiras: Falso, Sem evidência, Falta contexto, Exagerado, Distorcido, Contraditório, Em apuração. Opinião da qual se discorda não entra aqui.")
-                item("Cobertura e pontos cegos", "A barra mostra a proporção das matérias encontradas por lado. Uma história vira ponto cego quando um lado tem 20% ou menos da cobertura e o outro 40% ou mais. A ordem dos lados na lista muda a cada história.")
+                item("Cobertura e pontos cegos", "A barra mostra a proporção de veículos por lado: cada veículo conta uma vez, e checagens e fontes primárias ficam de fora. Com menos de seis veículos, o app mostra a contagem em vez de porcentagem. Uma história vira ponto cego quando um lado tem 20% ou menos da cobertura e o outro 40% ou mais. A ordem dos lados na lista muda a cada história.")
                 item("Governo × oposição", "Para histórias do Brasil, cada matéria é marcada como pró-governo, neutra ou de oposição (em relação ao governo federal).")
-                item("Limites", "A classificação é feita por IA e pode errar. Leia as matérias originais, que estão sempre linkadas.")
+                item("Limites", "A classificação é feita por IA e pode errar. Leia as matérias originais, que estão sempre linkadas. Para apontar um erro, use Mais → Privacidade, correções e contato.")
             }
             .padding(18)
         }
