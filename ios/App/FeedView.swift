@@ -78,6 +78,8 @@ struct FeedView: View {
                     VStack(spacing: 4) {
                         Text("Você está em dia").font(.manchete(18))
                         Text("A próxima edição sai amanhã cedo.").font(.footnote).foregroundStyle(Color.nrMudo)
+                        Text("Resumos escritos por IA a partir das matérias linkadas. Podem conter erros.")
+                            .font(.caption).foregroundStyle(Color.nrMudo).multilineTextAlignment(.center)
                     }
                     .frame(maxWidth: .infinity).padding(20)
                     .background(Color.nrCartao, in: RoundedRectangle(cornerRadius: 6))

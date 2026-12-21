@@ -3,7 +3,7 @@
 App nativo em SwiftUI (iOS 17+) com widget. Lê o mesmo conteúdo do site (`https://hfneto.github.io/noticiasreais/`), gerado pelas Routines.
 
 - **Hoje:** feed com barra de espectro, pontos cegos e governo × oposição. A matéria vem em blocos: Fatos, Inferências, Em disputa, Enquadramentos, Cobertura (filtrável, abre a matéria original no Safari do app), Visão de fora e Ponto cego.
-- **Buscas:** procura no que já saiu (funciona offline). Com o token do GitHub cadastrado, também pede pesquisas novas, que ficam prontas em até 1 hora.
+- **Buscas:** procura no que já saiu (funciona offline). No build Debug, com o token do GitHub cadastrado, também pede pesquisas novas, que ficam prontas em até 1 hora (seção 5).
 - **Salvos:** histórias marcadas ficam guardadas no aparelho.
 - **Widget:** pequeno e médio, com a manchete do dia e a cobertura por lado. Tocar abre a história.
 - **Notificação:** aviso diário no horário escolhido. Se o app atualizou em segundo plano antes disso, o aviso traz a manchete.
@@ -49,19 +49,25 @@ Conecte o iPhone (ou use a mesma rede Wi-Fi), escolha-o como destino e aperte �
    - **Teste externo** (família e amigos por e-mail ou link público, até 10.000 pessoas): o primeiro build passa por uma revisão rápida da Apple, normalmente em até 1 dia.
 4. Cada pessoa instala o app **TestFlight** e aceita o convite. Builds do TestFlight valem 90 dias; para renovar, envie um novo, aumentando `CURRENT_PROJECT_VERSION` em `project.yml`.
 
-## 5. Token para pedir buscas (só você)
+## 5. Token para pedir buscas (só você, só no build Debug)
+
+A tela de token e o botão "Pedir pesquisa" só existem quando o app é compilado com a condição `DONO`, que o `project.yml` liga no build **Debug** (o ▶ do Xcode, seção 3). O build **Release**, que vai para o TestFlight e a App Store, sai sem isso e não fala com a API do GitHub. No seu iPhone, instale pelo Xcode para ter as buscas; quem baixa da loja só procura no que já saiu. Além disso, a rotina só atende pedidos abertos pela conta `hfneto`.
 
 1. Em github.com → Settings → Developer settings → **Fine-grained tokens** → Generate new token.
 2. **Repository access:** Only select repositories → `hfneto/noticiasreais`.
 3. **Permissions:** Issues → *Read and write*. Não marque mais nada.
 4. No app: Mais → Pedir buscas → cole o token. Ele fica no Keychain do aparelho.
 
-Quem não tem o token usa o app normalmente, só não pede pesquisas novas. Isso mantém as pesquisas sob demanda no seu plano Max, que é de uso pessoal.
+Isso mantém as pesquisas sob demanda no seu plano Max, que é de uso pessoal.
+
+## 6. Publicar na App Store
+
+A ficha (nome, descrição, palavras-chave, privacidade, classificação etária, capturas, notas para a revisão) e o roteiro de envio estão em [LOJA.md](LOJA.md).
 
 ## Arquivos
 
 | Pasta | O quê |
 |---|---|
-| `Shared/` | Modelos dos JSONs, cálculo de cobertura e ponto cego (mesma regra do site), rede com cache no App Group, cores e barra de espectro. Compilado no app e no widget. |
+| `Shared/` | `PrivacyInfo.xcprivacy` (manifesto de privacidade, vale para o app e o widget). Modelos dos JSONs, cálculo de cobertura e ponto cego (mesma regra do site), rede com cache no App Group, cores e barra de espectro. Compilado no app e no widget. |
 | `App/` | Telas, notificações, atualização em segundo plano, GitHub/Keychain. |
 | `Widget/` | Widget da manchete. |
