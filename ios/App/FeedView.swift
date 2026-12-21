@@ -142,7 +142,7 @@ struct Etiquetas: View {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 6) {
                     if let l = cobertura.pontoCego {
-                        Etiqueta(texto: "Pouco coberto pela \(l.nome.lowercased())", cor: .lado(l), contorno: true)
+                        Etiqueta(texto: "A \(l.nome.lowercased()) quase não cobriu", cor: .lado(l), contorno: true)
                     }
                     if cobertura.gov + cobertura.op > 0 {
                         Etiqueta(texto: "Pró-governo \(cobertura.gov) · Oposição \(cobertura.op)", cor: .nrTinta)

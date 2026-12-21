@@ -71,14 +71,10 @@ struct Cobertura: Hashable {
     init() {}
 
     init(_ h: Historia, fontes: [String: Fonte]) {
+        // Cada veículo conta uma vez por história: duas matérias do mesmo jornal não dobram o peso do lado dele.
+        var vistos = Set<String>()
         for m in h.materias ?? [] {
             if m.tipo == "fonte_primaria" || m.tipo == "checagem" { continue }
-            switch Lado(vies: Vies.daMateria(m, fontes: fontes).vies) {
-            case .esquerda: e += 1; n += 1
-            case .centro: c += 1; n += 1
-            case .direita: d += 1; n += 1
-            case nil: break
-            }
             if Vies.estrangeira(m, historia: h, fontes: fontes) { estrangeiras += 1 }
             switch m.enquadramento {
             case "pro_governo": gov += 1
@@ -86,6 +82,15 @@ struct Cobertura: Hashable {
             case "neutro": neutro += 1
             default: break
             }
+            guard let lado = Lado(vies: Vies.daMateria(m, fontes: fontes).vies) else { continue }
+            let chave = m.fonte ?? (m.veiculo ?? "").lowercased()
+            guard vistos.insert(chave).inserted else { continue }
+            switch lado {
+            case .esquerda: e += 1
+            case .centro: c += 1
+            case .direita: d += 1
+            }
+            n += 1
         }
     }
 }

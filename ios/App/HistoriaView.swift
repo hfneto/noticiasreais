@@ -60,6 +60,12 @@ private struct LeituraView: View {
                             .padding(.leading, 12)
                             .overlay(alignment: .leading) { Rectangle().fill(Color.nrLinha).frame(width: 2) }
                     }
+                    if let cont = h.continua {
+                        NavigationLink(value: Rota.historia(.edicao(cont.data), cont.id)) {
+                            Text("Continua a história de \(Datas.curta(Datas.dia(cont.data))): \(cont.titulo ?? "ver a edição anterior")")
+                                .font(.subheadline).multilineTextAlignment(.leading)
+                        }
+                    }
                     Button { withAnimation { leitor.scrollTo("cobertura", anchor: .top) } } label: {
                         Label("Ler a cobertura de cada lado", systemImage: "arrow.down")
                             .font(.footnote.weight(.semibold))
@@ -126,7 +132,7 @@ private struct LeituraView: View {
                         }
                     }
 
-                    Bloco(titulo: "Cobertura", nota: "\(cob.n) classificadas") {
+                    Bloco(titulo: "Cobertura", nota: cob.n == 1 ? "1 veículo" : "\(cob.n) veículos") {
                         BarraEspectro(cobertura: cob, altura: 8)
                         Percentuais(cobertura: cob)
                         CoberturaLista(historia: h, posicao: indice, filtro: $filtro) { abrirLink($0) }

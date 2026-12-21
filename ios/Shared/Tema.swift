@@ -79,10 +79,18 @@ struct Percentuais: View {
     var cobertura: Cobertura
 
     var body: some View {
+        // Com poucos veículos, porcentagem soa mais precisa do que é: mostra a contagem.
         HStack(spacing: 12) {
-            item(.nrEsquerda, "Esq. \(cobertura.pE)%")
-            item(.nrCentro, "Centro \(cobertura.pC)%")
-            item(.nrDireita, "Dir. \(cobertura.pD)%")
+            if cobertura.n >= 6 {
+                item(.nrEsquerda, "Esq. \(cobertura.pE)%")
+                item(.nrCentro, "Centro \(cobertura.pC)%")
+                item(.nrDireita, "Dir. \(cobertura.pD)%")
+            } else {
+                item(.nrEsquerda, "Esq. \(cobertura.e)")
+                item(.nrCentro, "Centro \(cobertura.c)")
+                item(.nrDireita, "Dir. \(cobertura.d)")
+                Text(cobertura.n == 1 ? "1 veículo" : "\(cobertura.n) veículos")
+            }
         }
         .font(.caption)
         .foregroundStyle(Color.nrMudo)
