@@ -1,0 +1,1415 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-21",
+ "gerado_em": "2026-12-21T05:56:14-03:00",
+ "historias": [
+  {
+   "id": "lula-escolhe-audo-faleiro-para-o-itamaraty-e-mantem-tres-ministros",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Lula escolhe Audo Faleiro para o Itamaraty e mantém Dweck, Marinho e Margareth Menezes",
+   "lide": "Em live com o deputado André Janones, o presidente anunciou que o diplomata, braço direito de Celso Amorim, substituirá Mauro Vieira nas Relações Exteriores. Lula disse que vai anunciar os demais ministros de uma vez a partir desta segunda-feira.",
+   "fatos": [
+    {
+     "texto": "Lula confirmou no domingo (20) o diplomata Audo Faleiro como ministro das Relações Exteriores a partir de janeiro, no lugar de Mauro Vieira.",
+     "base": "4 fontes independentes (Folha, Revista Oeste, Exame, Brasil 247) e Agência Brasil"
+    },
+    {
+     "texto": "Lula confirmou a permanência de Esther Dweck na Gestão, Luiz Marinho no Trabalho e Margareth Menezes na Cultura.",
+     "base": "4 fontes independentes (g1, Estadão, Jovem Pan, DCM)"
+    },
+    {
+     "texto": "Faleiro é diplomata de carreira e braço direito do assessor especial Celso Amorim.",
+     "base": "3 fontes independentes (Exame, Jovem Pan, Poder360)"
+    },
+    {
+     "texto": "Os anúncios foram feitos em transmissão ao vivo com o deputado André Janones.",
+     "base": "3 fontes independentes (O Globo, Valor, Band)"
+    },
+    {
+     "texto": "Lula disse que afastará ministros que sofrerem denúncias de corrupção.",
+     "base": "Jovem Pan"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Divergências na política externa pesaram na saída de Mauro Vieira.",
+     "quem": "Poder360"
+    },
+    {
+     "texto": "Faleiro deve fortalecer o Brics e a integração latino-americana.",
+     "quem": "Brasil 247"
+    },
+    {
+     "texto": "A gestão de Margareth Menezes é questionada por parte do setor cultural, em manifesto assinado por artistas.",
+     "quem": "Jovem Pan e Folha"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Quantos ministros já foram confirmados",
+     "rotulo": "Contraditório",
+     "explicacao": "O Congresso em Foco fala em nove nomes confirmados; a CNN Brasil, em oito.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-18",
+    "id": "lula-escolhe-elias-rosa-para-a-defesa-e-mantem-padilha-na-saude",
+    "titulo": "Lula escolhe Márcio Elias Rosa, aliado de Alckmin, para a Defesa e mantém Padilha na Saúde"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Lula confirma troca no Itamaraty e permanência de mais 3 ministros",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml",
+     "angulo": "Troca no Itamaraty.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Lula escolhe Audo Faleiro para comandar o Itamaraty",
+     "url": "https://revistaoeste.com/politica/lula-escolhe-audo-faleiro-para-comandar-o-itamaraty/",
+     "angulo": "Mudança na diplomacia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Faleiro deve fortalecer BRICS, integração latino-americana e rejuvenescer Itamaraty",
+     "url": "https://www.brasil247.com/poder/faleiro-deve-fortalecer-brics-integracao-latino-americana-e-rejuvenescer-itamaraty/",
+     "angulo": "Expectativas para a política externa.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-21"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Apesar de pressão de artistas, Margareth Menezes seguirá no Ministério da Cultura",
+     "url": "https://jovempan.com.br/politica/cantora-com-carreira-internacional-margareth-menezes-seguira-no-ministerio-da-cultura/",
+     "angulo": "Críticas a Margareth Menezes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
+     "angulo": "Os quatro anúncios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Lula anuncia Audo Faleiro para o lugar de Vieira no Itamaraty",
+     "url": "https://www.poder360.com.br/poder-governo/lula-anuncia-audo-faleiro-para-o-lugar-de-vieira-no-itamaraty/",
+     "angulo": "Divergências com Vieira.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Lula confirma permanência de Esther Dweck e Luiz Marinho e anuncia Audo Faleiro no Itamaraty",
+     "url": "https://www.diariodocentrodomundo.com.br/lula-confirma-permanencia-de-esther-dweck-e-luiz-marinho-e-anuncia-audo-faleiro-no-itamaraty/",
+     "angulo": "Permanências.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Lula decide manter Margareth Menezes, Esther Dweck e Luiz Marinho na equipe ministerial",
+     "url": "https://www.estadao.com.br/politica/lula-decide-manter-margareth-menezes-esther-dweck-e-luiz-marinho-na-equipe-ministerial/",
+     "angulo": "Ministros mantidos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula diz que afastará novos ministros caso sofram denúncias de corrupção",
+     "url": "https://jovempan.com.br/politica/lula-diz-que-afastara-novos-ministros-caso-sofram-denuncias-de-corrupcao/",
+     "angulo": "Promessa sobre corrupção.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Lula confirma escolha do diplomata Audo Faleiro no Itamaraty; veja perfil do futuro ministro",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/20/lula-confirma-escolha-de-audo-faleiro-no-itamaraty-e-opcao-caseira-para-comando-da-politica-externa-em-novo-governo.ghtml",
+     "angulo": "Perfil de Faleiro.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Lula confirma troca no MRE e permanência de Marinho, Dweck e Margareth",
+     "url": "https://www.congressoemfoco.com.br/noticia/132665/lula-confirma-troca-no-mre-e-permanencia-de-marinho-dweck-e-margareth",
+     "angulo": "Nove nomes confirmados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Margareth Menezes agradece permanência no MinC apesar de críticas do setor",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/margareth-menezes-agradece-permanencia-no-minc-apesar-de-criticas-do-setor.shtml",
+     "angulo": "Críticas do setor cultural.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "adiamento-da-reforma-tributaria-pode-custar-ate-r-11-3-bi",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bilhões à União em 2027",
+   "lide": "O acordo levado ao STF estima perda entre R$ 8,8 bilhões e R$ 11,3 bilhões e prevê cortar R$ 10,2 bilhões em repasses a dois fundos de compensação para atenuar o impacto. Com ministros abrindo mão de férias, o STF pode julgar o adiamento ainda nesta semana.",
+   "fatos": [
+    {
+     "texto": "O governo estima que o adiamento de dois meses da reforma tributária terá impacto fiscal entre R$ 8,8 bilhões e R$ 11,3 bilhões em 2027.",
+     "base": "4 fontes independentes (Folha, Estadão, O Antagonista, Valor)"
+    },
+    {
+     "texto": "Para reduzir o impacto, o acordo prevê adiar R$ 10,2 bilhões em repasses a dois fundos de compensação.",
+     "base": "2 fontes independentes (Folha, O Antagonista)"
+    },
+    {
+     "texto": "As estimativas constam do acordo encaminhado pelo governo ao STF.",
+     "base": "2 fontes independentes (Estadão, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "Ministros do STF abriram mão de férias no recesso, o que pode permitir decidir sobre o adiamento nesta semana.",
+     "base": "Folha; o Jota também registra a perspectiva de decisão"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O impacto líquido para a União deve ficar em torno de R$ 10 bilhões.",
+     "quem": "Estimativas da equipe econômica, segundo o Valor"
+    },
+    {
+     "texto": "O adiamento é necessário, mas veio tarde e por um caminho juridicamente frágil.",
+     "quem": "Tributarista Breno Vasconcelos, ao Valor"
+    },
+    {
+     "texto": "O acordo aumenta a chance de o STF aceitar o adiamento.",
+     "quem": "Interlocutores ouvidos pelo Jota"
+    },
+    {
+     "texto": "O adiamento ajuda pequenas e médias empresas a se adaptar.",
+     "quem": "Entidades empresariais, segundo o g1"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-20",
+    "id": "governo-propoe-adiar-inicio-da-reforma-tributaria-para-marco",
+    "titulo": "Governo propõe ao STF adiar para março o início da reforma tributária"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
+     "angulo": "Faixa de impacto e fundos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "O que se sabe sobre o possível adiamento da reforma tributária",
+     "url": "https://www.gazetadopovo.com.br/republica/o-que-se-sabe-sobre-o-possivel-adiamento-da-reforma-tributaria/",
+     "angulo": "Mudança de posição do governo.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
+     "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/",
+     "angulo": "Custo para os cofres federais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Governo projeta impacto fiscal com adiamento da reforma tributária",
+     "url": "https://oantagonista.com.br/economia/governo-projeta-impacto-fiscal-com-adiamento-da-reforma-tributaria/",
+     "angulo": "Corte nos repasses.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Adiamento da reforma tributária terá impacto em torno de R$ 10 bi para a União, indicam estimativas",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml",
+     "angulo": "Impacto líquido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Tributária: acordo do governo muda cenário no STF e aumenta chance de adiamento",
+     "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tributaria-acordo-do-governo-muda-cenario-no-stf-e-aumenta-chance-de-adiamento",
+     "angulo": "Chance de aceitação no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml",
+     "angulo": "Julgamento nesta semana.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+     "angulo": "Apoio empresarial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Governo estima impacto de até R$ 11,3 bilhões com adiamento da reforma tributária",
+     "url": "https://terrabrasilnoticias.com/2026/12/governo-estima-impacto-de-ate-r-113-bilhoes-com-adiamento-da-reforma-tributaria/",
+     "angulo": "Estimativa do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Adiamento da reforma tributária é necessário, mas veio tarde e por um caminho frágil, diz tributarista",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributria-necessrio-mas-veio-tarde-e-por-um-caminho-frgil-diz-tributarista.ghtml",
+     "angulo": "Crítica jurídica.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "O que acontece se a Reforma Tributária for adiada? Veja o que dizem especialistas",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/20/o-que-acontece-se-a-reforma-tributaria-for-adiada-veja-o-que-dizem-especialistas.ghtml",
+     "angulo": "Avaliação de especialistas.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "istoe",
+     "titulo": "Setores produtivos apoiam adiamento de 60 dias na reforma tributária",
+     "url": "https://istoe.com.br/setores-produtivos-adiamento-reforma-tributaria-60-dias",
+     "angulo": "Apoio de 60 dias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "tse-abre-acao-contra-flavio-e-prefeito-de-salvador-por-frota-de-onibus",
+   "editoria": "Eleições",
+   "escopo": "brasil",
+   "titulo": "TSE abre ação contra Flávio Bolsonaro e prefeito de Salvador por redução de ônibus no 2º turno",
+   "lide": "O corregedor-geral eleitoral, Ricardo Villas Bôas Cueva, aceitou o pedido da coligação de Lula, que acusa abuso de poder político na oferta de ônibus no dia da votação e pede a inelegibilidade dos investigados. A prefeitura nega motivação eleitoral.",
+   "fatos": [
+    {
+     "texto": "O corregedor-geral eleitoral, Ricardo Villas Bôas Cueva, admitiu uma ação de investigação judicial eleitoral contra Flávio Bolsonaro (PL-RJ) e o prefeito de Salvador, Bruno Reis (União Brasil), por suspeita de abuso de poder político ligado à frota de ônibus no 2º turno.",
+     "base": "4 fontes independentes (Folha, Estadão, Revista Fórum, Revista Oeste)"
+    },
+    {
+     "texto": "A ação foi pedida pela coligação de Lula e pede a inelegibilidade dos investigados.",
+     "base": "3 fontes independentes (CNN Brasil, Jovem Pan, Estadão)"
+    },
+    {
+     "texto": "O corregedor mandou preservar provas sobre a frota e deu cinco dias para as defesas.",
+     "base": "2 fontes independentes (CNN Brasil, Brasil 247)"
+    },
+    {
+     "texto": "Também são alvos o deputado Alfredo Gaspar, vice na chapa de Flávio, e o secretário de Mobilidade de Salvador, Pablo Souza.",
+     "base": "InfoMoney e Valor citam Gaspar; A Tarde cita o secretário"
+    },
+    {
+     "texto": "A Prefeitura de Salvador nega motivação eleitoral.",
+     "base": "Terra Brasil Notícias"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A redução da oferta de ônibus dificultou o deslocamento dos eleitores aos locais de votação.",
+     "quem": "Autores da ação, segundo o Metrópoles"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "A campanha de Lula acusa abuso de poder político para dificultar o voto em Salvador no segundo turno.",
+    "oposicao": "A prefeitura de Salvador nega motivação eleitoral."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "TSE abre ação para apurar frota de ônibus em Salvador no 2º turno; Flávio Bolsonaro e prefeito são alvos",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml",
+     "angulo": "Abertura da ação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "TSE abre ação para apurar frota de ônibus em Salvador no 2º turno",
+     "url": "https://revistaoeste.com/politica/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno/",
+     "angulo": "Suspeita de abuso de poder.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "TSE investiga Flávio Bolsonaro e prefeito de Salvador por suspeita de abuso de poder eleitoral",
+     "url": "https://revistaforum.com.br/politica/tse-flavio-bolsonaro-prefeito-salvador/",
+     "angulo": "Decisão do corregedor.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
+     "url": "https://www.estadao.com.br/politica/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-em-salvador-na-eleicao/",
+     "angulo": "Pedido de inelegibilidade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de ônibus no 2º turno",
+     "url": "https://www.cnnbrasil.com.br/politica/tse-admite-acao-contra-prefeito-de-salvador-e-flavio-bolsonaro-por-reducao-de-onibus-no-2o-turno/",
+     "angulo": "Prazo para as defesas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "TSE abre ação contra Flávio e prefeito de Salvador por falta de ônibus no 2º turno",
+     "url": "https://jovempan.com.br/politica/tse-abre-acao-contra-flavio-e-prefeito-de-salvador-por-falta-de-onibus-no-2o-turno/",
+     "angulo": "Autoria do pedido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Justiça Eleitoral aceita ação contra Flávio Bolsonaro e prefeito de Salvador por redução de ônibus no segundo turno",
+     "url": "https://www.brasil247.com/nordeste/justica-eleitoral-aceita-acao-contra-flavio-bolsonaro-e-prefeito-de-salvador-por-reducao-de-onibus-no-segundo-turno/",
+     "angulo": "Preservação de provas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "TSE investiga senador Flávio Bolsonaro (PL-RJ) por frota de ônibus em Salvador",
+     "url": "https://terrabrasilnoticias.com/2026/12/tse-investiga-senador-flavio-bolsonaro-pl-rj-por-frota-de-onibus-em-salvador/",
+     "angulo": "Negativa da prefeitura.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "TSE admite ação por falta de ônibus em Salvador no 2º turno eleitoral",
+     "url": "https://atarde.com.br/politica/tse-admite-acao-por-falta-de-onibus-em-salvador-no-2-turno-eleitoral-1413245",
+     "angulo": "Secretário entre os alvos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de frota de ônibus no 2º turno",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/20/tse-admite-ao-contra-prefeito-de-salvador-e-flvio-bolsonaro-por-reduo-de-frota-de-nibus-no-2-turno.ghtml",
+     "angulo": "Vice também é alvo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "TSE aciona Flávio e prefeito de Salvador por falta de ônibus no 2º turno",
+     "url": "https://www.metropoles.com/brasil/tse-aciona-flavio-e-prefeito-de-salvador-por-falta-de-onibus-no-2o-turno",
+     "angulo": "Efeito no deslocamento dos eleitores.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "TSE abre ação contra Flávio e Bruno Reis por falta de ônibus no 2º turno",
+     "url": "https://www.poder360.com.br/poder-eleicoes-2026/tse-abre-acao-contra-flavio-e-bruno-reis-por-falta-de-onibus-no-2o-turno/",
+     "angulo": "Atrasos no dia da votação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "lula-critica-empresarios-que-tentaram-adiar-escala-5x2-no-stf",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Lula critica empresários que tentaram adiar a escala 5x2 no STF: 'Tentaram atrapalhar'",
+   "lide": "Em live com André Janones, o presidente chamou o fim da escala 6x1 de conquista e lamentou a ação de entidades empresariais no Supremo, que manteve o início da nova jornada. Também disse ter faltado ao jantar de Trump no G20 para não se 'misturar' com empresários de big techs.",
+   "fatos": [
+    {
+     "texto": "Lula criticou no domingo (20) as entidades empresariais que recorreram ao STF para adiar a escala 5x2 e disse que elas 'tentaram atrapalhar'.",
+     "base": "4 fontes independentes (g1, Revista Oeste, Jovem Pan, DCM)"
+    },
+    {
+     "texto": "O STF rejeitou os pedidos de adiamento por 8 votos a 2, e a transição começou em 16 de dezembro.",
+     "base": "2 fontes independentes (SBT, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "Lula disse que a mudança não é um aumento salarial, mas melhora a qualidade de vida dos trabalhadores.",
+     "base": "3 fontes independentes (Jovem Pan, InfoMoney, Band)"
+    },
+    {
+     "texto": "Lula disse ter faltado ao jantar oferecido por Trump aos líderes do G20 por não querer se misturar com empresários de big techs.",
+     "base": "O Globo"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O fim da escala 6x1 é uma conquista extraordinária que o povo merece celebrar.",
+     "quem": "Lula, segundo o Brasil 247"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Lula apresenta a 5x2 como conquista dos trabalhadores e critica empresários que tentaram adiá-la.",
+    "oposicao": "Entidades empresariais recorreram ao STF alegando falta de tempo de adaptação e aumento de custos."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-16",
+    "id": "escala-5x2-comeca-a-valer-apos-stf-rejeitar-adiamento",
+    "titulo": "Escala 5x2 começa a valer nesta quarta após STF rejeitar adiamento"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Lula critica empresários que tentaram adiar escala 5x2 no STF: 'Tentaram atrapalhar'",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml",
+     "angulo": "Fala na live.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Lula ataca empresários por tentarem adiar escala 5×2 no STF",
+     "url": "https://revistaoeste.com/politica/lula-ataca-empresarios-por-tentarem-adiar-escala-5x2-no-stf/",
+     "angulo": "Ataque a empresários.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula: fim da Escala 6X1 é uma conquista extraordinária que o povo brasileiro merece celebrar",
+     "url": "https://www.brasil247.com/brasil/lula-fim-da-escala-6x1-e-uma-conquista-extraordinaria-que-o-povo-brasileiro-merece-celebrar/",
+     "angulo": "Conquista celebrada.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "‘Lamento que empresários tenham tentado usar STF para atrapalhar fim da 6×1’, diz Lula",
+     "url": "https://jovempan.com.br/politica/lamento-que-empresarios-tenham-tentado-usar-stf-para-atrapalhar-fim-da-6x1-diz-lula/",
+     "angulo": "Qualidade de vida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Lula comemora escala 5×2 e lamenta tentativa de empresários de retardar a mudança",
+     "url": "https://www.cartacapital.com.br/politica/lula-comemora-escala-5x2-e-lamenta-tentativa-de-empresarios-de-retardar-a-mudanca/",
+     "angulo": "Comemoração.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Lula critica empresários que recorreram ao STF contra escala 5x2",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/lula-critica-empresarios-que-recorreram-ao-stf-contra-escala-5x2",
+     "angulo": "Placar no STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Lula critica empresários que acionaram o STF contra a 5×2: “Tentaram atrapalhar”",
+     "url": "https://www.diariodocentrodomundo.com.br/lula-critica-empresarios-que-acionaram-o-stf-contra-a-5x2-tentaram-atrapalhar/",
+     "angulo": "Defesa da nova escala.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Lula diz ter faltado a jantar de Trump no G20 por presença de empresários de big techs: 'Não queria me misturar com essa gente'",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/20/lula-diz-ter-faltado-a-jantar-de-trump-no-g20-por-presenca-de-empresarios-de-big-techs-nao-queria-me-misturar-com-essa-gente.ghtml",
+     "angulo": "Jantar do G20.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Lula critica empresários que recorreram ao STF contra prazo da escala 5×2",
+     "url": "https://terrabrasilnoticias.com/2026/12/lula-critica-empresarios-que-recorreram-ao-stf-contra-prazo-da-escala-5x2/",
+     "angulo": "Transição iniciada em 16 de dezembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Empresários tentaram usar o STF para atrapalhar fim da 6x1, diz Lula",
+     "url": "https://www.band.com.br/nacional/brasil/empresarios-tentaram-usar-o-stf-para-atrapalhar-fim-da-6x1-diz-lula",
+     "angulo": "Avanço na qualidade de vida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Lula: lamento que empresários tenham tentado usar STF para atrapalhar fim da 6×1",
+     "url": "https://www.infomoney.com.br/politica/lula-lamento-que-empresarios-tenham-tentado-usar-stf-para-atrapalhar-fim-da-6x1/",
+     "angulo": "Sem aumento salarial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "ato-do-hezbollah-em-beirute-contra-desarmamento-termina-com-mortos",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Ato do Hezbollah em Beirute contra plano de desarmamento termina com ao menos dois mortos",
+   "lide": "Dezenas de milhares de apoiadores do grupo se reuniram perto da sede do governo libanês, no maior protesto em quase três semanas de atos e bloqueios. Após a dispersão, disparos de autoria desconhecida deixaram mortos e feridos.",
+   "fatos": [
+    {
+     "texto": "Apoiadores do Hezbollah fizeram no domingo (20), em Beirute, o maior ato contra o governo libanês em semanas, perto do gabinete do primeiro-ministro Nawaf Salam.",
+     "base": "4 fontes independentes (AFP, The New York Times, Folha, Opera Mundi)"
+    },
+    {
+     "texto": "O protesto é contra planos do governo de desarmar o grupo.",
+     "base": "3 fontes independentes (Euronews, DW Brasil, Opera Mundi)"
+    },
+    {
+     "texto": "Disparos de autoria desconhecida após a dispersão deixaram ao menos dois mortos e vários feridos.",
+     "base": "4 fontes independentes (Folha, Euronews, DW Brasil, La Nación)"
+    },
+    {
+     "texto": "O Hezbollah quer que o governo solte suspeitos em um caso de explosivos e suspenda a proibição de suas atividades militares.",
+     "base": "AFP"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Cresce o temor de que a crise deflagre violência sectária no Líbano.",
+     "quem": "La Nación"
+    },
+    {
+     "texto": "O Hezbollah está enfraquecido, mas não acabado.",
+     "quem": "Al Jazeera, em análise"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Tamanho do protesto",
+     "rotulo": "Contraditório",
+     "explicacao": "A AFP falou em mais de 150 mil pessoas; DW Brasil e Euronews, em cerca de 200 mil; Folha e Opera Mundi, em dezenas de milhares.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    },
+    {
+     "alegacao": "A manifestação terminou em mortos por repressão",
+     "rotulo": "Sem evidência",
+     "explicacao": "O título da Opera Mundi atribui as mortes à repressão, mas Folha e La Nación informam disparos de autoria desconhecida; a Al Jazeera contou um morto.",
+     "onde_circula": "título da Opera Mundi",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "afp",
+     "titulo": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+     "angulo": "Mais de 150 mil e as exigências do grupo (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Repressão a manifestação do Hezbollah no Líbano termina contra mortos e feridos",
+     "url": "https://operamundi.uol.com.br/oriente-medio/repressao-a-manifestacao-do-hezbollah-no-libano-termina-contra-mortos-e-feridos/",
+     "angulo": "Atribui as mortes à repressão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Milhares vão às ruas em Beirute em ato pró-Hezbollah; ao menos 2 morrem",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/milhares-vao-as-ruas-em-beirute-em-ato-pro-hezbollah-ao-menos-2-morrem.shtml",
+     "angulo": "Disparos de autoria desconhecida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "France Calls on New Israeli Gov't to Withdraw Troops from Lebanon",
+     "url": "https://www.breitbart.com/europe/2026/12/20/france-calls-on-new-israeli-govt-to-withdraw-troops-from-lebanon/",
+     "angulo": "Pressão francesa sobre tropas israelenses no Líbano (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "Hezbollah reúne 200 mil em desafio ao governo do Líbano",
+     "url": "https://www.dw.com/pt-br/hezbollah-reúne-200-mil-em-desafio-ao-governo-do-líbano/a-80268323?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Desafio ao governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+     "angulo": "Semanas de protestos (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "Crece en las calles el desafío de Hezbollah al gobierno libanés y temen el estallido de la violencia sectaria",
+     "url": "https://www.lanacion.com.ar/el-mundo/crece-en-las-calles-el-desafio-de-hezbollah-al-gobierno-libanes-y-temen-el-estallido-de-la-violencia-nid20122026/",
+     "angulo": "Temor de violência sectária (em espanhol).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+     "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+     "angulo": "Futuro do Hezbollah (em inglês).",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+     "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+     "angulo": "Plano de desarmamento (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Milhares de apoiadores do Hezbollah protestam contra governo libanês",
+     "url": "https://www.band.com.br/internacional/milhares-de-apoiadores-do-hezbollah-protestam-contra-governo-libanes",
+     "angulo": "Protesto contra o governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "França pede a Israel que retire suas tropas do Líbano",
+     "url": "https://www.cartacapital.com.br/mundo/franca-pede-a-israel-que-retire-suas-tropas-do-libano/",
+     "angulo": "Tropas israelenses no Líbano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Au Liban, des tirs sur des partisans du Hezbollah rassemblés près du siège du gouvernement à Beyrouth font au moins un mort",
+     "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html",
+     "angulo": "Tiros contra manifestantes (em francês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "senado-dos-eua-aprova-restricoes-a-exportacao-de-chips",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+   "lide": "Os projetos dão ao Congresso poder sobre exportações de chips avançados e obrigam empresas a rastrear seus chips, em meio a críticas de republicanos ao secretário de Comércio, Howard Lutnick. As medidas ainda dependem da Câmara e da sanção presidencial; a China promete reagir.",
+   "fatos": [
+    {
+     "texto": "O Senado dos EUA aprovou no domingo (20) legislação para reforçar o controle das exportações de chips avançados de inteligência artificial, depois do escândalo envolvendo a Nvidia.",
+     "base": "4 fontes independentes (Folha, Bloomberg, Al Jazeera, The Guardian)"
+    },
+    {
+     "texto": "Os projetos dão ao Congresso poder sobre exportações de chips avançados e impõem regras para que empresas rastreiem seus chips.",
+     "base": "Al Jazeera; a Bloomberg descreve o objetivo de restringir o acesso da China a chips avançados"
+    },
+    {
+     "texto": "A proposta ainda depende da Câmara e da sanção presidencial.",
+     "base": "Terra Brasil Notícias"
+    },
+    {
+     "texto": "A China disse que adotará 'medidas decididas' após a aprovação dos projetos no Senado americano.",
+     "base": "Gazeta do Povo; a Folha registra o risco de reação chinesa"
+    },
+    {
+     "texto": "O secretário de Comércio, Howard Lutnick, enfrenta novas críticas de republicanos por causa dos chips da Nvidia.",
+     "base": "2 fontes independentes (Bloomberg, New York Post)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Mandar chips avançados para a China é como mandar urânio para o Irã.",
+     "quem": "Senador John Kennedy (republicano), segundo o Breitbart"
+    },
+    {
+     "texto": "As medidas podem provocar reação da China e reacender o conflito comercial.",
+     "quem": "Folha"
+    },
+    {
+     "texto": "As exportações chinesas de chips dobraram em um ano, o que expõe os limites dos bloqueios americanos.",
+     "quem": "Revista Fórum, com dados da alfândega chinesa"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "As novas restrições americanas a chips de IA para data centers fora dos EUA podem afetar o projeto de data center no Ceará, segundo o g1.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia.shtml",
+     "angulo": "Três projetos e reação chinesa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Sen. Kennedy: Sending Chips to China Is Like Sending Uranium to Iran",
+     "url": "https://www.breitbart.com/clips/2026/12/20/sen-kennedy-sending-chips-to-china-is-like-sending-uranium-to-iran/",
+     "angulo": "Comparação com urânio (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "China dobra exportação de chips para US$ 404 bilhões enquanto compra US$ 675 bilhões sob cerco americano",
+     "url": "https://revistaforum.com.br/blogs/o-cafezinho/china-dobra-exportacao-de-chips-para-us-404-bilhoes-enquanto-compra-us-675-bilhoes-sob-cerco-americano/",
+     "angulo": "Limites do cerco americano.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Senate Passes Bill to Tighten AI Chip Export Controls",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-20/senate-passes-bill-to-tighten-ai-chip-export-controls-video",
+     "angulo": "Acesso da China a chips (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "US Senate passes chip export controls amid Nvidia scandal",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+     "angulo": "Rastreamento de chips (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "China promete reagir a controles dos EUA sobre chips de IA; Singapura amplia investigação sobre Megaspeed",
+     "url": "https://www.gazetadopovo.com.br/economia/china-promete-reagir-a-controles-dos-eua-sobre-chips-de-ia-singapura-amplia-investigacao-sobre-megaspeed/",
+     "angulo": "Reação de Pequim.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-21"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "US Senate passes export-control bill amid Nvidia concerns",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+     "angulo": "Preocupações com a Nvidia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "GOP Sen. Tim Scott warns insiders may be ‘jeopardizing’ Trump’s reputation in Nvidia probe",
+     "url": "https://nypost.com/2026/12/20/us-news/gop-pol-warns-insiders-may-be-jeopardizing-trumps-reputation-in-nvidia-probe/",
+     "angulo": "Investigação sobre a Nvidia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Data center no Ceará: restrições de chips de IA dos EUA podem impactar obra?",
+     "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/20/data-center-no-ceara-restricoes-de-chips-de-ia-dos-eua-podem-impactar-obra.ghtml",
+     "angulo": "Efeito no Brasil.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Senado dos EUA aprova restrições à exportação de chips e pressiona aliados",
+     "url": "https://terrabrasilnoticias.com/2026/12/senado-dos-eua-aprova-restricoes-a-exportacao-de-chips-e-pressiona-aliados/",
+     "angulo": "Próximos passos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+     "url": "https://www.cartacapital.com.br/mundo/senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
+     "angulo": "Escândalo da Nvidia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips",
+     "angulo": "Críticas a Lutnick (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "verao-comeca-sob-forte-el-nino-com-calor-acima-da-media",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Verão começa sob forte El Niño, com previsão de calor acima da média e temporais no Sul e Sudeste",
+   "lide": "Inmet, Inpe e Funceme preveem chuva acima do normal no Sul e no Sudeste, com risco de enchentes, e estiagem no Norte, onde o governo deve declarar crise hídrica em rios da Amazônia. A estação vai até 20 de março.",
+   "fatos": [
+    {
+     "texto": "O verão começa nesta segunda-feira (21) e vai até 20 de março, sob influência de um El Niño de forte intensidade.",
+     "base": "4 fontes independentes (Band, CNN Brasil, A Tarde, O Globo)"
+    },
+    {
+     "texto": "O prognóstico de Inmet, CPTEC/Inpe e Funceme indica calor acima da média em quase todo o país e mais chuva no Sudeste e no Sul.",
+     "base": "3 fontes independentes (Exame, Band, CNN Brasil)"
+    },
+    {
+     "texto": "A previsão é de estiagem no Norte.",
+     "base": "Band; o ICL registra a crise hídrica prevista em rios da Amazônia"
+    },
+    {
+     "texto": "Novembro de 2026 foi o primeiro mês registrado com temperatura média global mais de 2 °C acima da era pré-industrial.",
+     "base": "Valor"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A chuva pode chegar a quase o dobro do esperado em capitais do Sul e Sudeste, com risco de enchentes e deslizamentos.",
+     "quem": "CNN Brasil, com base nas previsões"
+    },
+    {
+     "texto": "O governo vai declarar crise hídrica em quatro rios da Amazônia até fevereiro por causa do El Niño.",
+     "quem": "ICL"
+    },
+    {
+     "texto": "O El Niño forte e a vacinação abaixo de 42% na segunda dose acendem alerta para a dengue.",
+     "quem": "Metrópoles"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Horário de início do verão",
+     "rotulo": "Contraditório",
+     "explicacao": "Veja, Band e g1 informam 17h50 (horário de Brasília); O Globo, 18h50.",
+     "onde_circula": "imprensa",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "band",
+     "titulo": "Verão começa sob forte El Niño com calor acima da média e afeta lavouras",
+     "url": "https://www.band.com.br/agro/verao-comeca-sob-forte-el-nino-com-calor-acima-da-media-e-afeta-lavouras",
+     "angulo": "Lavouras e estiagem no Norte.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-21"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Governo vai declarar crise hídrica em quatro rios da amazônia até fevereiro devido ao El Niño",
+     "url": "https://iclnoticias.com.br/governo-crise-hidrica-rios-amazonia/",
+     "angulo": "Crise hídrica na Amazônia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Sob forte El Niño, verão começa hoje com calor intenso e chuva acima da média",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil/sob-forte-el-nino-verao-tera-calor-intenso-e-chuva-acima-da-media/",
+     "angulo": "Risco de enchentes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-21"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Verão começa nesta segunda-feira com calor acima da média em quase todo o país",
+     "url": "https://exame.com/brasil/verao-comeca-nesta-segunda-feira-com-calor-acima-da-media-em-quase-todo-o-pais/",
+     "angulo": "Prognóstico oficial.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "El Niño eleva concentração de CO2, e calor atinge recorde",
+     "url": "https://valor.globo.com/opiniao/coluna/el-nino-eleva-concentracao-de-co2-e-calor-atinge-recorde.ghtml",
+     "angulo": "Recorde de temperatura global.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-21"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Dengue: mega El Niño e vacinação abaixo de 42% na 2ª dose acendem alerta",
+     "url": "https://www.metropoles.com/distrito-federal/dengue-mega-el-nino-e-vacinacao-abaixo-de-42-na-2a-dose-acendem-alerta",
+     "angulo": "Alerta para a dengue.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-21"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Verão no Rio deve ter calor acima da média e novos temporais; veja o que esperar",
+     "url": "https://oglobo.globo.com/rio/noticia/2026/12/21/verao-no-rio-deve-ter-calor-acima-da-media-e-novos-temporais-veja-o-que-esperar.ghtml",
+     "angulo": "Previsão para o Rio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-21"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Verão começa sob alerta do El Niño; veja previsão para a Bahia",
+     "url": "https://atarde.com.br/bahia/verao-comeca-sob-alerta-do-el-nino-veja-previsao-para-a-bahia-1413262",
+     "angulo": "Previsão para a Bahia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Verão começa nesta segunda, 21: veja a previsão do tempo em São Paulo",
+     "url": "https://veja.abril.com.br/agenda-verde/verao-comeca-nesta-segunda-21-veja-a-previsao-do-tempo-em-sao-paulo/",
+     "angulo": "Previsão para São Paulo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Número de praias sujas cresce no Brasil, puxado por São Paulo, Bahia e Rio de Janeiro",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/numero-de-praias-sujas-cresce-no-brasil-puxado-por-sao-paulo-bahia-e-rio-de-janeiro.shtml",
+     "angulo": "Balneabilidade das praias.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "ucrania-ataca-de-novo-ponte-da-crimeia-antes-de-tregua-de-fim-de-ano",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Ucrânia ataca de novo a ponte da Crimeia dias antes da trégua de fim de ano",
+   "lide": "Segundo autoridades russas, foi o segundo ataque em poucos dias à ponte que liga a península anexada à Rússia, e o tráfego foi suspenso. Ataques russos mataram quatro pessoas em Zaporíjia; o papa Leão XIV saudou a trégua mediada pelos EUA.",
+   "fatos": [
+    {
+     "texto": "A Ucrânia atacou no domingo (20) a ponte que liga a Crimeia à Rússia, pela segunda vez em poucos dias, segundo autoridades russas; o tráfego foi interrompido.",
+     "base": "4 fontes independentes (Folha, AFP, Bloomberg, O Globo)"
+    },
+    {
+     "texto": "O ataque ocorre antes de tréguas de três dias para as festas de fim de ano, mediadas pelos EUA.",
+     "base": "2 fontes independentes (AFP, Bloomberg)"
+    },
+    {
+     "texto": "Ataques russos mataram quatro pessoas em Zaporíjia, segundo Zelensky.",
+     "base": "2 fontes independentes (Al Jazeera, AFP)"
+    },
+    {
+     "texto": "O papa Leão XIV saudou as iniciativas de trégua de Natal na Ucrânia.",
+     "base": "3 fontes independentes (Fox News, Brasil de Fato, DCM)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Ucrânia lançou mais de 200 drones e mísseis contra a ponte.",
+     "quem": "Líder da Crimeia nomeado pela Rússia, segundo Gazeta do Povo e Opera Mundi"
+    },
+    {
+     "texto": "A Otan é um obstáculo à paz.",
+     "quem": "Chefe da inteligência militar russa, segundo a Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-16",
+    "id": "zelensky-diz-aceitar-deixar-cargo-se-russia-encerrar-a-guerra",
+    "titulo": "Zelensky diz que aceita deixar o cargo se a Rússia encerrar a guerra"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Ucrânia volta a atacar ponte da Crimeia às vésperas de cessar-fogo com a Rússia",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ucrania-volta-a-atacar-ponte-da-crimeia-as-vesperas-de-cessar-fogo-com-a-russia.shtml",
+     "angulo": "Ataque às vésperas do cessar-fogo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Ponte da Crimeia é alvo de mais de 200 drones e mísseis, paz fica “no ar” e drone resgata homem",
+     "url": "https://www.gazetadopovo.com.br/mundo/ponte-da-crimeia-e-alvo-de-mais-de-200-drones-e-misseis-paz-fica-no-ar-e-drone-resgata-homem/",
+     "angulo": "Versão russa e Otan.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Ucrânia ataca ponte da Crimeia com mais de 200 drones e mísseis",
+     "url": "https://operamundi.uol.com.br/guerra-na-ucrania/ucrania-ataca-ponte-da-crimeia-com-mais-de-200-drones-e-misseis/",
+     "angulo": "Número de drones e mísseis.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+     "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+     "angulo": "Tréguas de fim de ano (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+     "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
+     "angulo": "Mensagem do papa (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+     "angulo": "Mortos em Zaporíjia (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Ukraine Attacks Key Crimean Bridge for Second Time in Days",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-20/ukraine-forces-attack-crimea-bridge-for-the-second-time-in-days",
+     "angulo": "Segundo ataque em dias (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Papa Leão XIV pede que tréguas na Ucrânia abram caminho para paz duradoura",
+     "url": "https://www.diariodocentrodomundo.com.br/papa-leao-xiv-pede-paz-duradoura-ucrania-treguas-natal/",
+     "angulo": "Pedido de paz duradoura.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+     "angulo": "Tensões entre Rússia e Europa (em inglês).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Pouco antes da 'trégua de fim de ano', Ucrânia ataca de novo ponte da Crimeia, dizem russos",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/20/pouco-antes-da-tregua-de-fim-de-ano-ucrania-ataca-de-novo-ponte-da-crimeia-dizem-russos.ghtml",
+     "angulo": "Ataque antes da trégua.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Leão 14 diz ter esperança em trégua entre Rússia e Ucrânia e saúda libertação de presos em Cuba",
+     "url": "https://www.brasildefato.com.br/2026/12/20/leao-14-diz-ter-esperanca-em-tregua-entre-russia-e-ucrania-e-sauda-libertacao-de-presos-em-cuba/",
+     "angulo": "Esperança do papa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml",
+     "angulo": "Relato de autoridade russa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "tarcisio-diz-nao-saber-como-resolver-enchentes-e-rebate-adnet",
+   "editoria": "Cidades",
+   "escopo": "brasil",
+   "titulo": "Tarcísio diz não saber como resolver enchentes na Grande SP e rebate críticas de Adnet",
+   "lide": "Em visita ao Alto Tietê depois dos temporais da semana, o governador afirmou que não há 'solução mágica' para os alagamentos. Nas redes, o humorista Marcelo Adnet o questionou sobre corte de verbas contra enchentes, e Tarcísio chamou a informação de falsa.",
+   "fatos": [
+    {
+     "texto": "Tarcísio de Freitas visitou cidades do Alto Tietê no sábado (19) e disse que não há 'solução mágica' para os alagamentos em São Paulo.",
+     "base": "3 fontes independentes (g1, Veja, Brasil 247)"
+    },
+    {
+     "texto": "Perguntado como resolver as enchentes, o governador respondeu: 'Como é que resolve? Não sei'.",
+     "base": "4 fontes independentes (Jovem Pan, Band, InfoMoney, Poder360)"
+    },
+    {
+     "texto": "O humorista Marcelo Adnet questionou nas redes uma queda no orçamento estadual contra enchentes; Tarcísio classificou a informação como falsa.",
+     "base": "3 fontes independentes (Poder360, O Antagonista, Veja)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A fala de Tarcísio expõe a incompetência de sua gestão.",
+     "quem": "Revista Fórum e DCM"
+    },
+    {
+     "texto": "Tarcísio é incompetente no enfrentamento das enchentes.",
+     "quem": "Deputada Erika Hilton (PT), segundo a Revista Fórum"
+    },
+    {
+     "texto": "Há momentos em que não se consegue evitar as enchentes.",
+     "quem": "Tarcísio de Freitas, segundo o Poder360"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "O orçamento estadual contra enchentes caiu pela metade",
+     "rotulo": "Em apuração",
+     "explicacao": "Adnet afirmou a queda citando o Grok, ferramenta de IA do X; Tarcísio diz que a informação é falsa. Não há checagem publicada.",
+     "onde_circula": "redes sociais",
+     "checagem": []
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-18",
+    "id": "chuvas-deixam-2-1-mil-desalojados-em-sp-e-uma-morta-no-rj",
+    "titulo": "Chuvas deixam mais de 2,1 mil desalojados em São Paulo e uma morta no Rio"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Tarcísio visita Alto Tietê e diz que não há ‘solução mágica’ para alagamentos em SP",
+     "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/tarcisio-visita-alto-tiete-e-diz-nao-haver-solucao-para-chuvas-no-estado-de-sao-paulo.ghtml",
+     "angulo": "Sem 'solução mágica'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "“Como é que resolve? Não sei”, diz Tarcísio sobre enchentes em cidades do estado de SP",
+     "url": "https://jovempan.com.br/politica/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-cidades-do-estado-de-sp/",
+     "angulo": "Fala do governador.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Tarcísio diz não saber como resolver enchentes em SP e expõe incompetência de sua gestão",
+     "url": "https://revistaforum.com.br/politica/tarcisio-diz-nao-saber-como-resolver-enchentes-em-sp/",
+     "angulo": "Critica a gestão.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Tarcísio rebate Adnet após cobrança sobre verba contra enchentes",
+     "url": "https://oantagonista.com.br/brasil/tarcisio-rebate-adnet-apos-cobranca-sobre-verba-contra-enchentes/",
+     "angulo": "Resposta de Tarcísio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Adnet questiona Tarcísio sobre corte de verba contra enchentes em SP",
+     "url": "https://www.poder360.com.br/poder-brasil/adnet-questiona-tarcisio-sobre-corte-de-verba-contra-enchentes-em-sp/",
+     "angulo": "Questionamento sobre verbas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Cidadão revoltado com as enchentes encurrala Tarcísio: “Tem alguma coisa errada”",
+     "url": "https://www.diariodocentrodomundo.com.br/cidadao-revoltado-com-as-enchentes-encurrala-tarcisio-tem-alguma-coisa-errada/",
+     "angulo": "Cobrança de morador.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "A discussão entre Adnet e Tarcísio nas redes após enchentes em SP",
+     "url": "https://veja.abril.com.br/brasil/em-discussao-nas-redes-adnet-contesta-tarcisio-sobre-investimentos-contra-enchentes-em-sp/",
+     "angulo": "Discussão nas redes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Tarcísio admite não saber como resolver enchentes na Grande São Paulo: “Não há solução mágica”",
+     "url": "https://www.brasil247.com/sudeste/tarcisio-admite-nao-saber-como-resolver-enchentes-na-grande-sao-paulo-nao-ha-solucao-magica/",
+     "angulo": "Admissão do governador.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-19"
+    },
+    {
+     "fonte": "band",
+     "titulo": "\"Como é que resolve? Não sei\", diz Tarcísio sobre enchentes em cidades de SP",
+     "url": "https://www.band.com.br/nacional/brasil/como-e-que-resolve-nao-sei-diz-tarcisio-sobre-enchentes-em-cidades-de-sp",
+     "angulo": "Declaração.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Erika Hilton desmonta discurso de Tarcísio sobre enchentes em SP: “Incompetente”",
+     "url": "https://revistaforum.com.br/politica/erika-hilton-tarcisio-enchentes-sp/",
+     "angulo": "Crítica de Erika Hilton.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "“Tem horas que a gente não consegue evitar”, diz Tarcísio sobre enchentes",
+     "url": "https://www.poder360.com.br/poder-brasil/tem-horas-que-a-gente-nao-consegue-evitar-diz-tarcisio-sobre-enchentes/",
+     "angulo": "Justificativa do governador.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Dois meses após ser reeleito, Tarcísio admite não saber como acabar com enchentes em SP",
+     "url": "https://iclnoticias.com.br/dois-meses-reeleito-tarcisio-enchentes-sp/",
+     "angulo": "Reeleição recente.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-20"
+    }
+   ]
+  }
+ ]
+}
