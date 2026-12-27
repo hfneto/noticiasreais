@@ -1,0 +1,1341 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-27",
+ "gerado_em": "2026-12-27T10:46:46-03:00",
+ "historias": [
+  {
+   "id": "incendio-em-lar-de-idosos-mata-14-em-porto-belo-sc",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Incêndio em lar de idosos mata 14 em Porto Belo (SC) na noite de Natal",
+   "lide": "O fogo atingiu a Casa de Repouso Lírios do Campo na noite de 25 de dezembro; a Polícia Científica identificou as 14 vítimas neste domingo (27) e a perícia ainda busca a origem das chamas. A prefeitura decretou situação de emergência, o Ministério Público de SC cobrou explicações e Lula prometeu vistoria em casas de repouso de todo o país.",
+   "contexto": "Segundo os bombeiros, a casa tinha documentação regular e havia passado por vistoria em fevereiro. Na madrugada deste domingo, outro incêndio, numa casa de repouso da Zona Leste de São Paulo, deixou ao menos cinco feridos; o g1 informou depois a morte de uma idosa.",
+   "fatos": [
+    {
+     "texto": "O incêndio na Casa de Repouso Lírios do Campo, em Porto Belo (SC), na noite de 25 de dezembro, deixou 14 mortos e sete feridos.",
+     "base": "4 fontes independentes (Folha, g1, Veja, Jovem Pan)"
+    },
+    {
+     "texto": "A Polícia Científica de Santa Catarina identificou oficialmente as 14 vítimas neste domingo (27).",
+     "base": "3 fontes independentes (O Globo, Metrópoles, Brasil 247)"
+    },
+    {
+     "texto": "O prefeito de Porto Belo, Joel Lucinda (MDB), decretou situação de emergência na área afetada.",
+     "base": "3 fontes independentes (Folha, g1, CNN Brasil)"
+    },
+    {
+     "texto": "O Corpo de Bombeiros informou que a instituição tinha documentação regular e passou por vistoria em fevereiro.",
+     "base": "2 fontes independentes (SBT News, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "O Ministério Público de SC deu 24 horas para a prefeitura e a Polícia Civil prestarem informações sobre o caso.",
+     "base": "2 fontes independentes (O Antagonista, DCM)"
+    },
+    {
+     "texto": "Lula anunciou, em transmissão ao vivo no sábado (26), vistoria em casas de repouso de todo o país para verificar o cumprimento do Estatuto da Pessoa Idosa e das normas da Anvisa.",
+     "base": "3 fontes independentes (SBT News, ICL Notícias, Veja)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Cilindros de oxigênio, telhado de madeira e forro de PVC podem ter acelerado o fogo.",
+     "quem": "Corpo de Bombeiros de SC, em avaliação preliminar"
+    },
+    {
+     "texto": "O futuro Ministério dos Idosos deve ficar com a fiscalização das instituições de acolhimento, mas ainda não tem estrutura nem orçamento definidos.",
+     "quem": "Reportagem do Metrópoles"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Os cilindros de oxigênio causaram o incêndio",
+     "rotulo": "Em apuração",
+     "explicacao": "Os bombeiros dizem que os cilindros podem ter agravado o fogo, não que o tenham iniciado; a perícia, que usa escaneamento 3D, ainda não concluiu a origem das chamas.",
+     "onde_circula": "imprensa e redes sociais"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Lula lamentou as mortes, anunciou vistoria nacional em casas de repouso e o envio de um representante do SUS a Porto Belo.",
+    "oposicao": "Veículos de direita destacaram que a casa já tinha sido vistoriada, o que levanta dúvida sobre a eficácia da fiscalização prometida; o governador Jorginho Mello (PL) decretou luto oficial."
+   },
+   "visao_de_fora": "A Fox News noticiou o caso destacando que cilindros de oxigênio usados em terapia teriam alimentado o fogo.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Cinco feridos recebem alta após incêndio que matou 14 em lar de idosos em Porto Belo",
+     "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/feridos-recebem-alta-apos-incendio-que-matou-14-em-lar-de-idosos-em-porto-belo.ghtml",
+     "angulo": "Atualiza o estado dos sobreviventes e cita os cilindros de oxigênio como possível agravante.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Incêndio em casa de repouso: documentação estava regular, diz bombeiro",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/incendio-em-casa-de-repouso-documentacao-estava-regular-diz-bombeiro-1",
+     "angulo": "Mostra que a instituição tinha passado por vistoria em fevereiro sem irregularidades.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "MP cobra explicações em 24 horas sobre incêndio que matou 14 em lar de idosos",
+     "url": "https://www.diariodocentrodomundo.com.br/mp-cobra-explicacoes-em-24-horas-sobre-incendio-que-matou-14-em-lar-de-idosos/",
+     "angulo": "Foca na cobrança do Ministério Público à prefeitura e à polícia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Cilindros de oxigênio podem ter acelerado incêndio em lar de idosos que matou 14 em SC",
+     "url": "https://revistaoeste.com/brasil/cilindros-de-oxigenio-podem-ter-acelerado-incendio-em-lar-de-idosos-que-matou-14-em-sc/",
+     "angulo": "Detalha a avaliação dos bombeiros sobre os materiais que aceleraram o fogo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Polícia identifica todas as 14 vítimas de incêndio em casa de repouso em SC; perícia busca origem do fogo",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/27/policia-identifica-todas-as-14-vitimas-de-incendio-em-casa-de-repouso-em-sc-pericia-busca-origem-do-fogo.ghtml",
+     "angulo": "Registra a conclusão das identificações e o andamento da perícia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Lula lamenta mortes de idosos e promete fiscalizar casas de repouso com novo ministério",
+     "url": "https://iclnoticias.com.br/lula-lamenta-mortes-idosos-promete-fiscalizar/",
+     "angulo": "Centra na resposta do presidente e no papel do futuro ministério.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Lula promete vistoriar lares após incêndio em instituição já inspecionada em SC",
+     "url": "https://terrabrasilnoticias.com/2026/12/lula-promete-vistoriar-lares-apos-incendio-em-instituicao-ja-inspecionada-em-sc/",
+     "angulo": "Contrapõe a promessa de vistoria ao fato de a casa já ter sido inspecionada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Incêndio com 14 mortos em abrigo acende alerta para Ministério dos Idosos",
+     "url": "https://www.metropoles.com/brasil/incendio-com-14-mortos-em-abrigo-acende-alerta-para-ministerio-dos-idosos",
+     "angulo": "Discute a falta de estrutura e orçamento da pasta que deve fiscalizar os abrigos.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Combate a incêndio que matou 14 em casa de repouso em SC durou seis horas",
+     "url": "https://jovempan.com.br/brasil/combate-a-incendio-que-matou-14-em-casa-de-repouso-em-sc-durou-seis-horas/",
+     "angulo": "Relata a duração do combate e a situação dos idosos em observação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Após 14 mortes em SC, incêndio em casa de repouso deixa cinco idosos feridos em SP",
+     "url": "https://revistaforum.com.br/brasil/incendio-casa-de-repouso-sp-idosos-feridos/",
+     "angulo": "Liga o caso de SC ao novo incêndio em casa de repouso na Zona Leste de São Paulo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Fire rips through retirement home, killing 14 on Christmas Day: report",
+     "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+     "angulo": "Em inglês: 'Incêndio destrói casa de repouso e mata 14 no Natal'; destaca os cilindros de oxigênio.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "lula-anuncia-kassab-e-fatima-bezerra-e-cobra-votos-do-centrao",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Lula anuncia Kassab nas Cidades e Fátima Bezerra nas Mulheres e cobra votos do centrão",
+   "lide": "Em live com o deputado André Janones no sábado (26), Lula confirmou o presidente do PSD, Gilberto Kassab, no Ministério das Cidades e a governadora do Rio Grande do Norte, Fátima Bezerra (PT), no das Mulheres. Ele disse que partidos com ministérios terão de votar com o governo e deixou outros anúncios para o fim do ano, a poucos dias da posse de 5 de janeiro.",
+   "contexto": "Kassab foi candidato a vice na chapa de Ronaldo Caiado em 2026 e era secretário do governo Tarcísio até o início do ano. Na semana passada, Lula já tinha escolhido Audo Faleiro para o Itamaraty e mantido Esther Dweck, Luiz Marinho e Margareth Menezes.",
+   "fatos": [
+    {
+     "texto": "Lula anunciou Gilberto Kassab para o Ministério das Cidades e Fátima Bezerra para o Ministério das Mulheres em transmissão ao vivo no sábado (26).",
+     "base": "4 fontes independentes (g1, Gazeta do Povo, SBT News, Brasil 247)"
+    },
+    {
+     "texto": "Kassab disputou a eleição presidencial de 2026 como candidato a vice na chapa de Ronaldo Caiado.",
+     "base": "2 fontes independentes (Jovem Pan, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "Lula disse que ministros de partidos cujas bancadas votarem contra o governo serão convidados a deixar o cargo.",
+     "base": "3 fontes independentes (Revista Fórum, CNN Brasil, DCM)"
+    },
+    {
+     "texto": "Kassab citou habitação, mobilidade urbana e saneamento como prioridades e prometeu uma equipe técnica.",
+     "base": "3 fontes independentes (Revista Oeste, SBT News, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A ida de Kassab tira o Ministério das Cidades do MDB e gerou resistência entre emedebistas.",
+     "quem": "Terra Brasil Notícias"
+    },
+    {
+     "texto": "Entre os ministros já confirmados, cerca de 60% são do PT e mulheres somam 35%, o que deixa o centrão menos visível na equipe.",
+     "quem": "Levantamento da Band"
+    },
+    {
+     "texto": "Fátima Bezerra leva ao governo força eleitoral e representatividade, por ter eleito o sucessor no RN.",
+     "quem": "Artigo no Brasil 247"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Aliados apresentam as escolhas como construção de maioria no Congresso, com cobrança de fidelidade e mais mulheres na Esplanada.",
+    "oposicao": "Críticos destacam que Kassab fez campanha na chapa adversária e tratam a nomeação como troca de ministérios por votos do centrão."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-21",
+    "id": "lula-escolhe-audo-faleiro-para-o-itamaraty-e-mantem-tres-ministros",
+    "titulo": "Lula escolhe Audo Faleiro para o Itamaraty e mantém Dweck, Marinho e Margareth Menezes"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Presidente Lula anuncia Fátima Bezerra e Gilberto Kassab como ministros do próximo mandato",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/presidente-lula-anuncia-fatima-bezerra-e-gilberto-kassab-como-ministros-do-proximo-mandato.ghtml",
+     "angulo": "Registro factual do anúncio feito na live.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "‘Dono’ do PSD e cacique do Centrão, Kassab volta ao Ministério das Cidades",
+     "url": "https://jovempan.com.br/politica/dono-do-psd-e-cacique-do-centrao-kassab-volta-ao-ministerio-das-cidades/",
+     "angulo": "Destaca que Kassab estava na chapa rival e agora entra no primeiro escalão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Lula avisa: partidos do centrão perderão ministérios se votarem contra o governo",
+     "url": "https://revistaforum.com.br/politica/lula-partidos-centrao-ministerios-apoio-governo/",
+     "angulo": "Foca na cobrança de fidelidade às bancadas do centrão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Kassab vai de secretário de Tarcísio a ministro de Lula em 9 meses",
+     "url": "https://www.poder360.com.br/poder-governo/kassab-vai-de-secretario-de-tarcisio-a-ministro-de-lula-em-9-meses/",
+     "angulo": "Reconstitui a trajetória recente de Kassab entre o governo Tarcísio e o de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "O que Kassab quer fazer no Ministério das Cidades de Lula",
+     "url": "https://revistaoeste.com/no-ponto/o-que-kassab-quer-fazer-no-ministerio-das-cidades-de-lula/",
+     "angulo": "Resume as prioridades anunciadas por Kassab em nota.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "nexo",
+     "titulo": "Quem é Fátima Bezerra, a ministra das Mulheres em 2027",
+     "url": "https://www.nexojornal.com.br/expresso/2026/12/26/quem-e-fatima-bezerra-ministra-das-mulheres-lula",
+     "angulo": "Perfil da governadora e das atribuições da pasta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Lula confirma Kassab nas Cidades e tira pasta do MDB",
+     "url": "https://terrabrasilnoticias.com/2026/12/lula-confirma-kassab-nas-cidades-e-tira-pasta-do-mdb/",
+     "angulo": "Enfatiza a perda do MDB e a insatisfação do partido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Fátima Bezerra leva força eleitoral, experiência e representatividade ao governo Lula",
+     "url": "https://www.brasil247.com/blog/fatima-bezerra-leva-forca-eleitoral-experiencia-e-representatividade-ao-governo-lula/",
+     "angulo": "Texto de blog que elogia a escolha.",
+     "tipo": "opiniao",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Gilberto Kassab é confirmado como ministro das Cidades no governo Lula",
+     "url": "https://www.gazetadopovo.com.br/republica/gilberto-kassab-e-confirmado-como-ministro-das-cidades-no-governo-lula/",
+     "angulo": "Notícia do anúncio, com o adiamento dos demais nomes para o Ano Novo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Lula reforça fidelidade como critério para centrão manter ministérios",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-reforca-fidelidade-como-criterio-para-centrao-manter-ministerios/",
+     "angulo": "Explica o recado de Lula aos partidos aliados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Lula 'esconde' Centrão e dá 60% de ministérios ao PT; mulheres somam 35%",
+     "url": "https://www.band.com.br/politica/pt-ocupa-61-dos-ministerios-confirmados-por-lula-um-terco-e-de-mulheres",
+     "angulo": "Levantamento da composição partidária e de gênero dos nomes já confirmados.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "fachin-diz-que-stf-decide-ate-marco-se-investiga-ministros-no-master",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Fachin diz que STF decidirá até março se investiga ministros no caso Master e nega 'acordão'",
+   "lide": "Em entrevista ao O Globo publicada neste domingo (27), o presidente do STF estimou que o plenário vai analisar entre a segunda quinzena de fevereiro e o fim de março a abertura de investigações sobre ministros, e descartou acordo com o Congresso. No sábado, ele deu cinco dias, contados a partir de 7 de janeiro, para André Mendonça se manifestar sobre o pedido da PGR para tirá-lo da relatoria.",
+   "contexto": "O caso Banco Master investiga suspeitas de fraude ligadas ao banco de Daniel Vorcaro e às operações com o BRB, banco público do DF; Mendonça é o relator no STF. Na véspera de Natal, o procurador-geral Paulo Gonet pediu que Fachin reassuma a relatoria, citando risco de anulação das investigações.",
+   "fatos": [
+    {
+     "texto": "Fachin deu a Mendonça cinco dias corridos, a partir de 7 de janeiro, para se manifestar sobre o pedido da PGR de mudança na relatoria do caso Master.",
+     "base": "4 fontes independentes (Agência Brasil, Valor, Gazeta do Povo, Brasil de Fato)"
+    },
+    {
+     "texto": "Fachin ressaltou que ainda não analisou a admissibilidade, a urgência nem o mérito do pedido da PGR.",
+     "base": "2 fontes independentes (CNN Brasil, Jovem Pan)"
+    },
+    {
+     "texto": "Em entrevista ao O Globo, Fachin disse que o plenário do STF decidirá até março sobre investigações de ministros e negou um 'acordão' com o Congresso.",
+     "base": "3 fontes independentes (Folha, Estadão, CartaCapital)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "As suspeitas sobre a atuação de Mendonça no caso não se confirmaram até agora.",
+     "quem": "Edson Fachin, em entrevista"
+    },
+    {
+     "texto": "Uma eventual abertura de investigações pode ter consequências sobre a atuação dos ministros na Corte.",
+     "quem": "Edson Fachin, em entrevista"
+    },
+    {
+     "texto": "Manter Mendonça na relatoria traz risco de nulidades, como ocorreu na Lava Jato.",
+     "quem": "Paulo Gonet, procurador-geral da República"
+    },
+    {
+     "texto": "O pedido de Gonet para trocar o relator afronta a Constituição.",
+     "quem": "Eduardo Oinegue, comentarista da Band"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Veículos governistas destacam a recusa de Fachin a um 'acordão' e o prazo para o STF enfrentar a investigação de ministros.",
+    "oposicao": "Veículos de oposição destacam a fala de Fachin de que as suspeitas sobre Mendonça, indicado por Bolsonaro, não se confirmaram, e criticam o pedido de Gonet."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-19",
+    "id": "mendonca-bloqueia-bens-de-ibaneis-e-rueda-e-pf-prende-leo-valverde",
+    "titulo": "Mendonça bloqueia bens de Ibaneis e Rueda, e PF prende suposto operador do ex-governador"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.shtml",
+     "angulo": "Resume os dois pontos centrais da entrevista: prazo e recusa de acordo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Suspeita sobre Mendonça no Master não se confirmou até agora, diz Fachin",
+     "url": "https://revistaoeste.com/politica/suspeita-sobre-mendonca-nao-se-confirmou-ate-agora-diz-fachin-sobre-o-master/",
+     "angulo": "Destaca a parte da entrevista favorável a Mendonça.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Fachin diz que STF decidirá até março sobre investigação de ministros no caso Master",
+     "url": "https://www.cartacapital.com.br/justica/fachin-diz-que-stf-decidira-ate-marco-sobre-investigacao-de-ministros-no-caso-master/",
+     "angulo": "Enfatiza a negativa de acordo para enterrar as apurações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Fachin diz não defender ‘indefensável’ e admite ferimentos pessoais e institucionais no caso Master",
+     "url": "https://www.estadao.com.br/politica/fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais-e-institucionais-no-caso-master/",
+     "angulo": "Destaca o reconhecimento de Fachin de danos à imagem do tribunal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+     "angulo": "Notícia do despacho e da contagem do prazo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Fachin espera que STF decida até março se investigará ministros no caso Master",
+     "url": "https://www.gazetadopovo.com.br/republica/fachin-envtrevista-stf-investigacao-ministros-marco/",
+     "angulo": "Destaca as possíveis consequências para os ministros investigados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Fachin descarta “acordão” com o Congresso e dá prazo para STF enfrentar caso Master",
+     "url": "https://www.diariodocentrodomundo.com.br/fachin-descarta-acordao-com-o-congresso-e-da-prazo-para-stf-enfrentar-caso-master/",
+     "angulo": "Foca no prazo para o plenário enfrentar o caso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido de afastamento da PGR",
+     "url": "https://jovempan.com.br/politica/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr/",
+     "angulo": "Ressalta que Fachin ainda não decidiu se admitirá o pedido.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Fachin dá 5 dias para Mendonça responder a pedido da PGR sobre relatoria do Master",
+     "url": "https://www.brasildefato.com.br/2026/12/26/fachin-da-5-dias-para-mendonca-responder-a-pedido-da-pgr-sobre-relatoria-do-master/",
+     "angulo": "Registro factual do despacho de sábado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Oinegue: Gonet, o Supremo e um tapa na cara da Constituição",
+     "url": "https://www.band.com.br/colunistas/eduardo-oinegue/oinegue-gonet-o-supremo-e-um-tapa-na-cara-da-constituicao-2",
+     "angulo": "Comentário crítico ao pedido do procurador-geral.",
+     "tipo": "opiniao",
+     "enquadramento": null,
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Fachin: “De modo algum acordão”",
+     "url": "https://oantagonista.com.br/brasil/fachin-de-modo-algum-acordao/",
+     "angulo": "Destaca que caberá ao plenário decidir se ministros investigados seguem atuando.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "inmet-estende-alerta-vermelho-de-calor-para-10-estados-e-df",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Inmet estende até terça o alerta vermelho de onda de calor para 10 estados e o DF",
+   "lide": "O aviso de grande perigo vale de domingo (27) até as 23h59 de terça-feira (29) e alcança 1.940 municípios e cerca de 98 milhões de pessoas, com máximas de até 42 °C previstas em São Paulo e no Rio. O Ministério da Saúde pediu atenção redobrada aos idosos.",
+   "contexto": "O verão começou em 21 de dezembro sob um El Niño forte. Na Bolívia, a onda de calor associada ao fenômeno já deixou 13 mortos.",
+   "fatos": [
+    {
+     "texto": "O Inmet emitiu alerta vermelho (grande perigo) de onda de calor para áreas de 10 estados e do Distrito Federal, válido até as 23h59 de terça-feira (29).",
+     "base": "3 fontes independentes (g1, Metrópoles, SBT News)"
+    },
+    {
+     "texto": "O aviso abrange 1.940 municípios.",
+     "base": "3 fontes independentes (Brasil 247, SBT News, Revista Fórum)"
+    },
+    {
+     "texto": "Cerca de 98 milhões de pessoas estão em áreas sob o alerta de grande perigo.",
+     "base": "2 fontes independentes (g1, Exame)"
+    },
+    {
+     "texto": "O ministro da Saúde, Alexandre Padilha, orientou idosos a reforçar cuidados com o calor extremo.",
+     "base": "3 fontes independentes (Metrópoles, Brasil 247, Revista Fórum)"
+    },
+    {
+     "texto": "A onda de calor associada ao El Niño deixou 13 mortos na Bolívia, no departamento de Tarija.",
+     "base": "2 fontes independentes (Poder360, La Nación)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "As ondas de calor mais que dobraram no Brasil e já atingem 88% do território.",
+     "quem": "Estudo citado pela Revista Fórum"
+    },
+    {
+     "texto": "Chuvas de janeiro devem aliviar produtores de grãos do Centro-Oeste, e o El Niño só deve perder força no outono.",
+     "quem": "Previsão citada pela CNN Brasil"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-21",
+    "id": "verao-comeca-sob-forte-el-nino-com-calor-acima-da-media",
+    "titulo": "Verão começa sob forte El Niño, com previsão de calor acima da média e temporais no Sul e Sudeste"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Inmet estende aviso de onda de calor até dia 29 e Brasil tem 98 milhões de pessoas sob alerta de grande perigo",
+     "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/27/inmet-estende-aviso-de-onda-de-calor-ate-a-terca-feira-29-para-10-estados-e-o-distrito-federal.ghtml",
+     "angulo": "Dá a dimensão do alerta em população atingida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Inmet emite alerta vermelho de onda de calor para 11 estados; veja as cidades",
+     "url": "https://jovempan.com.br/brasil/inmet-alerta-vermelho-onda-de-calor-27-12-2026/",
+     "angulo": "Serviço: lista estados e cidades sob alerta (conta o DF como estado).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Onda de calor extremo coloca dez estados e o Distrito Federal sob alerta vermelho até a terça-feira",
+     "url": "https://www.brasil247.com/meio-ambiente/onda-de-calor-extremo-coloca-dez-estados-e-o-distrito-federal-sob-alerta-vermelho-ate-a-terca-feira/",
+     "angulo": "Resume a abrangência do aviso por municípios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Rio 42º: Inmet mantém alerta vermelho de onda de calor para 10 estados e DF",
+     "url": "https://www.metropoles.com/brasil/rio-42o-inmet-mantem-alerta-vermelho-de-onda-de-calor-para-10-estados-e-df",
+     "angulo": "Destaca a máxima prevista para o Rio.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Onda de calor coloca 98,2 milhões de brasileiros sob alerta máximo até terça-feira, 29",
+     "url": "https://exame.com/brasil/onda-de-calor-coloca-982-milhoes-de-brasileiros-sob-alerta-maximo-ate-terca-feira-29/",
+     "angulo": "Mostra que MG, SP e GO concentram os municípios afetados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Ondas de calor mais que dobram no Brasil e atingem 88% do território, aponta estudo",
+     "url": "https://revistaforum.com.br/meio-ambiente-e-sustentabilidade/ondas-de-calor-brasil-estudo/",
+     "angulo": "Põe o episódio na tendência de longo prazo apontada por estudo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Inmet emite alerta vermelho de onda de calor para 11 estados neste domingo",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-vermelho-de-onda-de-calor-para-11-estados-neste-domingo",
+     "angulo": "Enfatiza o risco à saúde descrito no aviso.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Calor extremo coloca quatro destinos turísticos de SP e Rio em alerta máximo",
+     "url": "https://www.diariodocentrodomundo.com.br/calor-extremo-coloca-quatro-destinos-turisticos-de-sp-e-rio-em-alerta-maximo/",
+     "angulo": "Foca em Paraty e no litoral norte paulista, no painel do Ministério da Saúde.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Clima extremo: semana em SP deve ter onda de calor de até 42ºc, chuvas e ventania",
+     "url": "https://www.infomoney.com.br/brasil/clima-extremo-semana-em-sp-deve-ter-onda-de-calor-de-ate-42oc-chuvas-e-ventania/",
+     "angulo": "Previsão para o estado de São Paulo, com calor e temporais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Onda de calor associada ao El Niño deixa 13 mortos na Bolívia",
+     "url": "https://www.poder360.com.br/poder-internacional/onda-de-calor-associada-ao-el-nino-deixa-13-mortos-na-bolivia/",
+     "angulo": "Mostra o efeito do El Niño no país vizinho.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "PF prende advogado investigado por incitar atentado contra Lula na posse",
+   "lide": "Matheus Diniz Sathler Garcia foi preso no sábado (26) perto de Uberlândia (MG), investigado por publicar vídeo que incitava apoiadores a atirar em Lula e em petistas na posse de 5 de janeiro. Ele é servidor da Secretaria de Educação do DF, e a governadora Celina Leão mandou afastá-lo e abrir processo disciplinar.",
+   "fatos": [
+    {
+     "texto": "A Polícia Federal prendeu no sábado (26), em Minas Gerais, o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra Lula.",
+     "base": "4 fontes independentes (Folha, Estadão, Veja, Jovem Pan)"
+    },
+    {
+     "texto": "A prisão foi feita em ação da Força Integrada de Combate ao Crime Organizado de Minas Gerais com a Polícia Rodoviária Federal.",
+     "base": "2 fontes independentes (Terra, Revista Fórum)"
+    },
+    {
+     "texto": "Sathler é servidor da Secretaria de Educação do DF desde 2021 e tinha autorização para se afastar das atividades até 2028.",
+     "base": "2 fontes independentes (Metrópoles, DCM)"
+    },
+    {
+     "texto": "A governadora do DF, Celina Leão, determinou o afastamento preventivo do servidor e a abertura de processo disciplinar.",
+     "base": "3 fontes independentes (Metrópoles, DCM, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O advogado já havia feito ameaças à ex-presidente Dilma Rousseff.",
+     "quem": "Band"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Veículos governistas tratam o caso como ameaça à posse e destacam que o preso tinha cargo no governo do DF.",
+    "oposicao": "Não foi encontrado posicionamento de políticos de oposição nos feeds; veículos de direita noticiaram a prisão de forma factual."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.shtml",
+     "angulo": "Notícia da prisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "PF prende advogado investigado por incitar assassinato de Lula nas redes sociais",
+     "url": "https://jovempan.com.br/politica/pf-prende-advogado-investigado-por-incitar-assassinato-de-lula-nas-redes-sociais/",
+     "angulo": "Informa o vínculo com a Secretaria de Educação do DF e o afastamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Matheus Sathler, advogado que incitou atentado contra Lula, tem cargo no governo do DF",
+     "url": "https://revistaforum.com.br/politica/advogado-atentado-lula-governo-df/",
+     "angulo": "Destaca o cargo no GDF e o teor das incitações.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "PF prende advogado investigado por incitar ataques contra Lula e apoiadores na posse",
+     "url": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse/",
+     "angulo": "Detalha que as incitações miravam também apoiadores petistas na posse.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Celina manda abrir PAD contra servidor preso por incitar atentado a Lula",
+     "url": "https://www.metropoles.com/colunas/grande-angular/celina-manda-abrir-pad-contra-servidor-preso-por-incitar-atentado-a-lula",
+     "angulo": "Foca na reação do governo do DF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "PF prende advogado que publicou vídeo convocando atentado contra Lula na posse",
+     "url": "https://veja.abril.com.br/brasil/pf-prende-advogado-que-publicou-video-convocando-atentado-contra-lula-na-posse/",
+     "angulo": "Descreve o conteúdo do vídeo e o local da prisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Preso por incitar atentado contra Lula é servidor do GDF e tinha licença até 2028",
+     "url": "https://www.diariodocentrodomundo.com.br/preso-por-incitar-atentado-contra-lula-e-servidor-do-gdf-e-tinha-licenca-ate-2028/",
+     "angulo": "Enfatiza a licença do servidor até 2028.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "band",
+     "titulo": "PF prende servidor investigado por incitar atentado contra Lula",
+     "url": "https://www.band.com.br/politica/pf-prende-servidor-investigado-por-incitar-atentado-contra-lula",
+     "angulo": "Lembra ameaças anteriores do advogado a Dilma.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "terra",
+     "titulo": "Advogado investigado por incitar atentado contra Lula é preso em MG",
+     "url": "https://www.terra.com.br/noticias/brasil/policia/advogado-investigado-por-incitar-atentado-contra-lula-e-preso-em-mg,4bc2945ecae85839e3302146b71d7f60ygfwjfjs.html",
+     "angulo": "Detalha a operação conjunta que fez a prisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "PF prende advogado investigado por incentivar atentado contra Lula",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+     "angulo": "Registro factual da prisão e do encaminhamento à PF em Uberlândia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "datafolha-satisfacao-em-viver-no-brasil-cai-a-52",
+   "editoria": "Sociedade",
+   "escopo": "brasil",
+   "titulo": "Datafolha: satisfação em viver no Brasil cai a 52%, menor nível desde 2018",
+   "lide": "Para 52% dos entrevistados, o Brasil é um lugar ótimo ou bom para viver, a pior marca desde abril de 2018, quando o índice foi de 48%. A insatisfação é maior entre jovens, pessoas economicamente ativas e evangélicos.",
+   "contexto": "Na mesma rodada, divulgada na sexta (26), 40% disseram considerar ruim ou péssimo o trabalho dos ministros do STF, queda em relação ao recorde negativo de três meses atrás.",
+   "fatos": [
+    {
+     "texto": "52% consideram o Brasil um lugar ótimo ou bom para viver, o menor índice desde 2018.",
+     "base": "pesquisa Datafolha (Folha, O Globo, CNN Brasil, Revista Oeste)"
+    },
+    {
+     "texto": "O piso da série foi de 48%, em abril de 2018.",
+     "base": "pesquisa Datafolha (O Globo, Revista Oeste)"
+    },
+    {
+     "texto": "O percentual caiu mais de 20 pontos em relação à rodada anterior, de dezembro de 2023.",
+     "base": "pesquisa Datafolha (CNN Brasil)"
+    },
+    {
+     "texto": "40% avaliam como ruim ou péssimo o trabalho dos ministros do STF.",
+     "base": "pesquisa Datafolha (InfoMoney, Jovem Pan, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A divisão política e as expectativas econômicas influenciam a avaliação sobre viver no país.",
+     "quem": "Brasil 247, sobre os dados"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Veículos governistas destacam que a maioria (52%) ainda considera o país ótimo ou bom para viver.",
+    "oposicao": "Veículos de oposição destacam que é a pior marca desde 2018."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Satisfação em viver no Brasil cai a 52% e chega à pior marca desde 2018, diz Datafolha",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/satisfacao-em-viver-no-brasil-cai-a-52-e-chega-a-pior-marca-desde-2018-diz-datafolha.shtml",
+     "angulo": "Matéria original do jornal que contratou a pesquisa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Satisfação de viver no Brasil cai a 52% e é a pior desde 2018, mostra Datafolha",
+     "url": "https://revistaoeste.com/brasil/satisfacao-de-viver-no-brasil-cai-a-52-e-e-a-pior-desde-2018-mostra-datafolha/",
+     "angulo": "Destaca a comparação com o piso de 2018.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Datafolha aponta que 52% dos brasileiros consideram o país ótimo ou bom para viver",
+     "url": "https://www.brasil247.com/brasil/datafolha-aponta-que-52-dos-brasileiros-consideram-o-pais-otimo-ou-bom-para-viver/",
+     "angulo": "Abre pelo lado positivo do número e cita a divisão política.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Datafolha: 52% dizem estar satisfeitos em viver no Brasil, menor índice desde 2018",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil/datafolha-52-dizem-estar-satisfeitos-em-viver-no-brasil-menor-indice-desde-2018/",
+     "angulo": "Mostra a queda de mais de 20 pontos desde 2023.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Satisfação em viver no Brasil cai a 52% e atinge menor nível desde 2018, mostra Datafolha",
+     "url": "https://exame.com/brasil/satisfacao-em-viver-no-brasil-cai-a-52-e-atinge-menor-nivel-desde-2018-mostra-datafolha/",
+     "angulo": "Detalha os grupos mais insatisfeitos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Satisfação em viver no Brasil cai a 52% e atinge menor nível desde 2018, aponta Datafolha",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/27/satisfacao-em-viver-no-brasil-cai-a-52percent-e-atinge-menor-nivel-desde-2018-aponta-datafolha.ghtml",
+     "angulo": "Registro da série histórica.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Datafolha: 40% dos brasileiros reprovam o trabalho dos ministros do STF",
+     "url": "https://jovempan.com.br/politica/datafolha-40-dos-brasileiros-reprovam-o-trabalho-dos-ministros-do-stf/",
+     "angulo": "Outro recorte da mesma pesquisa: a avaliação do STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Datafolha: 40% consideram trabalho dos ministros do STF ruim ou péssimo",
+     "url": "https://www.infomoney.com.br/politica/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/",
+     "angulo": "Números da avaliação do Supremo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "eua-levam-avioes-tanque-a-florida-e-navio-de-guerra-ronda-cuba",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "EUA levam 22 aviões-tanque à Flórida e navio de guerra é visto perto de Cuba; Díaz-Canel diz que não se renderá",
+   "lide": "A movimentação militar, que o Pentágono não explicou, alimenta a especulação sobre um ataque à ilha, que Trump vem ameaçando. A República Dominicana, com apoio de agências americanas, apreendeu cerca de 266 mil litros de diesel destinados a Cuba, e congressistas dos dois partidos se opõem a uma intervenção.",
+   "contexto": "Em 19 de dezembro, veio a público que os EUA faziam planejamento militar para uma possível operação em Cuba e ampliavam sanções. O governo Trump pressiona por uma troca de liderança na ilha, que vive escassez de combustível.",
+   "fatos": [
+    {
+     "texto": "Ao menos 22 aviões-tanque americanos foram deslocados para bases na Flórida, segundo análise de dados de voo da AFP.",
+     "base": "3 fontes independentes (Estadão, DW Brasil, Clarín)"
+    },
+    {
+     "texto": "Um navio de guerra dos EUA foi avistado perto da costa de Cuba.",
+     "base": "3 fontes independentes (g1, Veja, Opera Mundi)"
+    },
+    {
+     "texto": "A República Dominicana apreendeu cerca de 266 mil litros de diesel com destino declarado a Cuba, com participação de duas agências dos EUA na inspeção.",
+     "base": "3 fontes independentes (Folha, Revista Oeste, Estadão)"
+    },
+    {
+     "texto": "O presidente cubano, Miguel Díaz-Canel, disse que o país não se renderá diante de uma agressão americana.",
+     "base": "3 fontes independentes (AFP, CartaCapital, Revista Fórum)"
+    },
+    {
+     "texto": "Congressistas democratas e republicanos alertaram contra um ataque sem autorização do Congresso.",
+     "base": "2 fontes independentes (Al Jazeera, El País)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O regime cubano está 'instável' e mais isolado do que nunca.",
+     "quem": "Mike Waltz, embaixador dos EUA na ONU"
+    },
+    {
+     "texto": "O deslocamento faz parte de exercícios perto de Guantánamo.",
+     "quem": "Comando Sul dos EUA, segundo a Gazeta do Povo"
+    },
+    {
+     "texto": "O vice-primeiro-ministro Oscar Pérez-Oliva, herdeiro da família Castro, ganha espaço como possível futuro líder sob pressão de Washington.",
+     "quem": "The New York Times"
+    },
+    {
+     "texto": "Uma invasão levaria os EUA a uma guerra prolongada.",
+     "quem": "Análise publicada pelo DCM"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Os EUA vão invadir Cuba nos próximos dias",
+     "rotulo": "Em apuração",
+     "explicacao": "Há ameaças de Trump e movimentação militar, mas o Pentágono não anunciou operação nem explicou os deslocamentos; o Comando Sul fala em exercícios.",
+     "onde_circula": "redes sociais e veículos dos dois lados"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "No Brasil, o MST convocou campanha internacional em defesa de Cuba, e cubanos que vivem no país se dividem entre o medo e o apoio a uma intervenção, segundo a CNN Brasil.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-20",
+    "id": "diaz-canel-promete-inferno-na-terra-a-eventuais-invasores-de-cuba",
+    "titulo": "Díaz-Canel promete 'inferno na Terra' a quem invadir Cuba; Rubio diz que mudança 'tomará tempo'"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "Exército dos EUA reposiciona aviões militares na Flórida, perto de Cuba",
+     "url": "https://www.estadao.com.br/internacional/exercito-dos-eua-reposiciona-avioes-militares-na-florida-perto-de-cuba-npr/",
+     "angulo": "Baseia-se na análise de voos da AFP sobre os 22 aviões-tanque.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Díaz-Canel reafirma que Cuba não se renderá diante de ameaça militar dos EUA",
+     "url": "https://revistaforum.com.br/global/diaz-canel-cuba-nao-se-rende-ameaca-eua/",
+     "angulo": "Centra no discurso de resistência do governo cubano.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Pentágono envia cerca de 20 aviões-tanque à Flórida em meio a ameaça de Trump contra Cuba",
+     "url": "https://www.gazetadopovo.com.br/mundo/pentagono-envia-cerca-de-20-avioes-tanque-a-florida-em-meio-a-ameaca-de-trump-contra-cuba/",
+     "angulo": "Traz a versão do Comando Sul sobre exercícios perto de Guantánamo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+     "angulo": "Em inglês: 'Por que congressistas alertaram Trump sobre atacar Cuba?'; foca na resistência no Congresso.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: 'Embaixador dos EUA diz que regime cubano está instável'; traz a fala de Mike Waltz.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA",
+     "url": "https://www.cartacapital.com.br/mundo/presidente-de-cuba-diz-que-a-ilha-nao-se-rendera-diante-de-uma-agressao-dos-eua/",
+     "angulo": "Lembra os exercícios militares americanos perto de Cuba no início da semana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "República Dominicana e EUA apreendem diesel destinado a Cuba",
+     "url": "https://revistaoeste.com/mundo/republica-dominicana-e-eua-apreendem-diesel-destinado-a-cuba/",
+     "angulo": "Detalha a apreensão de combustível com apoio americano.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "EUA mobilizam aviões militares perto de Cuba e elevam tensão",
+     "url": "https://www.dw.com/pt-br/eua-mobilizam-aviões-militares-perto-de-cuba-e-elevam-tensão/a-80300672?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Resume toda a movimentação militar e a reação de Havana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+     "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+     "angulo": "Em inglês: 'Enquanto Trump pressiona por novo líder, herdeiro dos Castro avança'; perfil de Oscar Pérez-Oliva.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-23"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "MST convoca mobilização em apoio ao regime de Cuba",
+     "url": "https://oantagonista.com.br/brasil/mst-convoca-mobilizacao-em-apoio-ao-regime-de-cuba/",
+     "angulo": "Mostra a reação de movimentos brasileiros, tratando o governo cubano como 'regime'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "“Tenho medo de não conseguir voltar”: cubanos no Brasil se dividem entre o temor e o apoio a uma invasão dos EUA",
+     "url": "https://www.cnnbrasil.com.br/internacional/tenho-medo-de-nao-conseguir-voltar-cubanos-no-brasil-se-dividem-entre-temor-e-apoio-a-uma-invasao-dos-eua/",
+     "angulo": "Ouve cubanos que vivem no Brasil.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
+     "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
+     "angulo": "Em espanhol: 'Oposição a intervenção em Cuba cresce também entre republicanos'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "israel-mata-chefe-militar-do-hezbollah-e-bombardeia-o-libano",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Israel mata chefe militar do Hezbollah perto de Beirute e bombardeia o leste do Líbano",
+   "lide": "O ataque de sábado (26), que matou o chefe do Estado-Maior do grupo, conhecido como Abu Issa, é o maior contra o Hezbollah desde que Gadi Eisenkot assumiu como premiê neste mês; no domingo, Israel atacou o Vale do Bekaa. Em Tel Aviv, apoiadores de Netanyahu voltaram a entrar em confronto com a polícia no terceiro sábado seguido de protestos contra o novo governo.",
+   "contexto": "Netanyahu perdeu a eleição e convoca atos contra o governo Eisenkot, que tem apoio de partidos árabes. Os veículos divergem no nome civil do comandante morto (Bilal ou Mohammed Ali Sharaf); todos o identificam como Abu Issa.",
+   "fatos": [
+    {
+     "texto": "Um ataque israelense ao sul de Beirute no sábado (26) matou Abu Issa, chefe do Estado-Maior do Hezbollah; o grupo confirmou a morte no domingo.",
+     "base": "4 fontes independentes (O Globo, BBC, AFP, Brasil 247)"
+    },
+    {
+     "texto": "Israel realizou no domingo (27) uma série de ataques aéreos no Vale do Bekaa, no leste do Líbano.",
+     "base": "3 fontes independentes (Valor, DW, Veja)"
+    },
+    {
+     "texto": "O presidente do Líbano, Joseph Aoun, chamou os ataques de 'escalada perigosa'.",
+     "base": "2 fontes independentes (Gazeta do Povo, Brasil 247)"
+    },
+    {
+     "texto": "O protesto convocado por Netanyahu em Tel Aviv terminou com cerca de 100 detidos e dezenas de feridos, incluindo policiais.",
+     "base": "4 fontes independentes (Le Monde, DW Brasil, Gazeta do Povo, BBC)"
+    },
+    {
+     "texto": "Eisenkot convocou reunião de emergência sobre violência e incitação e prometeu 'tolerância zero'.",
+     "base": "2 fontes independentes (AFP, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A morte do comandante joga o Líbano em uma nova rodada de incerteza.",
+     "quem": "Al Jazeera"
+    },
+    {
+     "texto": "Novas operações contra o Hezbollah podem acontecer.",
+     "quem": "Governo israelense, segundo a Veja"
+    },
+    {
+     "texto": "Netanyahu se recusa a aceitar a derrota eleitoral e insufla protestos anti-árabes.",
+     "quem": "The Washington Post"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Os protestos em Tel Aviv deixaram mais de 120 feridos",
+     "rotulo": "Contraditório",
+     "explicacao": "Os números variam conforme a fonte e o momento: o Brasil 247 fala em ao menos 74 feridos, a DW em 123 e o FT em mais de 120.",
+     "onde_circula": "imprensa"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-20",
+    "id": "netanyahu-leva-milhares-as-ruas-contra-governo-eisenkot",
+    "titulo": "Netanyahu leva milhares às ruas contra o governo Eisenkot, e protesto em Tel Aviv termina em confronto"
+   },
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Israel mata chefe militar do Hezbollah no primeiro grande ataque ao Líbano desde a posse do novo premier",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/27/hezbollah-confirma-morte-de-comandante-em-ataque-israelense-perto-de-beirute-no-libano.ghtml",
+     "angulo": "Situa o ataque como o primeiro grande sob Eisenkot.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Israel elimina chefe de Estado-Maior do Hezbollah",
+     "url": "https://jovempan.com.br/mundo/israel-elimina-chefe-de-estado-maior-do-hezbollah/",
+     "angulo": "Usa o verbo 'elimina' e registra a reação do governo libanês.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Israel anuncia morte de comandante militar do Hezbollah e intensifica bombardeios no Líbano",
+     "url": "https://www.brasil247.com/mundo/israel-anuncia-morte-de-comandante-militar-do-hezbollah-e-intensifica-bombardeios-no-libano/",
+     "angulo": "Destaca a denúncia de violação de soberania pelo presidente libanês.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: 'Funeral do comandante do Hezbollah morto em ataque israelense'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Eisenkot promete “tolerância zero” após protesto com mais de 100 presos e 37 policiais feridos",
+     "url": "https://www.gazetadopovo.com.br/mundo/eisenkot-promete-tolerancia-zero-apos-protesto-com-mais-de-100-presos-e-37-policiais-feridos/",
+     "angulo": "Junta a crise interna em Israel e a reação libanesa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+     "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+     "angulo": "Em inglês: 'Morte de comandante joga o Líbano em nova incerteza'; foca no lado libanês.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "Israel intensifica ataques no Líbano em meio a protestos internos",
+     "url": "https://www.dw.com/pt-br/israel-intensifica-ataques-no-líbano-em-meio-a-protestos-internos/a-80300736?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Relaciona a ofensiva aos protestos com 123 feridos em Tel Aviv.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "Refusing to accept election defeat, Netanyahu stokes anti-Arab protests",
+     "url": "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
+     "angulo": "Em inglês: 'Sem aceitar a derrota, Netanyahu insufla protestos anti-árabes'.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Israel intensifica ataques no Líbano e aumenta tensão com Hezbollah",
+     "url": "https://veja.abril.com.br/mundo/israel-intensifica-ataques-no-libano-e-aumenta-tensao-com-hezbollah/",
+     "angulo": "Destaca a sinalização israelense de novas operações.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
+     "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
+     "angulo": "Em francês: 'Cerca de cem presos após novos tumultos em ato contra o governo Eisenkot'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Israel mata chefe do Estado-Maior do Hezbollah em ataque no Líbano",
+     "url": "https://www.diariodocentrodomundo.com.br/israel-mata-chefe-estado-maior-hezbollah-libano/",
+     "angulo": "Registro factual do ataque.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "russia-retoma-bombardeios-apos-tregua-e-zelensky-alerta-para-ataque",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Rússia retoma bombardeios após trégua de Natal e Zelensky alerta para ataque 'massivo' antes do Ano Novo",
+   "lide": "Mísseis russos atingiram Kiev logo após o fim do cessar-fogo de 48 horas mediado pelos EUA, matando ao menos uma pessoa; Zelensky diz que a Rússia usou 1.750 drones, 1.000 bombas guiadas e 87 mísseis em sete dias. A segunda trégua está prevista de 31 de dezembro a 2 de janeiro, e Putin disse querer a paz 'quanto antes'.",
+   "contexto": "Rússia e Ucrânia aceitaram três tréguas de fim de ano negociadas pelo governo Trump. Na semana passada, a Ucrânia voltou a atacar a ponte da Crimeia.",
+   "fatos": [
+    {
+     "texto": "Ataques russos a Kiev após o fim da trégua de Natal mataram uma pessoa e feriram 13.",
+     "base": "2 fontes independentes (AFP, The New York Times)"
+    },
+    {
+     "texto": "A segunda de três tréguas de 48 horas está prevista de 31 de dezembro a 2 de janeiro.",
+     "base": "2 fontes independentes (Euronews, Exame)"
+    },
+    {
+     "texto": "Putin disse querer a paz na Ucrânia 'quanto antes'.",
+     "base": "2 fontes independentes (Exame, Gazeta do Povo)"
+    },
+    {
+     "texto": "Um drone, que investigadores poloneses apontam como russo, caiu no sudeste da Polônia no sábado (26).",
+     "base": "2 fontes independentes (Le Monde, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Rússia prepara um novo ataque em larga escala antes do Ano Novo.",
+     "quem": "Volodymyr Zelensky"
+    },
+    {
+     "texto": "A Rússia usou mísseis da Coreia do Norte contra uma usina de energia em Kiev.",
+     "quem": "Volodymyr Zelensky"
+    },
+    {
+     "texto": "Liberar os ativos russos congelados pode mudar o rumo da guerra para a Ucrânia.",
+     "quem": "Andy Burnham, primeiro-ministro britânico"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-21",
+    "id": "ucrania-ataca-de-novo-ponte-da-crimeia-antes-de-tregua-de-fim-de-ano",
+    "titulo": "Ucrânia ataca de novo a ponte da Crimeia dias antes da trégua de fim de ano"
+   },
+   "materias": [
+    {
+     "fonte": "afp",
+     "titulo": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+     "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+     "angulo": "Em inglês: 'Ataques russos a Kiev matam 1 e ferem 13 após fim da trégua'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Casas destruídas e incêndio em Kremenchuk: ataque russo mata um e fere três enquanto Putin fala em paz",
+     "url": "https://www.gazetadopovo.com.br/mundo/casas-destruidas-e-incendio-em-kremenchuk-ataque-russo-mata-um-e-fere-tres-enquanto-putin-fala-em-paz/",
+     "angulo": "Contrapõe os ataques à fala de Putin sobre paz.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
+     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
+     "angulo": "Em inglês: 'Zelensky alerta para possível ataque massivo antes do Ano Novo'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Putin diz que quer paz na Ucrânia: 'Quanto antes, melhor'",
+     "url": "https://exame.com/mundo/putin-diz-que-quer-paz-na-ucrania-quanto-antes-melhor/",
+     "angulo": "Centra na declaração de Putin e nas tréguas mediadas pelos EUA.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+     "angulo": "Em inglês: 'Ucrânia acusa Rússia de usar mísseis norte-coreanos contra usina em Kiev'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Rússia retoma bombardeios contra a Ucrânia após trégua de Natal; ataques deixam mortos",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/26/russia-retoma-bombardeios-contra-a-ucrania-apos-tregua-de-natal-ataques-deixam-mortos.ghtml",
+     "angulo": "Resumo dos ataques após o fim do cessar-fogo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-26"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+     "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+     "angulo": "Em inglês: 'Zelensky acusa Rússia de ataques mortais e fala em resposta'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Guerra da Ucrânia: um ano marcado por escalada militar e impasse diplomático",
+     "url": "https://www.brasildefato.com.br/2026/12/27/guerra-da-ucrania-um-ano-marcado-por-escalada-militar-e-impasse-diplomatico/",
+     "angulo": "Balanço do ano de guerra e das negociações.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
+     "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
+     "angulo": "Em francês: 'Drone muito provavelmente russo cai na Polônia'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+     "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+     "angulo": "Em inglês: 'Burnham promete acelerar entrega de ativos russos congelados a Kiev'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Zelensky acusa Rússia de usar mísseis da Coreia do Norte contra usina de energia em Kiev",
+     "url": "https://www.cnnbrasil.com.br/internacional/zelenskiy-afirma-que-russia-2/",
+     "angulo": "Destaca a falta de luz e água em Kiev após os ataques.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

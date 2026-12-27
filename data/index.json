@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-21T08:56:14+00:00",
+ "atualizado_em": "2026-12-27T13:46:46+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-27",
+   "arquivo": "data/edicoes/2026-12-27.json",
+   "historias": 9,
+   "gerado_em": "2026-12-27T10:46:46-03:00",
+   "manchete": "Incêndio em lar de idosos mata 14 em Porto Belo (SC) na noite de Natal"
+  },
   {
    "data": "2026-12-21",
    "arquivo": "data/edicoes/2026-12-21.json",
