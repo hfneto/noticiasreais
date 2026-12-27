@@ -12,6 +12,11 @@ settings:
     MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: "1"
     SWIFT_VERSION: "5.0"
+  configs:
+    Debug:
+      # DONO liga a tela de token e o pedido de buscas. Só existe no build Debug (Xcode → seu iPhone);
+      # o build Release, que vai para o TestFlight e a App Store, sai sem isso.
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG DONO
 targets:
   NoticiasReais:
     type: application

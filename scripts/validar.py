@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Valida edições e buscas e reconstrói data/index.json.
+"""Valida edições e buscas e reconstrói data/index.json e data/feed.xml (RSS).
 
 Uso:
   python3 scripts/validar.py                 # valida tudo e reescreve o índice
@@ -10,11 +10,14 @@ Sai com código 1 se encontrar erro. Avisos não bloqueiam.
 import json
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
+from email.utils import format_datetime
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data"
+SITE = "https://hfneto.github.io/noticiasreais/"
 VIESES = {"esquerda", "centro_esquerda", "centro", "centro_direita", "direita"}
 ROTULOS = {"Falso", "Sem evidência", "Falta contexto", "Exagerado", "Distorcido", "Contraditório", "Em apuração", "Verdadeiro"}
 ENQUADRAMENTOS = {"pro_governo", "neutro", "oposicao", None}
@@ -299,7 +302,49 @@ def reconstruir_indice():
         "buscas": buscas,
     }
     (DADOS / "index.json").write_text(json.dumps(indice, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    reconstruir_feed(edicoes)
     return indice
+
+
+def reconstruir_feed(edicoes, quantas=14):
+    """Grava data/feed.xml (RSS) com as últimas edições: serve a leitores de RSS e a newsletters do tipo RSS-para-e-mail."""
+    def rfc822(iso):
+        try:
+            return format_datetime(datetime.fromisoformat(iso))
+        except (TypeError, ValueError):
+            return None
+
+    itens = []
+    for meta in edicoes[:quantas]:
+        d = json.loads((RAIZ / meta["arquivo"]).read_text(encoding="utf-8"))
+        dia = date.fromisoformat(d["data"])
+        link = f"{SITE}#/e/{d['data']}"
+        corpo = "".join(
+            f'<p><b><a href="{escape(SITE)}#/h/{d["data"]}/{escape(str(h.get("id", "")))}">{escape(str(h.get("titulo", "")))}</a></b><br>{escape(str(h.get("lide", "")))}</p>'
+            for h in d.get("historias", []))
+        corpo += f'<p><a href="{escape(link)}">Ler a edição com a cobertura de cada lado</a>. Resumos escritos por IA; confira as matérias originais.</p>'
+        quando = rfc822(d.get("gerado_em"))
+        itens.append(
+            "<item>"
+            f"<title>{escape(f'{dia.day:02d}/{dia.month:02d}: ' + meta.get('manchete', ''))}</title>"
+            f"<link>{escape(link)}</link>"
+            f'<guid isPermaLink="false">noticiasreais-{d["data"]}</guid>'
+            + (f"<pubDate>{quando}</pubDate>" if quando else "")
+            + f"<description>{escape(corpo)}</description>"
+            "</item>")
+    ultima = rfc822(edicoes[0].get("gerado_em")) if edicoes else None
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>\n'
+        "<title>Notícias Reais</title>\n"
+        f"<link>{SITE}</link>\n"
+        f'<atom:link href="{SITE}data/feed.xml" rel="self" type="application/rss+xml"/>\n'
+        "<description>Notícias do dia com todos os lados: quem cobriu, como cada lado enquadra e o que é fato, inferência ou disputa.</description>\n"
+        "<language>pt-BR</language>\n"
+        + (f"<lastBuildDate>{ultima}</lastBuildDate>\n" if ultima else "")
+        + "\n".join(itens)
+        + "\n</channel></rss>\n")
+    (DADOS / "feed.xml").write_text(xml, encoding="utf-8")
 
 
 def main():

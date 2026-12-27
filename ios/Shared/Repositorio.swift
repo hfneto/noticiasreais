@@ -4,6 +4,7 @@ import Foundation
 enum Repositorio {
     static let base = URL(string: "https://hfneto.github.io/noticiasreais/")!
     static let repo = "hfneto/noticiasreais"
+    static let dono = "hfneto"
     static let grupo = "group.com.hfneto.noticiasreais"
 
     static var pasta: URL {

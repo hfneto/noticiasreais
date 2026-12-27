@@ -1,6 +1,16 @@
 import Foundation
 import Security
 
+/// Pedir pesquisas novas é só para o dono do repositório: a condição DONO vem do build Debug (ver project.yml).
+/// No build público a tela de token e o pedido não aparecem, e o app não fala com a API do GitHub.
+enum Papel {
+    #if DONO
+    static let dono = true
+    #else
+    static let dono = false
+    #endif
+}
+
 /// Token do GitHub guardado no Keychain. Só quem tem o token (o dono do app) pede buscas novas.
 enum Chaveiro {
     private static let servico = "com.hfneto.noticiasreais.github"
@@ -64,7 +74,8 @@ enum GitHub {
     /// Issues "busca: ..." abertas que ainda não viraram busca publicada.
     static func fila(feitas: Set<Int>) async -> [IssueBusca]? {
         var comp = URLComponents(url: api, resolvingAgainstBaseURL: false)!
-        comp.queryItems = [.init(name: "state", value: "open"), .init(name: "per_page", value: "50")]
+        comp.queryItems = [.init(name: "state", value: "open"), .init(name: "creator", value: Repositorio.dono),
+                           .init(name: "per_page", value: "50")]
         guard let resposta = try? await URLSession.shared.data(for: requisicao(comp.url!)),
               (resposta.1 as? HTTPURLResponse)?.statusCode == 200 else { return nil }
         let dec = JSONDecoder()

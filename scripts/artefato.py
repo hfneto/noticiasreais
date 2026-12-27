@@ -101,7 +101,10 @@ def gerar():
         s = troca(s, tag, "")
     s = re.sub(r'<link rel="(manifest|icon|apple-touch-icon)"[^>]*>\n?', "", s)
     s = re.sub(r'<meta name="(apple-mobile-web-app-[a-z-]+|mobile-web-app-capable|theme-color)"[^>]*>\n?', "", s)
+    s = re.sub(r'<(meta property="og:[a-z:_]+"|meta name="twitter:card"|link rel="(canonical|alternate)")[^>]*>\n?', "", s)
     s = troca(s, '\nif ("serviceWorker" in navigator', '\nif (false && "serviceWorker" in navigator')
+    # No artefato quem pede busca é quem tem o conector do GitHub; a rotina só atende pedidos do dono.
+    s = troca(s, r"const souDono = \(\) => \{.*?\};", "const souDono = () => true;", regex=True)
     s = troca(s, '"use strict";', '"use strict";' + VIVO)
     s = troca(s, r"async function getJSON\(path\)\{.*?\n\}", GETJSON_NOVO, regex=True)
     s = troca(s, r"async function pendentesGitHub\(\)\{.*?\n\}", PENDENTES_NOVO, regex=True)

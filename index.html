@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Notícias Reais</title>
 <meta name="description" content="Notícias do dia com todos os lados: quem cobriu, como cada lado enquadra e o que é fato, inferência ou disputa.">
+<link rel="canonical" href="https://hfneto.github.io/noticiasreais/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Notícias Reais">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Notícias Reais: todos os lados de cada notícia">
+<meta property="og:description" content="Quem cobriu, como cada lado enquadra e o que é fato, inferência ou disputa. Uma edição por dia.">
+<meta property="og:url" content="https://hfneto.github.io/noticiasreais/">
+<meta property="og:image" content="https://hfneto.github.io/noticiasreais/icons/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Notícias Reais" href="data/feed.xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -86,6 +98,8 @@ button{font:inherit;color:inherit}
 .done p{margin:4px 0 0;color:var(--muted);font-size:.86rem}
 .foot{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;padding-block:18px 36px;font-size:.86rem}
 .foot a{color:var(--muted)}
+.foot small{flex-basis:100%;text-align:center;color:var(--muted);font-size:.78rem}
+.st .ia{margin:0;font-size:.8rem;color:var(--muted)}
 
 /* story */
 .bar{position:sticky;top:var(--top);z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -171,6 +185,18 @@ button{font:inherit;color:inherit}
 "use strict";
 const REPO = "hfneto/noticiasreais";
 const PAGES = "https://hfneto.github.io/noticiasreais/";
+/* Ajustes de publicação. Campo vazio = recurso desligado. A página #/sobre descreve só o que estiver ligado. */
+const CONFIG = {
+  contato: "",      // e-mail público para contato e correções
+  newsletter: "",   // endereço (https) do formulário de inscrição da newsletter
+  goatcounter: ""   // código do site no GoatCounter (ex.: "noticiasreais"): conta visitas sem cookies
+};
+/* Pedir pesquisas novas é só para o dono do repositório. Ligue ou desligue neste navegador abrindo #/dono. */
+const DONO_GH = "hfneto";
+const souDono = () => { try { return localStorage.getItem("nr-dono") === "1"; } catch { return false; } };
+const linkErro = (assunto, url) => CONFIG.contato
+  ? `mailto:${CONFIG.contato}?subject=${encodeURIComponent("Correção: " + assunto)}&body=${encodeURIComponent((url ? url + "\n\n" : "") + "O que está errado e qual é a fonte:\n")}`
+  : `https://github.com/${REPO}/issues/new?title=${encodeURIComponent("correção: " + assunto)}&body=${encodeURIComponent((url ? url + "\n\n" : "") + "O que está errado e qual é a fonte:\n")}`;
 const LADO = {esquerda:"E",centro_esquerda:"E",centro:"C",centro_direita:"D",direita:"D"};
 const NOME_VIES = {esquerda:"Esquerda",centro_esquerda:"Centro-esquerda",centro:"Centro",centro_direita:"Centro-direita",direita:"Direita",nao_classificado:"Não classificado"};
 const COR = {E:"var(--L)",C:"var(--C)",D:"var(--R)",X:"var(--X)"};
@@ -272,10 +298,17 @@ function route(){
   if (a === "fontes") return viewFontes();
   if (a === "arquivo") return viewArquivo();
   if (a === "metodo") return viewMetodo();
+  if (a === "sobre") return viewSobre();
+  if (a === "dono") return alternarDono();
   if (a === "buscas") return viewBuscas();
   return viewFeed(TABS.some(t => t[0] === a) ? a : "hoje");
 }
 window.addEventListener("hashchange", route);
+function alternarDono(){
+  try { souDono() ? localStorage.removeItem("nr-dono") : localStorage.setItem("nr-dono", "1"); } catch {}
+  location.replace("#/buscas");
+  toast(souDono() ? "Modo do dono ligado neste navegador." : "Modo do dono desligado.");
+}
 
 function mast(ed, extra){
   const n = ed ? ed.historias.length : 0;
@@ -288,12 +321,12 @@ function mast(ed, extra){
 function tabs(atual){
   return `<nav class="tabs" aria-label="Seções"><div class="wrap">${TABS.map(([k,l]) => `<a href="#/${k === "hoje" ? "" : k}" ${k === atual ? 'aria-current="page"' : ""}>${l}</a>`).join("")}</div></nav>`;
 }
-const rodape = () => `<footer class="foot wrap"><a href="#/arquivo">Edições anteriores</a><a href="#/fontes">Fontes e vieses</a><a href="#/metodo">Como funciona</a></footer>`;
+const rodape = () => `<footer class="foot wrap"><a href="#/arquivo">Edições anteriores</a><a href="#/fontes">Fontes e vieses</a><a href="#/metodo">Como funciona</a><a href="#/sobre">Sobre, privacidade e contato</a>${safeUrl(CONFIG.newsletter) ? `<a href="${esc(CONFIG.newsletter)}" target="_blank" rel="noopener">Receber por e-mail ↗</a>` : ""}<a href="${PAGES}data/feed.xml">RSS</a><small>Resumos escritos por IA a partir das matérias linkadas. Podem conter erros: confira os originais.</small></footer>`;
 
 async function viewFeed(tab, data){
   const meta = data ? IDX.edicoes.find(e => e.data === data) : IDX.edicoes[0];
   if (!meta){
-    app.innerHTML = mast(null) + tabs(tab) + `<div class="wrap empty"><b>A primeira edição está a caminho</b>Ela é gerada todo dia de manhã. Enquanto isso, veja <a href="#/fontes">as fontes</a> ou <a href="#/buscas">peça uma busca</a>.</div>` + rodape();
+    app.innerHTML = mast(null) + tabs(tab) + `<div class="wrap empty"><b>A primeira edição está a caminho</b>Ela é gerada todo dia de manhã. Enquanto isso, veja <a href="#/fontes">as fontes</a> e <a href="#/metodo">como funciona</a>.</div>` + rodape();
     return;
   }
   const ed = await getJSON(meta.arquivo);
@@ -311,7 +344,7 @@ async function viewFeed(tab, data){
   app.innerHTML = mast(ed, extra) + (antiga ? "" : tabs(tab)) +
     `<main class="wrap">${tab === "cegos" ? `<p class="sec-h">Histórias que um lado do espectro quase não está cobrindo</p>` : ""}
      <div class="feed">${lista.map(x => cardHistoria(x.h, `#/h/${ed.data}/${x.h.id}`)).join("") || `<div class="empty">${vazio}</div>`}</div>
-     ${tab === "hoje" ? `<div class="done"><b>Você está em dia</b><p>A próxima edição sai amanhã cedo. Quer algo específico? <a href="#/buscas">Peça uma busca</a>.</p></div>` : ""}
+     ${tab === "hoje" ? `<div class="done"><b>Você está em dia</b><p>A próxima edição sai amanhã cedo. Quer algo específico? <a href="#/buscas">Procure nas edições anteriores</a>.</p></div>` : ""}
     </main>` + rodape();
 }
 
@@ -361,6 +394,7 @@ async function viewHistoria(tipo, chave, id){
       <ul class="arts" id="arts"></ul>
     </section>
     ${h.visao_de_fora ? `<section class="blk"><h3><span style="color:var(--X)">●</span>A visão de fora</h3><p>${esc(h.visao_de_fora)}</p></section>` : ""}
+    <p class="ia">Resumo escrito por IA a partir das matérias acima. <a href="${esc(linkErro(h.titulo, PAGES + "#" + location.hash.replace(/^#/, "")))}" target="_blank" rel="noopener">Apontar um erro</a> · <a href="#/metodo">Como funciona</a></p>
     <nav class="pager">${prev ? `<a class="sec" href="${col.base}${prev.id}">← Anterior</a>` : "<span></span>"}${next ? `<a href="${col.base}${next.id}">Próxima →</a>` : `<a class="sec" href="${col.voltar}">Fim · voltar</a>`}</nav>
   </article>`;
   app.querySelector("[data-scroll]").addEventListener("click", e => { e.preventDefault(); document.getElementById("cobertura").scrollIntoView({behavior:"smooth"}); });
@@ -404,7 +438,7 @@ function desenharCobertura(h, idx){
 /* ---------- buscas ---------- */
 async function pendentesGitHub(){
   try {
-    const r = await fetch(`https://api.github.com/repos/${REPO}/issues?state=open&per_page=50`, {headers:{Accept:"application/vnd.github+json"}});
+    const r = await fetch(`https://api.github.com/repos/${REPO}/issues?state=open&creator=${DONO_GH}&per_page=50`, {headers:{Accept:"application/vnd.github+json"}});
     if (!r.ok) return null;
     const feitas = new Set(IDX.buscas.map(b => b.issue).filter(Boolean));
     return (await r.json()).filter(i => !i.pull_request && /^busca:/i.test(i.title) && !feitas.has(i.number));
@@ -412,14 +446,15 @@ async function pendentesGitHub(){
 }
 async function viewBuscas(){
   const ed = IDX.edicoes[0] ? await getJSON(IDX.edicoes[0].arquivo).catch(() => null) : null;
+  const dono = souDono();
   app.innerHTML = mast(ed) + tabs("buscas") + `<main class="wrap">
     <form class="form" id="f">
       <label for="q">Pesquisar um assunto</label>
-      <div class="r"><input id="q" name="q" placeholder="Ex.: reforma tributária, eleição nos EUA" autocomplete="off" required maxlength="120"><button type="submit">Pedir</button></div>
-      <p>Abre o GitHub com o pedido pronto: toque em <b>Create</b>. A pesquisa completa, com todos os lados, fica pronta em até 1 hora.</p>
+      <div class="r"><input id="q" name="q" placeholder="Ex.: reforma tributária, eleição nos EUA" autocomplete="off" required maxlength="120"><button type="submit">${dono ? "Pedir" : "Procurar"}</button></div>
+      ${dono ? `<p>Abre o GitHub com o pedido pronto: toque em <b>Create</b>. A pesquisa completa, com todos os lados, fica pronta em até 1 hora.</p>` : `<p>Procura nas edições dos últimos 14 dias. As buscas prontas, abaixo, são pesquisas especiais sobre um assunto.</p>`}
     </form>
     <div id="local"></div>
-    <p class="sec-h">Na fila</p><ul class="list" id="fila"><li><span class="p"><span>Verificando…</span></span></li></ul>
+    ${dono ? `<p class="sec-h">Na fila</p><ul class="list" id="fila"><li><span class="p"><span>Verificando…</span></span></li></ul>` : ""}
     <p class="sec-h">Buscas prontas</p>
     <ul class="list">${IDX.buscas.map(b => `<li><a href="#/b/${esc(b.slug)}"><b>${esc(b.consulta)}</b><span>${b.historias} hist. · ${fmtCurta(b.gerado_em)}</span></a></li>`).join("") || `<li><span class="p"><span>Nenhuma ainda.</span></span></li>`}</ul>
   </main>` + rodape();
@@ -427,11 +462,13 @@ async function viewBuscas(){
   document.getElementById("f").addEventListener("submit", e => {
     e.preventDefault();
     const t = q.value.trim(); if (!t) return;
+    if (!souDono()){ buscaLocal(t); q.blur(); return; }
     const url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent("busca: " + t)}&body=${encodeURIComponent("Pedido feito pelo app. Detalhes opcionais abaixo:\n\n")}`;
     window.open(url, "_blank", "noopener");
     toast("Pedido aberto no GitHub. Confirme lá.");
   });
   q.addEventListener("input", debounce(() => buscaLocal(q.value), 250));
+  if (!dono) return;
   const fila = await pendentesGitHub();
   const el = document.getElementById("fila");
   if (!el) return;
@@ -472,20 +509,40 @@ function viewFontes(){
   const tabela = lista => `<div class="tw"><table class="ftable"><thead><tr><th>Veículo</th><th>Viés</th><th>Propriedade</th><th>Base</th></tr></thead><tbody>${lista.sort((a, b) => ordem.indexOf(a.vies) - ordem.indexOf(b.vies) || a.nome.localeCompare(b.nome)).map(linha).join("")}</tbody></table></div>`;
   app.innerHTML = `<div class="bar"><div class="wrap"><a href="#/">← Hoje</a><span>${FONTES.fontes.length} veículos</span></div></div>
   <main class="wrap page"><h1>Fontes e vieses</h1>
-  <p>O viés é do <b>veículo</b> (linha editorial predominante), não de cada matéria. Para veículos fora desta lista, a própria matéria é avaliada e aparece marcada "(pela matéria)". Classificação inicial por curadoria, com AllSides e Media Bias/Fact Check como referência para os estrangeiros. <a href="https://github.com/${REPO}/edit/main/data/fontes.json" target="_blank" rel="noopener">Editar a lista no GitHub ↗</a></p>
+  <p>O viés é do <b>veículo</b> (linha editorial predominante), não de cada matéria. Para veículos fora desta lista, a própria matéria é avaliada e aparece marcada "(pela matéria)". Classificação inicial por curadoria, com AllSides e Media Bias/Fact Check como referência para os estrangeiros. Discorda de uma classificação? <a href="${esc(linkErro("viés de veículo", ""))}" target="_blank" rel="noopener">Aponte o veículo e o motivo</a>.</p>
   <h2>Brasil</h2>${tabela(FONTES.fontes.filter(f => f.pais === "BR"))}
   <h2>Internacional</h2>${tabela(FONTES.fontes.filter(f => f.pais !== "BR"))}</main>`;
 }
 function viewMetodo(){
   app.innerHTML = `<div class="bar"><div class="wrap"><a href="#/">← Hoje</a><span></span></div></div>
   <main class="wrap page"><h1>Como funciona</h1>
-  <p>Toda manhã uma rotina do Claude pesquisa as principais histórias do dia em veículos de todo o espectro, no Brasil e fora, e monta esta edição. Buscas pedidas no app entram numa fila processada de hora em hora entre 7h e 11h (Brasília).</p>
+  <p>Toda manhã uma inteligência artificial (o Claude, da Anthropic) pesquisa as principais histórias do dia em veículos de todo o espectro, no Brasil e fora, e escreve esta edição seguindo um método editorial fixo, descrito abaixo. Um validador automático confere o formato, os links e a independência das fontes antes de publicar. Nenhuma pessoa revisa cada edição antes de ela sair: erros apontados são corrigidos depois, com a hora da atualização na história.</p>
+  <p>As buscas por assunto são pesquisas especiais, feitas pelo mesmo método sobre um tema só.</p>
   <h2>Fatos</h2><p>Só o que foi confirmado por duas ou mais fontes independentes (de grupos diferentes) ou por documento primário: lei, decisão judicial, dado oficial, vídeo do evento. Cada fato diz sua base.</p>
   <h2>Inferências e opiniões</h2><p>Interpretações, previsões, motivações atribuídas e projeções de analistas, sempre com quem diz.</p>
   <h2>Em disputa</h2><p>Alegações que circulam e não se sustentam, com rótulos no padrão das agências de checagem brasileiras: Falso, Sem evidência, Falta contexto, Exagerado, Distorcido, Contraditório, Em apuração. Opinião da qual se discorda não entra aqui.</p>
   <h2>Cobertura e pontos cegos</h2><p>A barra mostra a proporção de <b>veículos</b> por lado: cada veículo conta uma vez, e checagens e fontes primárias ficam de fora. Com menos de seis veículos, o app mostra a contagem em vez de porcentagem. Veículos de audiência pequena aparecem marcados na lista. Uma história vira ponto cego quando um lado tem 20% ou menos da cobertura e o outro 40% ou mais. A ordem dos lados na lista muda a cada história.</p>
   <h2>Governo × oposição</h2><p>Para histórias do Brasil, cada matéria é marcada como pró-governo, neutra ou de oposição (em relação ao governo federal), e o app resume como cada campo enquadra o tema.</p>
-  <h2>Limites</h2><p>A classificação é feita por IA e pode errar. Leia as matérias originais, que estão sempre linkadas. O viés de cada veículo está em <a href="#/fontes">Fontes e vieses</a> e pode ser corrigido.</p></main>`;
+  <h2>Limites</h2><p>A classificação é feita por IA e pode errar. Leia as matérias originais, que estão sempre linkadas. O viés de cada veículo está em <a href="#/fontes">Fontes e vieses</a> e pode ser corrigido. Para apontar um erro, veja <a href="#/sobre">Sobre, privacidade e contato</a>.</p></main>`;
+}
+function viewSobre(){
+  const contato = CONFIG.contato
+    ? `Escreva para <a href="mailto:${esc(CONFIG.contato)}">${esc(CONFIG.contato)}</a>.`
+    : `Abra um pedido em <a href="https://github.com/${REPO}/issues/new" target="_blank" rel="noopener">github.com/${REPO} ↗</a> (precisa de conta no GitHub).`;
+  app.innerHTML = `<div class="bar"><div class="wrap"><a href="#/">← Hoje</a><span></span></div></div>
+  <main class="wrap page"><h1>Sobre, privacidade e contato</h1>
+  <p>O Notícias Reais é um projeto independente que mostra, para cada notícia do dia, quem cobriu, de que lado do espectro, como governo e oposição enquadram e o que é fato, inferência ou alegação em disputa. Existe como site e como app para iPhone, com o mesmo conteúdo.</p>
+  <h2>Conteúdo escrito por IA</h2><p>Os títulos, resumos e classificações das histórias são escritos por inteligência artificial a partir de matérias publicadas pelos veículos, sem revisão humana antes da publicação. Podem conter erros. Os títulos e links das matérias são dos próprios veículos, e a leitura na íntegra é sempre no site de cada um. O método completo está em <a href="#/metodo">Como funciona</a>.</p>
+  <h2>Correções</h2><p>Toda história tem um link "Apontar um erro". Diga o que está errado e, se puder, a fonte. Erro confirmado é corrigido na própria história, que passa a mostrar a hora da atualização. Veículos que discordem da classificação de viés ou do uso de uma matéria podem pedir revisão pelo mesmo canal.</p>
+  <h2>Privacidade</h2>
+  <p><b>O que não existe aqui:</b> cadastro, login, anúncios, cookies de rastreamento e venda de dados.</p>
+  <p><b>Site.</b> É hospedado no GitHub Pages e usa letras do Google Fonts. Como em qualquer site, esses dois serviços recebem o endereço IP de quem acessa, para entregar as páginas. O site guarda no seu navegador uma cópia das páginas para abrir sem internet. Nada disso identifica você para o Notícias Reais.</p>
+  ${CONFIG.goatcounter ? `<p><b>Contagem de visitas.</b> O site conta quantas vezes cada página foi aberta usando o GoatCounter, sem cookies e sem guardar endereço IP. Serve para saber quantas pessoas leem e quais histórias interessam.</p>` : ""}
+  ${safeUrl(CONFIG.newsletter) ? `<p><b>Newsletter.</b> Quem se inscreve informa o e-mail ao serviço de envio, que o usa só para mandar a edição. Dá para sair a qualquer momento pelo link no rodapé de cada e-mail.</p>` : ""}
+  <p><b>App para iPhone.</b> Não coleta dados. Histórias salvas e ajustes ficam só no aparelho. O aviso diário é agendado no próprio iPhone, sem servidor de notificações. O app baixa as edições deste site, com as mesmas condições descritas acima.</p>
+  <p>Ao tocar numa matéria você vai para o site do veículo, que tem a sua própria política de privacidade.</p>
+  <h2>Contato</h2><p>${contato}</p>
+  <p><small>Atualizado em 21 de dezembro de 2026.</small></p></main>`;
 }
 
 function copiar(t){
@@ -496,6 +553,17 @@ function copiar(t){
 function toast(t){ const el = document.getElementById("toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => el.hidden = true, 3500); }
 function debounce(fn, ms){ let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; }
 
+if (CONFIG.goatcounter && location.hostname === new URL(PAGES).hostname && !souDono()){
+  // o caminho contado é a rota (edição, história, seção); nada do que a pessoa digita entra nele
+  const contar = () => window.goatcounter && window.goatcounter.count && window.goatcounter.count({path: "/" + location.hash.replace(/^#\/?/, "")});
+  window.goatcounter = {no_onload: true};
+  const sc = document.createElement("script");
+  sc.async = true; sc.src = "https://gc.zgo.at/count.js";
+  sc.dataset.goatcounter = `https://${CONFIG.goatcounter}.goatcounter.com/count`;
+  sc.onload = contar;
+  document.head.appendChild(sc);
+  window.addEventListener("hashchange", contar);
+}
 if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 boot();
 </script>
