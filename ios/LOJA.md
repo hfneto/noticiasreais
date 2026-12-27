@@ -5,7 +5,7 @@ Tudo o que o App Store Connect pede, pronto para copiar. Os limites de caractere
 ## Antes de enviar
 
 - [ ] Publicar o site com a página `#/sobre` (o PR que trouxe este arquivo). A URL de privacidade e a de suporte apontam para ela.
-- [ ] Preencher `CONFIG.contato` em `index.html` com um e-mail público. Sem isso, o único canal de contato é abrir um pedido no GitHub, e a revisão da Apple pode considerar o suporte insuficiente.
+- [x] E-mail público de contato em `CONFIG.contato` (`index.html`): aparece na página `#/sobre` e nos links "Apontar um erro".
 - [ ] Rodar `xcodegen` em `ios/` (o projeto ganhou um arquivo novo, `Shared/PrivacyInfo.xcprivacy`, e a condição `DONO` no build Debug).
 - [ ] Conferir no iPhone, com o build **Release**, que a aba Buscas não mostra "Pedir pesquisa" e que Mais não mostra "Pedir buscas".
 
@@ -122,7 +122,7 @@ Preencha também nome, telefone e e-mail de contato da revisão. Conta de demons
 
 ## O que pode dar rejeição
 
-- **Contato fraco (diretriz 1.5):** resolva preenchendo `CONFIG.contato`.
+- **Contato fraco (diretriz 1.5):** a página `#/sobre` precisa mostrar o e-mail de contato; confira antes de enviar.
 - **Conteúdo de terceiros (5.2):** o app só mostra manchete e link, e abre a matéria no site do veículo. Está nas notas acima.
 - **Nome parecido com outro app:** use o nome alternativo.
 - **Marcas de terceiros:** não cite "Ground News", "AllSides" nem nomes de jornais na ficha ou nas capturas de marketing.
