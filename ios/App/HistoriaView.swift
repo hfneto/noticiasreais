@@ -20,7 +20,10 @@ struct HistoriaView: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color.nrFundo)
-        .task {
+        // id: ref — ao abrir pelo widget uma história de outra edição com uma história já na tela,
+        // o SwiftUI reaproveita esta view; sem o id a coleção antiga ficava e dava "História não encontrada".
+        .task(id: ref) {
+            carregou = false
             colecao = await modelo.colecao(ref)
             carregou = true
         }
