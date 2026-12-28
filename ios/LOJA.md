@@ -75,13 +75,15 @@ Se um dia entrar assinatura, login ou medição, este questionário e a página 
 
 ## Classificação etária
 
-Responda o questionário com o que um noticiário traz: referências a violência realista, temas adultos, álcool e drogas, todas como **"pouco frequente ou moderado"**; o resto como "nenhum". Acesso irrestrito à web: **não** (o app só abre links de matérias). O resultado deve ficar na faixa de 12 ou 13 anos, a mesma de outros apps de notícias.
+Responda o questionário com o que um noticiário traz: referências a violência realista, temas adultos, álcool e drogas, todas como **"pouco frequente ou moderado"**; armas (o questionário conta simples referências, e a maioria das edições cita armas, mísseis ou drones) como **"frequente"**; o resto como "nenhum". Acesso irrestrito à web: **não** (o app só abre links de matérias). O resultado fica em 13+ na maioria dos países (14 no Brasil), a mesma faixa de outros apps de notícias.
 
 ## Capturas de tela
 
-A Apple exige pelo menos o tamanho de 6,9" (1320 × 2868). Com ele, os tamanhos menores são gerados sozinhos.
+A Apple exige pelo menos uma captura do iPhone de tela média com Dynamic Island, de 6,1" ou 6,3" (1179 × 2556 ou 1206 × 2622). A tela grande, de 6,9" (1320 × 2868), é opcional. Confira sempre a [tabela da Apple](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications), que muda a cada geração.
 
-1. No Xcode, rode o app no simulador **iPhone 17 Pro Max** (ou o maior disponível).
+O **iPhone Duo** tem dois conjuntos próprios: tela externa (1398 × 2034) e tela interna (2007 × 2853), em pé ou deitadas. Eles passam a ser obrigatórios em abril de 2027 para apps compilados com o SDK do iOS 27.1 ou mais novo.
+
+1. No Xcode, rode o app num simulador de iPhone Pro de 6,3" e, para o Duo, no simulador **iPhone Duo** fechado e aberto.
 2. Abra cada tela abaixo e tire a captura com `⌘S` no simulador, ou `xcrun simctl io booted screenshot ~/Desktop/01-hoje.png`.
 
 | # | Tela | O que mostrar |
@@ -114,7 +116,7 @@ Preencha também nome, telefone e e-mail de contato da revisão. Conta de demons
 ## Roteiro de envio
 
 1. `cd ios && xcodegen`
-2. Em `project.yml`, suba `CURRENT_PROJECT_VERSION` se já houver um build 1 no TestFlight.
+2. Em `project.yml`, `CURRENT_PROJECT_VERSION` precisa ser maior que o da última compilação enviada (a Apple recusa número repetido na mesma versão).
 3. Archive e upload (seção 4 do `README.md`, pelo Xcode ou pelo Terminal).
 4. App Store Connect → o app → **Distribuição** → versão 1.0: preencha os campos acima, envie as capturas e escolha o build.
 5. Responda Privacidade do app e Classificação etária.

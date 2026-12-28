@@ -175,8 +175,7 @@ private struct LeituraView: View {
                     .controlSize(.large)
                 }
                 .padding(.horizontal, 18).padding(.vertical, 16)
-                .frame(maxWidth: 680, alignment: .leading)
-                .frame(maxWidth: .infinity)
+                .larguraMaxima(Grade.larguraTexto)
             }
         }
         .navigationTitle("\(indice + 1) de \(historias.count)")

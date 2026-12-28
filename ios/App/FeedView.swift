@@ -5,6 +5,23 @@ enum Secao: String, CaseIterable, Identifiable {
     var id: String { rawValue }
 }
 
+/// Layout para telas largas (iPhone Duo aberto, iPhone deitado).
+enum Grade {
+    /// Uma coluna de cartões no iPhone em pé; duas ou mais quando há largura para isso.
+    static let cartoes = [GridItem(.adaptive(minimum: 300), spacing: 12, alignment: .top)]
+    /// Largura máxima de uma lista de cartões (até três colunas).
+    static let larguraLista: CGFloat = 1000
+    /// Largura máxima de uma coluna de texto corrido.
+    static let larguraTexto: CGFloat = 680
+}
+
+extension View {
+    /// Limita a largura do conteúdo e o centraliza quando a tela é mais larga que isso.
+    func larguraMaxima(_ largura: CGFloat) -> some View {
+        frame(maxWidth: largura, alignment: .leading).frame(maxWidth: .infinity)
+    }
+}
+
 struct FeedView: View {
     @Environment(AppModel.self) private var modelo
     @State private var secao: Secao = .hoje
@@ -16,6 +33,7 @@ struct FeedView: View {
                 seletor
                 conteudo
             }
+            .larguraMaxima(Grade.larguraLista)
         }
         .background(Color.nrFundo)
         .refreshable { await modelo.atualizar() }
@@ -59,17 +77,19 @@ struct FeedView: View {
     @ViewBuilder private var conteudo: some View {
         if let e = modelo.edicaoAtual, let col = modelo.colecoes[.edicao(e.data)] {
             let lista = filtrar(col.historias)
-            LazyVStack(spacing: 12) {
+            VStack(spacing: 12) {
                 if secao == .cegos {
                     Text("Histórias que um lado do espectro quase não está cobrindo")
                         .font(.rotulo).tracking(1).foregroundStyle(Color.nrMudo)
                         .frame(maxWidth: .infinity, alignment: .leading)
                 }
-                ForEach(lista) { h in
-                    NavigationLink(value: Rota.historia(.edicao(e.data), h.id)) {
-                        CartaoHistoria(historia: h, cobertura: modelo.cobertura(h))
+                LazyVGrid(columns: Grade.cartoes, spacing: 12) {
+                    ForEach(lista) { h in
+                        NavigationLink(value: Rota.historia(.edicao(e.data), h.id)) {
+                            CartaoHistoria(historia: h, cobertura: modelo.cobertura(h))
+                        }
+                        .buttonStyle(.plain)
                     }
-                    .buttonStyle(.plain)
                 }
                 if lista.isEmpty {
                     Vazio(titulo: "Nada aqui hoje", texto: secao == .cegos ? "Nenhuma história desta edição tem cobertura muito desequilibrada." : "Nada nesta seção hoje.")

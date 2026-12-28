@@ -10,14 +10,16 @@ struct ColecaoView: View {
 
     var body: some View {
         ScrollView {
-            LazyVStack(alignment: .leading, spacing: 12) {
+            VStack(alignment: .leading, spacing: 12) {
                 if let colecao {
                     if let r = colecao.resumo { Text(r).font(.subheadline).foregroundStyle(Color.nrMudo) }
-                    ForEach(colecao.historias) { h in
-                        NavigationLink(value: Rota.historia(ref, h.id)) {
-                            CartaoHistoria(historia: h, cobertura: modelo.cobertura(h))
+                    LazyVGrid(columns: Grade.cartoes, spacing: 12) {
+                        ForEach(colecao.historias) { h in
+                            NavigationLink(value: Rota.historia(ref, h.id)) {
+                                CartaoHistoria(historia: h, cobertura: modelo.cobertura(h))
+                            }
+                            .buttonStyle(.plain)
                         }
-                        .buttonStyle(.plain)
                     }
                 } else if carregou {
                     Vazio(titulo: "Não encontrei", texto: "Sem conexão e sem cópia no aparelho.")
@@ -26,6 +28,7 @@ struct ColecaoView: View {
                 }
             }
             .padding(16)
+            .larguraMaxima(Grade.larguraLista)
         }
         .background(Color.nrFundo)
         .navigationTitle(modelo.rotulo(ref))
@@ -349,6 +352,7 @@ struct MetodoView: View {
                 item("Limites", "A classificação é feita por IA e pode errar. Leia as matérias originais, que estão sempre linkadas. Para apontar um erro, use Mais → Privacidade, correções e contato.")
             }
             .padding(18)
+            .larguraMaxima(Grade.larguraTexto)
         }
         .background(Color.nrFundo)
         .navigationTitle("Como funciona")
