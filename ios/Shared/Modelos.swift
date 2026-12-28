@@ -118,6 +118,7 @@ enum Rota: Hashable {
     case historia(ColRef, String)
     case busca(String)
     case edicao(String)
+    case arquivo
     case fontes
     case metodo
 }

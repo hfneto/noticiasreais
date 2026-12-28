@@ -104,6 +104,7 @@ struct DestinoView: View {
         case .historia(let ref, let id): HistoriaView(ref: ref, id: id)
         case .busca(let slug): ColecaoView(ref: .busca(slug))
         case .edicao(let data): ColecaoView(ref: .edicao(data))
+        case .arquivo: ArquivoView()
         case .fontes: FontesView()
         case .metodo: MetodoView()
         }

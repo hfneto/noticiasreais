@@ -10,7 +10,7 @@ settings:
     DEVELOPMENT_TEAM: VFK4JUPXJF    # Team ID (developer.apple.com → Membership)
     CODE_SIGN_STYLE: Automatic
     MARKETING_VERSION: "1.0"
-    CURRENT_PROJECT_VERSION: "1"
+    CURRENT_PROJECT_VERSION: "3"    # a Apple já tem as compilações 1 e 2 da versão 1.0
     SWIFT_VERSION: "5.0"
   configs:
     Debug:
@@ -31,7 +31,11 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
-        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        # Em pé e deitado: o iPhone Duo gira e muda de tela, e o layout se ajusta à largura (veja Grade em FeedView.swift).
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
         UIBackgroundModes: [fetch]
         BGTaskSchedulerPermittedIdentifiers: [com.hfneto.noticiasreais.refresh]
         ITSAppUsesNonExemptEncryption: false
