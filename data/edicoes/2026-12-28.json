@@ -1,0 +1,1079 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-28",
+ "gerado_em": "2026-12-28T05:59:12-03:00",
+ "historias": [
+  {
+   "id": "eua-atacam-cuba-e-trump-diz-ter-destruido-instalacoes-em-havana",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "EUA atacam Cuba, e Trump diz ter destruído instalação militar e estaleiro no porto de Havana",
+   "lide": "Na madrugada desta segunda (28), Trump anunciou na Truth Social um 'ataque de precisão' que, segundo ele, mirou o programa de drones e mísseis de Cuba, e ameaçou um ataque mais severo se Havana reagir. Nas primeiras horas, o Pentágono e o governo cubano não haviam confirmado danos nem vítimas.",
+   "contexto": "O ataque vem depois de dias de deslocamento de aviões-tanque para a Flórida e de um navio de guerra avistado perto da ilha. No domingo, Trump disse à Fox News que os EUA têm a 'oportunidade de libertar Cuba', e o governo cubano acusou Washington de fabricar pretextos.",
+   "fatos": [
+    {
+     "texto": "Trump anunciou que forças americanas fizeram um ataque contra Cuba e afirmou que destruíram uma instalação militar e um estaleiro naval no porto de Havana.",
+     "base": "4 fontes independentes (O Globo, Estadão, Le Monde, The Washington Post)"
+    },
+    {
+     "texto": "Trump disse que o alvo era o 'programa ofensivo de drones e mísseis' de Cuba.",
+     "base": "3 fontes independentes (Gazeta do Povo, CNN Brasil, Poder360)"
+    },
+    {
+     "texto": "Trump ameaçou um ataque mais forte caso Cuba retalie.",
+     "base": "3 fontes independentes (Gazeta do Povo, Veja, Le Monde)"
+    },
+    {
+     "texto": "Nas primeiras horas após o anúncio, o Pentágono e o governo cubano não haviam se manifestado sobre danos ou vítimas.",
+     "base": "2 fontes independentes (SBT News, Metrópoles)"
+    },
+    {
+     "texto": "Javier Milei disse que apoiar a 'libertação' de Cuba é uma obrigação moral e que a Argentina vai ajudar.",
+     "base": "3 fontes independentes (La Nación, Estadão, Jovem Pan)"
+    },
+    {
+     "texto": "O governo do México, de Claudia Sheinbaum, defendeu a soberania de Cuba e a não intervenção.",
+     "base": "3 fontes independentes (g1, Opera Mundi, Bloomberg)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O ataque mirou um programa de drones que ameaça a segurança dos EUA e abre caminho para a 'liberdade' em Cuba.",
+     "quem": "Marco Rubio, secretário de Estado, segundo a Gazeta do Povo"
+    },
+    {
+     "texto": "Os EUA fabricam pretextos para justificar a ação militar.",
+     "quem": "Bruno Rodríguez, chanceler cubano"
+    },
+    {
+     "texto": "Trump agita uma ameaça sem provas para parecer forte depois de derrotas eleitorais e da guerra com o Irã.",
+     "quem": "Ricardo Noblat, colunista do Metrópoles"
+    },
+    {
+     "texto": "Autoridades do governo Trump vinham pressionando os dirigentes cubanos a partir para o exílio.",
+     "quem": "The New York Times"
+    },
+    {
+     "texto": "A crise é o primeiro desafio do novo governo Lula e do futuro chanceler, Audo Faleiro.",
+     "quem": "Brasil 247"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Cuba desenvolve um programa ofensivo de drones e mísseis que ameaça os EUA",
+     "rotulo": "Sem evidência",
+     "explicacao": "A justificativa foi dada por Trump e Rubio sem apresentação pública de provas; o governo cubano nega e diz que os EUA fabricam pretextos.",
+     "onde_circula": "declarações de Trump e Rubio"
+    },
+    {
+     "alegacao": "O ataque foi 'completamente exitoso'",
+     "rotulo": "Em apuração",
+     "explicacao": "É a avaliação do próprio Trump; não havia confirmação independente de danos ou vítimas nas primeiras horas.",
+     "onde_circula": "Truth Social"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "Antes do ataque, o governo brasileiro criticou a possibilidade de uso da força, segundo a Terra Brasil Notícias. Para o Brasil 247, a crise é o primeiro desafio do novo chanceler; na região, Milei apoiou a ação americana e o México defendeu Cuba.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-27",
+    "id": "eua-levam-avioes-tanque-a-florida-e-navio-de-guerra-ronda-cuba",
+    "titulo": "EUA levam 22 aviões-tanque à Flórida e navio de guerra é visto perto de Cuba; Díaz-Canel diz que não se renderá"
+   },
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Trump anuncia ataque militar contra Cuba e afirma ter destruído instalações no Porto de Havana",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/28/trump-anuncia-ataque-militar-contra-cuba-e-afirma-ter-destruido-instalacoes-no-porto-de-havana.ghtml",
+     "angulo": "Relato do anúncio feito por Trump na rede social.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Trump ameaça Cuba com ataque “mais contundente e severo” se Havana reagir; Rubio fala em “liberdade”",
+     "url": "https://www.gazetadopovo.com.br/mundo/trump-ameaca-cuba-com-ataque-mais-contundente-e-severo-se-havana-reagir-rubio-fala-em-liberdade/",
+     "angulo": "Destaca a ameaça de novo ataque e a justificativa de Rubio.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Sem provas, Trump acusa Cuba de desenvolver mísseis e drones; EUA ‘fabricam pretexto’ para legitimar ação militar, diz ilha",
+     "url": "https://operamundi.uol.com.br/america-latina/trump-acusa-cuba-de-desenvolver-misseis-e-drones-eua-fabricam-pretexto-para-legitimar-agressao-militar-diz-ilha/",
+     "angulo": "Anterior ao ataque: questiona a falta de provas e traz a versão cubana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "U.S. strikes Cuban drone and missile sites, Trump says",
+     "url": "https://www.washingtonpost.com/world/2026/12/28/us-strikes-cuban-drone-missile-sites-trump-says/",
+     "angulo": "Em inglês: 'EUA atacam locais de drones e mísseis cubanos, diz Trump'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "EUA atacam Cuba e destroem instalações militares em Havana, diz Trump",
+     "url": "https://veja.abril.com.br/mundo/eua-atacam-cuba-e-destroem-instalacoes-militares-em-havana-diz-trump/",
+     "angulo": "Enfatiza a ameaça de medidas mais duras em caso de retaliação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Ataque a Cuba é a segunda agressão de Trump à América Latina; a primeira foi o sequestro de Maduro",
+     "url": "https://www.brasil247.com/america-latina/ataque-a-cuba-e-a-segunda-agressao-de-trump-a-america-latina-a-primeira-foi-o-sequestro-de-maduro/",
+     "angulo": "Trata o ataque como agressão e o liga à ação na Venezuela.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Trump diz ataque dos EUA destruiu instalação militar e estaleiro naval em Cuba",
+     "url": "https://www.estadao.com.br/internacional/trump-ataque-eua-cuba-npr/",
+     "angulo": "Registro factual da declaração de Trump.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "US launches ‘precision strike’ against Cuba, Trump says",
+     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+     "angulo": "Em inglês: 'EUA lançam ataque de precisão contra Cuba'; lembra o bloqueio de petróleo e o efeito nos serviços públicos da ilha.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Trump afirma que EUA lançaram ataque militar de precisão contra Cuba",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/trump-afirma-que-eua-lancaram-ataque-militar-de-precisao-contra-cuba",
+     "angulo": "Ressalta que Pentágono e governo cubano ainda não tinham se manifestado.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Os mísseis fantasmas de Trump em Cuba",
+     "url": "https://www.metropoles.com/blog-do-noblat/ricardo-noblat/os-misseis-fantasmas-de-trump-em-cuba",
+     "angulo": "Coluna que vê na ameaça uma encenação sem provas.",
+     "tipo": "opiniao",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Milei diz que Argentina ajudará a libertar Cuba e chama socialismo de ‘fracasso’",
+     "url": "https://jovempan.com.br/mundo/milei-diz-que-argentina-ajudara-a-libertar-cuba-e-chama-socialismo-de-fracasso/",
+     "angulo": "Mostra o apoio do presidente argentino à pressão americana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "México apoia soberania de Cuba em meio a crise com Estados Unidos",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/28/mexico-apoia-soberania-de-cuba-em-meio-a-crise-com-estados-unidos.ghtml",
+     "angulo": "Traz a posição contrária do governo mexicano.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "lele-villar-volta-ao-brasil-apos-troca-que-envolveu-russo-extraditado",
+   "editoria": "Internacional",
+   "escopo": "brasil",
+   "titulo": "Lelê Villar volta ao Brasil após 17 meses presa na Rússia, em acordo que incluiu extradição de russo",
+   "lide": "A jogadora de futebol de areia desembarcou em Brasília no domingo (27) com outros cinco brasileiros que estavam detidos na Rússia e seguiu para o Espírito Santo. O governo confirmou a extradição de Sergei Cherkasov, preso no Brasil e apontado por autoridades de outros países como agente da inteligência militar russa.",
+   "contexto": "Villar foi presa em julho de 2025 ao entrar na Rússia com cerca de 6 gramas de haxixe e condenada a 5 anos e 2 meses. Em novembro, ela pediu ajuda a Lula em carta.",
+   "fatos": [
+    {
+     "texto": "Letícia Villar chegou a Brasília no domingo (27) com outros cinco brasileiros que estavam detidos na Rússia.",
+     "base": "3 fontes independentes (CNN Brasil, Exame, Brasil 247)"
+    },
+    {
+     "texto": "O governo brasileiro confirmou a extradição do russo Sergei Cherkasov na mesma negociação.",
+     "base": "2 fontes independentes (Terra, Band)"
+    },
+    {
+     "texto": "Villar foi condenada a 5 anos e 2 meses de prisão depois de entrar na Rússia com pouco mais de 6 gramas de haxixe.",
+     "base": "3 fontes independentes (Poder360, Jovem Pan, Revista Fórum)"
+    },
+    {
+     "texto": "Cherkasov usou documentos brasileiros falsos e tentou estagiar no Tribunal Penal Internacional.",
+     "base": "2 fontes independentes (Poder360, DCM)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Cherkasov integra o GRU, o serviço de inteligência militar da Rússia.",
+     "quem": "Autoridades de diferentes países, segundo O Globo"
+    },
+    {
+     "texto": "Cherkasov faz parte de uma organização de tráfico de heroína e fugiu para não cumprir pena.",
+     "quem": "Governo russo, segundo a Revista Fórum"
+    },
+    {
+     "texto": "A negociação foi feita de 'meses de agonia e medo'.",
+     "quem": "Advogado de Villar, ao Estadão"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O governo apresenta o retorno como resultado de negociação diplomática que libertou seis brasileiros.",
+    "oposicao": "Não foi encontrado posicionamento da oposição nos feeds; veículos de direita noticiaram o retorno de forma factual."
+   },
+   "visao_de_fora": "Segundo o SBT News, o Washington Post informou que o retorno ocorreu após o envio de Cherkasov a Moscou.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-11-28",
+    "id": "jogadora-brasileira-presa-na-russia-pede-ajuda-a-lula-em-carta",
+    "titulo": "Jogadora brasileira presa na Rússia por 6 gramas de haxixe pede ajuda a Lula em carta"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Jogadora Letícia Villar, libertada após troca de presos com a Rússia, chega ao ES e deixa aeroporto escondida",
+     "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jog",
+     "angulo": "Acompanha a chegada ao Espírito Santo e trata o caso como troca de presos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lelê Villar retorna ao Brasil após acordo diplomático com Rússia",
+     "url": "https://jovempan.com.br/brasil/lele-villar-retorna-ao-brasil-apos-acordo-diplomatico-com-russia/",
+     "angulo": "Destaca a pena e a quantidade de droga, para uso pessoal.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Atleta Letícia Villar desembarca no Brasil após acordo e extradição de espião russo",
+     "url": "https://www.brasil247.com/brasil/atleta-leticia-villar-desembarca-no-brasil-apos-acordo-e-extradicao-de-espiao-russo/",
+     "angulo": "Ressalta que mais cinco brasileiros foram libertados na negociação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Advogado de Lelê Villar detalha negociação para repatriar brasileira: ‘Meses de agonia e medo’",
+     "url": "https://www.estadao.com.br/esportes/advogado-de-lele-villar-detalha-negociacao-para-repatriar-brasileira-meses-de-agonia-e-medo/",
+     "angulo": "Bastidores da negociação pelo advogado da jogadora.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Quem é Sergei Cherkasov, russo extraditado pelo Brasil",
+     "url": "https://www.poder360.com.br/poder-internacional/quem-e-sergei-cherkasov-russo-extraditado-pelo-brasil/",
+     "angulo": "Perfil do russo condenado no Brasil por documentos falsos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Quem é Serguei Tcherkasov, russo trocado pela liberdade de jogadora brasileira",
+     "url": "https://revistaforum.com.br/brasil/serguei-tcherkasov-troca-brasileira/",
+     "angulo": "Traz a versão de Moscou de que ele é acusado de tráfico.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Jogadora Lelê Villar volta ao Brasil e diz ter se livrado de “pesadelo” na Rússia",
+     "url": "https://oantagonista.com.br/brasil/jogadora-lele-villar-volta-ao-brasil-e-diz-ter-se-livrado-de-pesadelo-na-russia/",
+     "angulo": "Centra no depoimento da atleta ao desembarcar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Quem é Serguei Tcherkasov, russo apontado como espião que foi extraditado após acordo por atleta brasileira",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/27/quem-e-serguei-tcherkasov-russo-apontado-como-espiao-que-foi-extraditado-em-negociacao-por-atleta-brasileira.ghtml",
+     "angulo": "Reúne o que autoridades estrangeiras dizem sobre a ligação dele com o GRU.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Quem é Serguei Tcherkasov, russo extraditado pelo Brasil em troca da libertação de jogadora brasileira",
+     "url": "https://www.diariodocentrodomundo.com.br/quem-e-serguei-tcherkasov-russo-extraditado-pelo-brasil-em-troca-da-libertacao-de-jogadora-brasileira/",
+     "angulo": "Perfil do russo e da tentativa de trabalhar no TPI.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Letícia Villar volta ao Brasil após extradição de russo",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/leticia-villar-deve-voltar-ao-brasil-apos-extradicao-de-russo",
+     "angulo": "Cita o Washington Post sobre o envio de Cherkasov a Moscou.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Quem é Sergey Cherkasov, russo ligado à volta de Letícia Villar ao Brasil",
+     "url": "https://www.band.com.br/internacional/quem-e-sergey-cherkasov-russo-ligado-a-volta-de-leticia-villar-ao-brasil",
+     "angulo": "Explica que ele estava preso em Brasília e saiu na mesma operação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Letícia Villar, atleta brasileira que estava presa na Rússia, volta ao Brasil após quase um ano e meio",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil/leticia-villar-atleta-brasileira-que-estava-presa-na-russia-volta-ao-brasil-apos-quase-um-ano-e-meio/",
+     "angulo": "Registro do desembarque com base no Itamaraty.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "calor-extremo-deve-durar-ate-o-reveillon",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Calor extremo deve durar até o réveillon, com temperaturas até 7 °C acima da média",
+   "lide": "A combinação do El Niño com uma massa de ar quente atípica mantém a onda de calor na última semana do ano, segundo previsões divulgadas entre domingo (27) e esta segunda (28). O alerta vermelho do Inmet para 1.940 cidades segue até terça (29), e há previsão de tempestades em algumas regiões.",
+   "fatos": [
+    {
+     "texto": "O Inmet mantém aviso de grande perigo por onda de calor para 1.940 cidades até terça-feira (29).",
+     "base": "3 fontes independentes (CNN Brasil, Band, A Tarde)"
+    },
+    {
+     "texto": "A previsão aponta temperaturas até 7 °C acima da média em diferentes regiões na última semana do ano.",
+     "base": "2 fontes independentes (Metrópoles, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A combinação de El Niño com uma configuração atmosférica atípica deve manter o calor extremo até a virada do ano, entre 2 °C e 5 °C acima da média em boa parte do país.",
+     "quem": "Previsão publicada pelo O Globo"
+    },
+    {
+     "texto": "Cerca de 38 milhões de brasileiros estão sujeitos a estresse térmico.",
+     "quem": "Brasil 247"
+    },
+    {
+     "texto": "As temperaturas devem seguir elevadas no início de 2027.",
+     "quem": "Previsão citada pela InfoMoney"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-27",
+    "id": "inmet-estende-alerta-vermelho-de-calor-para-10-estados-e-df",
+    "titulo": "Inmet estende até terça o alerta vermelho de onda de calor para 10 estados e o DF"
+   },
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Combinação entre El Niño e massa de ar quente atípica, calor extremo vai durar até o réveillon; entenda",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/28/combinacao-entre-el-nino-e-massa-de-ar-quente-atipica-calor-extremo-vai-durar-ate-o-reveillon-entenda.ghtml",
+     "angulo": "Explica a causa meteorológica do calor prolongado.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Estresse térmico atinge 38 milhões de brasileiros sob calor extremo",
+     "url": "https://www.brasil247.com/meio-ambiente/estresse-termico-atinge-38-milhoes-de-brasileiros-sob-calor-extremo/",
+     "angulo": "Foca nos efeitos do calor sobre a saúde.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Brasil deve passar Ano-Novo sob onda de calor. Entenda o fenômeno",
+     "url": "https://www.metropoles.com/brasil/brasil-deve-passar-ano-novo-sob-onda-de-calor-entenda-o-fenomeno",
+     "angulo": "Previsão para a virada do ano.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Onda de calor deve continuar na última semana do ano",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/onda-de-calor-deve-continuar-na-ultima-semana-do-ano.shtml",
+     "angulo": "Destaca recordes recentes e o risco de tempestades.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Brasil chega à última semana de 2026 com calor até 7°C acima da média e alerta vermelho em 10 estados",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil-chega-a-ultima-semana-de-2026-com-calor-ate-7c-acima-da-media-e-alerta-vermelho-em-10-estados/",
+     "angulo": "Resume o alerta e a anomalia de temperatura.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Previsão do tempo para Rio de Janeiro hoje: alerta de grande perigo de onda de calor e queda nas temperaturas",
+     "url": "https://revistaforum.com.br/clima/rio-de-janeiro-previsao-28-12-2026/",
+     "angulo": "Serviço: previsão do dia para o Rio.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Inmet estende alerta de onda de calor no Brasil até terça-feira (29)",
+     "url": "https://www.band.com.br/nacional/brasil/inmet-estende-alerta-de-onda-de-calor-no-brasil-ate-terca-feira-29",
+     "angulo": "Registra a extensão do aviso e o risco à saúde.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Quando acaba a onda de calor? Temperaturas devem seguir elevadas até 2027",
+     "url": "https://www.infomoney.com.br/brasil/quando-acaba-a-onda-de-calor-temperaturas-devem-seguir-elevadas-ate-2027/",
+     "angulo": "Projeta a duração do calor.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Inmet emite alerta vermelho de calor para 133 cidades da Bahia",
+     "url": "https://atarde.com.br/bahia/inmet-emite-alerta-vermelho-de-calor-para-133-cidades-da-bahia-1414034",
+     "angulo": "Recorte do alerta na Bahia.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Com o calorão, veja sete dicas para economizar na conta de luz sem abrir mão do ar-condicionado",
+     "url": "https://oglobo.globo.com/economia/defesa-do-consumidor/noticia/2026/12/28/com-o-calorao-veja-sete-dicas-para-economizar-na-conta-de-luz-sem-abrir-mao-do-ar-condicionado.ghtml",
+     "angulo": "Serviço: efeito do calor na conta de luz.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "balao-provoca-incendio-no-terminal-sao-mateus-em-sp",
+   "editoria": "Cidades",
+   "escopo": "brasil",
+   "titulo": "Queda de balão provoca incêndio e interdita plataformas do Terminal São Mateus, em São Paulo",
+   "lide": "O fogo atingiu a cobertura do terminal de ônibus da Zona Leste na manhã de domingo (27), e o local foi esvaziado; não houve feridos. Quinze linhas passaram a atender do lado de fora enquanto as plataformas ficaram interditadas.",
+   "contexto": "Segundo o Metrópoles, foi o segundo incidente com balão no transporte público paulistano em menos de uma semana: outro atingiu a rede aérea da Linha 7-Rubi de trens.",
+   "fatos": [
+    {
+     "texto": "A queda de um balão provocou incêndio no Terminal São Mateus, na Zona Leste de São Paulo, na manhã de domingo (27), e o local foi evacuado.",
+     "base": "4 fontes independentes (g1, Veja, Jovem Pan, Brasil 247)"
+    },
+    {
+     "texto": "Não houve feridos, segundo o Corpo de Bombeiros.",
+     "base": "3 fontes independentes (SBT News, O Globo, CNN Brasil)"
+    },
+    {
+     "texto": "Quinze linhas de ônibus passaram a atender passageiros do lado de fora do terminal.",
+     "base": "2 fontes independentes (Jovem Pan, Veja)"
+    },
+    {
+     "texto": "Fabricar, vender, transportar ou soltar balões que possam provocar incêndio é crime ambiental.",
+     "base": "Lei 9.605/1998, art. 42"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "VÍDEO: Incêndio causado por balão destrói teto do terminal de ônibus de São Mateus, na Zona Leste de SP, e interdita duas plataformas",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/video-incendio-causado-por-balao-destroi-teto-do-terminal-de-onibus-de-sao-mateus-na-zona-leste-de-sp-e-interdita-duas-plataformas.ghtml",
+     "angulo": "Mostra a destruição do teto e as plataformas interditadas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Balão causa incêndio, interdita Terminal São Mateus e altera 15 linhas; veja lista",
+     "url": "https://jovempan.com.br/brasil/balao-causa-incendio-interdita-terminal-sao-mateus-e-altera-15-linhas-veja-lista/",
+     "angulo": "Serviço: linhas afetadas e novo ponto de embarque.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Balão cai sobre terminal de ônibus em São Paulo e provoca incêndio e evacuação",
+     "url": "https://www.brasil247.com/sudeste/balao-cai-sobre-terminal-de-onibus-em-sao-paulo-e-provoca-incendio-e-evacuacao/",
+     "angulo": "Relato inicial do combate às chamas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Queda de balão provoca incêndio no Terminal São Mateus; veja o que se sabe",
+     "url": "https://veja.abril.com.br/brasil/queda-de-balao-provoca-incendio-no-terminal-sao-mateus-veja-o-que-se-sabe/",
+     "angulo": "Resume a área atingida e as mudanças no atendimento.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Duas quedas de balão em menos de 1 semana impactam transporte público de SP",
+     "url": "https://www.metropoles.com/sao-paulo/duas-quedas-de-balao-em-menos-de-1-semana-impactam-transporte-publico-de-sp",
+     "angulo": "Liga o caso a outro incidente com balão na Linha 7-Rubi.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Plataforma do terminal São Matheus segue interditada após incêndio causado por queda de balão; veja vídeo",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/plataforma-do-terminal-sao-matheus-segue-interditada-apos-incendio-causado-por-queda-de-balao-veja-video/",
+     "angulo": "Atualiza a situação das plataformas à tarde.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Balão provoca incêndio no Terminal São Mateus, em SP, e local é evacuado",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/terminal-sao-mateus-na-zona-leste-de-sp-e-evacuado-apos-incendio",
+     "angulo": "Informa a mobilização dos bombeiros e a ausência de feridos.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Balão provoca incêndio em terminal de ônibus em SP",
+     "url": "https://oglobo.globo.com/brasil/noticia/2026/12/27/balao-provoca-incendio-em-terminal-de-onibus-em-sp.ghtml",
+     "angulo": "Registro factual da ocorrência.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Incêndio atinge Terminal São Mateus e interdita plataformas em SP",
+     "url": "https://www.band.com.br/nacional/sp/queda-de-balao-provoca-incendio-na-zona-leste-de-sp",
+     "angulo": "Relato da evacuação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "prisao-por-transfobia-em-academia-de-fortaleza-opoe-deputados",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Prisão de mulher por suspeita de transfobia em academia de Fortaleza opõe Nikolas Ferreira e Erika Hilton",
+   "lide": "Uma mulher de 28 anos foi presa em flagrante no sábado (26), suspeita de transfobia contra uma mulher trans no vestiário feminino de uma academia em Fortaleza. O deputado Nikolas Ferreira (PL) defendeu a presa, dizendo que ela 'só se sentiu constrangida'; a deputada Erika Hilton (PT) também se manifestou.",
+   "contexto": "Desde 2019, o STF enquadra homofobia e transfobia na Lei do Racismo.",
+   "fatos": [
+    {
+     "texto": "Uma mulher foi presa em flagrante no sábado (26), suspeita de transfobia no vestiário de uma academia em Fortaleza.",
+     "base": "2 fontes independentes (Revista Oeste, DCM)"
+    },
+    {
+     "texto": "Nikolas Ferreira defendeu a presa e disse que ela 'só se sentiu constrangida'.",
+     "base": "2 fontes independentes (Metrópoles, DCM)"
+    },
+    {
+     "texto": "O STF equiparou a homofobia e a transfobia ao crime de racismo.",
+     "base": "decisão do STF (ADO 26, 2019)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [
+    {
+     "alegacao": "A mulher foi presa apenas por pedir que uma travesti saísse do vestiário feminino",
+     "rotulo": "Em apuração",
+     "explicacao": "Os relatos divergem: a Revista Oeste descreve um pedido para deixar o vestiário, e o DCM fala em constrangimento à vítima. O caso ainda será analisado pela polícia e pela Justiça.",
+     "onde_circula": "Revista Oeste e redes de parlamentares"
+    }
+   ],
+   "enquadramentos": {
+    "governo": "Parlamentares de esquerda, como Erika Hilton (PT), reagiram à prisão, segundo o Estado de Minas; o governo federal não comentou.",
+    "oposicao": "Nikolas Ferreira (PL) defendeu a presa e questionou a reação ao uso do vestiário por mulheres trans."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": "Nos feeds, o caso apareceu em Revista Oeste, DCM, Metrópoles e Estado de Minas; não foi encontrado nos grandes portais (g1, Folha, Estadão) nem na busca.",
+   "materias": [
+    {
+     "fonte": "oeste",
+     "titulo": "Mulher é presa por pedir que travesti saia de vestiário feminino",
+     "url": "https://revistaoeste.com/brasil/mulher-e-presa-por-pedir-que-travesti-saia-de-vestiario-feminino/",
+     "angulo": "Descreve a prisão como reação a um pedido e usa o termo 'travesti'.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "“Se sentiu constrangida”: Nikolas Ferreira defende mulher presa por transfobia",
+     "url": "https://www.diariodocentrodomundo.com.br/nikolas-defende-mulher-detida-transfobia-academia-fortaleza/",
+     "angulo": "Critica a defesa de Nikolas e descreve constrangimento à vítima.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Nikolas defende mulher presa por transfobia: \"Só se sentiu constrangida\"",
+     "url": "https://www.metropoles.com/brasil/nikolas-defende-mulher-presa-por-transfobia-so-se-sentiu-constrangida",
+     "angulo": "Relata a fala do deputado e o episódio da peruca na Câmara.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "estadodeminas",
+     "titulo": "Erika Hilton e Nikolas reagem à prisão de mulher por transfobia",
+     "url": "https://www.em.com.br/politica/2026/12/7560180-erika-hilton-e-nikolas-reagem-a-prisao-de-mulher-por-transfobia.html",
+     "angulo": "Põe lado a lado as reações dos dois deputados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "id": "professor-apoiado-por-estudantes-e-eleito-presidente-da-servia",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Professor apoiado pelo movimento estudantil é eleito presidente da Sérvia",
+   "lide": "Radomir Saičić, professor de química de 65 anos, venceu no primeiro turno no domingo (27) com cerca de 85% dos votos, segundo resultados preliminares, numa eleição boicotada pelo principal partido de oposição e com baixa participação. O resultado consolida a vitória do movimento estudantil, que já havia conquistado a maioria do Parlamento em outubro.",
+   "fatos": [
+    {
+     "texto": "Radomir Saičić venceu a eleição presidencial com cerca de 85% dos votos, segundo resultados preliminares.",
+     "base": "3 fontes independentes (Euronews, El País, The Guardian)"
+    },
+    {
+     "texto": "A eleição foi boicotada pelo principal partido de oposição.",
+     "base": "3 fontes independentes (Valor, CNN Brasil, The Guardian)"
+    },
+    {
+     "texto": "O movimento estudantil que apoiou Saičić conquistou a maioria do Parlamento em outubro.",
+     "base": "2 fontes independentes (Poder360, Estadão)"
+    },
+    {
+     "texto": "O pleito teve baixa participação.",
+     "base": "2 fontes independentes (CNN Brasil, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A vitória é um 'terremoto político' que encerra o longo domínio de Aleksandar Vučić.",
+     "quem": "Al Jazeera"
+    },
+    {
+     "texto": "Saičić é um nacionalista e ortodoxo fervoroso.",
+     "quem": "Le Figaro, em perfil"
+    },
+    {
+     "texto": "Apenas 33,2% dos eleitores compareceram.",
+     "quem": "CNN Brasil"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Saičić teve 86,6% dos votos",
+     "rotulo": "Contraditório",
+     "explicacao": "Os percentuais preliminares variam conforme a fonte e o momento da apuração: 83,7% (CRTA, citado pela BBC), quase 85% (Euronews e Guardian) e 86,6% (Revista Oeste e Jovem Pan).",
+     "onde_circula": "imprensa"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "aljazeera",
+     "titulo": "Political earthquake: Serbia elects student-backed professor as president",
+     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+     "angulo": "Em inglês: 'Terremoto político: Sérvia elege professor apoiado por estudantes'.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Radomir Saicic é eleito presidente da Sérvia",
+     "url": "https://revistaoeste.com/mundo/radomir-saicic-e-eleito-eleito-presidente-da-servia/",
+     "angulo": "Registro do resultado preliminar.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "lefigaro",
+     "titulo": "Radomir Saičić, le nationaliste orthodoxe porté à la présidence par les étudiants serbes",
+     "url": "https://www.lefigaro.fr/international/radomir-saicic-le-nationaliste-orthodoxe-porte-a-la-presidence-par-les-etudiants-serbes-20261227",
+     "angulo": "Em francês: perfil do 'nacionalista ortodoxo levado à presidência pelos estudantes'.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Professor Radomir Saicic declara vitória em eleição presidencial na Sérvia",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/27/professor-radomir-saicic-declara-vitoria-em-eleicao-presidencial-na-servia.ghtml",
+     "angulo": "Relato da declaração de vitória.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia",
+     "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html",
+     "angulo": "Em espanhol: 'Candidato da Lista Estudantil arrasa'; dá quase 85% dos votos.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Professor apoiado pelos estudantes, Saicic vence eleição presidencial da Sérvia",
+     "url": "https://jovempan.com.br/mundo/professor-apoiado-pelos-estudantes-saicic-vence-eleicao-presidencial-da-servia/",
+     "angulo": "Destaca a baixa participação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Radomir Saicic é eleito presidente da Sérvia em meio a boicote da oposição",
+     "url": "https://www.cnnbrasil.com.br/internacional/radomir-saicic-e-eleito-presidente-da-servia-em-meio-a-boicote-da-oposicao/",
+     "angulo": "Ressalta o boicote e o comparecimento de 33,2%.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: movimento estudantil declara vitória; cita os 83,7% da CRTA.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Sérvia: professor de Química apoiado por estudantes vence eleições presidenciais",
+     "url": "https://www.estadao.com.br/internacional/servia-professor-apoiado-estudantes-vence-eleicoes-presidenciais/",
+     "angulo": "Liga a vitória à eleição parlamentar de outubro.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Saicic vence eleição presidencial na Sérvia",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/27/saicic-vence-eleio-presidencial-na-srvia.ghtml",
+     "angulo": "Lembra a explosão na fábrica de munições que marcou a campanha.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+     "angulo": "Em inglês: 'Estreante na política, Saičić declara vitória'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+     "angulo": "Em inglês: Saičić promete ser 'presidente de todos'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "singapura-acusa-megaspeed-e-lei-de-chips-vai-vigorar-sem-assinatura",
+   "editoria": "Tecnologia",
+   "escopo": "mundo",
+   "titulo": "Singapura acusa a Megaspeed no caso Nvidia, e Trump deixará lei de chips entrar em vigor sem assinar",
+   "lide": "Promotores de Singapura acusaram cinco pessoas e sete empresas, entre elas a Megaspeed, de transferir ilegalmente servidores com chips da Nvidia, a primeira ação criminal contra a empresa suspeita de desviar chips para a China. Nos EUA, Trump disse que não assinará nem vetará a lei que amplia as restrições à exportação de chips para a China, que assim vira lei.",
+   "fatos": [
+    {
+     "texto": "Singapura acusou formalmente cinco pessoas e sete empresas, incluindo a Megaspeed, por transferência ilegal de chips.",
+     "base": "2 fontes independentes (g1, CNN Brasil)"
+    },
+    {
+     "texto": "Singapura é o primeiro país a apresentar acusações contra a Megaspeed.",
+     "base": "3 fontes independentes (BBC, Al Jazeera, Financial Times)"
+    },
+    {
+     "texto": "Trump disse que não vai assinar nem vetar o projeto que restringe a exportação de chips avançados para a China, que se tornará lei sem sanção.",
+     "base": "4 fontes independentes (CNN Brasil, Poder360, Valor, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Limitar chips à China pode levar a uma terceira guerra mundial, e uma ofensiva chinesa contra Taiwan é 'inevitável'.",
+     "quem": "Donald Trump, em mensagem a congressistas, segundo o Poder360"
+    },
+    {
+     "texto": "Ao não assinar, Trump culpa o Congresso e tenta evitar desgaste pessoal com Xi Jinping.",
+     "quem": "Análise da CNN Brasil"
+    },
+    {
+     "texto": "O caso atinge Jensen Huang, presidente da Nvidia, por sua relação com uma ex-dirigente da Megaspeed.",
+     "quem": "Le Monde"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-21",
+    "id": "senado-dos-eua-aprova-restricoes-a-exportacao-de-chips",
+    "titulo": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
+     "url": "https://g1.globo.com/tecnologia/noticia/2026/12/27/singapura-acusa-empresa-envolvida-em-escandalo-da-nvidia-de-crimes-financeiros.ghtml",
+     "angulo": "Detalha quem foi acusado em Singapura.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Trump não vai sancionar lei de controle de chips",
+     "url": "https://gazetadopovo.com.br/mundo/trump-diz-que-nao-vai-sancionar-lei-de-controle-de-exportacao-de-chips-mas-descarta-vetar",
+     "angulo": "Registra que Trump não sanciona, mas descarta vetar.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+     "angulo": "Em inglês: 'Singapura acusa Megaspeed por transferências de chips da Nvidia'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Em concessão à China, Trump promete não assinar lei sobre chips",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/28/em-concessao-a-china-trump-promete-nao-assinar-lei-sobre-chips.ghtml",
+     "angulo": "Lê o gesto como concessão a Pequim.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Trump deixa avançar restrições à exportação de chips para a China sem assiná-las",
+     "url": "https://terrabrasilnoticias.com/2026/12/trump-deixa-avancar-restricoes-a-exportacao-de-chips-para-a-china-sem-assina-las/",
+     "angulo": "Explica que a medida pode virar lei em janeiro.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Trump diz que limitar chips à China pode levar à 3ª Guerra Mundial",
+     "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-limitar-chips-a-china-pode-levar-a-3a-guerra-mundial/",
+     "angulo": "Traz a mensagem de Trump sobre Taiwan e o risco de guerra.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Entre China e Congresso, Trump culpa parlamentares e tenta se esquivar de desgaste pessoal com Xi Jinping sobre chips",
+     "url": "https://www.cnnbrasil.com.br/internacional/trump-lei-controles-eua-chips-china-xi-jinping/",
+     "angulo": "Analisa o cálculo político de não sancionar nem vetar.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Megaspeed, la société soupçonnée d’avoir détourné des puces Nvidia vers la Chine, inculpée d’infractions financières à Singapour",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html",
+     "angulo": "Em francês: acusação à Megaspeed e respingos em Jensen Huang.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: 'Singapura é o primeiro país a acusar a Megaspeed'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+     "angulo": "Em inglês: acusação por transferência ilegal de chips.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Singapura acusa Megaspeed de crimes financeiros",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/singapura-acusa-megaspeed-de-crimes-financeiros.shtml",
+     "angulo": "Registro da acusação por crimes financeiros.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "trump-chama-o-fed-de-maior-inimigo-dos-eua-e-cobra-juros-menores",
+   "editoria": "Economia",
+   "escopo": "mundo",
+   "titulo": "Trump chama o Fed de 'maior inimigo' dos EUA, à frente de China e Rússia, e cobra corte de juros",
+   "lide": "Em publicação no domingo (27), Trump voltou a atacar o banco central americano e pediu nova redução das taxas. O Fed elevou os juros em dezembro, e a ata da reunião é um dos destaques da última semana do ano nos mercados.",
+   "fatos": [
+    {
+     "texto": "Trump afirmou que o Federal Reserve é o 'inimigo mais perigoso' dos EUA, à frente de China e Rússia, e pediu juros menores.",
+     "base": "4 fontes independentes (Folha, Estadão, g1, Al Jazeera)"
+    },
+    {
+     "texto": "O Fed elevou os juros em dezembro.",
+     "base": "2 fontes independentes (Metrópoles, Terra Brasil Notícias)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "A ata do Fed e os dados fiscais do Brasil marcam a última semana do ano para os mercados brasileiros, segundo o Valor.",
+   "ponto_cego": "À direita, só a Terra Brasil Notícias noticiou a fala; não foi encontrada nos feeds nem na busca em Gazeta do Povo, Revista Oeste, Jovem Pan e O Antagonista.",
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Trump chama o Fed de 'maior' inimigo dos EUA, à frente da China ou da Rússia",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml",
+     "angulo": "Registro da declaração e do pedido de juros menores.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Trump chama Fed de maior inimigo dos EUA e cobra juros menores",
+     "url": "https://terrabrasilnoticias.com/2026/12/trump-chama-fed-de-maior-inimigo-dos-eua-e-cobra-juros-menores/",
+     "angulo": "Liga a fala à alta de juros de dezembro.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+     "angulo": "Em inglês: Trump retoma os ataques ao banco central.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Trump diz que Fed é o ‘maior’ inimigo dos EUA, à frente de China e Rússia",
+     "url": "https://www.estadao.com.br/internacional/trump-fed-e-o-inimigo-eua-npr/",
+     "angulo": "Registro factual da publicação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Trump aponta Fed como principal inimigo dos EUA e defende redução dos juros",
+     "url": "https://www.brasil247.com/mundo/trump-aponta-fed-como-principal-inimigo-dos-eua-e-exige-reducao-dos-juros/",
+     "angulo": "Destaca a pressão sobre a política monetária.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Trump chama Fed, banco central dos EUA, de “maior e mais perigoso inimigo”",
+     "url": "https://www.metropoles.com/mundo/trump-chama-fed-banco-central-dos-eua-de-maior-e-mais-perigoso-inimigo",
+     "angulo": "Lembra que Trump indicou o atual presidente do Fed.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Trump diz que Fed é o \"maior\" inimigo dos EUA, à frente de China e Rússia",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Agenda de mercados: ata do Fed e dados fiscais do Brasil marcam última semana do ano",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/27/agenda-de-mercados-ata-do-fed-e-dados-fiscais-do-brasil-marcam-ultima-semana-do-ano.ghtml",
+     "angulo": "Mostra o que o mercado brasileiro acompanha na semana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-27"
+    }
+   ]
+  }
+ ]
+}

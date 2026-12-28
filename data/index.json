@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-27T13:46:46+00:00",
+ "atualizado_em": "2026-12-28T08:59:12+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-28",
+   "arquivo": "data/edicoes/2026-12-28.json",
+   "historias": 8,
+   "gerado_em": "2026-12-28T05:59:12-03:00",
+   "manchete": "EUA atacam Cuba, e Trump diz ter destruído instalação militar e estaleiro no porto de Havana"
+  },
   {
    "data": "2026-12-27",
    "arquivo": "data/edicoes/2026-12-27.json",
