@@ -147,7 +147,7 @@ struct CartaoHistoria: View {
             Etiquetas(historia: historia, cobertura: cobertura)
         }
         .padding(14)
-        .frame(maxWidth: .infinity, alignment: .leading)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading) // na grade, os cartões da linha ficam da mesma altura
         .background(Color.nrCartao, in: RoundedRectangle(cornerRadius: 6))
         .overlay(RoundedRectangle(cornerRadius: 6).stroke(Color.nrLinha))
         .contentShape(Rectangle())

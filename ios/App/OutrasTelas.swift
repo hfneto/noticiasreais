@@ -239,7 +239,7 @@ struct AjustesView: View {
             }
 
             Section {
-                NavigationLink("Edições anteriores") { ArquivoView() }
+                NavigationLink("Edições anteriores", value: Rota.arquivo)
                 NavigationLink("Fontes e vieses", value: Rota.fontes)
                 NavigationLink("Como funciona", value: Rota.metodo)
                 Link("Privacidade, correções e contato", destination: Repositorio.webURL("sobre"))

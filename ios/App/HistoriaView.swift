@@ -320,6 +320,7 @@ private struct CoberturaLista: View {
                     .buttonStyle(.plain).foregroundStyle(Color.nrAcao)
                 }
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.bottom, 12)
             .overlay(alignment: .bottom) { Rectangle().fill(Color.nrLinha).frame(height: 1) }
         }
