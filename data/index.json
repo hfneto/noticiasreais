@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-28T08:59:12+00:00",
+ "atualizado_em": "2026-12-29T08:59:01+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-29",
+   "arquivo": "data/edicoes/2026-12-29.json",
+   "historias": 10,
+   "gerado_em": "2026-12-29T05:59:01-03:00",
+   "manchete": "Lula chama de 'inaceitável' ataque dos EUA a Cuba em carta à ONU; Brasil, México e Canadá pedem fim das ações"
+  },
   {
    "data": "2026-12-28",
    "arquivo": "data/edicoes/2026-12-28.json",

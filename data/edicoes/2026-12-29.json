@@ -1,0 +1,1258 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-29",
+ "gerado_em": "2026-12-29T05:59:01-03:00",
+ "historias": [
+  {
+   "id": "lula-escreve-a-onu-e-brasil-mexico-e-canada-pedem-fim-de-ataque-a-cuba",
+   "editoria": "Internacional",
+   "escopo": "brasil",
+   "titulo": "Lula chama de 'inaceitável' ataque dos EUA a Cuba em carta à ONU; Brasil, México e Canadá pedem fim das ações",
+   "lide": "Na noite de segunda (28), Lula enviou carta aberta aos cinco membros permanentes do Conselho de Segurança da ONU cobrando medidas urgentes, e os governos de Brasil, México e Canadá divulgaram nota conjunta pedindo que os EUA evitem novas ações militares. O Itamaraty pediu para participar, sem voto, da reunião de emergência do Conselho nesta terça (29); a oposição acusou o governo de defender a ditadura cubana.",
+   "contexto": "Os EUA bombardearam instalações militares no porto de Havana na madrugada de segunda (28); Trump disse que o alvo era um programa de drones e mísseis, o que Cuba nega. O Itamaraty informou que não há registro de brasileiros feridos.",
+   "fatos": [
+    {
+     "texto": "Lula enviou carta aberta aos membros permanentes do Conselho de Segurança da ONU em que classifica as ações militares dos EUA contra Cuba como 'inaceitáveis' e pede medidas urgentes.",
+     "base": "5 fontes independentes (g1, Gazeta do Povo, Brasil de Fato, Poder360, Revista Oeste)"
+    },
+    {
+     "texto": "Na carta, Lula também condenou o embargo econômico dos EUA a Cuba.",
+     "base": "2 fontes independentes (Revista Oeste, Jovem Pan)"
+    },
+    {
+     "texto": "Brasil, México e Canadá divulgaram declaração conjunta com 'profunda preocupação' pelos ataques, defendendo a soberania de Cuba, a proteção de civis e o acesso à ajuda humanitária, e se ofereceram para apoiar o diálogo.",
+     "base": "4 fontes independentes (Poder360, Opera Mundi, InfoMoney, Revista Oeste)"
+    },
+    {
+     "texto": "A nota conjunta não menciona o caráter autoritário do regime cubano nem violações de direitos humanos.",
+     "base": "texto da declaração, segundo a Revista Oeste"
+    },
+    {
+     "texto": "O Itamaraty pediu para participar da reunião de emergência do Conselho de Segurança; o Brasil não integra o colegiado e, se convidado, participa sem direito a voto.",
+     "base": "CNN Brasil e g1"
+    },
+    {
+     "texto": "O embaixador de Cuba no Brasil agradeceu ao governo Lula pela condenação dos ataques.",
+     "base": "declaração do embaixador, segundo a Revista Oeste"
+    },
+    {
+     "texto": "O deputado Luiz Philippe de Orleans e Bragança (PL-SP), presidente da Comissão de Relações Exteriores da Câmara, divulgou nota repudiando a postura do governo, e o senador Flávio Bolsonaro comparou o Brasil a Cuba em vídeo.",
+     "base": "2 fontes independentes (O Antagonista, A Tarde)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A verdadeira ameaça à paz é o unilateralismo dos EUA.",
+     "quem": "Lula, na carta ao Conselho de Segurança"
+    },
+    {
+     "texto": "O ataque é um presente para o discurso do PT e reforça uma guinada ideológica no Itamaraty, com Lula de olho no Nobel da Paz.",
+     "quem": "Coluna do Estadão"
+    },
+    {
+     "texto": "Os governos do PT legitimam a ditadura cubana.",
+     "quem": "Luiz Philippe de Orleans e Bragança (PL-SP)"
+    },
+    {
+     "texto": "A crise é o primeiro grande teste da aliança recente entre Brasil, México e Canadá para contrabalançar os EUA nas Américas.",
+     "quem": "Brasil 247 e Bloomberg"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Defesa da soberania de Cuba e do direito internacional contra uma ação militar unilateral, com cobrança à ONU.",
+    "oposicao": "O governo usa o ataque para defender a ditadura cubana e calar sobre presos políticos e falta de liberdade na ilha."
+   },
+   "visao_de_fora": "A Bloomberg trata a crise como teste do bloco formado por Carney, Lula e Sheinbaum; o La Nación lista as reações dos presidentes da região, e o Le Monde destacou as condenações de Brasil e México diante do silêncio de outros governos latino-americanos.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-28",
+    "id": "eua-atacam-cuba-e-trump-diz-ter-destruido-instalacoes-em-havana",
+    "titulo": "EUA atacam Cuba, e Trump diz ter destruído instalação militar e estaleiro no porto de Havana"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Lula condena ataque dos EUA a Cuba e cobra ação do Conselho de Segurança da ONU",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/28/lula-condena-ataque-dos-eua-a-cuba-e-cobra-acao-do-conselho-de-seguranca-da-onu.ghtml",
+     "angulo": "Relato do Jornal Nacional sobre a carta e a cobrança à ONU.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Brasil, Canadá e México criticam ataque dos EUA a Cuba, mas não mencionam ditadura",
+     "url": "https://revistaoeste.com/politica/brasil-canada-e-mexico-criticam-ataque-dos-eua-a-cuba-mas-nao-mencionam-ditadura/",
+     "angulo": "Destaca o que a nota omite: o caráter do regime e os direitos humanos.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Brasil, México e Canadá lançam nota conjunta exigindo fim de ações militares dos EUA em Cuba",
+     "url": "https://operamundi.uol.com.br/america-latina/brasil-mexico-e-canada-lancam-nota-conjunta-exigindo-fim-de-acoes-militares-dos-eua-em-cuba/",
+     "angulo": "Trata o ataque como 'agressão' e detalha a nota.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Leia a íntegra da carta de Lula sobre o ataque dos EUA a Cuba",
+     "url": "https://www.poder360.com.br/poder-governo/leia-a-integra-da-carta-de-lula-sobre-o-ataque-dos-eua-a-cuba/",
+     "angulo": "Publica o documento na íntegra.",
+     "tipo": "fonte_primaria",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Ataque a Cuba municia guinada ideológica no Itamaraty e retórica de Lula de olho no Nobel da Paz",
+     "url": "https://www.estadao.com.br/politica/coluna-do-estadao/ataque-a-cuba-reforca-guinada-ideologica-no-itamaraty-e-retorica-de-lula-de-olho-no-nobel-da-paz/",
+     "angulo": "Coluna lê a reação como cálculo político do PT às vésperas da posse.",
+     "tipo": "analise",
+     "enquadramento": "oposicao",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Lula classifica como “inaceitável” ataque dos EUA a Cuba em carta ao Conselho de Segurança da ONU",
+     "url": "https://www.brasildefato.com.br/2026/12/28/lula-classifica-como-inaceitavel-ataque-dos-eua-a-cuba-em-carta-ao-conselho-de-seguranca-da-onu/",
+     "angulo": "Relato factual do conteúdo da carta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "“Deputado príncipe” acusa governos do PT de legitimar ditadura cubana",
+     "url": "https://oantagonista.com.br/brasil/deputado-principe-acusa-governos-do-pt-de-legitimar-ditadura-cubana/",
+     "angulo": "Dá voz à crítica do presidente da Comissão de Relações Exteriores da Câmara.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Em apoio a Cuba, Brasil deve participar de reunião de emergência do Conselho de Segurança da ONU nesta terça (29)",
+     "url": "https://www.cnnbrasil.com.br/politica/em-apoio-a-cuba-brasil-deve-participar-de-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-nesta-terca-29/",
+     "angulo": "Explica o pedido do Itamaraty e as regras de participação sem voto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Agressão de Trump a Cuba põe à prova nova aliança entre Brasil, México e Canadá",
+     "url": "https://www.brasil247.com/mundo/agressao-de-trump-a-cuba-poe-a-prova-nova-alianca-entre-brasil-mexico-e-canada/",
+     "angulo": "Enquadra a crise como primeiro teste da aliança regional.",
+     "tipo": "analise",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Flávio Bolsonaro compara Brasil a Cuba e chama Lula de \"fake\"",
+     "url": "https://atarde.com.br/politica/flavio-bolsonaro-compara-brasil-a-cuba-e-chama-lula-de-fake-1414164",
+     "angulo": "Registra o ataque do senador ao governo nas redes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Trump’s Cuba Strike Tests Bloc Forged by Carney, Lula, Sheinbaum",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/trump-s-cuba-strike-tests-bloc-forged-by-carney-lula-sheinbaum",
+     "angulo": "Em inglês: 'Ataque de Trump a Cuba testa bloco formado por Carney, Lula e Sheinbaum'.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "cuba-rompe-relacoes-com-os-eua-e-conselho-de-seguranca-se-reune",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Cuba rompe relações com os EUA, e Conselho de Segurança da ONU se reúne hoje sobre o ataque",
+   "lide": "Depois do bombardeio ao porto de Havana, o governo cubano anunciou o rompimento das relações diplomáticas e a suspensão dos voos de deportados, e a reunião de emergência pedida por Rússia e China ocorre nesta terça (29). Rubio defendeu a ofensiva, democratas preparam resolução para limitar os poderes de guerra de Trump, e companhias aéreas suspenderam voos à ilha.",
+   "contexto": "Segundo o Estado-Maior americano, quatro caças F-35A lançaram bombas de pequeno diâmetro sobre o alvo às 2h57 de segunda (28). Cuba nega ter um arsenal ofensivo.",
+   "fatos": [
+    {
+     "texto": "Cuba anunciou o rompimento das relações diplomáticas com os EUA e a suspensão dos voos de repatriação de deportados.",
+     "base": "3 fontes independentes (g1, Gazeta do Povo, Diário do Poder)"
+    },
+    {
+     "texto": "O Conselho de Segurança da ONU marcou reunião de emergência sobre o ataque para esta terça (29), a pedido de Rússia e China; Cuba também pediu sessões do Conselho e da Assembleia Geral.",
+     "base": "4 fontes independentes (g1, DW, SBT News, Brasil 247)"
+    },
+    {
+     "texto": "O chanceler cubano, Bruno Rodríguez, negou que Cuba tenha arsenal ofensivo e que tenha buscado conversas com Washington após o ataque.",
+     "base": "Gazeta do Povo"
+    },
+    {
+     "texto": "Marco Rubio disse ser 'intolerável' que Cuba tenha armas que ameacem os EUA e defendeu a ofensiva.",
+     "base": "2 fontes independentes (Poder360, Opera Mundi)"
+    },
+    {
+     "texto": "Democratas anunciaram que vão apresentar resolução no Congresso para restringir os poderes de guerra de Trump.",
+     "base": "Agência Brasil"
+    },
+    {
+     "texto": "Companhias como American Airlines, Copa, Aeroméxico e Viva Aerobus suspenderam voos para Cuba, e a FAA prorrogou restrições no espaço aéreo cubano até terça (29).",
+     "base": "3 fontes independentes (Gazeta do Povo, CNN Brasil, Al Jazeera)"
+    },
+    {
+     "texto": "Organizações relataram a prisão de ao menos quatro opositores em Cuba após o ataque.",
+     "base": "Terra Brasil Notícias, citando entidades"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Cuba tem uma oportunidade de mudança, e esse 'processo precisa começar'.",
+     "quem": "Marco Rubio"
+    },
+    {
+     "texto": "A justificativa de Trump para bombardear Cuba não é convincente.",
+     "quem": "The Economist, republicado pelo Estadão"
+    },
+    {
+     "texto": "Trump optou por criar fatos consumados antes de a maioria democrata assumir o Congresso, e haverá mais bombardeios se Havana não negociar.",
+     "quem": "Análise do Clarín"
+    },
+    {
+     "texto": "O ataque é ato de guerra ilegal.",
+     "quem": "Zohran Mamdani, prefeito de Nova York"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Cuba tem um programa de drones e mísseis capaz de ameaçar os EUA",
+     "rotulo": "Contraditório",
+     "explicacao": "Trump e Rubio sustentam a ameaça; parlamentares americanos e especialistas ouvidos pela imprensa dizem que as fotos divulgadas mostram drones rudimentares, e Cuba nega o arsenal.",
+     "onde_circula": "declarações do governo Trump"
+    },
+    {
+     "alegacao": "Havana buscou conversas com Washington depois do bombardeio",
+     "rotulo": "Contraditório",
+     "explicacao": "A versão foi dada pelo governo americano; o chanceler cubano a chamou de 'totalmente falsa'.",
+     "onde_circula": "governo dos EUA"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "Sem voos diretos regulares, brasileiros que vão a Cuba dependem de conexões como a da Copa, suspensas até terça. O Brasil pediu para falar na reunião do Conselho de Segurança.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-28",
+    "id": "eua-atacam-cuba-e-trump-diz-ter-destruido-instalacoes-em-havana",
+    "titulo": "EUA atacam Cuba, e Trump diz ter destruído instalação militar e estaleiro no porto de Havana"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Cuba rompe relações diplomáticas com os EUA após ataques; ONU convoca reunião de emergência",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/28/cuba-relacoes-diplomaticas-com-os-eua.ghtml",
+     "angulo": "Resumo do rompimento e dos pedidos de Cuba na ONU.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Após bombardeio dos EUA, Cuba rompe relações, suspende voos de deportados e promete resistir “na primeira linha”",
+     "url": "https://www.gazetadopovo.com.br/mundo/apos-bombardeio-dos-eua-cuba-rompe-relacoes-suspende-voos-de-deportados-e-promete-resistir-na-primeira-linha/",
+     "angulo": "Junta a resposta cubana aos detalhes militares do ataque; chama o governo de 'ditadura'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Parlamentartes dos EUA e especialistas questionam alegação de Trump de “ameaça mortal” vinda de Cuba",
+     "url": "https://www.brasil247.com/america-latina/parlamentartes-dos-eua-e-especialistas-questionam-alegacao-de-trump-de-ameaca-mortal-vinda-de-cuba/",
+     "angulo": "Foca nas dúvidas sobre as provas apresentadas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Rubio diz ser “intolerável” Cuba ter armas que ameacem os EUA",
+     "url": "https://www.poder360.com.br/poder-internacional/rubio-diz-ser-intoleravel-cuba-ter-armas-que-ameacem-os-eua/",
+     "angulo": "Expõe a defesa do secretário de Estado.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "Conselho de Segurança fará reunião de emergência sobre Cuba",
+     "url": "https://www.dw.com/pt-br/conselho-de-segurança-fará-reunião-de-emergência-sobre-cuba/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Cobertura ao vivo; registra que Rússia e China falam em 'uso ilegal da força'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Cuba rompe relações diplomáticas com os EUA e suspende voos de repatriação",
+     "url": "https://diariodopoder.com.br/exteriores/e01-internacional/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-suspende-voos-de-repatriacao",
+     "angulo": "Registro do anúncio, tratando o governo como 'regime comunista'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Oposição quer restringir poder de guerra de Trump após agressão a Cuba",
+     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba",
+     "angulo": "Mostra a reação democrata no Congresso.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Justificativa de Donald Trump para bombardear Cuba não é convincente",
+     "url": "https://www.estadao.com.br/internacional/justificativa-de-donald-trump-para-bombardear-cuba-nao-e-convincente/",
+     "angulo": "Análise que questiona as razões apresentadas pela Casa Branca.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Major airlines halt flights to Cuba after US air strikes",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+     "angulo": "Em inglês: 'Grandes companhias suspendem voos a Cuba após ataques'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Cuba prende ao menos quatro opositores após ataque dos EUA, relatam entidades",
+     "url": "https://terrabrasilnoticias.com/2026/12/cuba-prende-ao-menos-quatro-opositores-apos-ataque-dos-eua-relatam-entidades/",
+     "angulo": "Destaca a repressão interna após o ataque.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Ataque de EE.UU. a Cuba: si los líderes cubanos no aceptan negociar, habrá más bombardeos",
+     "url": "https://www.clarin.com/mundo/ataque-eeuu-cuba-lideres-cubanos-aceptan-negociar-bombardeos_0_8jjRgSirdB.html",
+     "angulo": "Em espanhol: 'Se os líderes cubanos não negociarem, haverá mais bombardeios'.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "fachin-propoe-proibir-ministros-do-stf-de-derrubar-decisoes-de-colegas",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Fachin propõe mudar regimento do STF para impedir que ministros derrubem decisões de colegas",
+   "lide": "O presidente do STF enviou aos ministros, na segunda (28), uma proposta que obriga liminares individuais a irem ao plenário em até cinco dias e restringe pedidos de vista. A OAB declarou apoio; o texto ainda será discutido entre os ministros antes de ir a votação.",
+   "contexto": "Em dezembro, Fachin pediu o fim da 'guerra de liminares' depois que ministros deram decisões opostas sobre a diplomação de Deltan Dallagnol.",
+   "fatos": [
+    {
+     "texto": "Fachin apresentou proposta de alteração do regimento interno do STF para impedir que um ministro derrube, sozinho, a decisão de outro.",
+     "base": "4 fontes independentes (g1, Gazeta do Povo, CNN Brasil, CartaCapital)"
+    },
+    {
+     "texto": "Pela proposta, medidas cautelares concedidas individualmente terão de entrar em pauta do colegiado em até cinco dias corridos.",
+     "base": "Gazeta do Povo"
+    },
+    {
+     "texto": "A proposta também restringe os pedidos de vista e foi enviada aos ministros para colher sugestões antes de ir ao plenário.",
+     "base": "CNN Brasil"
+    },
+    {
+     "texto": "A OAB declarou apoio à proposta.",
+     "base": "3 fontes independentes (Folha, Revista Oeste, Brasil 247)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A advocacia vai apoiar toda medida que limite decisões individuais.",
+     "quem": "OAB"
+    },
+    {
+     "texto": "A proposta tenta conter a crise de imagem do tribunal depois da guerra de liminares no caso Dallagnol.",
+     "quem": "CartaCapital"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-19",
+    "id": "fachin-pede-fim-da-guerra-de-liminares-e-prazo-para-codigo-de-etica",
+    "titulo": "Fachin pede fim da guerra de liminares sobre Dallagnol e dá 90 dias para código de ética do STF"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Fachin propõe mudança nas regras do STF para impedir que ministros derrubem decisões de colegas",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/28/fachin-propoe-mudanca-nas-regras-do-stf-para-impedir-que-ministros-derrubem-decisoes-de-colegas.ghtml",
+     "angulo": "Explica a proposta no Jornal Nacional.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Fachin propõe proibir que ministros do STF derrubem decisões de colegas",
+     "url": "https://www.gazetadopovo.com.br/republica/fachin-propoe-proibir-que-ministros-do-stf-derrubem-decisoes-de-colegas/",
+     "angulo": "Detalha o prazo de cinco dias para o colegiado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Fachin quer impedir que ministros do STF derrubem decisões de colegas após guerra de liminares no caso Deltan",
+     "url": "https://www.cartacapital.com.br/justica/fachin-quer-impedir-que-ministros-do-stf-derrubem-decisoes-de-colegas-apos-guerra-de-liminares-no-caso-deltan/",
+     "angulo": "Liga a proposta ao episódio Dallagnol.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Fachin propõe alteração no regimento do STF para impedir “guerra de liminares”",
+     "url": "https://www.cnnbrasil.com.br/politica/fachin-propoe-alteracao-no-regimento-do-stf-para-impedir-guerra-de-liminares/",
+     "angulo": "Destaca a restrição aos pedidos de vista e o rito de consulta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "OAB apoia proposta de Fachin para limitar decisões individuais no STF",
+     "url": "https://revistaoeste.com/politica/oab-apoia-proposta-de-fachin-para-limitar-decisoes-individuais-no-stf/",
+     "angulo": "Foco no apoio da OAB.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Fachin propõe limitar decisões monocráticas e tenta conter guerra de liminares no STF",
+     "url": "https://www.brasil247.com/poder/fachin-propoe-limitar-decisoes-monocraticas-e-tenta-conter-guerra-de-liminares-no-stf/",
+     "angulo": "Relato da proposta e de seu objetivo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "OAB diz apoiar 'toda medida contra decisões individuais' em resposta à proposta de Fachin",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-diz-apoiar-toda-medida-contra-decisoes-individuais-em-resposta-a-proposta-de-fachin.shtml",
+     "angulo": "Nota do Painel com a posição da OAB.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Fachin apresenta proposta para conter guerra de liminares no STF",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/29/fachin-apresenta-proposta-para-conter-guerra-de-liminares-no-stf.ghtml",
+     "angulo": "Registro no jornal econômico (conteúdo para assinantes).",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "moraes-nega-reduzir-pena-de-daniel-silveira-pela-lei-da-dosimetria",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Moraes nega reduzir pena de Daniel Silveira pela Lei da Dosimetria",
+   "lide": "O ministro do STF entendeu, na segunda (28), que os crimes pelos quais o ex-deputado foi condenado a 8 anos e 9 meses não se enquadram na nova lei. No mesmo dia, segundo o Valor, Moraes reduziu as penas de mais 47 condenados pelo 8 de Janeiro com base nela.",
+   "contexto": "A Lei da Dosimetria, validada pelo STF em dezembro, prevê penas menores para os condenados pelos atos golpistas; Moraes vem recalculando as penas em lotes desde então.",
+   "fatos": [
+    {
+     "texto": "Moraes negou o pedido da defesa de Daniel Silveira para reduzir sua pena de 8 anos e 9 meses com base na Lei da Dosimetria.",
+     "base": "5 fontes independentes (O Globo, Folha, Gazeta do Povo, O Antagonista, SBT News)"
+    },
+    {
+     "texto": "O ministro afirmou que a nova regra não se aplica aos crimes pelos quais Silveira foi condenado.",
+     "base": "2 fontes independentes (SBT News, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Há dois pesos: indulto de Lula para o 'bandido comum' e a 'dosimetria mínima' de Moraes para o 8 de Janeiro.",
+     "quem": "Alexandre Garcia, colunista da Gazeta do Povo"
+    },
+    {
+     "texto": "Moraes criminaliza a advocacia, segundo advogados que pressionam a OAB.",
+     "quem": "Advogados ouvidos pela Revista Oeste"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-20",
+    "id": "dosimetria-moraes-reduz-mais-40-penas-e-total-chega-a-107",
+    "titulo": "Moraes reduz mais 40 penas do 8 de Janeiro, e recálculos pela Lei da Dosimetria chegam a 107"
+   },
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Moraes nega reduzir pena de Daniel Silveira com base na Lei da Dosimetria",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/28/moraes-nega-reduzir-pena-de-daniel-silveira-com-base-na-lei-da-dosimetria.ghtml",
+     "angulo": "Relato factual da decisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Moraes nega pedido de Daniel Silveira para reduzir pena com base na Lei da Dosimetria",
+     "url": "https://www.gazetadopovo.com.br/republica/moraes-nega-pedido-de-daniel-silveira-para-reduzir-pena-com-base-na-lei-da-dosimetria/",
+     "angulo": "Explica o argumento de que os crimes não se enquadram.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Moraes nega redução de pena ao ex-deputado Daniel Silveira",
+     "url": "https://iclnoticias.com.br/moraes-nega-reducao-de-pena/",
+     "angulo": "Republica texto da Agência Brasil.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Moraes reduz pena de 47 condenados pelo 8/1",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/29/moraes-reduz-pena-de-47-condenados-pelo-8-1.ghtml",
+     "angulo": "Informa novo lote de recálculos pela Lei da Dosimetria.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Moraes nega redução da pena de Daniel Silveira com base na Lei da Dosimetria",
+     "url": "https://oantagonista.com.br/brasil/moraes-nega-reducao-da-pena-de-daniel-silveira-com-base-na-lei-da-dosimetria/",
+     "angulo": "Registro da decisão e da pena do ex-deputado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Para o bandido comum, indulto de Lula; para o 8 de janeiro, a dosimetria mínima de Moraes",
+     "url": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/bandidos-indulto-lula-8-de-janeiro-dosimetria-moraes/",
+     "angulo": "Coluna que contrapõe o indulto de Natal à aplicação da lei pelo STF.",
+     "tipo": "opiniao",
+     "enquadramento": "oposicao",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Moraes nega redução de pena de Daniel Silveira pela Lei da Dosimetria",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-nega-reducao-de-pena-de-daniel-silveira-pela-lei-da-dosimetria",
+     "angulo": "Destaca a fundamentação do ministro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Moraes nega reduzir pena de Daniel Silveira com base em Lei da Dosimetria",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/moraes-nega-reduzir-pena-de-daniel-silveira-com-base-em-lei-da-dosimetria.shtml",
+     "angulo": "Relato factual.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "moraes-veta-visita-de-malafaia-a-bolsonaro-e-pastor-rebate-filhos",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Moraes veta visita de Malafaia a Bolsonaro por 'finalidade política'; pastor reage e ataca filhos do ex-presidente",
+   "lide": "O ministro negou na segunda (28) o pedido para que o pastor visitasse Bolsonaro na prisão domiciliar e autorizou apenas a visita de um padre. Malafaia chamou a decisão de 'aberração' e trocou críticas públicas com Carlos Bolsonaro, expondo atritos no entorno do ex-presidente.",
+   "fatos": [
+    {
+     "texto": "Moraes negou o pedido de visita de Silas Malafaia a Jair Bolsonaro, que cumpre pena em prisão domiciliar.",
+     "base": "5 fontes independentes (Agência Brasil, Valor, Poder360, Gazeta do Povo, SBT News)"
+    },
+    {
+     "texto": "Na decisão, Moraes disse não haver 'qualquer dúvida sobre a finalidade política da reunião' e citou a suspensão dos direitos políticos de Bolsonaro.",
+     "base": "3 fontes independentes (SBT News, Gazeta do Povo, Poder360)"
+    },
+    {
+     "texto": "Moraes autorizou a visita de um padre de Goiás ao ex-presidente nesta terça (29).",
+     "base": "2 fontes independentes (Band, Poder360)"
+    },
+    {
+     "texto": "Malafaia criticou Moraes e respondeu publicamente a indiretas de filhos de Bolsonaro, entre eles Carlos.",
+     "base": "4 fontes independentes (Gazeta do Povo, Jovem Pan, Metrópoles, DCM)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A decisão é uma 'aberração' e Moraes é um 'ditador perverso'.",
+     "quem": "Silas Malafaia"
+    },
+    {
+     "texto": "O veto ocorreu depois de Malafaia criticar os filhos do ex-presidente.",
+     "quem": "Folha, republicada pelo ICL Notícias"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
+     "angulo": "Relato factual da decisão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Malafaia critica Moraes após veto a visita a Bolsonaro e rebate filhos do ex-presidente",
+     "url": "https://www.gazetadopovo.com.br/republica/malafaia-critica-moraes-apos-veto-a-visita-a-bolsonaro-e-rebate-filhos-do-ex-presidente/",
+     "angulo": "Foco na reação do pastor.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Malafaia ataca filhos de Bolsonaro e chama Moraes de “ditador perverso”",
+     "url": "https://www.diariodocentrodomundo.com.br/malafaia-ataca-filhos-de-bolsonaro-e-chama-moraes-de-ditador-perverso/",
+     "angulo": "Destaca o racha entre o pastor e Carlos Bolsonaro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Moraes nega visita de Malafaia a Bolsonaro, mas libera a de padre",
+     "url": "https://www.poder360.com.br/poder-justica/moraes-nega-visita-de-malafaia-a-bolsonaro-mas-libera-a-de-padre/",
+     "angulo": "Explica os fundamentos e a visita autorizada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Malafaia se queixa de visita negada a Bolsonaro e critica filhos do ex-presidente",
+     "url": "https://jovempan.com.br/politica/malafaia-se-queixa-de-visita-negada-a-bolsonaro-e-critica-filhos-do-ex-presidente/",
+     "angulo": "Reproduz a mensagem do pastor sobre os filhos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente",
+     "url": "https://iclnoticias.com.br/moraes-rejeita-visita-malafaia-bolsonaro-filhos/",
+     "angulo": "Republica a Folha; liga o veto ao atrito familiar.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Moraes nega visita de Silas Malafaia a Jair Bolsonaro na prisão domiciliar",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-nega-visita-de-silas-malafaia-a-jair-bolsonaro-na-prisao-domiciliar",
+     "angulo": "Cita o trecho sobre 'finalidade política'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Moraes barra visita de pastor Silas Malafaia a Jair Bolsonaro",
+     "url": "https://www.band.com.br/politica/moraes-barra-visita-de-pastor-silas-malafaia-a-jair-bolsonaro",
+     "angulo": "Relato com a visita do padre liberada.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "bc-exige-consentimento-e-custo-total-para-emprestimos-no-pix",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "BC exige consentimento prévio e custo total informado para empréstimos oferecidos no Pix",
+   "lide": "O Banco Central publicou na segunda (28) nova versão do manual do Pix com regras para a oferta de crédito durante pagamentos, cobrança híbrida e pagamentos recorrentes. Os bancos terão de informar o custo total da operação e obter aval do cliente; as regras de crédito passam a valer em julho de 2027.",
+   "fatos": [
+    {
+     "texto": "O BC divulgou nova versão do manual de requisitos mínimos para a experiência do usuário do Pix.",
+     "base": "3 fontes independentes (Valor, Agência Brasil, Estadão)"
+    },
+    {
+     "texto": "As instituições terão de informar ao cliente o custo total do empréstimo oferecido durante um pagamento Pix.",
+     "base": "3 fontes independentes (O Globo, Agência Brasil, Brasil 247)"
+    },
+    {
+     "texto": "A oferta de crédito exigirá consentimento prévio do cliente e espera de 24 horas para a primeira oferta.",
+     "base": "3 fontes independentes (InfoMoney, SBT News, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "As novas exigências sobre crédito entram em vigor em julho de 2027.",
+     "base": "2 fontes independentes (Brasil 247, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "O manual também muda regras de cobrança híbrida (boleto com Pix), Pix Automático e contas-salário.",
+     "base": "2 fontes independentes (CNN Brasil, SBT News)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "As regras buscam garantir que o consumidor entenda que está contratando um empréstimo, e não apenas escolhendo outra forma de pagamento.",
+     "quem": "Banco Central, segundo a CNN Brasil"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "valor",
+     "titulo": "BC divulga regras para ampliar proteção dos usuários do Pix",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/28/bc-divulga-regras-para-ampliar-proteo-dos-usurios-do-pix.ghtml",
+     "angulo": "Visão geral da nova versão do manual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "BC determina que bancos informem custo total de empréstimo no Pix",
+     "url": "https://www.brasil247.com/economia/bc-determina-que-bancos-informem-custo-total-de-emprestimo-no-pix/",
+     "angulo": "Foco na transparência de custos e na data de vigência.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Novas regras do Pix: BC exige consentimento e espera de 24 horas para crédito",
+     "url": "https://www.infomoney.com.br/minhas-financas/novas-regras-do-pix-bc-exige-consentimento-e-espera-de-24-horas-para-credito/",
+     "angulo": "Explica o intervalo de 24 horas para a primeira oferta.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "BC estabelece requisitos mínimos para oferta de crédito em transações Pix",
+     "url": "https://www.estadao.com.br/economia/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix/",
+     "angulo": "Lembra que instituições já ofereciam crédito no Pix sem padrão.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "BC exige aval de clientes para ofertas de crédito no Pix",
+     "url": "https://terrabrasilnoticias.com/2026/12/bc-exige-aval-de-clientes-para-ofertas-de-credito-no-pix/",
+     "angulo": "Guia prático para o cliente.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Pix terá novas regras para empréstimos, boletos e contas-salário; veja mudanças",
+     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-veja-mudancas/",
+     "angulo": "Lista as mudanças além do crédito.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+     "angulo": "Versão da agência pública, centrada na proteção ao consumidor.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "BC atualiza regras do Pix para crédito, cobrança híbrida e conta-salário",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/bc-atualiza-regras-do-pix-para-credito-cobranca-hibrida-e-conta-salario",
+     "angulo": "Resume as regras e as mudanças no Pix Automático.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "inmet-amplia-alerta-vermelho-de-calor-para-15-estados-e-df",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Inmet amplia alerta vermelho de calor para 2.387 cidades de 15 estados e DF a partir de quarta",
+   "lide": "O novo aviso de 'grande perigo' começa na quarta (30) e inclui São Paulo, Rio e Distrito Federal, com temperaturas que podem chegar a 40 °C. No Rio, o calor elevou o alerta ao nível máximo e mais de 35 mil imóveis ficaram sem luz; em São Paulo, a São Silvestre antecipou a largada em duas horas.",
+   "fatos": [
+    {
+     "texto": "O Inmet emitiu alerta vermelho de onda de calor para 2.387 municípios de 15 estados e do DF, a partir de quarta (30).",
+     "base": "3 fontes independentes (CNN Brasil, SBT News, Revista Oeste)"
+    },
+    {
+     "texto": "Mais de 35 mil imóveis ficaram sem energia na cidade do Rio na segunda (28), em bairros como Copacabana e Ipanema.",
+     "base": "3 fontes independentes (CNN Brasil, Poder360, SBT News)"
+    },
+    {
+     "texto": "A organização da São Silvestre antecipou as largadas em duas horas por causa da previsão de calor extremo em São Paulo.",
+     "base": "4 fontes independentes (g1, Veja, Terra, Jovem Pan)"
+    },
+    {
+     "texto": "O Ministério da Saúde prevê calor extremo em dez municípios e severo em mais de 720.",
+     "base": "Valor"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A capital paulista pode registrar novos recordes de temperatura até o réveillon.",
+     "quem": "Previsão citada pela Veja"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-28",
+    "id": "calor-extremo-deve-durar-ate-o-reveillon",
+    "titulo": "Calor extremo deve durar até o réveillon, com temperaturas até 7 °C acima da média"
+   },
+   "materias": [
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Até 40ºC: Inmet emite novo alerta vermelho de “grande perigo” para onda de calor no Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil/ate-40oc-inmet-emite-novo-alerta-vermelho-de-grande-perigo-para-onda-de-calor-no-brasil/",
+     "angulo": "Explica o critério do alerta e os riscos à saúde.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Inmet emite alerta vermelho de onda de calor para 15 Estados",
+     "url": "https://revistaoeste.com/brasil/inmet-emite-alerta-vermelho-de-onda-de-calor-para-15-estados/",
+     "angulo": "Registro do aviso e dos estados atingidos.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "41.774 clientes da Light estão sem luz no Rio de Janeiro",
+     "url": "https://www.poder360.com.br/poder-energia/41-774-clientes-da-light-estao-sem-luz-no-estado-do-rio/",
+     "angulo": "Números da concessionária sobre o apagão.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Onda de calor ganha força em SP nesta terça (29); dez estados e DF estão sob alerta máximo",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/onda-de-calor-ganha-forca-em-sp-nesta-terca-29-dez-estados-e-df-estao-sob-alerta-maximo.shtml",
+     "angulo": "Previsão para São Paulo e o alerta em vigor.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "São Silvestre antecipa largadas por conta de calor extremo em SP; veja os novos horários",
+     "url": "https://veja.abril.com.br/esporte/sao-silvestre-antecipa-largadas-por-conta-de-calor-extremo-em-sp-veja-os-novos-horarios/",
+     "angulo": "Novos horários da prova.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Onda de calor causa apagão no Rio e deixa mais de 35 mil imóveis sem energia; fenômeno eleva alerta da cidade ao nível máximo",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/onda-de-calor-no-rio-causa-falhas-na-rede-eletrica-e-de-agua-fenomeno-climatico-elevou-alerta-da-defesa-civil-pela-1o-vez/",
+     "angulo": "Impacto do apagão sobre idosos e doentes.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Previsão do tempo para São Paulo hoje: alerta de grande perigo de onda de calor e alta nas temperaturas",
+     "url": "https://revistaforum.com.br/clima/sao-paulo-previsao-29-12-2026/",
+     "angulo": "Previsão do dia para a capital paulista.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Saúde prevê calor extremo em dez municípios e severo em mais de 720",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/29/saude-preve-calor-extremo-em-dez-municipios-e-severo-em-mais-de-720.ghtml",
+     "angulo": "Projeção do Ministério da Saúde (conteúdo para assinantes).",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "fumaca-leva-ar-de-santarem-a-nivel-extremo-e-governo-reforca-combate",
+   "editoria": "Meio ambiente",
+   "escopo": "brasil",
+   "titulo": "Fumaça leva ar de Santarém ao pior nível do ano, e governo reforça combate a incêndios em reserva no Pará",
+   "lide": "O índice de qualidade do ar passou de 400 na segunda (28), o dobro do patamar considerado péssimo pelo Conama, e a cidade proibiu atividades físicas em áreas públicas. O governo federal reforça a partir desta terça (29) o combate ao fogo na Resex Verde para Sempre, em Porto de Moz, apontada como principal origem da fumaça.",
+   "contexto": "Santarém está sob fumaça há cerca de dois meses, decretou emergência de saúde no fim de novembro e confirmou duas mortes associadas à fumaça em dezembro.",
+   "fatos": [
+    {
+     "texto": "O Índice de Qualidade do Ar em Santarém passou de 400 na segunda (28), o dobro do nível considerado péssimo pelo Conama.",
+     "base": "3 fontes independentes (CartaCapital, Folha via ICL, Brasil de Fato)"
+    },
+    {
+     "texto": "Santarém proibiu atividades físicas e de lazer em áreas públicas por causa da fumaça.",
+     "base": "g1"
+    },
+    {
+     "texto": "O governo federal reforça a partir de terça (29) o combate a incêndios na Reserva Extrativista Verde para Sempre, em Porto de Moz, apontada como principal origem da fumaça.",
+     "base": "g1"
+    },
+    {
+     "texto": "A cidade soma cerca de 1,2 mil atendimentos de saúde por intoxicação ou problemas ligados à fumaça neste ano.",
+     "base": "2 fontes independentes (CartaCapital, Exame)"
+    },
+    {
+     "texto": "A fumaça levou à suspensão de voos e de serviços públicos em Santarém e Monte Alegre.",
+     "base": "ICL Notícias"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O pico de poluição equivale a 47 vezes o limite diário recomendado pela OMS.",
+     "quem": "Exame, com base nas medições locais"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "Nas últimas 24 h, a crise apareceu sobretudo em veículos de esquerda e de centro; não encontramos matéria nova nos feeds nem na busca em Gazeta do Povo, Jovem Pan e Revista Oeste (a Oeste cobriu o tema na véspera de Natal).",
+   "continua": {
+    "data": "2026-12-14",
+    "id": "forca-nacional-do-sus-envia-mais-34-profissionais-a-santarem",
+    "titulo": "Força Nacional do SUS envia mais 34 profissionais a Santarém, afetada por fumaça de queimadas"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Governo reforça combate a incêndios em reserva do PA para conter fumaça que encobre Santarém",
+     "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/29/governo-reforca-combate-a-incendios-em-reserva-do-pa-para-conter-fumaca-que-encobre-santarem.ghtml",
+     "angulo": "Foco na resposta federal e na origem do fogo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Fumaça de queimadas leva qualidade do ar em Santarém (PA) a nível extremo",
+     "url": "https://www.cartacapital.com.br/noticias/fumaca-de-queimadas-leva-qualidade-do-ar-em-santarem-pa-a-nivel-extremo/",
+     "angulo": "Traz o índice e o total de atendimentos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Santarém não respira: sob fumaça há dois meses, cidade registra pior qualidade do ar do ano",
+     "url": "https://exame.com/esg/santarem-nao-respira-sob-fumaca-ha-dois-meses-cidade-registra-pior-qualidade-do-ar-do-ano/",
+     "angulo": "Compara o pico ao limite da OMS.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Fumaça de queimadas causa suspensão de voos e de serviços públicos em Santarém",
+     "url": "https://iclnoticias.com.br/fumaca-suspensao-voos-santarem/",
+     "angulo": "Mostra os efeitos sobre voos e serviços.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Santarém (PA) registra alerta máximo para poluição do ar nesta segunda-feira (28)",
+     "url": "https://www.brasildefato.com.br/2026/12/28/santarem-pa-registra-alerta-maximo-para-poluicao-do-ar-nesta-segunda-feira-28/",
+     "angulo": "Cita as medições do laboratório local.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Fumaça das queimadas na Amazônia ameaça saúde da população do Norte",
+     "url": "https://www.metropoles.com/brasil/fumaca-das-queimadas-na-amazonia-ameaca-saude-da-populacao-do-norte",
+     "angulo": "Amplia para o Amazonas e o Pará: mais de 3,6 mil intoxicações no ano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "mortos-em-gaza-chegam-a-75-mil-segundo-ministerio-da-saude-local",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Mortos em Gaza desde o início da guerra chegam a 75 mil, segundo o Ministério da Saúde local",
+   "lide": "O balanço divulgado na segunda (28) inclui 22 mil crianças e adolescentes e mais de 176 mil feridos, segundo o ministério ligado ao Hamas. Desde o cessar-fogo de outubro de 2025, 1.849 palestinos foram mortos, e milhares seguem desaparecidos sob os escombros.",
+   "fatos": [
+    {
+     "texto": "O Ministério da Saúde de Gaza, ligado ao Hamas, informou que o número de mortos desde outubro de 2023 chegou a 75 mil.",
+     "base": "5 fontes independentes (O Globo, Folha, Estadão, Gazeta do Povo, France 24)"
+    },
+    {
+     "texto": "Segundo o ministério, 22 mil dos mortos são crianças e adolescentes, e há mais de 176 mil feridos.",
+     "base": "2 fontes independentes (O Globo, Revista Fórum)"
+    },
+    {
+     "texto": "O ministério contabiliza 1.849 mortos desde o início do cessar-fogo, em outubro de 2025.",
+     "base": "Band, citando o ministério"
+    },
+    {
+     "texto": "Na segunda (28), tropas israelenses mataram um enfermeiro perto da 'linha amarela'; o Exército de Israel disse que ele cruzou a linha e fazia atividades suspeitas.",
+     "base": "2 fontes independentes (El País, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Israel promove um genocídio em Gaza.",
+     "quem": "Brasil 247, Opera Mundi e Al Jazeera"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "No Brasil, veículos de esquerda tratam o balanço como prova de genocídio, enquanto os de centro e direita atribuem o número ao ministério ligado ao Hamas.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Número de mortos em Gaza desde o início da guerra entre Israel e Hamas chega a 75 mil",
+     "url": "https://oglobo.globo.com/mundo/noticia/2026/12/28/numero-de-mortos-em-gaza-desde-o-inicio-da-guerra-chega-a-75-mil.ghtml",
+     "angulo": "Detalha o número de crianças e adolescentes.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Número de palestinos mortos por Israel em Gaza alcança 75 mil desde outubro de 2023",
+     "url": "https://operamundi.uol.com.br/israel-x-palestina/numero-de-palestinos-mortos-por-israel-em-gaza-alcanca-75-mil/",
+     "angulo": "Usa os termos 'genocídio' e 'regime sionista'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Mortes em Gaza desde o início da guerra chegam a 75 mil, diz Hamas",
+     "url": "https://www.estadao.com.br/internacional/mortes-em-gaza-desde-o-inicio-da-guerra-chegam-a-75-mil-diz-hamas-npr/",
+     "angulo": "Atribui o balanço ao Hamas no título.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Gaza chega a 75 mil mortos, diz Ministério da Saúde",
+     "url": "https://www.gazetadopovo.com.br/mundo/gaza-chega-a-75-mil-mortos-desde-outubro-de-2023-diz-ministerio-da-saude-palestino/",
+     "angulo": "Registro do balanço.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+     "angulo": "Em inglês: 'Mortos na Faixa de Gaza chegam a 75 mil'; lembra os desaparecidos sob escombros.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Número de palestinos mortos na Faixa de Gaza cruza marca de 75 mil",
+     "url": "https://www.band.com.br/internacional/numero-de-palestinos-mortos-na-faixa-de-gaza-cruza-marca-de-75-mil",
+     "angulo": "Destaca as mortes após o cessar-fogo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "Más de 75.000 palestinos han muerto en Gaza desde octubre 2023",
+     "url": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html",
+     "angulo": "Em espanhol: 'Mais de 75 mil palestinos morreram em Gaza'; relata as mortes do dia perto da linha amarela.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Genocídio em Gaza já deixou 75 mil mortos",
+     "url": "https://www.brasil247.com/mundo/genocidio-em-gaza-ja-deixou-75-mil-mortos/",
+     "angulo": "Enquadra o balanço como genocídio.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Mortes em Gaza chegam a 75 mil desde início da guerra com Israel, diz Hamas",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/mortes-em-gaza-chegam-a-75-mil-desde-inicio-da-guerra-com-israel-diz-hamas.shtml",
+     "angulo": "Relato factual com a fonte do número.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "id": "ataques-russos-matam-sete-na-ucrania-e-putin-admite-missil-finlandia",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Ataques russos matam sete na Ucrânia após trégua de Natal, e Putin admite que míssil entrou na Finlândia",
+   "lide": "Bombardeios em Kharkiv e Sumi mataram ao menos sete pessoas e deixaram Kiev sem energia, às vésperas da segunda trégua temporária de fim de ano; Zelensky disse que Moscou prepara um grande ataque. Em conversa com o presidente finlandês, Putin reconheceu que um míssil russo cruzou o espaço aéreo da Finlândia em 23 de dezembro por 'falha técnica'.",
+   "fatos": [
+    {
+     "texto": "Ataques russos mataram ao menos sete pessoas na Ucrânia, com mortes em Kharkiv e Sumi.",
+     "base": "2 fontes independentes (g1, Gazeta do Povo)"
+    },
+    {
+     "texto": "O Ministério da Defesa russo informou ter derrubado 20 drones ucranianos sobre Briansk e a Crimeia.",
+     "base": "Gazeta do Povo"
+    },
+    {
+     "texto": "Putin admitiu ao presidente finlandês, Alexander Stubb, que um míssil russo Kh-101 entrou no espaço aéreo da Finlândia em 23 de dezembro e atribuiu o caso a uma falha técnica.",
+     "base": "4 fontes independentes (NPR, Clarín, Folha, Metrópoles)"
+    },
+    {
+     "texto": "Rússia e Ucrânia devem trocar 700 prisioneiros de guerra cada uma nesta semana, segundo um parlamentar russo.",
+     "base": "2 fontes independentes (France 24, Le Monde)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Rússia prepara uma ofensiva de grande escala antes da segunda trégua.",
+     "quem": "Volodymyr Zelensky"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-27",
+    "id": "russia-retoma-bombardeios-apos-tregua-e-zelensky-alerta-para-ataque",
+    "titulo": "Rússia retoma bombardeios após trégua de Natal e Zelensky alerta para ataque 'massivo' antes do Ano Novo"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/29/ataques-russos-matam-sete-na-ucrania-as-vesperas-da-tregua-de-ano-novo.ghtml",
+     "angulo": "Relato com o apagão em Kiev e o alerta de novo ataque.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Fim da trégua de Natal: ataques deixam ao menos sete mortos na Ucrânia, e Moscou cita só 20 drones",
+     "url": "https://www.gazetadopovo.com.br/mundo/fim-da-tregua-de-natal-ataques-deixam-ao-menos-sete-mortos-na-ucrania-e-moscou-cita-so-20-drones/",
+     "angulo": "Contrapõe o balanço ucraniano à versão russa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "npr",
+     "titulo": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+     "angulo": "Em inglês: 'Putin admite que míssil russo entrou na Finlândia de forma não intencional'; destaca a raridade da admissão.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "“Falha técnica”: Putin admite que míssil russo invadiu o espaço aéreo da Finlândia",
+     "url": "https://www.diariodocentrodomundo.com.br/falha-tecnica-putin-admite-que-missil-russo-invadiu-o-espaco-aereo-da-finlandia/",
+     "angulo": "Registro factual da admissão e da promessa de investigação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine",
+     "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+     "angulo": "Em francês: cobertura ao vivo com a troca de 700 prisioneiros e o alerta de Zelensky.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Inusual mea culpa de Vladimir Putin: reconoció que un misil ruso cruzó hacia Finlandia por una \"falla técnica\"",
+     "url": "https://www.clarin.com/mundo/inusual-mea-culpa-vladimir-putin-reconocio-misil-ruso-cruzo-finlandia-falla-tecnica_0_4PtU6W9mvj.html",
+     "angulo": "Em espanhol: 'Raro mea-culpa de Putin'; cita também um avião militar russo que cruzou o espaço finlandês.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
+     "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
+     "angulo": "Em inglês: 'Rússia e Ucrânia vão trocar mais centenas de prisioneiros'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Putin admite que míssil da Rússia invadiu o espaço aéreo da Finlândia",
+     "url": "https://www.metropoles.com/mundo/putin-admite-que-missil-da-russia-invadiu-o-espaco-aereo-da-finlandia",
+     "angulo": "Relato da conversa com Stubb.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    }
+   ]
+  }
+ ]
+}
