@@ -1,0 +1,1205 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-30",
+ "gerado_em": "2026-12-30T12:06:53-03:00",
+ "historias": [
+  {
+   "id": "brasil-chama-de-ficcao-justificativa-dos-eua-e-lula-liga-a-diaz-canel",
+   "editoria": "Internacional",
+   "escopo": "brasil",
+   "titulo": "Na ONU, Brasil chama de 'ficção' justificativa dos EUA para atacar Cuba; Lula liga para Díaz-Canel",
+   "lide": "Na reunião de emergência do Conselho de Segurança na terça (29), o embaixador Sérgio Danese disse que se sentir ameaçado não dá a um país o direito de atacar outro. No mesmo dia, Lula telefonou ao presidente cubano, prestou solidariedade e voltou a criticar a omissão da ONU; a oposição cobra que o governo peça a libertação de presos políticos na ilha.",
+   "contexto": "Os EUA bombardearam instalações militares no porto de Havana na segunda (28). Na véspera, Lula havia enviado carta ao Conselho, e Brasil, México e Canadá pediram em nota conjunta o fim das ações militares.",
+   "fatos": [
+    {
+     "texto": "O embaixador do Brasil na ONU, Sérgio Danese, chamou de 'ficção' a justificativa dos EUA para o ataque e condenou a ação como violação do direito internacional.",
+     "base": "2 fontes independentes (Brasil de Fato, DW)"
+    },
+    {
+     "texto": "O Brasil falou na sessão como convidado, sem direito a voto.",
+     "base": "Diário do Poder"
+    },
+    {
+     "texto": "Lula telefonou a Miguel Díaz-Canel na terça (29), prestou solidariedade e criticou a omissão do Conselho de Segurança.",
+     "base": "5 fontes independentes (Valor, Jovem Pan, Opera Mundi, Congresso em Foco, A Tarde)"
+    },
+    {
+     "texto": "Lula disse ter manifestado o desejo de que Cuba e a América Latina e o Caribe permaneçam 'zona de paz e cooperação'.",
+     "base": "Jovem Pan"
+    },
+    {
+     "texto": "Trump enviará um representante especial e o embaixador à posse de Lula, em 5 de janeiro.",
+     "base": "Folha"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O governo fala em soberania, mas não pede a Cuba a libertação de um único preso político.",
+     "quem": "Coluna Cláudio Humberto, no Diário do Poder"
+    },
+    {
+     "texto": "O telefonema é um gesto direto de apoio político a Havana.",
+     "quem": "Revista Fórum"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O Brasil defende o direito internacional e a soberania cubana contra uma agressão sem base e cobra ação da ONU.",
+    "oposicao": "O governo se alinha à ditadura cubana e se cala sobre presos políticos e repressão na ilha."
+   },
+   "visao_de_fora": "Na mesma sessão, Argentina e Colômbia votaram com os EUA, o que foi criticado por Díaz-Canel; Milei e Bukele apoiaram Trump em público na Flórida.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-29",
+    "id": "lula-escreve-a-onu-e-brasil-mexico-e-canada-pedem-fim-de-ataque-a-cuba",
+    "titulo": "Lula chama de 'inaceitável' ataque dos EUA a Cuba em carta à ONU; Brasil, México e Canadá pedem fim das ações"
+   },
+   "materias": [
+    {
+     "fonte": "brasildefato",
+     "titulo": "Na ONU, Brasil chama de ‘ficção’ justificativa dos EUA para atacar Cuba e critica paralisia do Conselho de Segurança",
+     "url": "https://www.brasildefato.com.br/2026/12/29/na-onu-brasil-chama-de-ficcao-argumento-dos-eua-para-atacar-cuba-e-diz-que-se-sentir-ameacado-nao-justifica-agressao/",
+     "angulo": "Detalha o discurso de Danese.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula afirma ter prestado solidariedade ao presidente de Cuba em telefonema",
+     "url": "https://jovempan.com.br/politica/lula-afirma-ter-prestado-solidariedade-ao-presidente-de-cuba-em-telefonema/",
+     "angulo": "Reproduz a declaração do presidente sobre a ligação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "Brasil chama justificativa dos EUA para atacar Cuba de \"ficção\"",
+     "url": "https://www.dw.com/pt-br/brasil-chama-justificativa-dos-eua-para-atacar-cuba-de-ficção/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Cobertura ao vivo com a fala do embaixador.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Governo Lula fala em ‘soberania’, mas é incapaz de pedir a Cuba a libertação de um único preso político",
+     "url": "https://diariodopoder.com.br/coluna-claudio-humberto/governo-lula-fala-em-soberania-mas-e-incapaz-de-pedir-a-cuba-a-libertacao-de-um-unico-preso-politico",
+     "angulo": "Coluna critica a omissão sobre presos políticos.",
+     "tipo": "opiniao",
+     "enquadramento": "oposicao",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Lula liga para Díaz-Canel e fala em omissão da ONU",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/30/lula-liga-para-diaz-canel-e-fala-em-omissao-da-onu.ghtml",
+     "angulo": "Relato do telefonema.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Lula telefona a Díaz-Canel, condena ataque dos EUA a Cuba e critica omissão da ONU",
+     "url": "https://revistaforum.com.br/blogs/o-cafezinho/lula-telefona-a-diaz-canel-condena-ataque-dos-eua-a-cuba-e-critica-omissao-da-onu/",
+     "angulo": "Trata a ligação como gesto de apoio político.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Lula liga para Díaz-Canel e presta solidariedade após agressão dos EUA a Cuba",
+     "url": "https://operamundi.uol.com.br/america-latina/lula-liga-para-diaz-canel-e-presta-solidariedade-apos-agressao-dos-eua-a-cuba/",
+     "angulo": "Relato do telefonema; chama o ataque de agressão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "congressoemfoco",
+     "titulo": "Lula telefona ao presidente de Cuba para se solidarizar após ataque",
+     "url": "https://www.congressoemfoco.com.br/noticia/132868/lula-telefona-ao-presidente-de-cuba-para-se-solidarizar-apos-ataque",
+     "angulo": "Destaca a nova crítica ao Conselho de Segurança.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Noboa diz que Cuba é “ditadura”; Díaz-Canel afirma que ilha não vai se render aos EUA",
+     "url": "https://www.gazetadopovo.com.br/mundo/noboa-diz-que-cuba-e-ditadura-diaz-canel-afirma-que-ilha-nao-vai-se-render-aos-eua/",
+     "angulo": "Contrapõe a posição do Equador à de Havana e cita os votos de Argentina e Colômbia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Trump envia representante especial e embaixador para a posse de Lula",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-envia-representante-especial-e-embaixador-para-a-posse-de-lula.shtml",
+     "angulo": "Mostra o nível da delegação americana na posse em meio à crise.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "trump-promete-cuba-livre-e-papa-pede-dialogo-urgente",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Trump promete 'Cuba livre' ao lado de Milei e Bukele; papa pede diálogo urgente entre EUA e Cuba",
+   "lide": "Em cúpula do 'Escudo das Américas' em Mar-a-Lago, na terça (29), Trump disse que o bombardeio a Havana foi em parte para 'expulsar o comunismo do hemisfério' e que a ação vai continuar. Nesta quarta (30), Leão XIV pediu negociações urgentes e respeito à soberania cubana, e dez peritos independentes da ONU classificaram o ataque como agressão.",
+   "contexto": "No Conselho de Segurança, na terça, o secretário-geral António Guterres chamou a ofensiva de violação do direito internacional; Rússia e China condenaram os EUA, e o dissidente cubano José Daniel Ferrer defendeu a ação americana.",
+   "fatos": [
+    {
+     "texto": "Trump defendeu o ataque em cúpula do 'Escudo das Américas' na Flórida, ao lado de Javier Milei e Nayib Bukele, que o apoiaram.",
+     "base": "3 fontes independentes (g1, CartaCapital, DW)"
+    },
+    {
+     "texto": "O papa Leão XIV pediu diálogo 'sincero e construtivo' entre EUA e Cuba e respeito à soberania da ilha.",
+     "base": "4 fontes independentes (Estadão, Poder360, Revista Oeste, SBT News)"
+    },
+    {
+     "texto": "Dez especialistas independentes da ONU condenaram o ataque como ato de agressão e violação da Carta da ONU; mais de 100 especialistas em direito internacional assinaram carta no mesmo sentido.",
+     "base": "2 fontes independentes (g1, Gazeta do Povo)"
+    },
+    {
+     "texto": "No Conselho de Segurança, Guterres chamou a ofensiva de violação do direito internacional.",
+     "base": "2 fontes independentes (Gazeta do Povo, Valor)"
+    },
+    {
+     "texto": "A Anistia Internacional denunciou detenções e transferências de presos políticos em Cuba após o ataque.",
+     "base": "Gazeta do Povo"
+    },
+    {
+     "texto": "China e Coreia do Norte condenaram o ataque; Japão, Coreia do Sul e Filipinas evitaram criticar diretamente os EUA.",
+     "base": "Euronews"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Os EUA recorrem a 'mentiras, calúnias e manipulação' para justificar a agressão.",
+     "quem": "Miguel Díaz-Canel"
+    },
+    {
+     "texto": "Cuba é uma ditadura, e os cubanos devem ter eleições livres.",
+     "quem": "Daniel Noboa, presidente do Equador"
+    },
+    {
+     "texto": "Apoio fervorosamente as decisões de Trump sobre Cuba.",
+     "quem": "Javier Milei"
+    },
+    {
+     "texto": "'Teremos uma Cuba livre'; o ataque serviu em parte para expulsar o comunismo do hemisfério.",
+     "quem": "Donald Trump, segundo g1 e Valor"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Cuba tem armas capazes de ameaçar os EUA",
+     "rotulo": "Sem evidência",
+     "explicacao": "Peritos da ONU e mais de 100 juristas dizem que o argumento não tem fundamento; o governo americano não apresentou provas além de fotos de drones, e Cuba nega.",
+     "onde_circula": "governo Trump"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "O Brasil falou na sessão do Conselho de Segurança e chamou de 'ficção' a justificativa americana; Argentina, país vizinho, apoiou abertamente a ofensiva.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-29",
+    "id": "cuba-rompe-relacoes-com-os-eua-e-conselho-de-seguranca-se-reune",
+    "titulo": "Cuba rompe relações com os EUA, e Conselho de Segurança da ONU se reúne hoje sobre o ataque"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Ao lado de Bukele e Milei, Trump promete 'Cuba livre' e 'eliminar o comunismo' do Hemisfério Ocidental",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/30/ao-lado-de-bukele-e-milei-trump-promete-cuba-livre-eliminar-comunismo-hemisferio-ocidental.ghtml",
+     "angulo": "Relato do discurso na cúpula.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Milei, Bukele e Espriella apoiam Trump e Rubio no ataque à Cuba",
+     "url": "https://www.cartacapital.com.br/mundo/milei-bukele-e-espriella-apoiam-trump-e-rubio-no-ataque-a-cuba/",
+     "angulo": "Foco nos aliados latino-americanos de Trump.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Papa defende diálogo urgente entre EUA e Cuba e pede respeito à soberania cubana",
+     "url": "https://www.estadao.com.br/internacional/papa-defende-dialogo-urgente-entre-eua-e-cuba-e-pede-respeito-a-soberania-cubana/",
+     "angulo": "Relato do apelo do papa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Anistia denuncia hostilização a opositores em Cuba; peritos da ONU condenam ataque dos EUA",
+     "url": "https://www.gazetadopovo.com.br/mundo/anistia-denuncia-hostilizacao-a-opositores-em-cuba-peritos-da-onu-condenam-ataque-dos-eua/",
+     "angulo": "Junta a repressão interna à condenação dos peritos.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Díaz-Canel denuncia ‘mentiras, calúnias e manipulação’ dos EUA contra Cuba",
+     "url": "https://operamundi.uol.com.br/america-latina/diaz-canel-denuncia-mentiras-calunias-e-manipulacao-dos-eua-contra-cuba/",
+     "angulo": "Dá a versão do governo cubano.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Peritos da ONU e mais de 100 especialistas rejeitam argumento de Trump para atacar Cuba: 'Sem fundamento'",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-100-especialistas-em-direito-internacional-condenam-ataque-dos-eua-contra-cuba.ghtml",
+     "angulo": "Detalha a condenação jurídica.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Papa pede diálogo urgente entre EUA e Cuba",
+     "url": "https://revistaoeste.com/mundo/papa-pede-dialogo-urgente-entre-eua-e-cuba/",
+     "angulo": "Registro factual da audiência no Vaticano.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "El Papa lanza un urgente llamado al diálogo y pide respetar la soberanía de Cuba",
+     "url": "https://www.lanacion.com.ar/estados-unidos/el-papa-lanza-un-urgente-llamado-al-dialogo-y-pide-respetar-la-soberania-de-cuba-nid30122026/",
+     "angulo": "Em espanhol: 'O papa faz apelo urgente ao diálogo'; destaca o alerta sobre a crise econômica da ilha.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Milei festeja ataque a Cuba e tenta abraçar Trump em show patético de bajulação nos EUA",
+     "url": "https://www.diariodocentrodomundo.com.br/milei-festeja-ataque-a-cuba-e-tenta-abracar-trump-em-show-patetico-de-bajulacao-nos-eua/",
+     "angulo": "Ironiza o apoio de Milei a Trump.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
+     "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
+     "angulo": "Em inglês: 'China e Coreia do Norte criticam ataque; aliados dos EUA evitam condenar'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Rússia e China denunciam agressão ilegal dos EUA a Cuba e exigem fim do bloqueio em reunião do Conselho de Segurança da ONU",
+     "url": "https://www.brasildefato.com.br/2026/12/29/na-onu-china-e-russia-denunciam-agressao-ilegal-dos-eua-a-cuba-e-exigem-fim-do-bloqueio/",
+     "angulo": "Foco nas falas de Rússia e China no Conselho.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "governo-aciona-lei-de-reciprocidade-contra-restricoes-da-ue",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Governo aciona Lei de Reciprocidade contra restrições da União Europeia a carne de aves e mel",
+   "lide": "Itamaraty e Ministério da Agricultura pediram na terça (29) a abertura do processo para adotar 'contramedidas provisórias' contra o bloco, que mantém restrições a exportações brasileiras de origem animal. Associações do agronegócio apoiaram; exportadores de mel temem prejuízo às vendas.",
+   "contexto": "O Brasil ameaçou usar a lei em 9 de dezembro, depois que países do bloco não chegaram a maioria na votação sobre as restrições.",
+   "fatos": [
+    {
+     "texto": "Itamaraty e Ministério da Agricultura enviaram pedido conjunto para abrir o processo previsto na Lei de Reciprocidade Econômica contra a União Europeia.",
+     "base": "4 fontes independentes (Revista Fórum, Opera Mundi, Poder360, Jovem Pan)"
+    },
+    {
+     "texto": "O governo cita a 'manutenção injustificada' das restrições às exportações de carne de aves e mel.",
+     "base": "2 fontes independentes (Jovem Pan, Congresso em Foco)"
+    },
+    {
+     "texto": "A lei permite tarifas adicionais, restrições a importações e suspensão de concessões comerciais.",
+     "base": "Lei 15.122/2025, explicada pela Exame"
+    },
+    {
+     "texto": "Associações do agronegócio apoiaram a medida.",
+     "base": "2 fontes independentes (SBT News, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "As restrições do bloco são 'injustificadas e discriminatórias'.",
+     "quem": "Setor de proteína animal, segundo a CNN Brasil"
+    },
+    {
+     "texto": "A retaliação pode atrapalhar a ampliação das vendas de mel ao mercado europeu.",
+     "quem": "Exportadores de mel, segundo a CNN Brasil"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Governo Lula aciona mecanismo para aplicar reciprocidade de forma rápida contra União Europeia",
+     "url": "https://oglobo.globo.com/economia/noticia/2026/12/29/governo-lula-aciona-mecanismo-para-aplicar-reciprocidade-de-forma-rapida-contra-uniao-europeia.ghtml",
+     "angulo": "Contextualiza a ameaça de 9 de dezembro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Governo Lula aciona Lei da Reciprocidade contra restrições da União Europeia à carne brasileira",
+     "url": "https://www.gazetadopovo.com.br/economia/governo-lula-aciona-lei-da-reciprocidade-contra-restricoes-da-uniao-europeia-a-carne-brasileira/",
+     "angulo": "Relato factual da medida.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasildefato",
+     "titulo": "Brasil aciona Lei de Reciprocidade contra a União Europeia",
+     "url": "https://www.brasildefato.com.br/2026/12/29/brasil-aciona-lei-de-reciprocidade-contra-a-uniao-europeia/",
+     "angulo": "Registro das 'contramedidas provisórias'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "jota",
+     "titulo": "Brasil parte para o ataque e aciona reciprocidade contra a União Europeia",
+     "url": "https://www.jota.info/internacional/brasil-parte-para-o-ataque-e-aciona-reciprocidade-contra-a-uniao-europeia",
+     "angulo": "Análise do histórico de negociação desde setembro.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "“Restrições injustificadas e discriminatórias”: setor produtivo apoia reciprocidade contra UE",
+     "url": "https://www.cnnbrasil.com.br/agro/setores-de-mel-e-proteina-animal-apoiam-medida-de-reciprocidade-contra-ue/",
+     "angulo": "Ouve o setor produtivo, inclusive os temores dos exportadores de mel.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "operamundi",
+     "titulo": "Brasil inicia processo para aplicar Lei de Reciprocidade contra UE",
+     "url": "https://operamundi.uol.com.br/brasil/brasil-inicia-processo-para-aplicar-lei-de-reciprocidade-contra-ue/",
+     "angulo": "Cita a nota do Ministério da Agricultura.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Lei da Reciprocidade: entenda como o Brasil pode retaliar a União Europeia",
+     "url": "https://exame.com/brasil/lei-da-reciprocidade-entenda-como-o-brasil-pode-retaliar-a-uniao-europeia/",
+     "angulo": "Explica os instrumentos da lei.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Associações do agronegócio apoiam uso da Lei de Reciprocidade contra UE",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/associacoes-do-agronegocio-apoiam-uso-da-lei-de-reciprocidade-contra-ue",
+     "angulo": "Foco no apoio do agro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "brasil-fecha-12-7-mil-vagas-formais-em-novembro",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Brasil fecha 12,7 mil vagas com carteira em novembro, pior resultado para o mês desde 2020",
+   "lide": "O Caged, divulgado nesta quarta (30), mostrou 1,909 milhão de admissões e 1,922 milhão de desligamentos; economistas esperavam saldo positivo de cerca de 20 mil vagas. No ano, o saldo segue positivo, em 1,25 milhão de postos.",
+   "fatos": [
+    {
+     "texto": "O Brasil registrou saldo negativo de 12.751 empregos formais em novembro.",
+     "base": "Caged/Ministério do Trabalho, citado por 5 fontes independentes (g1, Folha, Veja, InfoMoney, Exame)"
+    },
+    {
+     "texto": "É o pior resultado para novembro desde 2020, início da série do Novo Caged.",
+     "base": "2 fontes independentes (Folha, g1)"
+    },
+    {
+     "texto": "Comércio e serviços foram os únicos grandes setores com saldo positivo.",
+     "base": "2 fontes independentes (Veja, InfoMoney)"
+    },
+    {
+     "texto": "No acumulado do ano, o país soma cerca de 1,25 milhão de novos postos.",
+     "base": "Veja"
+    },
+    {
+     "texto": "Economistas esperavam criação de cerca de 20 mil vagas.",
+     "base": "InfoMoney"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O mercado de trabalho chega ao fim de 2026 com forte desaceleração.",
+     "quem": "O Antagonista"
+    },
+    {
+     "texto": "A queda de novembro não apaga a alta do emprego formal ao longo de 2026.",
+     "quem": "CartaCapital"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O ano fecha com mais de 1,2 milhão de vagas criadas; novembro não muda o saldo anual.",
+    "oposicao": "O resultado mostra o esgotamento do mercado de trabalho no governo Lula."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+     "angulo": "Dados oficiais e comparação com a série.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Governo Lula fecha ano com pior saldo de empregos formais desde a pandemia",
+     "url": "https://oantagonista.com.br/brasil/governo-lula-fecha-ano-com-pior-saldo-de-empregos-formais-desde-a-pandemia/",
+     "angulo": "Atribui o resultado ao governo e enfatiza a desaceleração.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Carteira assinada: queda em novembro, mas aumento ao longo de 2026",
+     "url": "https://www.cartacapital.com.br/economia/carteira-assinada-queda-em-novembro-mas-aumento-ao-longo-de-2026/",
+     "angulo": "Relativiza o mês com o saldo anual.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Brasil fecha 12,7 mil vagas formais em novembro, pior resultado para o mês desde 2016",
+     "url": "https://www.infomoney.com.br/economia/brasil-fecha-12-751-vagas-formais-em-novembro-resultado-pior-que-o-esperado/",
+     "angulo": "Compara com a expectativa do mercado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Brasil fecha novembro com saldo negativo de 12,7 mil empregos formais, aponta Caged",
+     "url": "https://veja.abril.com.br/economia/brasil-fecha-novembro-com-saldo-negativo-de-127-mil-empregos-formais-aponta-caged/",
+     "angulo": "Traz setores e o acumulado do ano.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Brasil elimina 12,7 mil vagas com carteira em novembro, pior resultado desde 2020",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml",
+     "angulo": "Explica o início da série do Novo Caged.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Brasil fecha 12,75 mil vagas de trabalho em novembro, diz Caged",
+     "url": "https://exame.com/brasil/brasil-fecha-1275-mil-vagas-de-trabalho-em-novembro-diz-caged/",
+     "angulo": "Detalha admissões e desligamentos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "divida-bruta-sobe-para-83-6-do-pib-e-setor-publico-tem-deficit",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Dívida bruta sobe para 83,6% do PIB em novembro, e setor público tem déficit de R$ 12,4 bilhões",
+   "lide": "O Banco Central informou nesta quarta (30) que a dívida atingiu o maior nível desde 2021, pressionada pelos juros, e que as estatais federais acumulam déficit recorde de R$ 11,8 bilhões no ano. Na véspera, o Tesouro mostrou que o déficit do governo central caiu à metade em relação a novembro de 2025.",
+   "fatos": [
+    {
+     "texto": "A dívida bruta do governo geral chegou a 83,6% do PIB em novembro, alta de 0,3 ponto sobre outubro e maior nível desde 2021.",
+     "base": "Banco Central, citado por 3 fontes independentes (Folha, g1, CNN Brasil)"
+    },
+    {
+     "texto": "O setor público consolidado teve déficit primário de R$ 12,4 bilhões em novembro.",
+     "base": "Banco Central, citado por 3 fontes independentes (Valor, g1, Brasil 247)"
+    },
+    {
+     "texto": "As estatais federais acumulam déficit de R$ 11,8 bilhões de janeiro a novembro, recorde e mais que o dobro de todo o ano passado.",
+     "base": "Banco Central, citado pelo g1"
+    },
+    {
+     "texto": "O governo central teve déficit de R$ 9,1 bilhões em novembro, menos da metade dos R$ 20,1 bilhões de novembro de 2025; no ano, o rombo é de R$ 47 bilhões.",
+     "base": "Tesouro Nacional, citado por 3 fontes independentes (SBT News, Revista Fórum, Veja)"
+    },
+    {
+     "texto": "O secretário do Tesouro disse que o déficit do governo central em 2026 ficará entre 0,4% e 0,5% do PIB, dentro da banda da meta.",
+     "base": "2 fontes independentes (Valor, CNN Brasil)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Os juros respondem por 96% do déficit nominal, o que mostra que o problema fiscal é a política monetária.",
+     "quem": "Brasil 247"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O déficit primário caiu, as receitas cresceram e a meta será cumprida; a dívida sobe por causa dos juros altos.",
+    "oposicao": "A dívida no maior nível em quase seis anos e o rombo recorde das estatais mostram descontrole de gastos."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-01",
+    "id": "trabuco-inicia-transicao-na-fazenda-com-divida-em-83-7-do-pib",
+    "titulo": "Trabuco inicia transição na Fazenda com dívida bruta em 83,7% do PIB, maior em cinco anos"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
+     "angulo": "Resumo dos dados do BC.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Juros respondem por 96% do déficit nominal brasileiro, aponta Banco Central",
+     "url": "https://www.brasil247.com/economia/juros-respondem-por-96-do-deficit-nominal-brasileiro-aponta-banco-central/",
+     "angulo": "Atribui o déficit aos juros.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Déficit primário do Brasil cai 13,9% em novembro sob governo Lula",
+     "url": "https://www.brasil247.com/economia/deficit-primario-do-brasil-cai-139-em-novembro-sob-governo-lula/",
+     "angulo": "Destaca a melhora do primário na comparação anual.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml",
+     "angulo": "Foco na dívida e na pressão dos juros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Déficit do governo central até novembro recua 43% e soma R$ 47 bilhões",
+     "url": "https://veja.abril.com.br/economia/deficit-do-governo-central-ate-novembro-recua-43-e-soma-r-47-bilhoes/",
+     "angulo": "Destaca receitas maiores e despesas puxadas pela Previdência.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+     "angulo": "Foco no rombo das estatais.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Déficit do governo cai para R$ 9,1 bilhões em novembro, menos da metade de 2025",
+     "url": "https://revistaforum.com.br/blogs/o-cafezinho/deficit-do-governo-cai-para-r-91-bilhoes-em-novembro-menos-da-metade-de-2025/",
+     "angulo": "Ressalta a melhora frente a 2025.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Dívida bruta brasileira atinge 83,6% do PIB em novembro, segundo BC",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/divida-bruta-brasileira-atinge-836-do-pib-em-novembro-segundo-bc/",
+     "angulo": "Compara com o pico da pandemia.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Governo Central tem déficit de R$ 9,1 bilhões em novembro",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/governo-central-tem-deficit-de-r-9-1-bilhoes-em-novembro",
+     "angulo": "Resultado veio abaixo da previsão do mercado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "lula-troca-tarciana-por-rossano-maranhao-no-banco-do-brasil",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Lula troca Tarciana Medeiros por Rossano Maranhão no comando do Banco do Brasil",
+   "lide": "O banco confirmou na terça (29), em fato relevante, a indicação do economista que já presidiu o BB entre 2004 e 2006. A troca ocorre depois de forte queda no lucro e em meio à inadimplência no crédito rural; as ações subiram cerca de 2,5% no dia.",
+   "fatos": [
+    {
+     "texto": "O Banco do Brasil informou em fato relevante que a União indicou Rossano Maranhão para a presidência, no lugar de Tarciana Medeiros.",
+     "base": "4 fontes independentes (Valor, O Antagonista, Jovem Pan, Band)"
+    },
+    {
+     "texto": "Maranhão presidiu o banco entre 2004 e 2006.",
+     "base": "2 fontes independentes (Valor, CNN Brasil)"
+    },
+    {
+     "texto": "As ações do BB fecharam em alta de cerca de 2,5% após o anúncio.",
+     "base": "3 fontes independentes (Veja, InfoMoney, CNN Brasil)"
+    },
+    {
+     "texto": "A posse depende de análise interna e decreto de nomeação.",
+     "base": "Jovem Pan"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A troca responde à queda de 66% no lucro do banco.",
+     "quem": "O Antagonista"
+    },
+    {
+     "texto": "Os investidores aprovaram a mudança de comando.",
+     "quem": "Veja"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "Não encontramos a troca nos feeds de veículos de esquerda nas últimas 24 h (Brasil 247, CartaCapital, Brasil de Fato, Fórum).",
+   "materias": [
+    {
+     "fonte": "valor",
+     "titulo": "Rossano Maranhão voltará a assumir a presidência do BB",
+     "url": "https://valor.globo.com/impresso/noticia/2026/12/30/rossano-maranhao-voltara-a-assumir-a-presidencia-do-bb.ghtml",
+     "angulo": "Relato da nomeação e do histórico.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Lula troca comando do Banco do Brasil após queda de 66% no lucro",
+     "url": "https://oantagonista.com.br/economia/lula-troca-comando-do-banco-do-brasil-apos-queda-de-66-no-lucro/",
+     "angulo": "Liga a troca ao resultado ruim do banco.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ligado ao agro, Rossano Maranhão assume BB depois de 20 anos e com inadimplência no radar",
+     "url": "https://www.cnnbrasil.com.br/agro/ligado-ao-agro-rossano-maranhao-assume-bb-depois-de-20-anos-e-com-inadimplencia-no-radar/",
+     "angulo": "Foco no desafio do crédito rural.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Quem é Rossano Maranhão, executivo que volta ao comando do Banco do Brasil",
+     "url": "https://www.gazetadopovo.com.br/economia/quem-e-rossano-maranhao-executivo-que-volta-ao-comando-do-banco-do-brasil/",
+     "angulo": "Perfil do executivo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Ações do Banco do Brasil sobem 2,5% com Rossano Maranhão confirmado como presidente",
+     "url": "https://veja.abril.com.br/economia/acoes-do-banco-do-brasil-sobem-25-com-rossano-maranhao-confirmado-como-presidente/",
+     "angulo": "Lê a alta como aprovação do mercado.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Banco do Brasil (BBAS3): ações fecham com alta de 2,5% após anúncio de novo CEO",
+     "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
+     "angulo": "Reação do mercado à troca.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Em meio à crise, Lula tira Tarciana do Banco do Brasil e resgata velho conhecido",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/em-meio-a-crise-lula-tira-tarciana-do-banco-do-brasil-e-resgata-velho-conhecido",
+     "angulo": "Enquadra a troca como resposta à crise.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "alcolumbre-aumenta-em-90-auxilio-moradia-e-cleitinho-aciona-tcu",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Alcolumbre aumenta em quase 90% o auxílio-moradia dos senadores, e Cleitinho aciona o TCU",
+   "lide": "O presidente do Senado autorizou o reajuste do auxílio-moradia e da cota parlamentar a partir de fevereiro de 2027 e liberou o uso de verba para serviços de inteligência artificial. O senador e governador eleito de Minas pediu ao TCU que suspenda o aumento e o auxílio-mudança de R$ 46,3 mil a reeleitos.",
+   "fatos": [
+    {
+     "texto": "Davi Alcolumbre autorizou aumento de cerca de 90% no auxílio-moradia dos senadores e reajuste da cota parlamentar, válidos a partir de 1º de fevereiro de 2027.",
+     "base": "4 fontes independentes (Valor, Gazeta do Povo, InfoMoney, CNN Brasil)"
+    },
+    {
+     "texto": "A cota parlamentar passa a poder pagar serviços de inteligência artificial e computação em nuvem, regra que já vale.",
+     "base": "2 fontes independentes (Valor, CNN Brasil)"
+    },
+    {
+     "texto": "Cleitinho Azevedo (Republicanos-MG) apresentou duas representações ao TCU contra o aumento e contra o auxílio-mudança para parlamentares reeleitos.",
+     "base": "4 fontes independentes (Estadão, CNN Brasil, Brasil 247, A Tarde)"
+    },
+    {
+     "texto": "Deputados e senadores que assumem ou deixam o mandato receberão ajuda de custo de R$ 46,3 mil.",
+     "base": "2 fontes independentes (DCM, O Antagonista)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Alcolumbre aumenta auxílio-moradia do Senado em 90% e reajusta cota parlamentar",
+     "url": "https://www.gazetadopovo.com.br/republica/alcolumbre-aumenta-auxilio-moradia-do-senado-em-90-e-reajusta-cota-parlamentar/",
+     "angulo": "Relato do ato e da verba para IA.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Cleitinho aciona o TCU contra auxílios financeiros a deputados e senadores",
+     "url": "https://www.brasil247.com/brasilia/cleitinho-aciona-o-tcu-contra-auxilios-financeiros-a-deputados-e-senadores/",
+     "angulo": "Detalha as duas representações.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml",
+     "angulo": "Explica datas de vigência.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Cleitinho aciona TCU contra aumento de auxílio-moradia no Senado e auxílio-mudança a reeleitos",
+     "url": "https://www.estadao.com.br/politica/coluna-do-estadao/cleitinho-aciona-tcu-contra-aumento-de-auxilio-moradia-no-senado-e-auxilio-mudanca-a-reeleitos/",
+     "angulo": "Nota da Coluna do Estadão sobre a ação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Moradia e até “auxílio IA”: os benefícios a parlamentares a partir de 2027",
+     "url": "https://www.diariodocentrodomundo.com.br/congressistas-auxilio-mudanca-moradia-verba-inteligencia-artificial/",
+     "angulo": "Lista os benefícios.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Cleitinho aciona TCU contra aumento de 90% no auxílio-moradia de senadores a partir de 2027",
+     "url": "https://www.cnnbrasil.com.br/politica/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-de-senadores-a-partir-de-2027/",
+     "angulo": "Explica o pedido cautelar ao TCU.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Cleitinho aciona TCU contra supersalários e benefícios no Congresso",
+     "url": "https://oantagonista.com.br/brasil/cleitinho-aciona-tcu-contra-supersalarios-e-beneficios-no-congresso/",
+     "angulo": "Enquadra como ofensiva contra supersalários.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Alcolumbre aprova alta de quase 90% no auxílio-moradia dos senadores a partir de 2027",
+     "url": "https://www.infomoney.com.br/politica/alcolumbre-aprova-alta-de-quase-90-no-auxilio-moradia-dos-senadores-a-partir-de-2027/",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "goleiro-diogenes-do-santos-morre-em-acidente-de-lancha-em-buzios",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Goleiro Diógenes, do Santos, morre em acidente de lancha em Búzios com a mãe, o filho e a babá",
+   "lide": "O corpo do jogador de 25 anos foi encontrado nesta quarta (30) após cerca de 15 horas de buscas; o acidente envolveu duas lanchas na Praia dos Ossos na terça (29). Segundo a PM, o piloto não tinha autorização para transportar passageiros e já havia sido preso por exercício ilegal da profissão; a defesa nega irregularidades.",
+   "fatos": [
+    {
+     "texto": "O goleiro Diógenes Vinicius, de 25 anos, morreu em acidente com lanchas em Armação dos Búzios (RJ).",
+     "base": "4 fontes independentes (g1, Band, DW, Jovem Pan)"
+    },
+    {
+     "texto": "Também morreram a mãe do jogador, o filho dele, de 11 meses, e a babá da criança.",
+     "base": "3 fontes independentes (g1, Band, DW)"
+    },
+    {
+     "texto": "O corpo foi encontrado após cerca de 15 horas de buscas.",
+     "base": "g1"
+    },
+    {
+     "texto": "O irmão do goleiro, Isaac, de 17 anos, da base do Palmeiras, sobreviveu.",
+     "base": "2 fontes independentes (g1, Jovem Pan)"
+    },
+    {
+     "texto": "O Corpo de Bombeiros contabilizou 25 vítimas no acidente.",
+     "base": "Exame"
+    },
+    {
+     "texto": "A Polícia Civil e a Marinha investigam o caso, e empresas suspenderam passeios de barco em Búzios.",
+     "base": "Metrópoles"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O piloto não tinha autorização para transportar passageiros e já tinha sido preso por exercício ilegal da profissão.",
+     "quem": "Polícia Militar do Rio, segundo a Revista Fórum (a defesa nega)"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "O La Nación, da Argentina, publicou o comunicado do Santos e perfis das vítimas; clubes europeus, entre eles o Real Madrid, lamentaram a morte.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "ASSISTA AO RJ1 com a cobertura da morte do goleiro Diógenes",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/ao-vivo/morte-do-goleiro-diogenes.ghtml",
+     "angulo": "Cobertura ao vivo das buscas e das vítimas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Caso Diógenes: piloto da lancha não podia levar passageiros e já tinha sido preso, diz PM",
+     "url": "https://revistaforum.com.br/brasil/piloto-da-lancha-caso-diogenes/",
+     "angulo": "Foco na situação do piloto.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Irmão do goleiro Diógenes estava em lancha durante acidente, diz Palmeiras",
+     "url": "https://jovempan.com.br/esportes/futebol/palmeiras/irmao-do-goleiro-diogenes-estava-em-lancha-durante-acidente-diz-palmeiras/",
+     "angulo": "Informa o sobrevivente.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "Goleiro do Santos morre em acidente de lancha em Búzios",
+     "url": "https://www.dw.com/pt-br/goleiro-do-santos-morre-em-acidente-de-lancha-em-búzios/a-80322052?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Resumo das vítimas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "exame",
+     "titulo": "Acidente com lanchas em Búzios deixa mortos e goleiro do Santos desaparecido",
+     "url": "https://exame.com/brasil/acidente-com-lanchas-em-buzios-deixa-mortos-e-goleiro-do-santos-desaparecido/",
+     "angulo": "Primeiros números dos Bombeiros.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Empresas cancelam passeios de barco em Búzios após morte de Diógenes",
+     "url": "https://www.metropoles.com/brasil/empresas-cancelam-passeios-de-barco-em-buzios-apos-morte-de-diogenes",
+     "angulo": "Efeito no turismo e investigação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Elenco do Santos presta homenagens após morte do goleiro Diógenes",
+     "url": "https://www.brasil247.com/esporte/elenco-do-santos-presta-homenagens-apos-morte-do-goleiro-diogenes/",
+     "angulo": "Foco nas homenagens.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Goleiro do Santos está desaparecido após acidente de lancha em Búzios, no Rio",
+     "url": "https://www.cartacapital.com.br/esporte/goleiro-do-santos-esta-desaparecido-apos-acidente-de-lancha-em-buzios-no-rio/",
+     "angulo": "Primeiro relato, quando o jogador estava desaparecido.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Diógenes, goleiro do Santos, morre aos 25 anos após acidente de lancha",
+     "url": "https://www.band.com.br/esportes/futebol/times/santos/diogenes-goleiro-do-santos-morre-apos-acidente-de-lancha",
+     "angulo": "Confirmação da morte.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "El comunicado del Santos, el club donde jugaba Diógenes Vinícius, tras confirmarse su muerte",
+     "url": "https://www.lanacion.com.ar/deportes/el-comunicado-del-santos-el-club-donde-jugaba-diogenes-vinicius-tras-confirmarse-su-muerte-nid30122026/",
+     "angulo": "Em espanhol: o comunicado do Santos após a confirmação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "anielle-franco-aciona-pf-apos-ameacas-de-morte-a-ela-e-a-filha",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Anielle Franco aciona PF após ameaças racistas de morte e estupro contra ela e a filha de 6 anos",
+   "lide": "A deputada federal eleita (PT-RJ) e ex-ministra recebeu por e-mail uma mensagem que expunha seu endereço, e acionou na terça (29) a Polícia Federal e a Câmara. Nesta quarta (30), entidades levaram o caso à ONU.",
+   "fatos": [
+    {
+     "texto": "Anielle Franco acionou a Polícia Federal e a Câmara após receber ameaças de morte e estupro contra ela e a filha de seis anos.",
+     "base": "4 fontes independentes (Agência Brasil via ICL, Brasil de Fato, O Antagonista, Jovem Pan)"
+    },
+    {
+     "texto": "A ameaça foi enviada por e-mail, tinha teor racista e expunha dados pessoais, como o endereço da deputada.",
+     "base": "2 fontes independentes (Agência Brasil via ICL, Brasil de Fato)"
+    },
+    {
+     "texto": "O Instituto Marielle Franco, o Instituto Alziras e a Justiça Global acionaram a ONU sobre o caso.",
+     "base": "ICL Notícias"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "Pouca cobertura à direita: achamos a Jovem Pan na busca e não encontramos o caso nos feeds nem na busca em Gazeta do Povo, Revista Oeste e Terra Brasil Notícias.",
+   "materias": [
+    {
+     "fonte": "brasildefato",
+     "titulo": "Anielle Franco aciona Polícia Federal após receber ameaças de morte contra ela e a filha",
+     "url": "https://www.brasildefato.com.br/2026/12/29/anielle-franco-aciona-policia-federal-apos-receber-amecas-de-morte-contra-ela-e-a-filha/",
+     "angulo": "Relato com a publicação da deputada.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Anielle aciona PF após receber ameaças de estupro e morte",
+     "url": "https://oantagonista.com.br/brasil/anielle-aciona-pf-apos-receber-ameacas-de-estupro-e-morte/",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
+     "url": "https://jovempan.com.br/politica/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-a-pf/",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
+     "url": "https://iclnoticias.com.br/deputada-eleita-anielle-franco-ameaca-de-morte/",
+     "angulo": "Republica texto da Agência Brasil.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "ONU é acionada após ameaças de morte e estupro contra Anielle Franco e filha de 6 anos",
+     "url": "https://iclnoticias.com.br/onu-e-acionada-apos-ameacas-de-morte-e-estupro-contra-anielle-franco-e-filha-de-6-anos/",
+     "angulo": "Exclusivo sobre o documento enviado à ONU.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "russia-faz-grande-ataque-antes-da-tregua-e-trump-fala-com-putin",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Rússia faz grande ataque à Ucrânia antes da trégua de Ano Novo, e Trump diz que Putin quer o fim da guerra",
+   "lide": "Mísseis e drones atingiram a rede elétrica de Kiev, Odessa, Kryvyi Rih e Kharkiv, e 223 mineiros ficaram presos no subsolo até serem resgatados. Trump disse ter falado com Putin e elogiou a troca de prisioneiros; Rússia e Ucrânia já trocaram 350 soldados cada.",
+   "fatos": [
+    {
+     "texto": "Ataques russos com mísseis e drones deixaram dezenas de milhares sem energia, aquecimento e água em Kiev, Odessa, Kryvyi Rih e Kharkiv.",
+     "base": "2 fontes independentes (CNN Brasil, Valor)"
+    },
+    {
+     "texto": "Em Kryvyi Rih, 223 mineiros ficaram presos no subsolo; a Ucrânia informou o resgate.",
+     "base": "3 fontes independentes (g1, Estadão, CNN Brasil)"
+    },
+    {
+     "texto": "Trump disse ter conversado com Putin nesta quarta (30) e que a Rússia libertou mil prisioneiros.",
+     "base": "3 fontes independentes (Bloomberg, InfoMoney, Brasil 247)"
+    },
+    {
+     "texto": "Rússia e Ucrânia trocaram 350 militares cada, primeira etapa de uma troca de 700.",
+     "base": "Ministério da Defesa russo, citado pela Gazeta do Povo"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Putin quer pôr fim à guerra.",
+     "quem": "Donald Trump"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-29",
+    "id": "ataques-russos-matam-sete-na-ucrania-e-putin-admite-missil-finlandia",
+    "titulo": "Ataques russos matam sete na Ucrânia após trégua de Natal, e Putin admite que míssil entrou na Finlândia"
+   },
+   "materias": [
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ofensiva russa deixa dezenas de milhares no escuro antes de trégua na Ucrânia",
+     "url": "https://www.cnnbrasil.com.br/internacional/ofensiva-russa-deixa-dezenas-de-milhares-no-escuro-antes-de-tregua-na-ucrania/",
+     "angulo": "Foco nos danos à infraestrutura.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Trump conversa com Putin sobre fim da guerra na Ucrânia e anuncia troca de prisioneiros",
+     "url": "https://www.brasil247.com/mundo/trump-conversa-com-putin-sobre-fim-da-guerra-na-ucrania-e-anuncia-troca-de-prisioneiros/",
+     "angulo": "Destaca a negociação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Na véspera de nova trégua, Rússia e Ucrânia trocam 350 soldados cada e já preparam segunda etapa",
+     "url": "https://www.gazetadopovo.com.br/mundo/na-vespera-de-nova-tregua-russia-e-ucrania-trocam-350-soldados-cada-e-ja-preparam-segunda-etapa/",
+     "angulo": "Detalha a troca e a missão humanitária em Oleshki.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Bombardeio russo deixa mais de 220 mineiros presos na Ucrânia antes da trégua de Ano Novo",
+     "url": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/30/bombardeio-russo-220-mineiros-presos-ucrania-antes-da-tregua-de-ano-novo.ghtml",
+     "angulo": "Foco nos mineiros.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Trump Speaks to Putin, Hails Russia-Ukraine Prisoner Exchanges",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-speaks-to-putin-hails-russia-ukraine-prisoner-exchanges",
+     "angulo": "Em inglês: 'Trump fala com Putin e elogia trocas de prisioneiros'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Ataque russo deixa 223 mineradores presos e sem eletricidade no subsolo na Ucrânia",
+     "url": "https://www.estadao.com.br/internacional/ataque-russo-deixa-223-mineradores-presos-no-subsolo-e-sem-eletricidade-na-ucrania-npr/",
+     "angulo": "Cita autoridade local de Kryvyi Rih.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Rússia faz grande ataque à Ucrânia um dia antes da trégua de Ano Novo",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/30/rssia-faz-grande-ataque-ucrnia-um-dia-antes-da-trgua-de-ano-novo.ghtml",
+     "angulo": "Panorama do ataque.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "neofeed",
+     "titulo": "Putin vê economia russa contrair, aperta repressão, mira Europa e vira fator de risco para 2027",
+     "url": "https://neofeed.com.br/economia/putin-ve-economia-russa-contrair-aperta-repressao-mira-europa-e-vira-fator-de-risco-para-2027/",
+     "angulo": "Análise sobre o desgaste da economia russa.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    }
+   ]
+  }
+ ]
+}
