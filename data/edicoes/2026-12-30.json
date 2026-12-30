@@ -1,7 +1,7 @@
 {
  "tipo": "edicao",
  "data": "2026-12-30",
- "gerado_em": "2026-12-30T12:06:53-03:00",
+ "gerado_em": "2026-12-30T12:07:29-03:00",
  "historias": [
   {
    "id": "brasil-chama-de-ficcao-justificativa-dos-eua-e-lula-liga-a-diaz-canel",
@@ -708,7 +708,7 @@
    "em_disputa": [],
    "enquadramentos": null,
    "visao_de_fora": null,
-   "ponto_cego": "Não encontramos a troca nos feeds de veículos de esquerda nas últimas 24 h (Brasil 247, CartaCapital, Brasil de Fato, Fórum).",
+   "ponto_cego": null,
    "materias": [
     {
      "fonte": "valor",
@@ -760,6 +760,24 @@
      "titulo": "Banco do Brasil (BBAS3): ações fecham com alta de 2,5% após anúncio de novo CEO",
      "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
      "angulo": "Reação do mercado à troca.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula escolhe Rossano Maranhão para presidência do Banco do Brasil",
+     "url": "https://www.brasil247.com/economia/lula-escolhe-rossano-maranhao-para-presidencia-do-banco-do-brasil/",
+     "angulo": "Relato da escolha.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-29"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Banco do Brasil: Lula escolhe Rossano Maranhão para o comando",
+     "url": "https://revistaforum.com.br/economia/banco-do-brasil-lula-rossano-maranhao/",
+     "angulo": "Relato da escolha.",
      "tipo": "noticia",
      "enquadramento": "neutro",
      "data": "2026-12-29"
