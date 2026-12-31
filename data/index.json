@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-30T15:07:29+00:00",
+ "atualizado_em": "2026-12-31T08:57:26+00:00",
  "edicoes": [
+  {
+   "data": "2026-12-31",
+   "arquivo": "data/edicoes/2026-12-31.json",
+   "historias": 10,
+   "gerado_em": "2026-12-31T05:57:26-03:00",
+   "manchete": "Moraes nega reduzir pena de Bolsonaro e de outros 25 condenados da trama golpista pela Lei da Dosimetria"
+  },
   {
    "data": "2026-12-30",
    "arquivo": "data/edicoes/2026-12-30.json",

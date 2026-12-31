@@ -1,0 +1,1116 @@
+{
+ "tipo": "edicao",
+ "data": "2026-12-31",
+ "gerado_em": "2026-12-31T05:57:26-03:00",
+ "historias": [
+  {
+   "id": "moraes-nega-reduzir-pena-de-bolsonaro-e-25-condenados-pela-dosimetria",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Moraes nega reduzir pena de Bolsonaro e de outros 25 condenados da trama golpista pela Lei da Dosimetria",
+   "lide": "O ministro manteve na quarta (30) a pena de 27 anos e 3 meses do ex-presidente, mas mandou recalcular o prazo para progressão de regime; a defesa pedia reduzi-la para cerca de 22 anos e vai recorrer. A decisão vale também para generais e ex-ministros, e a oposição reagiu cobrando anistia no Senado.",
+   "contexto": "A Lei da Dosimetria, validada pelo STF em dezembro, já serviu para reduzir as penas de ao menos 389 condenados pelo 8 de Janeiro, segundo o Valor. Na segunda (28), Moraes negou o mesmo pedido a Daniel Silveira.",
+   "fatos": [
+    {
+     "texto": "Moraes negou reduzir a pena de Jair Bolsonaro e de outros 25 condenados dos núcleos principais da trama golpista com base na Lei da Dosimetria.",
+     "base": "3 fontes independentes (g1, Gazeta do Povo, Revista Fórum)"
+    },
+    {
+     "texto": "A pena de Bolsonaro, de 27 anos e 3 meses, foi mantida; a defesa pedia redução para cerca de 22 anos.",
+     "base": "2 fontes independentes (Revista Fórum, Al Jazeera)"
+    },
+    {
+     "texto": "Moraes determinou o recálculo do prazo para progressão de regime de Bolsonaro.",
+     "base": "Gazeta do Povo"
+    },
+    {
+     "texto": "Também tiveram o pedido negado Augusto Heleno, Almir Garnier, Paulo Sérgio Nogueira, Alexandre Ramagem, Anderson Torres e Filipe Martins.",
+     "base": "2 fontes independentes (Gazeta do Povo, O Antagonista)"
+    },
+    {
+     "texto": "A decisão se baseia na avaliação de que Bolsonaro liderou uma organização criminosa; a defesa disse que vai recorrer, e o caso pode ir à Primeira Turma.",
+     "base": "BBC News Brasil"
+    },
+    {
+     "texto": "Flávio Bolsonaro e Rogério Marinho criticaram a decisão e cobraram do Senado a votação de anistia; Flávio pediu votos para Marinho à presidência da Casa.",
+     "base": "3 fontes independentes (Valor, CNN Brasil, Poder360)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A decisão dribla a Lei da Dosimetria e expõe contradições no caso de Bolsonaro.",
+     "quem": "Gazeta do Povo"
+    },
+    {
+     "texto": "A defesa deve questionar a soma das penas por golpe de Estado e abolição violenta do Estado Democrático de Direito.",
+     "quem": "Juristas ouvidos pelo DCM"
+    },
+    {
+     "texto": "'Não existe mais lei no Brasil'.",
+     "quem": "Flávio Bolsonaro"
+    },
+    {
+     "texto": "A decisão é 'histórica'.",
+     "quem": "Lindbergh Farias (PT-RJ)"
+    },
+    {
+     "texto": "Partidos do Centrão que ajudaram a aprovar a lei e terão ministérios minimizam o revés de Bolsonaro.",
+     "quem": "O Globo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Aliados do governo celebram a decisão como confirmação de que os líderes do golpe não podem ser beneficiados pela lei.",
+    "oposicao": "A oposição diz que Moraes contornou a lei aprovada pelo Congresso e cobra anistia no Senado."
+   },
+   "visao_de_fora": "A Al Jazeera registrou que o pedido para reduzir a pena de 27 para 22 anos foi negado.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-29",
+    "id": "moraes-nega-reduzir-pena-de-daniel-silveira-pela-lei-da-dosimetria",
+    "titulo": "Moraes nega reduzir pena de Daniel Silveira pela Lei da Dosimetria"
+   },
+   "materias": [
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
+     "url": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Explica os fundamentos e os próximos passos da defesa.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Decisão de Moraes dribla Lei da Dosimetria e expõe contradições no caso de Bolsonaro",
+     "url": "https://www.gazetadopovo.com.br/republica/decisao-de-moraes-dribla-lei-da-dosimetria-e-expoe-contradicoes-no-caso-de-bolsonaro/",
+     "angulo": "Análise crítica da decisão.",
+     "tipo": "analise",
+     "enquadramento": "oposicao",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Além de Bolsonaro, Moraes mantém penas de outros 25 condenados por trama golpista; veja quem são",
+     "url": "https://revistaforum.com.br/politica/moraes-mantem-pena-26-condenados-golpe-quem-sao/",
+     "angulo": "Lista os condenados.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+     "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+     "angulo": "Em inglês: 'Ministro do STF rejeita pedido de redução da pena de Bolsonaro'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Dosimetria: Moraes nega redução de pena de generais e ex-ministros de Bolsonaro",
+     "url": "https://www.gazetadopovo.com.br/republica/dosimetria-moraes-nega-reducao-de-pena-de-generais-e-ex-ministros-de-bolsonaro/",
+     "angulo": "Nomeia os militares e ex-ministros.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Dosimetria: juristas avaliam decisão de Moraes e chances de recurso de Bolsonaro",
+     "url": "https://www.diariodocentrodomundo.com.br/dosimetria-juristas-avaliam-decisao-de-moraes-e-chances-de-recurso-de-bolsonaro/",
+     "angulo": "Ouve juristas sobre o recurso.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Após Moraes negar dosimetria a Bolsonaro, Flávio defende voto aberto em Marinho à Presidência do Senado",
+     "url": "https://www.cnnbrasil.com.br/politica/apos-moraes-negar-dosimetria-a-bolsonaro-flavio-defende-voto-aberto-em-marinho-a-presidencia-do-senado/",
+     "angulo": "Reação política da oposição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lindbergh celebra derrota de Bolsonaro na dosimetria das penas: ‘histórico’",
+     "url": "https://www.brasil247.com/brasil/lindbergh-celebra-derrota-de-bolsonaro-na-dosimetria-das-penas-historico/",
+     "angulo": "Reação de aliados do governo.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Rogério Marinho critica decisão de Moraes sobre pena de Bolsonaro e cobra Senado por anistia",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/30/rogerio-marinho-critica-decisao-de-moraes-sobre-pena-de-bolsonaro-e-cobra-senado-por-anistia.ghtml",
+     "angulo": "Reação do líder da oposição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Com ministérios no novo governo Lula, Centrão minimiza revés de Bolsonaro na trama golpista e evita críticas a Moraes",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/31/com-ministerios-no-novo-governo-lula-centrao-minimiza-reves-de-bolsonaro-na-trama-golpista-e-evita-criticas-a-moraes.ghtml",
+     "angulo": "Mostra a reação contida do Centrão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "lula-completa-41-ministerios-com-11-pastas-para-partidos-de-centro",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Lula completa os 41 ministérios do quarto mandato, com 11 pastas para partidos de centro",
+   "lide": "O presidente anunciou na quarta (30) os 21 nomes que faltavam, entre eles o governador Rafael Fonteles na Educação e Jorge Viana no Meio Ambiente. O PT fica com o maior número de pastas, e PP, União Brasil e Republicanos, que apoiaram Flávio Bolsonaro no segundo turno, levam duas cada.",
+   "fatos": [
+    {
+     "texto": "Lula concluiu a montagem do ministério, com 41 ministros, ao anunciar 21 nomes na quarta (30).",
+     "base": "3 fontes independentes (g1, Poder360, Revista Oeste)"
+    },
+    {
+     "texto": "Partidos de centro terão 11 dos 41 ministérios: MDB com 3, e PSD, União Brasil, PP e Republicanos com 2 cada.",
+     "base": "Poder360"
+    },
+    {
+     "texto": "PP, União Brasil e Republicanos, que apoiaram Flávio Bolsonaro no segundo turno, terão seis ministérios, entre eles Indústria, Integração Regional e Portos e Aeroportos.",
+     "base": "CNN Brasil"
+    },
+    {
+     "texto": "O governador do Piauí, Rafael Fonteles, foi escolhido para o Ministério da Educação.",
+     "base": "3 fontes independentes (g1, Nexo, Brasil 247)"
+    },
+    {
+     "texto": "O PT terá o maior número de ministérios.",
+     "base": "g1"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "As escolhas posicionam peças para a sucessão de Lula, com Camilo e Fonteles em evidência e Haddad fora.",
+     "quem": "BBC News Brasil"
+    },
+    {
+     "texto": "Lula ainda terá de acomodar aliados que ficaram de fora da Esplanada.",
+     "quem": "CNN Brasil"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Um ministério amplo que garante governabilidade no Congresso.",
+    "oposicao": "Lula entrega pastas a partidos que apoiaram Flávio em troca de votos."
+   },
+   "visao_de_fora": "O Clarín publicou a lista dos 41 ministros e destacou que o número é recorde.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-27",
+    "id": "lula-anuncia-kassab-e-fatima-bezerra-e-cobra-votos-do-centrao",
+    "titulo": "Lula anuncia Kassab nas Cidades e Fátima Bezerra nas Mulheres e cobra votos do centrão"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Lula dá maior número de ministérios ao PT no próximo governo e inclui Centrão no cálculo para garantir governabilidade",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/31/lula-da-maior-numero-de-ministerios-ao-pt-no-proximo-governo-e-inclui-centrao-no-calculo-para-garantir-governabilidade.ghtml",
+     "angulo": "Divisão por partidos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Saiba quem são os 41 ministros do Lula 4",
+     "url": "https://www.poder360.com.br/poder-governo/saiba-quem-sao-os-41-ministros-do-lula-4/",
+     "angulo": "Lista completa.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-entrega-seis-ministerios-a-partidos-que-apoiaram-flavio-bolsonaro-no-2o-turno/",
+     "angulo": "Foco nos partidos que estavam com a oposição.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Convite a Fonteles é uma honra para o Piauí, diz Wellington Dias",
+     "url": "https://www.brasil247.com/brasil/convite-a-fonteles-e-uma-honra-para-o-piaui-diz-wellington-dias/",
+     "angulo": "Reação de aliados à escolha para o MEC.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+     "url": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Análise sobre a sucessão.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "nexo",
+     "titulo": "Quem é Rafael Fonteles, o ministro da Educação de Lula em 2027",
+     "url": "https://www.nexojornal.com.br/expresso/2026/12/30/quem-e-rafael-fonteles-ministro-da-educacao-lula",
+     "angulo": "Perfil do novo ministro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Lula da Silva confirmó a los 41 ministros de su cuarto mandato presidencial en Brasil: uno por uno, quiénes son",
+     "url": "https://www.clarin.com/mundo/lula-da-silva-confirmo-41-ministros-cuarto-mandato-presidencial-brasil_0_kyp0LdRZNO.html",
+     "angulo": "Em espanhol: 'Lula confirma os 41 ministros'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Partidos de centro terão 11 dos 41 ministros do Lula 4",
+     "url": "https://www.poder360.com.br/poder-governo/partidos-de-centro-terao-11-dos-41-ministros-do-lula-4/",
+     "angulo": "Conta das pastas do centro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "marina-fica-fora-e-jorge-viana-assume-o-meio-ambiente",
+   "editoria": "Meio ambiente",
+   "escopo": "brasil",
+   "titulo": "Marina Silva fica fora do governo, Jorge Viana assume o Meio Ambiente, e ex-ministra rebate Lula",
+   "lide": "Ao anunciar o substituto, Lula disse que Marina estava 'cansada de ser ministra' por 'apanhar muito'; ela respondeu que concordar seria 'concordar que cansei de viver'. Lula voltou a falar em criar uma autoridade climática e citou uma função internacional como possível destino para ela.",
+   "fatos": [
+    {
+     "texto": "Lula escolheu Jorge Viana (PT-AC) para o Ministério do Meio Ambiente no lugar de Marina Silva (Rede).",
+     "base": "4 fontes independentes (Folha, Revista Oeste, Gazeta do Povo, Brasil 247)"
+    },
+    {
+     "texto": "Lula disse que Marina estava 'cansada de ser ministra'.",
+     "base": "3 fontes independentes (Revista Oeste, Gazeta do Povo, Valor)"
+    },
+    {
+     "texto": "Marina rebateu e disse que 'se cansar da causa é se cansar de viver'; também desejou sucesso a Viana.",
+     "base": "3 fontes independentes (Valor, g1, Brasil 247)"
+    },
+    {
+     "texto": "Lula voltou a falar na criação de uma autoridade climática e citou uma função internacional para Marina.",
+     "base": "O Globo"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A troca ignora a ala ambiental do governo e gera temor de piora no desmatamento.",
+     "quem": "Folha, ouvindo ambientalistas"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Troca de Marina Silva por Jorge Viana ignora ala ambiental e gera temor de piora no desmatamento",
+     "url": "https://www1.folha.uol.com.br/ambiente/2026/12/troca-de-marina-silva-por-jorge-viana-ignora-ala-ambiental-e-gera-temor-de-piora-no-desmatamento.shtml",
+     "angulo": "Foco no temor de ambientalistas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Lula diz que Marina está “cansada” por “apanhar muito” no ministério; ex-ministra reage",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-diz-que-marina-esta-cansada-por-apanhar-muito-no-ministerio-ex-ministra-reage/",
+     "angulo": "Registra a fala e a resposta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Marina deseja sucesso a Jorge Viana e diz que não estava cansada de ser ministra",
+     "url": "https://www.brasil247.com/meio-ambiente/marina-deseja-sucesso-a-jorge-viana-e-diz-que-nao-estava-cansada-de-ser-ministra/",
+     "angulo": "Destaca o tom conciliador e a contestação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Sem Marina na equipe, Lula ressuscita autoridade climática e cita função internacional como possível destino de ex-ministra",
+     "url": "https://oglobo.globo.com/politica/noticia/2026/12/31/sem-marina-na-equipe-lula-ressuscita-autoridade-climatica-e-cita-funcao-internacional-como-possivel-destino-de-ex-ministra.ghtml",
+     "angulo": "Lembra que a autoridade climática já foi anunciada duas vezes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Lula diz que Marina está ‘cansada de ser ministra’",
+     "url": "https://revistaoeste.com/politica/lula-diz-que-marina-esta-cansada-de-ser-ministra/",
+     "angulo": "Registro da fala de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Marina rebate Lula após ficar fora do novo governo: 'Concordar que estou cansada seria concordar que cansei de viver'",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml",
+     "angulo": "Íntegra da resposta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "terra",
+     "titulo": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
+     "url": "https://www.terra.com.br/noticias/brasil/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada,0876c8610e65f934de6a2563409d12d3fza0h09d.html",
+     "angulo": "Relato da reação nas redes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "governo-cassa-aposentadoria-de-silvinei-vasques",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor da PRF condenado na trama golpista",
+   "lide": "A portaria publicada no Diário Oficial na quarta (30) cumpre decisão do STF. Vasques foi condenado a 24 anos e 6 meses de prisão por usar a PRF para interferir nas eleições de 2022.",
+   "fatos": [
+    {
+     "texto": "O governo federal cassou a aposentadoria de Silvinei Vasques, ex-diretor-geral da PRF, de cerca de R$ 23 mil.",
+     "base": "Diário Oficial da União, citado por 4 fontes independentes (Agência Brasil, g1, Jovem Pan, Revista Fórum)"
+    },
+    {
+     "texto": "A medida cumpre determinação do STF.",
+     "base": "2 fontes independentes (Jovem Pan, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "Vasques foi condenado a 24 anos e 6 meses de prisão por participação na trama golpista.",
+     "base": "2 fontes independentes (Jovem Pan, Band)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF",
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-cassa-aposentadoria-de-silvinei-vasques",
+     "angulo": "Relato factual.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor-geral da PRF",
+     "url": "https://jovempan.com.br/politica/governo-cassa-aposentadoria-de-r-23-mil-de-silvinei-vasques-ex-diretor-geral-da-prf/",
+     "angulo": "Destaca o cumprimento de decisão do STF.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Silvinei Vasques, golpista ex-diretor da PRF, tem aposentadoria retirada",
+     "url": "https://revistaforum.com.br/politica/silvinei-vasques-golpista-prf-aposentadoria-retirada/",
+     "angulo": "Chama Vasques de 'golpista' no título.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Condenado por trama golpista, Silvinei Vasques perde aposentadoria de R$ 23 mil",
+     "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/30/condenado-por-trama-golpista-silvinei-vasques-perde-aposentadoria-de-r-23-mil.ghtml",
+     "angulo": "Nota do Jornal Nacional.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Governo Lula cassa aposentadoria de Silvinei Vasques, ex-diretor da PRF",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/governo-lula-cassa-aposentadoria-de-silvinei-vasques-ex-diretor-da-prf",
+     "angulo": "Atribui a medida ao 'governo Lula'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Governo cassa aposentadoria de Silvinei Vasques, ex-diretor da PRF",
+     "url": "https://www.band.com.br/politica/governo-cassa-aposentadoria-de-silvinei-vasques-ex-diretor-da-prf",
+     "angulo": "Lembra a condenação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "Ex-diretor da PRF tem aposentadoria cassada pelo governo federal",
+     "url": "https://www.cartacapital.com.br/politica/ex-diretor-da-prf-tem-aposentadoria-cassada-pelo-governo-federal/",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "reveillon-tem-calor-intenso-e-risco-de-chuva-em-17-capitais",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Réveillon terá calor intenso e risco de chuva em 17 capitais; calor eleva mortes no Rio, e temporais atingem o Sul",
+   "lide": "A virada de 2027 deve ter temperaturas altas na maior parte do país e possibilidade de chuva durante as festas, segundo a previsão. No Rio, a Secretaria de Saúde relatou aumento de atendimentos e mortes ligadas ao calor; no Rio Grande do Sul, temporais deixaram dois mortos.",
+   "fatos": [
+    {
+     "texto": "A previsão indica calor intenso e risco de chuva durante o réveillon em 17 capitais.",
+     "base": "Folha"
+    },
+    {
+     "texto": "A Secretaria estadual de Saúde do Rio relatou aumento de atendimentos e de mortes relacionados à onda de calor.",
+     "base": "O Globo, citando a secretaria"
+    },
+    {
+     "texto": "O Rio chega ao último dia do ano com temperaturas perto de 40 °C e milhares de imóveis sem luz.",
+     "base": "2 fontes independentes (O Globo, DCM)"
+    },
+    {
+     "texto": "O Inmet mantém alerta vermelho de calor no Norte e alerta laranja de tempestades no Sul.",
+     "base": "SBT News"
+    },
+    {
+     "texto": "Temporais no Rio Grande do Sul derrubaram árvores em cidades como Gramado e deixaram dois mortos.",
+     "base": "Band"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "São Paulo teve o dezembro mais quente desde 1943.",
+     "quem": "O Globo, com base em medições"
+    },
+    {
+     "texto": "Os jovens podem se tornar as principais vítimas do calor extremo.",
+     "quem": "Estudo citado pelo g1"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-29",
+    "id": "inmet-amplia-alerta-vermelho-de-calor-para-15-estados-e-df",
+    "titulo": "Inmet amplia alerta vermelho de calor para 2.387 cidades de 15 estados e DF a partir de quarta"
+   },
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Réveillon deve ter calor intenso e risco de chuva em 17 capitais brasileiras",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/reveillon-deve-ter-calor-intenso-e-risco-de-chuva-em-17-capitais-brasileiras.shtml",
+     "angulo": "Previsão para a virada.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Calor intenso faz aumentar o número de mortes no Estado do Rio, diz secretaria",
+     "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/calor-intenso-faz-aumentar-o-numero-de-mortes-no-estado-do-rio-diz-secretaria.ghtml",
+     "angulo": "Dados de saúde do Rio.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Lula questiona apagões no Rio em meio a onda de calor: “Sem energia com 37 graus?”",
+     "url": "https://www.diariodocentrodomundo.com.br/lula-cobra-explicacoes-apagoes-rio-light-onda-calor/",
+     "angulo": "Cobrança do presidente à concessionária.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Inmet emite alerta de calor extremo no Norte e tempestades no Sul",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-de-calor-extremo-no-norte-e-tempestades-no-sul",
+     "angulo": "Avisos do Inmet.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Tempestade em Gramado arranca árvores e atinge carros; veja imagens",
+     "url": "https://www.band.com.br/nacional/rs/tempestade-em-gramado-arranca-arvores-e-atinge-carros-veja-imagens",
+     "angulo": "Estragos no RS.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Por que os jovens podem se tornar as principais vítimas do calor extremo",
+     "url": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-os-jovens-podem-se-tornar-as-principais-vitimas-do-calor-extremo.ghtml",
+     "angulo": "Estudo sobre risco para jovens.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Previsão do tempo para Rio de Janeiro hoje: alerta de grande perigo de onda de calor e temperaturas estáveis",
+     "url": "https://revistaforum.com.br/clima/rio-de-janeiro-previsao-31-12-2026/",
+     "angulo": "Previsão do dia para o Rio.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Temporais e onda de calor afetam aviação brasileira; saiba o que fazer em caso de voo cancelado",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil/temporais-ventanias-e-onda-de-calor-afeta-aviacao-brasileira-saiba-o-que-fazer-em-caso-de-voo-cancelado/",
+     "angulo": "Efeitos na aviação.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "caso-diogenes-policia-diz-que-ninguem-usava-colete-na-lancha",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Caso Diógenes: polícia diz que nenhum passageiro usava colete, e viúva acusa condutor de não prestar socorro",
+   "lide": "A Polícia Civil e o Ministério Público do Rio abriram investigações sobre o naufrágio que matou o goleiro do Santos, o filho dele, a mãe e a babá em Búzios. O condutor foi preso em flagrante, segundo o Nexo; a viúva o acusa de não prestar socorro, e a defesa diz que ele socorreu as vítimas.",
+   "fatos": [
+    {
+     "texto": "A Polícia Civil afirmou que nenhum passageiro usava colete salva-vidas no momento do acidente.",
+     "base": "2 fontes independentes (Folha via ICL, Brasil 247)"
+    },
+    {
+     "texto": "A Polícia Civil e o MPRJ abriram investigações sobre o naufrágio.",
+     "base": "2 fontes independentes (Agência Brasil, Folha)"
+    },
+    {
+     "texto": "Morreram Diógenes, o filho Miguel, de 11 meses, a mãe, Vilma Maria Silva, e a babá Kátia Regina Nunes.",
+     "base": "2 fontes independentes (BBC News Brasil, g1)"
+    },
+    {
+     "texto": "A viúva, Maria Clara Coutinho, disse que a família não pulou da lancha e acusou o condutor de não prestar socorro; a defesa afirma que ele socorreu.",
+     "base": "3 fontes independentes (Jovem Pan, Veja, SBT News)"
+    },
+    {
+     "texto": "O velório de Diógenes, do filho e da mãe será em Santos na sexta (1º).",
+     "base": "2 fontes independentes (CNN Brasil, Jovem Pan)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Tragédias como a de Búzios se repetem no país desde o Bateau Mouche.",
+     "quem": "Alexandre Garcia, na Gazeta do Povo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-30",
+    "id": "goleiro-diogenes-do-santos-morre-em-acidente-de-lancha-em-buzios",
+    "titulo": "Goleiro Diógenes, do Santos, morre em acidente de lancha em Búzios com a mãe, o filho e a babá"
+   },
+   "materias": [
+    {
+     "fonte": "icl",
+     "titulo": "Polícia ouve testemunhas em Búzios (RJ) e diz que nenhum passageiro usava colete no momento do acidente",
+     "url": "https://iclnoticias.com.br/policia-ouve-testemunhas-em-buzios-rj/",
+     "angulo": "Republica a Folha com a apuração policial.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Esposa de Diógenes detalha acidente fatal e critica condutor de lancha",
+     "url": "https://veja.abril.com.br/esporte/esposa-de-diogenes-detalha-acidente-fatal-e-critica-condutor-de-lancha/",
+     "angulo": "Relato da viúva.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
+     "angulo": "Abertura das investigações.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "nexo",
+     "titulo": "O que a tragédia de Búzios mostra sobre segurança no mar",
+     "url": "https://www.nexojornal.com.br/expresso/2026/12/30/acidente-em-buzios-lancha-goleiro-diogenes-praia-seguranca",
+     "angulo": "Explicador sobre segurança náutica.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Esposa de Diógenes nega que família tenha pulado da lancha e diz que piloto não prestou socorro",
+     "url": "https://jovempan.com.br/brasil/esposa-de-diogenes-nega-que-familia-tenha-pulado-da-lancha-e-diz-que-piloto-nao-prestou-socorro/",
+     "angulo": "Contesta a versão de que a família pulou.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
+     "url": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Resumo do que se sabe.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Passageiros não usavam coletes em naufrágio em Búzios, afirma polícia",
+     "url": "https://www.brasil247.com/brasil/passageiros-nao-usavam-coletes-em-naufragio-em-buzios-afirma-policia/",
+     "angulo": "Foco na falta de coletes.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Do Bateau Mouche a Búzios, nossas tragédias se repetem",
+     "url": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/acidente-buzios-lancha/",
+     "angulo": "Comentário sobre fiscalização.",
+     "tipo": "opiniao",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "O que se sabe e o que falta saber sobre o acidente que deixou quatro mortos em Búzios (RJ)",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/o-que-se-sabe-e-o-que-falta-saber-sobre-o-acidente-que-deixou-quatro-mortos-em-buzios-rj.shtml",
+     "angulo": "Explicador.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "cmn-reduz-juros-do-minha-casa-minha-vida-para-a-faixa-3",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "CMN reduz juros do Minha Casa, Minha Vida para famílias com renda de R$ 5 mil a R$ 7,6 mil",
+   "lide": "O Conselho Monetário Nacional cortou em 0,66 ponto percentual ao ano as taxas dos financiamentos com recursos do Fundo Social para parte da Faixa 3, que passam a até 7% ao ano. A medida foi aprovada na quarta (30).",
+   "fatos": [
+    {
+     "texto": "O CMN reduziu os juros dos financiamentos do Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda de R$ 5.000,01 a R$ 7.600.",
+     "base": "3 fontes independentes (Valor, Poder360, InfoMoney)"
+    },
+    {
+     "texto": "As taxas caem 0,66 ponto percentual ao ano.",
+     "base": "Poder360"
+    },
+    {
+     "texto": "A taxa nominal passa a até 7% ao ano.",
+     "base": "CNN Brasil"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "Não encontramos a medida nos feeds de hoje de veículos de esquerda nem de direita; a busca em Brasil 247, CartaCapital, Gazeta do Povo e Jovem Pan só trouxe matérias anteriores sobre o programa.",
+   "materias": [
+    {
+     "fonte": "valor",
+     "titulo": "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-reduz-juros-do-fundo-social-para-parte-das-famlias-da-faixa-3-do-minha-casa-minha-vida.ghtml",
+     "angulo": "Detalha a faixa de renda beneficiada.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Governo reduz juros do Minha Casa, Minha Vida para beneficiários",
+     "url": "https://www.poder360.com.br/poder-economia/governo-reduz-juros-do-minha-casa-minha-vida-para-beneficiarios/",
+     "angulo": "Informa o tamanho do corte.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "CMN reduz juros para financiamento da faixa 3 do Minha Casa, Minha Vida",
+     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/cmn-reduz-juros-para-financiamento-da-faixa-3-do-minha-casa-minha-vida/",
+     "angulo": "Informa a nova taxa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "CMN reduz juros do Minha Casa, Minha Vida para famílias da Faixa 3",
+     "url": "https://www.infomoney.com.br/economia/cmn-reduz-juros-do-minha-casa-minha-vida-para-familias-da-faixa-3/",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "cia-ve-drones-cubanos-sem-alcance-e-eua-pedem-saida-de-americanos",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "CIA avaliou que drones cubanos não alcançam os EUA, dizem emissoras; embaixada pede que americanos deixem Cuba",
+   "lide": "Segundo CBS e CNN, a avaliação da agência contradiz o argumento de Trump para bombardear Havana. A embaixada americana endureceu o alerta aos cidadãos, Trump notificou o Congresso chamando o ataque de 'limitado', e Putin e Trump falaram sobre Cuba por telefone.",
+   "fatos": [
+    {
+     "texto": "CBS e CNN informaram que a CIA avaliou que os drones cubanos não têm alcance para chegar ao território americano.",
+     "base": "2 fontes independentes (Gazeta do Povo, El País)"
+    },
+    {
+     "texto": "A embaixada dos EUA em Havana recomendou que americanos deixem Cuba e limitem a exposição em espaços públicos.",
+     "base": "3 fontes independentes (CNN Brasil, Gazeta do Povo, The Guardian)"
+    },
+    {
+     "texto": "Trump notificou formalmente o Congresso sobre o ataque e o chamou de 'limitado, medido e planejado'.",
+     "base": "2 fontes independentes (New York Post, DCM)"
+    },
+    {
+     "texto": "Um diplomata cubano negou que haja conversas entre Havana e Washington, depois de Trump dizer que Rubio estava 'tendo conversas muito boas'.",
+     "base": "2 fontes independentes (CNN Brasil, Brasil 247)"
+    },
+    {
+     "texto": "Putin e Trump conversaram cerca de 40 minutos, e o russo transmitiu as posições de Díaz-Canel.",
+     "base": "Brasil 247, citando o Kremlin"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O argumento de que Cuba abriga bases de espionagem russas e chinesas é pouco sustentado.",
+     "quem": "Le Monde"
+    },
+    {
+     "texto": "Cuba é patrocinadora do terrorismo, e os drones podem acabar com cartéis.",
+     "quem": "Tommy Pigott, porta-voz do Departamento de Estado"
+    },
+    {
+     "texto": "Cuba está isolada porque seus aliados latino-americanos viraram à direita.",
+     "quem": "Financial Times"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Os drones cubanos ameaçam o território dos EUA",
+     "rotulo": "Contraditório",
+     "explicacao": "Trump usou a ameaça para justificar o ataque, mas avaliação da CIA relatada por CBS e CNN diz que os drones não têm esse alcance.",
+     "onde_circula": "governo Trump"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "Lula também rejeitou as alegações dos EUA sobre o programa de drones cubano, segundo a Al Jazeera.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-30",
+    "id": "trump-promete-cuba-livre-e-papa-pede-dialogo-urgente",
+    "titulo": "Trump promete 'Cuba livre' ao lado de Milei e Bukele; papa pede diálogo urgente entre EUA e Cuba"
+   },
+   "materias": [
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "EUA recomendam que cidadãos deixem Cuba; CBS e CNN dizem que CIA viu drones sem alcance até território americano",
+     "url": "https://www.gazetadopovo.com.br/mundo/eua-recomendam-que-cidadaos-deixem-cuba-cbs-e-cnn-dizem-que-cia-viu-drones-sem-alcance-ate-territorio-americano/",
+     "angulo": "Junta o alerta da embaixada à avaliação da CIA.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "elpaisbrasil",
+     "titulo": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+     "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+     "angulo": "Em espanhol: 'A CIA desmente Trump sobre os drones cubanos'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
+     "url": "https://nypost.com/2026/12/31/us-news/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+     "angulo": "Em inglês: 'Trump notifica o Congresso e chama o ataque de limitado'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Putin e Trump discutem situação de Cuba após ataque militar dos EUA",
+     "url": "https://www.brasil247.com/mundo/putin-e-trump-discutem-situacao-de-cuba-apos-ataque-militar-dos-eua/",
+     "angulo": "Relato da ligação pelo lado russo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Embaixada dos EUA diz que americanos em Cuba devem deixar a ilha",
+     "url": "https://www.cnnbrasil.com.br/internacional/embaixada-dos-eua-diz-que-americanos-em-cuba-devem-deixar-a-ilha/",
+     "angulo": "O alerta da embaixada.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Bases d’espionnage russes et chinoises à Cuba : l’argument peu étayé des frappes américaines",
+     "url": "https://www.lemonde.fr/international/article/2026/12/31/bases-d-espionnage-russes-et-chinoises-a-cuba-l-argument-peu-etaye-des-frappes-americaines_6826953_3210.html",
+     "angulo": "Em francês: 'Bases de espionagem russas e chinesas em Cuba: o argumento pouco sustentado'.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "State Dept. Spox: Cuba's a Terror Sponsor, Drones Could End Up with Cartels",
+     "url": "https://www.breitbart.com/clips/2026/12/30/state-dept-spox-cubas-a-terror-sponsor-drones-could-end-up-with-cartels/",
+     "angulo": "Em inglês: porta-voz diz que Cuba patrocina o terror e drones podem ir a cartéis.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+     "angulo": "Em inglês: Díaz-Canel diz que nunca se renderá.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Diplomata cubano nega conversas entre Havana e Washington neste momento",
+     "url": "https://www.cnnbrasil.com.br/internacional/diplomata-cubano-nega-conversas-entre-havana-e-washington-neste-momento/",
+     "angulo": "Contradiz a fala de Trump sobre negociações.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "trump-reune-equipe-de-seguranca-para-avaliar-novos-ataques-ao-ira",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Trump reúne equipe de segurança para avaliar novos ataques ao Irã, e petróleo sobe",
+   "lide": "Segundo autoridades americanas ouvidas por Axios e The New York Times, Trump discutiu na quarta (30) retomar operações de grande escala contra Teerã, dois dias depois do ataque a Cuba. O Irã disse estar 'mais preparado do que nunca' para a guerra.",
+   "fatos": [
+    {
+     "texto": "Trump se reuniu com sua equipe de segurança nacional na quarta (30) para discutir novos ataques ao Irã, segundo autoridades americanas.",
+     "base": "3 fontes independentes (Axios, CNN Brasil, Bloomberg citando o NYT)"
+    },
+    {
+     "texto": "O petróleo subiu com a possibilidade de novos ataques.",
+     "base": "Financial Times"
+    },
+    {
+     "texto": "O chanceler iraniano, Abbas Araghchi, disse que o país está mais preparado do que nunca para uma guerra.",
+     "base": "Brasil 247"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O governo Trump está frustrado com um conflito de dez meses e pode agir antes de os democratas assumirem o Congresso.",
+     "quem": "The Guardian, citando fontes"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "A alta do petróleo afeta o preço dos combustíveis e as contas da Petrobras, que puxou as maiores altas da Bolsa brasileira em 2026.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "axios",
+     "titulo": "Trump meets with national security team to weigh fresh strikes on Iran",
+     "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+     "angulo": "Em inglês: 'Trump se reúne com equipe para avaliar novos ataques ao Irã'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Irã afirma estar mais preparado do que nunca para uma guerra e desafia ameaças dos EUA",
+     "url": "https://www.brasil247.com/mundo/ira-afirma-estar-mais-preparado-do-que-nunca-para-uma-guerra-e-desafia-ameacas-dos-eua/",
+     "angulo": "Dá a versão de Teerã.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Trump avalia novos ataques ao Irã, dizem fontes",
+     "url": "https://www.cnnbrasil.com.br/internacional/trump-avalia-novos-ataques-ao-ira/",
+     "angulo": "Liga a reunião ao ataque a Cuba.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Trump reportedly mulling new attacks on Iran",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+     "angulo": "Em inglês: 'Trump estaria avaliando novos ataques ao Irã'; cita frustração com a guerra.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Oil rises as Trump considers new strikes on Iran",
+     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+     "angulo": "Em inglês: 'Petróleo sobe com Trump avaliando novos ataques'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Trump avalia nova ofensiva de grande escala dos EUA contra o Irã, diz NYT",
+     "url": "https://www.diariodocentrodomundo.com.br/trump-avalia-novos-ataques-eua-contra-ira/",
+     "angulo": "Repercute o NYT.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "bloomberg",
+     "titulo": "Trump Weighs Fresh Round of Major Strikes on Iran, NYT Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says",
+     "angulo": "Em inglês: repercute o NYT.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "tempestade-recorde-na-california-adia-rose-parade-pela-primeira-vez",
+   "editoria": "Clima",
+   "escopo": "mundo",
+   "titulo": "Tempestade recorde na Califórnia provoca enchentes e adia a Rose Parade pela primeira vez",
+   "lide": "Uma forte tempestade de inverno inundou cidades do norte da Califórnia e fechou o parque de Yosemite, e os organizadores adiaram para sábado o desfile de Ano Novo de Pasadena, que nunca havia sido suspenso pelo tempo em 137 anos.",
+   "fatos": [
+    {
+     "texto": "A Rose Parade, desfile de Ano Novo em Pasadena, foi adiada pela primeira vez por causa do tempo em 137 anos.",
+     "base": "3 fontes independentes (BBC, The Guardian, New York Post)"
+    },
+    {
+     "texto": "A tempestade provocou enchentes nos condados de Santa Cruz e Monterey e levou ao fechamento de Yosemite.",
+     "base": "2 fontes independentes (The Guardian, Euronews)"
+    },
+    {
+     "texto": "A tempestade trouxe chuva recorde e nevascas, afetando milhões de pessoas.",
+     "base": "2 fontes independentes (Al Jazeera, Breitbart)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "O Brasil vive o extremo oposto na virada do ano, com onda de calor no Sudeste e temporais no Sul.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "bbc",
+     "titulo": "California's Rose Parade postponed for first time ever over relentless storm",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: 'Rose Parade é adiada pela primeira vez'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+     "angulo": "Em inglês: enchentes e fechamento de Yosemite.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Rose Parade Postponed as Powerful Storm Descends on California",
+     "url": "https://www.breitbart.com/politics/2026/12/30/rose-parade-postponed-as-powerful-storm-descends-on-california/",
+     "angulo": "Em inglês: adiamento do desfile e chuva recorde.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "California hit with record breaking storm, impacting millions",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+     "angulo": "Em inglês, vídeo: tempestade recorde.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Fate of iconic Rose Parade decided as massive California storm looms",
+     "url": "https://nypost.com/2026/12/30/us-news/rose-parade-postponed-in-historic-move-as-california-weather-rages/",
+     "angulo": "Em inglês: compara com guerras e pandemia, únicas outras interrupções.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    },
+    {
+     "fonte": "euronews",
+     "titulo": "Powerful winter storm unleashes floods across northern California",
+     "url": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+     "angulo": "Em inglês: enchentes no norte do estado.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-30"
+    }
+   ]
+  }
+ ]
+}
