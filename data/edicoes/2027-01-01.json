@@ -1,0 +1,1345 @@
+{
+ "tipo": "edicao",
+ "data": "2027-01-01",
+ "gerado_em": "2027-01-01T05:58:34-03:00",
+ "historias": [
+  {
+   "id": "salario-minimo-de-r-1-743-e-ir-sobre-lci-e-lca-entram-em-vigor",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Salário mínimo de R$ 1.743, perdão de dívidas do MEI e IR sobre LCI e LCA entram em vigor",
+   "lide": "O piso nacional sobe R$ 122, ou 7,5%, nesta sexta (1º), e reajusta aposentadorias e benefícios do INSS. Também passam a valer o perdão automático de dívidas de MEIs, o novo teto de faturamento do MEI, o salário-paternidade para autônomos e a cobrança de 5% de IR sobre novas LCI, LCA, CRI e CRA.",
+   "fatos": [
+    {
+     "texto": "O salário mínimo passa de R$ 1.621 para R$ 1.743, aumento de R$ 122 (7,5%), definido por decreto de 24 de dezembro.",
+     "base": "3 fontes independentes (Folha, g1, SBT News)"
+    },
+    {
+     "texto": "Dívidas previdenciárias de MEIs vencidas até 13 de outubro são canceladas automaticamente pelo Prospera MEI, sem pedido ou taxa.",
+     "base": "3 fontes independentes (Brasil 247, Veja, A Tarde)"
+    },
+    {
+     "texto": "O teto de faturamento do MEI sobe de R$ 81 mil para R$ 110 mil por ano.",
+     "base": "Veja"
+    },
+    {
+     "texto": "Novas LCI, LCA, CRI e CRA passam a pagar 5% de Imposto de Renda; títulos emitidos até 31 de dezembro seguem isentos.",
+     "base": "3 fontes independentes (CNN Brasil, InfoMoney, Diário do Poder)"
+    },
+    {
+     "texto": "Autônomos, MEIs e desempregados passam a poder receber do INSS salário-paternidade equivalente a até 10 dias de remuneração.",
+     "base": "2 fontes independentes (Metrópoles, Folha)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O MEI que quiser manter o perdão precisa cumprir condições e conferir o extrato de débitos até 10 de janeiro.",
+     "quem": "CartaCapital"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "folha",
+     "titulo": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
+     "url": "https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml",
+     "angulo": "Efeitos do novo piso no INSS.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Governo perdoa dívidas previdenciárias de MEIs a partir desta sexta-feira",
+     "url": "https://www.brasil247.com/economia/governo-perdoa-dividas-previdenciarias-de-meis-a-partir-desta-sexta-feira/",
+     "angulo": "Destaca o alcance do perdão, cerca de 4 milhões de MEIs.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "LCI, LCA, CRI e CRA passam a ter cobrança de 5% de IR a partir de hoje",
+     "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/lci-lca-cri-e-cra-passam-a-ter-cobranca-de-5-de-ir-a-partir-de-hoje/",
+     "angulo": "Fim da isenção para novas emissões.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+     "url": "https://veja.abril.com.br/economia/dividas-do-mei-serao-perdoadas-automaticamente-a-partir-desta-sexta/",
+     "angulo": "Perdão e novo teto de faturamento.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Salário mínimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benefícios",
+     "url": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml",
+     "angulo": "Explicador dos efeitos do reajuste.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "LCI e LCA passam a pagar 5% de IR a partir desta 6ª feira",
+     "url": "https://diariodopoder.com.br/dinheiro/e02-dinheiro/lci-e-lca-passam-a-pagar-5-de-ir-a-partir-desta-6a-feira",
+     "angulo": "Registro da nova tributação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cartacapital",
+     "titulo": "MEI terá dívidas perdoadas em janeiro, mas precisa cumprir condição para manter benefício",
+     "url": "https://www.cartacapital.com.br/do-micro-ao-macro/mei-2027-perdao-dividas-teto-das/",
+     "angulo": "Alerta para as condições do perdão e o boleto maior.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Novo salário mínimo de R$ 1.743 entra em vigor nesta sexta (1º)",
+     "url": "https://sbtnews.sbt.com.br/noticia/economia/novo-salario-minimo-de-r-1-743-entra-em-vigor-nesta-sexta-1",
+     "angulo": "Impacto em aposentadorias e benefícios.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027",
+     "url": "https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027/",
+     "angulo": "Como fica cada aplicação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "metropoles",
+     "titulo": "Entenda o que é o salário-paternidade e quem tem direito ao benefício",
+     "url": "https://www.metropoles.com/brasil/entenda-o-que-e-o-salario-paternidade-e-quem-tem-direito-ao-beneficio",
+     "angulo": "Quem pode pedir o novo benefício.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "rio-entra-em-2027-com-137-bairros-sem-luz-e-orgaos-cobram-light",
+   "editoria": "Infraestrutura",
+   "escopo": "brasil",
+   "titulo": "Rio entra em 2027 com 23,6 mil clientes sem luz em 137 bairros; Aneel e Senacon cobram distribuidoras do RJ e do RS",
+   "lide": "Os apagões que atingem o Rio há dias durante a onda de calor seguiam na virada, e a Aneel vai fiscalizar a Light presencialmente de 5 a 7 de janeiro. No Rio Grande do Sul, o ciclone que matou duas pessoas deixou mais de 1,2 milhão de imóveis sem energia, e mais de 300 mil seguiam sem luz no dia 31.",
+   "fatos": [
+    {
+     "texto": "Logo após a meia-noite, 23,6 mil clientes da Light estavam sem luz em 137 bairros da cidade do Rio.",
+     "base": "O Globo, com dados da Light"
+    },
+    {
+     "texto": "Copacabana tinha imóveis sem energia havia mais de cinco dias às vésperas da virada.",
+     "base": "2 fontes independentes (CNN Brasil, O Globo)"
+    },
+    {
+     "texto": "A Aneel fará fiscalização presencial na Light entre 5 e 7 de janeiro.",
+     "base": "O Globo"
+    },
+    {
+     "texto": "Senacon, Aneel e Procons cobraram da Light e da Equatorial a normalização do fornecimento e a reparação de prejuízos aos consumidores.",
+     "base": "2 fontes independentes (Valor, Brasil 247)"
+    },
+    {
+     "texto": "O ciclone no Rio Grande do Sul atingiu 157 cidades, deixou dois mortos e mais de 1,2 milhão de imóveis sem energia.",
+     "base": "3 fontes independentes (Brasil 247, Veja, DW Brasil)"
+    },
+    {
+     "texto": "Mais de 300 mil unidades seguiam sem energia no RS na quinta (31).",
+     "base": "Folha"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "O Clarín destacou o efeito do ciclone sobre os milhares de argentinos que atravessam o RS a caminho de praias de Santa Catarina.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-31",
+    "id": "reveillon-tem-calor-intenso-e-risco-de-chuva-em-17-capitais",
+    "titulo": "Réveillon terá calor intenso e risco de chuva em 17 capitais; calor eleva mortes no Rio, e temporais atingem o Sul"
+   },
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Rio começa 2027 com 23,6 mil clientes da Light sem luz, em 137 bairros; Barra, Recreio e Copacabana têm mais ocorrências",
+     "url": "https://oglobo.globo.com/rio/noticia/2027/01/01/rio-comeca-2027-com-236-mil-clientes-da-light-sem-luz-em-137-bairros-barra-recreio-e-copacabana-tem-mais-ocorrencias.ghtml",
+     "angulo": "Balanço da virada por bairro.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Governo cobra Light e Equatorial por falta de energia no RJ e no RS",
+     "url": "https://www.brasil247.com/brasil/governo-cobra-light-e-equatorial-por-falta-de-energia-no-rj-e-no-rs/",
+     "angulo": "Destaca a cobrança do governo federal.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Ciclone extratropical atinge RS e mata duas pessoas",
+     "url": "https://veja.abril.com.br/brasil/ciclone-extratropical-atinge-rs-e-mata-duas-pessoas/",
+     "angulo": "Mortes e imóveis sem luz no RS.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "A menos de três horas da virada, Copacabana tem imóveis sem energia há mais de cinco dias",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/a-menos-de-tres-horas-da-virada-copacabana-tem-imoveis-sem-energia-ha-mais-de-cinco-dias/",
+     "angulo": "Duração do apagão em Copacabana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Senacon, Aneel e Procons cobram concessionárias do RJ e RS pelas interrupções no fornecimento de energia",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/31/senacon-aneel-e-procons-cobram-concessionrias-do-rj-e-rs-pelas-interrupes-no-fornecimento-de-energia.ghtml",
+     "angulo": "Cobrança dos órgãos de defesa do consumidor.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Temporais no RS deixam mais de 1,2 milhão sem energia",
+     "url": "https://revistaoeste.com/brasil/temporais-no-rs-deixam-mais-de-12-milhao-sem-energia/",
+     "angulo": "Tamanho do apagão no RS.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "No RS, mais de 300 mil unidades seguem sem energia nesta quinta (31) após temporal",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/no-rs-mais-de-300-mil-unidades-seguem-sem-energia-nesta-quinta-31-apos-temporal.shtml",
+     "angulo": "Imóveis ainda sem luz no RS.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "dwbrasil",
+     "titulo": "Ciclone causa mortes e deixa mais de 1 milhão sem luz no RS",
+     "url": "https://www.dw.com/pt-br/ciclone-causa-mortes-e-deixa-mais-de-1-milhão-sem-luz-no-rs/a-80327300?maca=bra-rss-br-all-1030-xml-mrss",
+     "angulo": "Balanço do ciclone.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Temporais atingem 63 cidades gaúchas e provocam estragos em Gramado e Canela",
+     "url": "https://iclnoticias.com.br/temporais-atingem-63-cidades-gauchas/",
+     "angulo": "Republica a Folhapress sobre o RS.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Aneel fará fiscalização presencial na Light após apagões no Rio",
+     "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/aneel-fara-fiscalizacao-presencial-na-light-apos-apagoes-no-rio.ghtml",
+     "angulo": "Próximo passo do regulador.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "clarin",
+     "titulo": "Violento temporal con vientos de más de 100 km/h en el Sur de Brasil: dos muertos y Porto Alegre suspendió los festejos de Año Nuevo por los destrozos",
+     "url": "https://www.clarin.com/mundo/violento-temporal-vientos-100-kmh-sur-brasil-muertos-porto-alegre-suspendio-festejos-ano-nuevo-destrozos_0_usdX60AV6C.html",
+     "angulo": "Em espanhol: 'Temporal no Sul do Brasil deixa dois mortos e Porto Alegre suspende festa'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "mortes-constatadas-pelo-samu-no-rio-sobem-168-na-onda-de-calor",
+   "editoria": "Saúde",
+   "escopo": "brasil",
+   "titulo": "Mortes constatadas pelo Samu no Rio sobem 168% na onda de calor; 87% das vítimas tinham mais de 60 anos",
+   "lide": "Foram 619 mortes entre 24 e 29 de dezembro, contra 231 no mesmo período de 2025, segundo a Secretaria Municipal de Saúde. O Ministério da Saúde acionou a Força Nacional do SUS no estado, e a onda de calor deve seguir pela primeira semana de janeiro.",
+   "fatos": [
+    {
+     "texto": "O Samu constatou 619 mortes na cidade do Rio entre 24 e 29 de dezembro, contra 231 no mesmo período de 2025, alta de 168%.",
+     "base": "3 fontes independentes (g1, O Globo, ICL Notícias)"
+    },
+    {
+     "texto": "87% das vítimas tinham mais de 60 anos.",
+     "base": "3 fontes independentes (g1, ICL Notícias, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "A cidade ampliou o horário de sepultamentos em cemitérios públicos e particulares.",
+     "base": "Jovem Pan"
+    },
+    {
+     "texto": "O Ministério da Saúde anunciou R$ 21,9 milhões para o RJ e acionou a Força Nacional do SUS.",
+     "base": "Band"
+    },
+    {
+     "texto": "O governo de São Paulo autorizou o uso de climatizadores em hospitais por causa do calor.",
+     "base": "CNN Brasil"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A onda de calor deve continuar durante a primeira semana de 2027.",
+     "quem": "Climatempo, citada pelo A Tarde"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Mortes constatadas pelo Samu no Rio aumentam 168% em meio à onda de calor; 87% das vítimas tinham mais de 60 anos",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/mortes-constatadas-pelo-samu-no-rio-aumentam-em-meio-a-onda-de-calor.ghtml",
+     "angulo": "Dados do Samu e atendimentos.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Rio amplia horário para sepultamentos diante de alta nas mortes em meio ao calor",
+     "url": "https://jovempan.com.br/brasil/rio-amplia-horario-para-sepultamentos-diante-de-alta-nas-mortes-em-meio-ao-calor/",
+     "angulo": "Efeito sobre os cemitérios.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Mortes registradas pelo Samu na cidade do Rio sobem 168% durante onda de calor; 87% eram idosos",
+     "url": "https://iclnoticias.com.br/mortes-registradas-pelo-samu-na-cidade-do-rio/",
+     "angulo": "Republica o Tempo Real RJ.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Mortes aumentam em plena onda de calor extremo no Rio e afetam os idosos; 87% das vítimas tinham mais de 60 anos",
+     "url": "https://oglobo.globo.com/rio/noticia/2027/01/01/mortes-aumentam-em-plena-onda-de-calor-extremo-no-rio-e-afetam-os-idosos-87percent-das-vitimas-tinham-mais-de-60-anos.ghtml",
+     "angulo": "Perfil das vítimas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Calor provoca aumento de mortes e idosos representam 87% dos óbitos; veja os dados",
+     "url": "https://terrabrasilnoticias.com/2026/12/calor-provoca-aumento-de-mortes-e-idosos-representam-87-dos-obitos-veja-os-dados/",
+     "angulo": "Registro dos dados.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Saúde anuncia R$ 21,9 mi ao RJ e aciona Força Nacional do SUS contra calor extremo",
+     "url": "https://www.band.com.br/saude/saude-anuncia-r-219-mi-ao-rj-e-aciona-forca-nacional-do-sus-contra-calor-extremo",
+     "angulo": "Resposta do governo federal.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Governo de SP autoriza uso de climatizadores em hospitais devido a onda de calor",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/governo-de-sp-autoriza-uso-de-climatizadores-em-hospitais-devido-a-onda-de-calor/",
+     "angulo": "Medida emergencial em SP.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Onda de calor vai avançar por 2027 e atingir cidades da Bahia; veja até quando",
+     "url": "https://atarde.com.br/brasil/onda-de-calor-vai-avancar-por-2027-e-atingir-cidades-da-bahia-veja-ate-quando-1414547",
+     "angulo": "Previsão de duração.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "viana-promete-nao-retroceder-e-saida-de-marina-gera-criticas-a-lula",
+   "editoria": "Meio ambiente",
+   "escopo": "brasil",
+   "titulo": "Jorge Viana diz que não haverá retrocesso no Meio Ambiente, e saída de Marina gera críticas a Lula entre aliados",
+   "lide": "O novo ministro afirmou que manterá a política de Marina Silva e quer contar com os 'conselhos' dela. Apoiadores de Lula criticaram nas redes a troca e a fala de que Marina estava 'cansada'; Marina negou ter discutido a composição do ministério com Lula, como publicou o Estadão, e falou em 'violência política de gênero'.",
+   "fatos": [
+    {
+     "texto": "Jorge Viana disse que 'não haverá retrocessos' na política ambiental conduzida por Marina Silva e que espera contar com os conselhos dela.",
+     "base": "4 fontes independentes (g1, Estadão, CNN Brasil, DCM)"
+    },
+    {
+     "texto": "Viana publicou uma foto com Lula e Marina ao agradecer a indicação.",
+     "base": "2 fontes independentes (Valor, Veja)"
+    },
+    {
+     "texto": "Apoiadores de Lula criticaram nas redes a decisão de deixar Marina fora do governo.",
+     "base": "3 fontes independentes (Estadão, Terra Brasil Notícias, O Globo)"
+    },
+    {
+     "texto": "Marina negou ter discutido com Lula a composição do ministério e criticou o Estadão por publicar informação de fontes anônimas.",
+     "base": "DCM"
+    },
+    {
+     "texto": "Marina também foi alvo de críticas nas redes depois de responder a Lula.",
+     "base": "Poder360"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Lula agiu como se fosse maior que Marina e tomou uma decisão desastrosa.",
+     "quem": "Artigo na Ilustríssima, da Folha"
+    },
+    {
+     "texto": "O prestígio internacional de Marina e sua defesa da transição energética pesaram na escolha de Viana.",
+     "quem": "Tarso Genro, ao DCM"
+    },
+    {
+     "texto": "A troca pode abrir espaço para a 'boiada', mas melhora a relação com o Congresso.",
+     "quem": "Reações reunidas pelo O Globo"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Aliados destacam que Viana manterá a política de Marina e que Lula buscará um posto internacional para ela.",
+    "oposicao": "A oposição e parte dos aliados apontam desgaste de Lula com o eleitorado progressista e o setor ambiental."
+   },
+   "visao_de_fora": "O La Nación registrou que a exclusão de Marina, reconhecida pela defesa da Amazônia, provocou uma onda de críticas entre aliados de Lula.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-31",
+    "id": "marina-fica-fora-e-jorge-viana-assume-o-meio-ambiente",
+    "titulo": "Marina Silva fica fora do governo, Jorge Viana assume o Meio Ambiente, e ex-ministra rebate Lula"
+   },
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
+     "angulo": "A promessa de continuidade.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Lula recebe enxurrada de críticas após escantear e chamar Marina Silva de",
+     "url": "https://terrabrasilnoticias.com/2026/12/lula-recebe-enxurrada-de-criticas-apos-escantear-e-chamar-marina-silva-de/",
+     "angulo": "Destaca o desgaste de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Marina Silva desmente Estadão e denuncia “violência política de gênero”",
+     "url": "https://www.diariodocentrodomundo.com.br/marina-silva-desmente-estadao-e-denuncia-violencia-politica-de-genero-2/",
+     "angulo": "Versão de Marina contra a reportagem do Estadão.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Lula recebe saraivada de críticas na internet após escantear Marina Silva e chamá-la de ‘cansada’",
+     "url": "https://www.estadao.com.br/politica/lula-recebe-saraivada-de-criticas-na-internet-apos-escantear-marina-silva-e-chama-la-de-cansada/",
+     "angulo": "Reúne críticas de apoiadores nas redes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Lula age como se fosse maior que Marina e toma decisão desastrosa",
+     "url": "https://www1.folha.uol.com.br/ilustrissima/2027/01/lula-age-como-se-fosse-maior-que-marina-e-toma-decisao-desastrosa.shtml",
+     "angulo": "Artigo crítico à decisão.",
+     "tipo": "opiniao",
+     "enquadramento": "oposicao",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Novo ministro do Meio Ambiente elogia Marina após Lula ser criticado por escolha para a pasta",
+     "url": "https://jovempan.com.br/politica/novo-ministro-do-meio-ambiente-elogia-marina-apos-lula-ser-criticado-por-escolha-para-a-pasta/",
+     "angulo": "O aceno de Viana.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Receio de 'boiada' e melhor relação com Congresso: entenda as reações à decisão de Lula de deixar Marina fora do governo",
+     "url": "https://oglobo.globo.com/politica/noticia/2027/01/01/receio-de-boiada-e-melhor-relacao-com-congresso-entenda-as-reacoes-a-decisao-de-lula-de-deixar-marina-fora-do-governo.ghtml",
+     "angulo": "Pesa os dois lados da decisão.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
+     "url": "https://www.poder360.com.br/poder-governo/marina-silva-e-alvo-de-criticas-nas-redes-apos-resposta-a-lula/",
+     "angulo": "Mostra críticas à própria Marina.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Jorge Viana resgata história de luta com Marina Silva e Chico Mendes após indicação de Lula",
+     "url": "https://revistaforum.com.br/politica/jorge-viana-marina-silva-e-chico-mendes-lula/",
+     "angulo": "Destaca a trajetória comum de Viana e Marina.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "lanacion",
+     "titulo": "Lula dejó afuera del gobierno a la ambientalista Marina Silva y provocó una ola de críticas entre sus aliados",
+     "url": "https://www.lanacion.com.ar/el-mundo/lula-dejo-afuera-del-gobierno-a-la-ambientalista-marina-silva-y-provoco-una-ola-de-criticas-entre-nid31122026/",
+     "angulo": "Em espanhol: 'Lula deixa Marina fora e provoca onda de críticas entre aliados'.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "nexo",
+     "titulo": "Como ressoa a decisão de não nomear Marina para o Meio Ambiente",
+     "url": "https://www.nexojornal.com.br/expresso/2026/12/31/ministerio-do-meio-ambiente-marina-silva-jorge-viana-ministros-de-lula-2027",
+     "angulo": "Repercussão entre ambientalistas e políticos.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Jorge Viana diz que não vai retroceder política ambiental após críticas a Lula por dispensar Marina",
+     "url": "https://iclnoticias.com.br/jorge-viana-diz-que-nao-vai-retroceder-politica/",
+     "angulo": "Republica a Folhapress.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Tarso Genro explica as duas razões para Lula deixar Marina fora do ministério",
+     "url": "https://www.diariodocentrodomundo.com.br/tarso-genro-explica-as-duas-razoes-para-lula-deixar-marina-fora-do-ministerio/",
+     "angulo": "Interpretação de um aliado.",
+     "tipo": "analise",
+     "enquadramento": "pro_governo",
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "ministros-de-lula-escolhem-numeros-2-e-aliados-disputam-bancos",
+   "editoria": "Política",
+   "escopo": "brasil",
+   "titulo": "Ministros do quarto mandato escolhem seus números 2, e aliados disputam bancos públicos e agências",
+   "lide": "Alckmin escolheu o delegado aposentado da PF Álvaro Duboc para a Secretaria-Executiva da Segurança Pública, e Marco Aurélio de Carvalho indicou o advogado Giuseppe Giamundo Neto para a da Justiça. Com a Esplanada definida, Lula deve discutir com aliados as indicações para bancos públicos e agências reguladoras.",
+   "contexto": "A posse de Lula será em 5 de janeiro, e não mais em 1º de janeiro, por causa da Emenda Constitucional 111, de 2021.",
+   "fatos": [
+    {
+     "texto": "Geraldo Alckmin escolheu Álvaro Rogério Duboc Fajardo, delegado aposentado da PF, para secretário-executivo do Ministério da Segurança Pública.",
+     "base": "4 fontes independentes (Poder360, Jovem Pan, Revista Oeste, DCM)"
+    },
+    {
+     "texto": "Marco Aurélio de Carvalho escolheu Giuseppe Giamundo Neto para secretário-executivo do Ministério da Justiça.",
+     "base": "2 fontes independentes (Poder360, Jovem Pan)"
+    },
+    {
+     "texto": "Olavo Noleto será secretário-executivo da Secom, que será comandada por Reginaldo Lopes.",
+     "base": "Poder360"
+    },
+    {
+     "texto": "Lula pretende indicar João Brant, secretário da Secom, para presidir a ANPD, o que depende de aprovação do Senado.",
+     "base": "2 fontes independentes (CNN Brasil, Brasil 247)"
+    },
+    {
+     "texto": "A posse presidencial será em 5 de janeiro, e a dos governadores em 6 de janeiro, pela Emenda Constitucional 111.",
+     "base": "2 fontes independentes (SBT News, Band)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Republicanos espera ficar com o comando da Caixa, e PP e União Brasil negociam espaço em agências reguladoras.",
+     "quem": "CNN Brasil"
+    },
+    {
+     "texto": "Lula nomeou o advogado do próprio filho para comandar a Justiça.",
+     "quem": "Gazeta do Povo, sobre Marco Aurélio de Carvalho"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O governo apresenta os números 2 como nomes técnicos para a gestão das pastas.",
+    "oposicao": "A oposição aponta relações pessoais nas escolhas e a partilha de cargos com o Centrão."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-31",
+    "id": "lula-completa-41-ministerios-com-11-pastas-para-partidos-de-centro",
+    "titulo": "Lula completa os 41 ministérios do quarto mandato, com 11 pastas para partidos de centro"
+   },
+   "materias": [
+    {
+     "fonte": "poder360",
+     "titulo": "Alckmin formaliza escolha de Álvaro Duboc como nº 2 da Segurança",
+     "url": "https://www.poder360.com.br/poder-governo/alckmin-formaliza-escolha-de-alvaro-duboc-como-no-2-da-seguranca/",
+     "angulo": "Anúncio oficial do Planalto.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Lula nomeia advogado do próprio filho para chefiar o Ministério da Justiça",
+     "url": "https://www.gazetadopovo.com.br/republica/lula-nomeia-advogado-do-proprio-filho-para-chefiar-o-ministerio-da-justica/",
+     "angulo": "Destaca a relação do ministro com a família de Lula.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "O delegado escolhido por Alckmin para ser número 2 da Segurança",
+     "url": "https://www.diariodocentrodomundo.com.br/o-delegado-escolhido-por-alckmin-para-ser-numero-2-da-seguranca/",
+     "angulo": "Perfil de Duboc.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Com Esplanada definida, Lula deve reunir aliados para discutir indicações a bancos públicos e agências reguladoras",
+     "url": "https://www.cnnbrasil.com.br/politica/com-esplanada-definida-lula-deve-reunir-aliados-para-discutir-indicacoes-a-bancos-publicos-e-agencias-reguladoras/",
+     "angulo": "Próxima rodada de negociação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Marco Aurélio de Carvalho escolhe Giuseppe Giamundo Neto para ser o número 2 do Ministério da Justiça",
+     "url": "https://jovempan.com.br/politica/marco-aurelio-de-carvalho-escolhe-giuseppe-giamundo-neto-para-ser-o-numero-2-do-ministerio-da-justica/",
+     "angulo": "Perfil de Giamundo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lula pretende indicar João Brant, secretário da Secom, para comandar a ANPD",
+     "url": "https://www.brasil247.com/poder/lula-pretende-indicar-joao-brant-secretario-da-secom-para-comandar-a-anpd/",
+     "angulo": "Indicação para a ANPD.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Alckmin escolhe ex-delegado da PF como número 2 da Segurança Pública",
+     "url": "https://revistaoeste.com/politica/alckmin-escolhe-ex-delegado-da-pf-como-numero-2-da-seguranca-publica/",
+     "angulo": "Registro da escolha.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Olavo Noleto será secretário-executivo da Secom",
+     "url": "https://www.poder360.com.br/poder-governo/olavo-noleto-sera-secretario-executivo-da-secom/",
+     "angulo": "Volta de Noleto ao cargo que teve no governo Dilma.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Por que Lula e os governadores não tomarão posse em 1º de janeiro",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/por-que-lula-e-os-governadores-nao-tomarao-posse-em-1-de-janeiro",
+     "angulo": "Explica a nova data da posse.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Nova Secom de Lula prepara mudanças na comunicação do governo e estabelece metas para os primeiros 100 dias",
+     "url": "https://revistaforum.com.br/politica/secom-lula-metas-100-dias/",
+     "angulo": "Planos da nova Secom.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-desde-2025",
+   "editoria": "Saúde",
+   "escopo": "brasil",
+   "titulo": "Anvisa libera detergentes e desinfetantes Ypê fabricados a partir de 2025",
+   "lide": "A decisão, publicada no Diário Oficial na quinta (31), vale para lava-louças e desinfetantes com lote de final 1 produzidos desde janeiro de 2025, após a empresa apresentar laudos. Os fabricados até dezembro de 2024 seguem suspensos.",
+   "fatos": [
+    {
+     "texto": "A Anvisa autorizou a venda, a distribuição e o uso de detergentes e desinfetantes Ypê fabricados a partir de janeiro de 2025.",
+     "base": "Diário Oficial da União, citado por 3 fontes independentes (Agência Brasil, Veja, A Tarde)"
+    },
+    {
+     "texto": "Os produtos com lote de final 1 fabricados até dezembro de 2024 continuam suspensos.",
+     "base": "2 fontes independentes (SBT News, Brasil 247)"
+    },
+    {
+     "texto": "A liberação veio depois de a empresa apresentar laudos satisfatórios.",
+     "base": "2 fontes independentes (SBT News, A Tarde)"
+    },
+    {
+     "texto": "A Ypê anunciou o encerramento do caso.",
+     "base": "CNN Brasil"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Anvisa libera detergentes e desinfetantes Ypê fabricados em 2025",
+     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025",
+     "angulo": "Relato da decisão.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Anvisa libera mais lotes de detergentes e desinfetantes da Ypê",
+     "url": "https://www.gazetadopovo.com.br/economia/anvisa-libera-mais-lotes-de-detergentes-e-desinfetantes-da-ype/",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Anvisa libera detergentes e desinfetantes Ypê fabricados a partir de 2025",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-a-partir-de-2025",
+     "angulo": "Explica quais lotes seguem suspensos.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Detergentes e desinfetantes Ypê feitos desde 2025 são liberados pela Anvisa",
+     "url": "https://www.brasil247.com/servicos/detergentes-e-desinfetantes-ype-feitos-desde-2025-sao-liberados-pela-anvisa/",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Ypê anuncia encerramento do caso após liberação de produtos pela Anvisa",
+     "url": "https://www.cnnbrasil.com.br/comportamento/ype-informa-liberacao-de-produtos-fabricados-em-2025-e-2026-pela-anvisa/",
+     "angulo": "Versão da empresa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Anvisa toma decisão sobre detergentes e desinfetantes Ypê fabricados a partir de janeiro de 2025",
+     "url": "https://veja.abril.com.br/brasil/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-a-partir-de-janeiro-de-2025/",
+     "angulo": "Lembra as falhas de produção apontadas antes.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "trump-aciona-lei-anticomunista-de-1954-contra-apoiadores-de-cuba",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Trump aciona lei anticomunista de 1954 contra apoiadores de Cuba nos EUA e diz que 'todas as opções estão abertas'",
+   "lide": "Um memorando manda o secretário de Justiça avaliar como aplicar a Lei de Controle Comunista a pessoas e organizações ligadas ao governo cubano. Trump disse que espera a saída dos Castro e que trabalha para retirar americanos da ilha; Raúl Castro e Díaz-Canel responderam com mensagens de resistência no aniversário da Revolução.",
+   "fatos": [
+    {
+     "texto": "Trump assinou memorando que manda o secretário de Justiça avaliar a aplicação da Lei de Controle Comunista, de 1954, a pessoas e organizações ligadas ao governo cubano.",
+     "base": "4 fontes independentes (Al Jazeera, Folha, Breitbart, Estadão)"
+    },
+    {
+     "texto": "Trump disse que 'todas as opções estão abertas' em Cuba e que espera que os Castro deixem o país.",
+     "base": "3 fontes independentes (Gazeta do Povo, Clarín, O Globo)"
+    },
+    {
+     "texto": "Trump disse que os EUA trabalham para retirar americanos que estão em Cuba.",
+     "base": "2 fontes independentes (BBC, Gazeta do Povo)"
+    },
+    {
+     "texto": "Raúl Castro, de 95 anos, enviou mensagem de Ano-Novo dizendo 'sairemos adiante e venceremos', sem citar o bombardeio.",
+     "base": "2 fontes independentes (Gazeta do Povo, Brasil 247)"
+    },
+    {
+     "texto": "Cuba libertou o opositor Manuel Cuesta Morúa, detido após o ataque, mas o colocou em prisão domiciliar.",
+     "base": "2 fontes independentes (Estadão, Jovem Pan)"
+    },
+    {
+     "texto": "Díaz-Canel propôs resolver as divergências com os EUA por meio de um 'diálogo respeitoso, sério e responsável'.",
+     "base": "2 fontes independentes (Jovem Pan, Página/12)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Aplicar a lei para perseguir grupos ou pessoas pró-Cuba é 'inconstitucional à primeira vista'.",
+     "quem": "Críticos ouvidos pelo Guardian"
+    },
+    {
+     "texto": "A falta de união da América Latina sobre Cuba encoraja Trump.",
+     "quem": "Artigo de opinião na Al Jazeera"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Israel alertou Trump de que Cuba poderia atacar Mar-a-Lago com drones",
+     "rotulo": "Em apuração",
+     "explicacao": "Trump disse à NBC que recebeu o alerta da inteligência israelense, mas, segundo a BBC, o ex-primeiro-ministro de Israel negou ter conhecimento dele.",
+     "onde_circula": "entrevista de Trump à NBC News"
+    },
+    {
+     "alegacao": "Vídeos mostram o bombardeio dos EUA a Havana",
+     "rotulo": "Falso",
+     "explicacao": "Parte dos vídeos que circulam foi gravada em Israel e no Texas, segundo verificação citada pela Gazeta do Povo.",
+     "onde_circula": "redes sociais"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "A Jovem Pan registrou que o ataque divide a América Latina, com apoio da Argentina e da Colômbia e condenação do Brasil e do México.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-31",
+    "id": "cia-ve-drones-cubanos-sem-alcance-e-eua-pedem-saida-de-americanos",
+    "titulo": "CIA avaliou que drones cubanos não alcançam os EUA, dizem emissoras; embaixada pede que americanos deixem Cuba"
+   },
+   "materias": [
+    {
+     "fonte": "aljazeera",
+     "titulo": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+     "angulo": "Em inglês: 'Trump aciona lei anticomunista da Guerra Fria contra laços com Cuba'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Trump diz que “todas as opções estão abertas” em Cuba e assina memorando contra conspirações do regime",
+     "url": "https://www.gazetadopovo.com.br/mundo/trump-diz-que-todas-as-opcoes-estao-abertas-em-cuba-e-assina-memorando-contra-conspiracoes-do-regime/",
+     "angulo": "Declarações em Mar-a-Lago.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Trump resgata lei anticomunista de 70 anos para reprimir apoiadores de Cuba nos EUA",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-resgata-lei-anticomunista-de-70-anos-para-reprimir-apoiadores-de-cuba-nos-eua.shtml",
+     "angulo": "Lembra a era de perseguição à esquerda nos EUA.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "Trump Invokes Eisenhower's Communist Control Act Against Cuba Regime Ties",
+     "url": "https://www.breitbart.com/politics/2026/12/31/trump-invokes-eisenhowers-communist-control-act-against-cuba-regime-ties/",
+     "angulo": "Em inglês: 'Trump invoca a lei de Eisenhower contra laços com o regime cubano'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Cuba comemora 68 anos da Revolução e reafirma defesa da soberania nacional",
+     "url": "https://www.brasil247.com/america-latina/cuba-comemora-68-anos-da-revolucao-e-reafirma-defesa-da-soberania-nacional/",
+     "angulo": "Versão de Havana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Trump says US working to get stranded Americans out of Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: retirada de americanos e o alerta israelense contestado.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Cuba liberta líder opositor preso após ataque dos EUA",
+     "url": "https://jovempan.com.br/mundo/cuba-liberta-lider-opositor-preso-apos-ataque-dos-eua/",
+     "angulo": "Libertação de Cuesta Morúa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+     "angulo": "Em inglês: ouve críticos que veem a medida como inconstitucional.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Verificação desmente vídeos falsos sobre bombardeio dos Estados Unidos em Cuba",
+     "url": "https://www.gazetadopovo.com.br/mundo/verificacao-desmente-videos-falsos-sobre-bombardeio-dos-estados-unidos-em-cuba/",
+     "angulo": "Desmente vídeos que circulam.",
+     "tipo": "checagem",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Ataque dos Estados Unidos a Cuba divide governos da América Latina",
+     "url": "https://jovempan.com.br/mundo/ataque-dos-estados-unidos-a-cuba-divide-governos-da-america-latina/",
+     "angulo": "Reação regional.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "wapo",
+     "titulo": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
+     "url": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
+     "angulo": "Em inglês: 'Líderes cubanos desafiam os EUA no aniversário da Revolução'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "Díaz-Canel llamó a tener “un diálogo respetuoso, serio y responsable” con Estados Unidos",
+     "url": "https://www.pagina12.com.ar/2026/12/31/diaz-canel-llamo-a-tener-un-dialogo-respetuoso-serio-y-responsable-con-estados-unidos/",
+     "angulo": "Em espanhol: a proposta de diálogo de Díaz-Canel.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Ataque dos EUA a Cuba: 58% dos americanos se opõem aos bombardeios de Trump",
+     "url": "https://revistaforum.com.br/global/ataque-dos-eua-a-cuba-58-dos-americanos-se-opoem-aos-bombardeios-de-trump/",
+     "angulo": "Pesquisa do Washington Post contra os ataques.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "trump-diz-que-nao-ha-ataque-iminente-ao-ira-e-petroleo-sobe-48-no-ano",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Trump diz que não há ataque iminente ao Irã, e petróleo fecha 2026 com alta de 48%",
+   "lide": "Depois de relatos de que avaliava novos bombardeios, Trump disse que não há 'nada iminente', mas que Teerã está 'se comportando mal'. O Brent fechou o ano a US$ 90,33, e o Irã vai receber chanceleres de Arábia Saudita, Turquia, Egito, Paquistão e Catar.",
+   "fatos": [
+    {
+     "texto": "Trump disse que não há 'nada iminente' contra o Irã, mas que o país está 'se comportando mal'.",
+     "base": "4 fontes independentes (BBC, Estadão, Bloomberg, Financial Times)"
+    },
+    {
+     "texto": "O Brent fechou 2026 a US$ 90,33, com alta de cerca de 48% no ano.",
+     "base": "3 fontes independentes (Gazeta do Povo, CNN Brasil, Valor)"
+    },
+    {
+     "texto": "O Irã anunciou que receberá os chanceleres de Arábia Saudita, Turquia, Egito, Paquistão e Catar.",
+     "base": "3 fontes independentes (Gazeta do Povo, Al Jazeera, Breitbart)"
+    },
+    {
+     "texto": "O Irã advertiu que responderá a qualquer agressão de forma 'imediata e sem limites'.",
+     "base": "2 fontes independentes (Al Jazeera, Brasil 247)"
+    },
+    {
+     "texto": "Explosões foram relatadas no sul do Irã, e a Casa Branca negou ter feito um ataque.",
+     "base": "2 fontes independentes (SBT News, g1)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A confiança no Estreito de Ormuz foi abalada, e o equilíbrio que segura os preços do petróleo é frágil.",
+     "quem": "Análise da CNN Brasil"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "O petróleo mais caro pressiona o preço dos combustíveis no Brasil.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-31",
+    "id": "trump-reune-equipe-de-seguranca-para-avaliar-novos-ataques-ao-ira",
+    "titulo": "Trump reúne equipe de segurança para avaliar novos ataques ao Irã, e petróleo sobe"
+   },
+   "materias": [
+    {
+     "fonte": "bbc",
+     "titulo": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: 'Nada iminente contra o Irã, diz Trump'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Ameaça de nova ofensiva contra o Irã faz petróleo disparar e fechar 2026 com Brent a US$ 90,33",
+     "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/",
+     "angulo": "Efeito no petróleo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Irã prepara negociações regionais, enquanto Trump diz que não há previsão de ataque iminente",
+     "url": "https://www.brasil247.com/mundo/ira-prepara-negociacoes-regionais-enquanto-trump-diz-que-nao-ha-previsao-de-ataque-iminente/",
+     "angulo": "Destaca a diplomacia iraniana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Trump diz que não há ataques iminentes contra o Irã, mas que o país está “se comportando mal”",
+     "url": "https://www.estadao.com.br/internacional/trump-diz-que-nao-ha-ataques-iminentes-contra-o-ira-mas-que-o-pais-esta-se-comportando-mal-npr/",
+     "angulo": "Declaração de Trump.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Iran to host foreign ministers of five nations for regional security talks",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+     "angulo": "Em inglês: 'Irã recebe chanceleres de cinco países'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Análise: a “frágil torre de Jenga” que ainda segura os preços do petróleo",
+     "url": "https://www.cnnbrasil.com.br/economia/money/mercado/analise-a-fragil-torre-de-jenga-que-ainda-segura-os-precos-do-petroleo/",
+     "angulo": "Risco para o petróleo.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "U.S. Allies Send Foreign Ministers to Tehran as Trump Weighs Iran Strikes",
+     "url": "https://www.breitbart.com/politics/2026/12/31/us-allies-foreign-ministers-tehran-visit-trump-iran-strikes/",
+     "angulo": "Em inglês: aliados dos EUA mandam chanceleres a Teerã.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Explosões são relatadas no sul do Irã; Casa Branca nega ataque",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/explosoes-sao-relatadas-no-sul-do-ira-diz-jornal",
+     "angulo": "Explosões sem autoria.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "“Elevados custos”: Irã alerta EUA após nova ameaça de ataque de Ano Novo",
+     "url": "https://revistaforum.com.br/global/ira-eua-ataque/",
+     "angulo": "Versão da Guarda Revolucionária.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+     "angulo": "Em inglês: Trump recua e Teerã diz estar pronto.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+     "angulo": "Em inglês: alta do petróleo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "eua-sobem-tarifa-de-carros-do-canada-e-proibem-carros-chineses",
+   "editoria": "Economia",
+   "escopo": "mundo",
+   "titulo": "EUA sobem para 35% a tarifa sobre carros do Canadá, proíbem carros chineses e taxam cobre; China promete retaliar",
+   "lide": "Trump elevou de 25% para 35% as tarifas sobre veículos e autopeças canadenses, sancionou lei que proíbe carros chineses nos EUA até ao menos 2042 e anunciou tarifa de 15% sobre cobre, que dobra em 2028. Companhias aéreas americanas pressionam contra a tarifa de 10% sobre aviões brasileiros.",
+   "fatos": [
+    {
+     "texto": "Trump elevou de 25% para 35% as tarifas sobre veículos e autopeças importados do Canadá.",
+     "base": "4 fontes independentes (Estadão, BBC, Al Jazeera, Brasil 247)"
+    },
+    {
+     "texto": "O primeiro-ministro canadense, Mark Carney, chamou a medida de injustificada.",
+     "base": "2 fontes independentes (Brasil 247, Financial Times)"
+    },
+    {
+     "texto": "Trump sancionou lei que proíbe a venda de carros chineses nos EUA ao menos até 2042, e a China anunciou que vai retaliar.",
+     "base": "3 fontes independentes (g1, O Globo, Terra)"
+    },
+    {
+     "texto": "Os EUA passam a cobrar tarifa de 15% sobre cobre importado, que dobrará para 30% em 2028.",
+     "base": "2 fontes independentes (Al Jazeera, Jovem Pan)"
+    },
+    {
+     "texto": "As principais companhias aéreas dos EUA pediram a Trump que abandone a tarifa de 10% sobre aviões brasileiros.",
+     "base": "2 fontes independentes (Diário do Poder, Gazeta do Povo)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "As tarifas podem desorganizar o setor automotivo da América do Norte, o segundo maior do mundo.",
+     "quem": "Especialistas ouvidos pela BBC"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "A tarifa de 10% sobre aviões brasileiros atinge a Embraer, e as companhias aéreas americanas, clientes da empresa, pedem o fim da cobrança.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "EUA elevam para 35% as tarifas sobre carros importados do Canadá",
+     "url": "https://www.estadao.com.br/internacional/eua-elevam-para-35-as-tarifas-sobre-carros-importados-do-canada-npr/",
+     "angulo": "Registro da ordem executiva.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Trump announces 15 percent tariff on copper imports to US",
+     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+     "angulo": "Em inglês: 'Trump anuncia tarifa de 15% sobre cobre'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "diariodopoder",
+     "titulo": "Companhias aéreas dos EUA pressionam Trump contra tarifa sobre aviões brasileiros",
+     "url": "https://diariodopoder.com.br/brasil-e-regioes/e07-brasil/companhias-aereas-dos-eua-pressionam-trump-contra-tarifa-sobre-avioes-brasileiros",
+     "angulo": "O efeito sobre o Brasil.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
+     "url": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml",
+     "angulo": "A reação de Pequim.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Trump eleva tarifas sobre automóveis canadenses e agrava guerra comercial",
+     "url": "https://www.brasil247.com/mundo/trump-eleva-tarifas-sobre-automoveis-canadenses-e-agrava-guerra-comercial/",
+     "angulo": "Destaca a ameaça de retaliação do Canadá.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: efeitos no setor automotivo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Trump impõe tarifa de 15% sobre cobre importado pelos EUA",
+     "url": "https://jovempan.com.br/mundo/trump-impoe-tarifa-de-15-sobre-cobre-importado-pelos-eua/",
+     "angulo": "Alta do preço do metal.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+     "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+     "angulo": "Em inglês: reação de Carney e risco ao custo de vida.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Pequim anuncia 'contramedidas' após EUA proibirem venda de carros chineses",
+     "url": "https://oglobo.globo.com/economia/noticia/2027/01/01/pequim-anuncia-contramedidas-apos-eua-proibirem-venda-de-carros-chineses.ghtml",
+     "angulo": "Retaliação chinesa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+     "angulo": "Em inglês: indústria canadense já sofre com as tarifas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "angulo": "Em inglês: Trump ficou aquém da ameaça de dobrar a tarifa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "extremistas-decapitam-34-catolicos-em-igreja-em-mocambique",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Extremistas decapitam 34 católicos sequestrados durante celebração em igreja no norte de Moçambique",
+   "lide": "O ataque, na província de Niassa, é atribuído a militantes ligados ao Estado Islâmico, e o Ministério da Defesa moçambicano o condenou. Líderes da Igreja relatam uma série de ataques a igrejas no norte do país nas últimas semanas.",
+   "fatos": [
+    {
+     "texto": "Militantes decapitaram 34 católicos sequestrados durante uma celebração religiosa na província de Niassa, no norte de Moçambique.",
+     "base": "3 fontes independentes (Gazeta do Povo, The New York Times, Fox News)"
+    },
+    {
+     "texto": "O Ministério da Defesa de Moçambique condenou o ataque.",
+     "base": "Gazeta do Povo"
+    },
+    {
+     "texto": "O ataque é atribuído a militantes ligados ao Estado Islâmico.",
+     "base": "2 fontes independentes (The New York Times, Gazeta do Povo)"
+    },
+    {
+     "texto": "Grupos insurgentes do norte atacaram várias igrejas nas últimas semanas, segundo líderes da Igreja.",
+     "base": "The New York Times"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "Moçambique é país de língua portuguesa e parceiro do Brasil na CPLP.",
+   "ponto_cego": "Lado esquerdo: não encontrado nos feeds nem na busca em Brasil 247, CartaCapital, Revista Fórum, Brasil de Fato, DCM, Opera Mundi e ICL Notícias. No Brasil, o caso apareceu na Gazeta do Povo.",
+   "materias": [
+    {
+     "fonte": "nyt",
+     "titulo": "Islamic State Militants Behead 34 Catholics in Mozambique",
+     "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+     "angulo": "Em inglês: 'Militantes do Estado Islâmico decapitam 34 católicos em Moçambique'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Terroristas decapitam 34 católicos durante missa em Moçambique",
+     "url": "https://www.gazetadopovo.com.br/mundo/terroristas-decapitam-34-catolicos-durante-missa-em-mocambique/",
+     "angulo": "Destaca a perseguição religiosa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2026-12-31"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+     "url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service.amp",
+     "angulo": "Em inglês: 'Cristãos encontrados decapitados após ataque a culto antes do Natal'.",
+     "tipo": "noticia",
+     "enquadramento": null
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Moçambique condena massacre de católicos decapitados por extremistas islâmicos",
+     "url": "https://www.gazetadopovo.com.br/mundo/mocambique-condena-massacre-de-catolicos-decapitados-por-extremistas-islamicos/",
+     "angulo": "Reação do governo moçambicano.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": null,
+     "titulo": "Islamists behead 34 Christians in Mozambique as attacks mount: bishop",
+     "url": "https://www.christianpost.com/news/islamists-behead-34-christians-in-mozambique-as-attacks-mount.html",
+     "angulo": "Em inglês: bispo relata escalada de ataques.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "veiculo": "The Christian Post",
+     "vies_materia": "direita"
+    }
+   ]
+  }
+ ]
+}

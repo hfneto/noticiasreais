@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-31T08:57:26+00:00",
+ "atualizado_em": "2027-01-01T08:58:50+00:00",
  "edicoes": [
+  {
+   "data": "2027-01-01",
+   "arquivo": "data/edicoes/2027-01-01.json",
+   "historias": 10,
+   "gerado_em": "2027-01-01T05:58:34-03:00",
+   "manchete": "Salário mínimo de R$ 1.743, perdão de dívidas do MEI e IR sobre LCI e LCA entram em vigor"
+  },
   {
    "data": "2026-12-31",
    "arquivo": "data/edicoes/2026-12-31.json",
