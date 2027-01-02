@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2027-01-01T08:59:02+00:00",
+ "atualizado_em": "2027-01-02T08:57:09+00:00",
  "edicoes": [
+  {
+   "data": "2027-01-02",
+   "arquivo": "data/edicoes/2027-01-02.json",
+   "historias": 11,
+   "gerado_em": "2027-01-02T05:56:57-03:00",
+   "manchete": "EUA e Israel retomam a guerra contra o Irã, e Trump diz que o alvo era o líder supremo Mojtaba Khamenei"
+  },
   {
    "data": "2027-01-01",
    "arquivo": "data/edicoes/2027-01-01.json",

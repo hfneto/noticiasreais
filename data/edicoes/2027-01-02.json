@@ -1,0 +1,1317 @@
+{
+ "tipo": "edicao",
+ "data": "2027-01-02",
+ "gerado_em": "2027-01-02T05:56:57-03:00",
+ "historias": [
+  {
+   "id": "eua-e-israel-retomam-ataques-ao-ira-e-trump-diz-ter-mirado-khamenei",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "EUA e Israel retomam a guerra contra o Irã, e Trump diz que o alvo era o líder supremo Mojtaba Khamenei",
+   "lide": "Os ataques começaram no primeiro dia do ano e, segundo o Crescente Vermelho iraniano, atingiram 27 províncias; a TV estatal confirmou a morte do ex-negociador nuclear Saeed Jalili. Trump disse que há '50%, talvez 70%' de chance de Khamenei estar morto, que quer vitória e não acordo, e os democratas, que assumem a maioria no Congresso no dia 3, prometem tentar parar a guerra.",
+   "contexto": "EUA e Israel atacaram o Irã em 28 de fevereiro de 2026, num ataque que matou o aiatolá Ali Khamenei. Na quinta (31), Trump havia dito que não havia ataque 'iminente'.",
+   "fatos": [
+    {
+     "texto": "EUA e Israel lançaram uma nova ofensiva conjunta contra o Irã em 1º de janeiro.",
+     "base": "4 fontes independentes (Estadão, Poder360, BBC, Al Jazeera)"
+    },
+    {
+     "texto": "Trump disse que o ataque atingiu o local onde estava o líder supremo Mojtaba Khamenei e estimou em '50%, talvez 70%' a chance de ele estar morto.",
+     "base": "3 fontes independentes (CNN Brasil, Brasil 247, Clarín)"
+    },
+    {
+     "texto": "A TV estatal iraniana confirmou a morte de Saeed Jalili, ex-negociador nuclear; a agência iraniana informou também a morte de Ali Bagheri Kani.",
+     "base": "3 fontes independentes (Folha, Al Jazeera, Gazeta do Povo)"
+    },
+    {
+     "texto": "Os EUA disseram ter usado pela primeira vez no Irã a bomba GBU-43, conhecida como 'mãe de todas as bombas'.",
+     "base": "3 fontes independentes (Estadão, Breitbart, g1)"
+    },
+    {
+     "texto": "A imprensa iraniana informou que a instalação nuclear de Fordow foi atingida, e a agência nuclear da ONU pediu informações.",
+     "base": "2 fontes independentes (CNN Brasil, g1)"
+    },
+    {
+     "texto": "O Crescente Vermelho iraniano disse que os ataques atingiram 27 províncias.",
+     "base": "Gazeta do Povo"
+    },
+    {
+     "texto": "Trump disse em entrevista que quer vitória sobre o Irã, não um acordo.",
+     "base": "2 fontes independentes (Estadão, The New York Times)"
+    },
+    {
+     "texto": "O primeiro-ministro israelense, Gadi Eisenkot, disse que o ataque mira a capacidade nuclear e não busca mudança de regime.",
+     "base": "2 fontes independentes (Estadão, Fox News)"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O Irã estava 'acelerando' planos para matar Trump e outras autoridades americanas.",
+     "quem": "Casa Branca, com base em relatório de inteligência"
+    },
+    {
+     "texto": "A nova ofensiva é uma 'distração política' patética.",
+     "quem": "Democratas no Congresso, segundo o Guardian"
+    },
+    {
+     "texto": "A ofensiva deve durar 'dias, não horas'.",
+     "quem": "Autoridades americanas ouvidas pela Fox News"
+    },
+    {
+     "texto": "Mirar a liderança iraniana não trouxe mudança de regime até agora.",
+     "quem": "Análise do New York Times"
+    },
+    {
+     "texto": "Há crianças entre os mortos em casas atingidas.",
+     "quem": "Al Jazeera, com base em relatos locais"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "Mojtaba Khamenei foi morto no ataque",
+     "rotulo": "Em apuração",
+     "explicacao": "Trump estimou a chance em 50% a 70%, Israel disse aos EUA que Khamenei estava no prédio destruído, mas Israel não confirmou publicamente, e o Irã não anunciou a morte.",
+     "onde_circula": "declarações de Trump e imprensa americana"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "Não encontramos nota do Itamaraty sobre a nova ofensiva nos feeds nem na busca até a manhã de sábado. O petróleo deve voltar a subir, segundo analistas ouvidos pela CNN Brasil.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2027-01-01",
+    "id": "trump-diz-que-nao-ha-ataque-iminente-ao-ira-e-petroleo-sobe-48-no-ano",
+    "titulo": "Trump diz que não há ataque iminente ao Irã, e petróleo fecha 2026 com alta de 48%"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "EUA e Israel lançam ataque conjunto contra o Irã e reativam guerra no Oriente Médio",
+     "url": "https://www.estadao.com.br/internacional/tensao-cresce-entre-eua-e-ira-trump-estuda-retomar-ataques-e-reino-unido-esvazia-embaixada-npr/",
+     "angulo": "O início da nova ofensiva.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Children among the dead as US-Israeli strikes hit Iranian homes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+     "angulo": "Em inglês: crianças entre os mortos em casas atingidas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Trump: EUA atingiram local onde estava o Líder Supremo do Irã, Mojtaba Khamenei",
+     "url": "https://www.cnnbrasil.com.br/internacional/trump-eua-atingiram-local-onde-estava-o-lider-supremo-do-ira-mojtaba-khamenei/",
+     "angulo": "A declaração de Trump sobre o alvo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Trump estima em “50%, talvez 70%” a chance de Mojtaba Khamenei estar morto",
+     "url": "https://www.brasil247.com/mundo/trump-estima-em-50-talvez-70-a-chance-de-mojtaba-khamenei-estar-morto/",
+     "angulo": "Enfatiza a tentativa de assassinato.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "breitbart",
+     "titulo": "U.S. Drops ‘Mother of All Bombs’ on Iran for First Time — Pickaxe Mountain Nuclear Site Reportedly Struck",
+     "url": "https://www.breitbart.com/politics/2027/01/01/u-s-drops-mother-ofall-bombs-iran-first-time-pickaxe-mountain/",
+     "angulo": "Em inglês: destaca o uso da MOAB.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Saeed Jalili, ex-negociador nuclear do Irã, é morto em ataque de EUA e Israel, diz TV estatal",
+     "url": "https://www1.folha.uol.com.br/mundo/2027/01/saeed-jalili-ex-negociador-nuclear-do-ira-e-morto-em-ataque-de-eua-e-israel-diz-tv-estatal.shtml",
+     "angulo": "A morte de Jalili.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+     "angulo": "Em inglês: Trump quer vitória, não acordo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "foxnews",
+     "titulo": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+     "url": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+     "angulo": "Em inglês: Israel se prepara para guerra longa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+     "angulo": "Em inglês: reação democrata.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Crescente Vermelho iraniano diz que ataques atingem 27 províncias; países do Golfo reagem a mísseis",
+     "url": "https://www.gazetadopovo.com.br/mundo/crescente-vermelho-iraniano-diz-que-ataques-atingem-27-provincias-paises-do-golfo-reagem-a-misseis/",
+     "angulo": "Alcance dos ataques.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
+     "url": "https://g1.globo.com/mundo/noticia/2027/01/02/agencia-nuclear-da-onu-monitora-situacao-apos-ataque-a-instalacao-no-ira.ghtml",
+     "angulo": "Preocupação nuclear.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: a briga com o Congresso.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    }
+   ]
+  },
+  {
+   "id": "ira-retalia-com-misseis-contra-israel-e-paises-do-golfo",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "Irã retalia com mísseis e drones contra Israel e países do Golfo; destroços matam um homem em Dubai",
+   "lide": "Embaixadas americanas no Iraque e na Arábia Saudita foram atingidas por drones, e o aeroporto de Dubai cancelou voos. O Irã ameaçou atacar petroleiros que atracarem no Golfo Pérsico e no Golfo de Omã e pediu reunião de emergência do Conselho de Segurança da ONU.",
+   "fatos": [
+    {
+     "texto": "O Irã lançou mísseis contra Israel; destroços atribuídos a um míssil feriram dois homens em Jerusalém, segundo a Gazeta do Povo.",
+     "base": "2 fontes independentes (Poder360, Estadão) para o lançamento; Gazeta do Povo para os feridos"
+    },
+    {
+     "texto": "Destroços de um míssil interceptado mataram um homem indiano em Dubai.",
+     "base": "2 fontes independentes (Gazeta do Povo, CNN Brasil)"
+    },
+    {
+     "texto": "As embaixadas dos EUA no Iraque e na Arábia Saudita foram atingidas por drones.",
+     "base": "2 fontes independentes (Estadão, g1)"
+    },
+    {
+     "texto": "O aeroporto de Dubai cancelou voos, e a Emirates suspendeu o check-in.",
+     "base": "2 fontes independentes (g1, CNN Brasil)"
+    },
+    {
+     "texto": "O Irã disse que atacará petroleiros que atracarem nos golfos Pérsico e de Omã.",
+     "base": "2 fontes independentes (CNN Brasil, InfoMoney)"
+    },
+    {
+     "texto": "O Irã pediu reunião de emergência do Conselho de Segurança da ONU.",
+     "base": "3 fontes independentes (Estadão, Brasil 247, Valor)"
+    },
+    {
+     "texto": "Israel fechou seu espaço aéreo a voos civis.",
+     "base": "2 fontes independentes (Gazeta do Povo, The New York Times)"
+    },
+    {
+     "texto": "O Catar confirmou ataque de drones e ofereceu mediação; Omã relatou estilhaços em várias áreas.",
+     "base": "Gazeta do Povo"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "A Guarda Revolucionária diz ter destruído o Ministério da Defesa de Israel e atacado bases dos EUA em quatro países.",
+     "quem": "Guarda Revolucionária do Irã"
+    },
+    {
+     "texto": "O Irã destruiu três sistemas antimísseis THAAD dos EUA.",
+     "quem": "Governo iraniano, segundo o Brasil 247"
+    },
+    {
+     "texto": "A agressão não vai forçar o Irã à rendição.",
+     "quem": "Presidente Masoud Pezeshkian"
+    }
+   ],
+   "em_disputa": [
+    {
+     "alegacao": "O Irã destruiu o Ministério da Defesa de Israel",
+     "rotulo": "Sem evidência",
+     "explicacao": "A Guarda Revolucionária fez a afirmação, mas nenhum veículo independente a confirmou até a manhã de sábado.",
+     "onde_circula": "Guarda Revolucionária e mídia estatal iraniana"
+    }
+   ],
+   "enquadramentos": null,
+   "visao_de_fora": "O cancelamento de voos em Dubai e o fechamento do espaço aéreo de Israel afetam rotas usadas por brasileiros para a Ásia e o Oriente Médio.",
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Destroços de míssil antiaéreo matam um indiano em Dubai em meio a ataques iranianos",
+     "url": "https://www.gazetadopovo.com.br/mundo/destrocos-de-missil-antiaereo-matam-um-indiano-em-dubai-em-meio-a-ataques-iranianos/",
+     "angulo": "Vítima em Dubai.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+     "angulo": "Em inglês: alertas no Golfo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Embaixadas dos EUA no Iraque e Arábia Saudita são atingidas por drones após onda de ataques ao Irã",
+     "url": "https://www.estadao.com.br/internacional/embaixadas-eua-arabia-saudita-iraque-ataques-npr/",
+     "angulo": "Ataque às embaixadas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Irã afirma ter destruído três sistemas antimísseis THAAD dos EUA no Oriente Médio",
+     "url": "https://www.brasil247.com/mundo/ira-afirma-ter-destruido-tres-sistemas-antimisseis-thaad-dos-eua-no-oriente-medio/",
+     "angulo": "Dá a versão iraniana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Irã diz que atacará qualquer petroleiro que atracar nos golfos Pérsico e de Omã no fim da tarde de sábado",
+     "url": "https://www.cnnbrasil.com.br/internacional/ira-diz-que-atacara-qualquer-petroleiro-que-atracar-nos-golfos-persico-e-de-oma-no-fim-da-tarde-de-sabado/",
+     "angulo": "Ameaça ao petróleo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Aeroporto de Dubai, um dos mais movimentados do mundo, cancela voos após ataques dos EUA e Israel ao Irã",
+     "url": "https://g1.globo.com/mundo/noticia/2027/01/02/aeroporto-de-dubai-um-dos-mais-movimentados-do-mundo-cancela-voos-apos-ataques-dos-eua-e-israel-ao-ira.ghtml",
+     "angulo": "Efeito nos voos.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Restos de suposto míssil iraniano deixam dois feridos em Jerusalém; um está em estado grave",
+     "url": "https://www.gazetadopovo.com.br/mundo/restos-de-suposto-missil-iraniano-deixam-dois-feridos-em-jerusalem-um-esta-em-estado-grave/",
+     "angulo": "Feridos em Jerusalém.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "pagina12",
+     "titulo": "La respuesta iraní llegó a territorio israelí",
+     "url": "https://www.pagina12.com.ar/2027/01/02/la-respuesta-irani-llego-a-territorio-israeli/",
+     "angulo": "Em espanhol: 'A resposta iraniana chegou a Israel'.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "valor",
+     "titulo": "Irã pede reunião de emergência do Conselho de Segurança da ONU após ataques de EUA e Israel",
+     "url": "https://valor.globo.com/mundo/noticia/2027/01/02/ir-pede-reunio-de-emergncia-do-conselho-de-segurana-da-onu-aps-ataques-de-eua-e-israel.ghtml",
+     "angulo": "Ofensiva diplomática do Irã.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "nypost",
+     "titulo": "Iran war throws NYC air travel into chaos as JFK flights canceled, Newark jet forced to turn around over Atlantic",
+     "url": "https://nypost.com/2027/01/02/us-news/nyc-air-travel-chaos-as-jfk-cancels-flights-to-israel-after-iran-airstrikes/",
+     "angulo": "Em inglês: caos em voos de Nova York.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "EN DIRECT, Iran : ​Israël, l’Arabie saoudite, Bahreïn, Oman et Dubaï touchés par la riposte iranienne aux bombardements israélo-américains ; la région redoute une extension du conflit",
+     "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
+     "angulo": "Em francês: cobertura ao vivo da resposta iraniana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    }
+   ]
+  },
+  {
+   "id": "lula-sanciona-ldo-e-veta-regra-que-poupava-congresso-de-cortes",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Lula sanciona a LDO de 2027 e veta regra que poupava Congresso e Judiciário de cortes para cumprir a meta fiscal",
+   "lide": "O presidente vetou 97 dispositivos da Lei de Diretrizes Orçamentárias, entre eles o que impedia bloqueios extras no Legislativo e no Judiciário e o que deixava ex-parlamentares indicarem o destino de emendas. Também caíram proteções contra cortes para universidades federais, a Embrapa e o seguro rural; o Congresso ainda vai analisar os vetos.",
+   "fatos": [
+    {
+     "texto": "Lula sancionou a LDO de 2027 com 97 dispositivos vetados, publicados em edição extra do Diário Oficial de quinta (31).",
+     "base": "Diário Oficial da União, citado por Jovem Pan"
+    },
+    {
+     "texto": "Foi vetada a regra que poupava Congresso e Judiciário de contingenciamentos para cumprir a meta fiscal.",
+     "base": "3 fontes independentes (Poder360, O Globo, Band)"
+    },
+    {
+     "texto": "Foi vetado o trecho que permitia a ex-parlamentares manter o controle sobre a indicação de emendas.",
+     "base": "2 fontes independentes (Jovem Pan, Poder360)"
+    },
+    {
+     "texto": "Foram vetadas proteções contra bloqueios para universidades e institutos federais, Embrapa, seguro rural e Funcafé.",
+     "base": "3 fontes independentes (O Antagonista, CNN Brasil, Terra Brasil Notícias)"
+    },
+    {
+     "texto": "O governo justificou que o esforço fiscal exige a participação de todos os Poderes e órgãos autônomos.",
+     "base": "Band"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "O governo diz que todos os Poderes devem participar do ajuste fiscal.",
+    "oposicao": "Críticos destacam que Lula retirou proteções de universidades, da Embrapa e do seguro rural."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Lula veta regra aprovada por parlamentares que poupava Congresso e Judiciário de cortes para cumprir meta fiscal",
+     "url": "https://oglobo.globo.com/economia/noticia/2027/01/01/lula-veta-regra-aprovada-por-parlamentares-que-poupava-congresso-e-judiciario-de-cortes-para-cumprir-meta-fiscal.ghtml",
+     "angulo": "Foco no veto aos Poderes.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "antagonista",
+     "titulo": "Lula veta proteção de universidades federais contra cortes de gastos",
+     "url": "https://oantagonista.com.br/economia/lula-veta-protecao-de-universidades-federais-contra-cortes-de-gastos/",
+     "angulo": "Destaca o efeito sobre as universidades.",
+     "tipo": "noticia",
+     "enquadramento": "oposicao",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Lula sanciona LDO e impede que Congresso e Judiciário escapem do ajuste fiscal",
+     "url": "https://www.diariodocentrodomundo.com.br/lula-sanciona-ldo-e-impede-que-congresso-e-judiciario-escapem-do-ajuste-fiscal/",
+     "angulo": "Apresenta o veto como correção.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
+     "url": "https://jovempan.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas/",
+     "angulo": "O veto sobre emendas.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "LDO de 2027 é sancionada com vetos a seguro rural, Funcafé e Embrapa",
+     "url": "https://www.cnnbrasil.com.br/agro/ldo-de-2027-e-sancionada-com-vetos-a-seguro-rural-funcafe-e-embrapa/",
+     "angulo": "Efeitos sobre o agro.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Lula veta regra que livrava Congresso de cortes no Orçamento",
+     "url": "https://www.poder360.com.br/poder-governo/lula-veta-regra-que-livrava-congresso-de-cortes-no-orcamento/",
+     "angulo": "Resumo dos vetos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "terrabrasil",
+     "titulo": "Lula veta proteção do seguro rural e da Embrapa contra bloqueios no Orçamento",
+     "url": "https://terrabrasilnoticias.com/2027/01/lula-veta-protecao-do-seguro-rural-e-da-embrapa-contra-bloqueios-no-orcamento/",
+     "angulo": "Lembra que o Congresso analisará os vetos.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Lula veta regra que livrava Legislativo e Judiciário de corte para meta fiscal",
+     "url": "https://www.band.com.br/politica/lula-veta-regra-que-livrava-legislativo-e-judiciario-de-corte-para-meta-fiscal",
+     "angulo": "Justificativa do governo.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais",
+   "editoria": "Justiça",
+   "escopo": "brasil",
+   "titulo": "Fux propõe extinguir as Turmas do STF e limitar decisões individuais de ministros",
+   "lide": "A proposta de reforma do regimento interno leva todos os julgamentos ao plenário, obriga liminares a passarem pelo colegiado e proíbe que um ministro suspenda sozinho a decisão de outro. Juristas elogiaram os limites às decisões individuais, mas criticaram o fim das Turmas.",
+   "fatos": [
+    {
+     "texto": "Fux apresentou proposta de reforma do regimento interno do STF que extingue as duas Turmas e concentra os julgamentos no plenário.",
+     "base": "4 fontes independentes (Valor, Poder360, Jovem Pan, ICL Notícias)"
+    },
+    {
+     "texto": "A proposta obriga a submissão de liminares ao plenário e proíbe que um ministro suspenda decisão individual de colega.",
+     "base": "2 fontes independentes (Valor, SBT News)"
+    },
+    {
+     "texto": "A proposta também transfere para a primeira instância a execução de penas impostas pelo STF.",
+     "base": "ICL Notícias, republicando a Folhapress"
+    },
+    {
+     "texto": "A proposta veio depois de Fux protagonizar uma guerra de liminares com Flávio Dino.",
+     "base": "Poder360"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Limitar decisões individuais é positivo, mas acabar com as Turmas é um erro.",
+     "quem": "Juristas ouvidos pelo Estadão"
+    },
+    {
+     "texto": "Fux está alinhado com o bolsonarismo.",
+     "quem": "DCM"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": {
+    "governo": "Aliados do governo veem a proposta como alinhada às pautas da oposição contra o STF.",
+    "oposicao": "A oposição defende limites às decisões individuais de ministros, uma de suas bandeiras para o novo Congresso."
+   },
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-29",
+    "id": "fachin-propoe-proibir-ministros-do-stf-de-derrubar-decisoes-de-colegas",
+    "titulo": "Fachin propõe proibir ministros do STF de derrubar decisões de colegas"
+   },
+   "materias": [
+    {
+     "fonte": "valor",
+     "titulo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
+     "url": "https://valor.globo.com/politica/noticia/2027/01/01/fux-prope-acabar-com-turmas-no-stf-e-submeter-todas-decises-ao-plenrio.ghtml",
+     "angulo": "Detalha a proposta.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Alinhado com bolsonarismo, Fux quer extinguir turmas do STF",
+     "url": "https://www.diariodocentrodomundo.com.br/alinhado-com-bolsonarismo-fux-quer-extinguir-turmas-do-stf/",
+     "angulo": "Associa Fux ao bolsonarismo no título.",
+     "tipo": "noticia",
+     "enquadramento": "pro_governo",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "estadao",
+     "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+     "url": "https://www.estadao.com.br/politica/juristas-elogiam-proposta-de-fux-de-limitar-decisoes-individuais-mas-criticam-fim-de-turmas-do-stf/",
+     "angulo": "Ouve juristas.",
+     "tipo": "analise",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Fux propõe extinguir turmas do STF e limitar decisões individuais",
+     "url": "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
+     "url": "https://www.poder360.com.br/poder-justica/fux-propoe-limitar-decisoes-individuais-no-stf-e-extinguir-turmas/",
+     "angulo": "Lembra a guerra de liminares com Dino.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Fux propõe extinguir turmas do STF e deixar execução de penas na 1ª instância",
+     "url": "https://iclnoticias.com.br/economia/fux-propoe-extinguir-turmas-do-stf-e/",
+     "angulo": "Republica a Folhapress.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Fux propõe extinção de Turmas do STF e concentrar julgamentos no plenário",
+     "url": "https://sbtnews.sbt.com.br/noticia/politica/fux-propoe-extincao-de-turmas-do-stf-e-concentrar-julgamentos-no-plenario",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Fux sugere fim das turmas do STF, limite para decisões individuais e mudança em sistema de votação do plenário",
+     "url": "https://oglobo.globo.com/politica/noticia/2027/01/01/fux-sugere-fim-das-turmas-do-stf-limite-para-decisoes-individuais-e-mudanca-em-sistema-de-votacao-do-plenario.ghtml",
+     "angulo": "Inclui a mudança na votação.",
+     "tipo": "noticia",
+     "enquadramento": "neutro",
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "novas-regras-do-cartao-de-credito-entram-em-vigor",
+   "editoria": "Economia",
+   "escopo": "brasil",
+   "titulo": "Novas regras do Banco Central obrigam bancos a monitorar uso do rotativo do cartão de crédito",
+   "lide": "Desde sexta (1º), bancos e fintechs têm de acompanhar o uso do crédito rotativo dos clientes, como parte de medidas do BC contra o superendividamento. É a primeira etapa para uma possível redução gradual do limite de quem se enquadrar na regra.",
+   "fatos": [
+    {
+     "texto": "Bancos e instituições de pagamento passaram a ter de monitorar o uso do rotativo do cartão de crédito a partir de 1º de janeiro.",
+     "base": "4 fontes independentes (O Globo, Revista Oeste, Revista Fórum, DCM)"
+    },
+    {
+     "texto": "A mudança está em resolução do Banco Central publicada em novembro.",
+     "base": "2 fontes independentes (Revista Oeste, Revista Fórum)"
+    },
+    {
+     "texto": "Clientes enquadrados na regra poderão ter o limite reduzido gradualmente.",
+     "base": "2 fontes independentes (O Globo, DCM)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Cartões de crédito terão novas regras a partir desta sexta",
+     "url": "https://oglobo.globo.com/economia/noticia/2027/01/01/cartoes-de-credito-terao-novas-regras-a-partir-desta-sexta.ghtml",
+     "angulo": "Primeira etapa da regra.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Novas regras para cartões de crédito entram em vigor",
+     "url": "https://revistaoeste.com/economia/novas-regras-para-cartoes-de-credito-entram-em-vigor/",
+     "angulo": "Registro da resolução.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Novas regras do cartão de crédito entram em vigor; veja o que muda para os consumidores",
+     "url": "https://revistaforum.com.br/brasil/novas-regras-cartao-credito/",
+     "angulo": "O que muda para o consumidor.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "As novas regras do cartão de crédito que entram em vigor nesta sexta (1º)",
+     "url": "https://www.diariodocentrodomundo.com.br/as-novas-regras-do-cartao-de-credito-que-entram-em-vigor-nesta-sexta-1o/",
+     "angulo": "Destaca a redução de limites.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "infomoney",
+     "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+     "url": "https://www.infomoney.com.br/minhas-financas/cartoes-de-credito-terao-novas-regras-a-partir-de-janeiro/",
+     "angulo": "Explicador.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "rio-tem-36-mil-imoveis-sem-luz-e-copacabana-faz-panelaco",
+   "editoria": "Infraestrutura",
+   "escopo": "brasil",
+   "titulo": "Rio passa o 1º de janeiro com até 39 mil imóveis sem luz, e Copacabana tem panelaço contra a Light",
+   "lide": "O número de clientes sem energia subiu depois do réveillon, com Copacabana como bairro mais atingido. A Light criou um canal para pedidos de ressarcimento, e Lindbergh Farias (PT) defendeu reestatizar a distribuidora.",
+   "fatos": [
+    {
+     "texto": "O Rio tinha 35.999 clientes da Light sem luz em 136 bairros às 19h33 de sexta (1º); Copacabana concentrava 18.922.",
+     "base": "O Globo, com dados da Light"
+    },
+    {
+     "texto": "Ao longo da sexta, o número de imóveis sem luz na capital passou de 38 mil.",
+     "base": "4 fontes independentes (ICL Notícias, Brasil 247, SBT News, Veja)"
+    },
+    {
+     "texto": "Moradores de Copacabana fizeram panelaço.",
+     "base": "O Globo"
+    },
+    {
+     "texto": "A Light criou um canal exclusivo para pedidos de ressarcimento.",
+     "base": "O Globo"
+    },
+    {
+     "texto": "Lindbergh Farias (PT-RJ) defendeu a reestatização da Light.",
+     "base": "2 fontes independentes (Revista Fórum, Brasil 247)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2027-01-01",
+    "id": "rio-entra-em-2027-com-137-bairros-sem-luz-e-orgaos-cobram-light",
+    "titulo": "Rio entra em 2027 com 23,6 mil clientes sem luz em 137 bairros; Aneel e Senacon cobram distribuidoras do RJ e do RS"
+   },
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
+     "url": "https://oglobo.globo.com/rio/noticia/2027/01/01/apagao-no-rio-cidade-ainda-tem-quase-36-imoveis-sem-luz-copacabana-onde-houve-um-panelaco-e-o-bairro-mais-atingido.ghtml",
+     "angulo": "Balanço da noite e panelaço.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Privatizada Light acumula falhas e deixa mais de 39 mil imóveis no escuro no Rio no primeiro dia de 2027",
+     "url": "https://revistaforum.com.br/brasil/light-39-mil-imoveis-rio/",
+     "angulo": "Associa as falhas à privatização.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Rio tem mais de 39 mil imóveis sem luz no 1º dia de 2027",
+     "url": "https://sbtnews.sbt.com.br/noticia/policia/rio-tem-mais-de-39-mil-imoveis-sem-luz-no-1-dia-de-2027",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Logo após o maior réveillon do mundo, Copacabana passa o dia 1º com 18 mil clientes sem luz",
+     "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2027/01/01/logo-apos-o-maior-reveillon-do-mundo-copacabana-passa-o-dia-1o-sem-luz.ghtml",
+     "angulo": "Contraste com a festa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "Rio começa o ano de 2027 com quase 40 mil imóveis sem energia",
+     "url": "https://veja.abril.com.br/agenda-verde/rio-comeca-o-ano-de-2027-com-quase-40-mil-imoveis-sem-energia/",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Lindbergh cobra reestatização da Light após apagão no Rio",
+     "url": "https://www.brasil247.com/sudeste/lindbergh-cobra-reestatizacao-da-light-apos-apagao-no-rio/",
+     "angulo": "Proposta de reestatização.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Mais de 44 mil clientes começam 2027 sem energia no RJ; capital concentra 38 mil casos",
+     "url": "https://jovempan.com.br/brasil/clientes-fornecimento-energia-rio-de-janeiro/",
+     "angulo": "Números do estado.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Falta de luz do Rio: Light cria canal exclusivo para pedidos de ressarcimento",
+     "url": "https://oglobo.globo.com/rio/noticia/2027/01/01/falta-de-luz-do-rio-light-cria-canal-exclusivo-para-pedidos-de-ressarcimento.ghtml",
+     "angulo": "Como pedir ressarcimento.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "icl",
+     "titulo": "Light corta energia em Copacabana e Rio chega a 38,8 mil clientes sem luz",
+     "url": "https://iclnoticias.com.br/light-corta-energia-em-copacabana-e-rio-chega-a/",
+     "angulo": "Cortes após o réveillon.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "justica-mantem-preso-piloto-da-lancha-do-caso-diogenes",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Justiça mantém preso o piloto da lancha do caso Diógenes, investigado por homicídio com dolo eventual",
+   "lide": "Na audiência de custódia de sexta (1º), a Justiça do Rio converteu em preventiva a prisão em flagrante de Elialdo Paes da Silva, de 41 anos. Diógenes, a mãe e o filho foram sepultados em Santos no mesmo dia.",
+   "fatos": [
+    {
+     "texto": "A Justiça do Rio converteu em preventiva a prisão em flagrante de Elialdo Paes da Silva, piloto da lancha.",
+     "base": "3 fontes independentes (O Globo, CNN Brasil, Band)"
+    },
+    {
+     "texto": "Ele é investigado por homicídio com dolo eventual por omissão imprópria e por omissão de socorro.",
+     "base": "2 fontes independentes (Jovem Pan, Brasil 247)"
+    },
+    {
+     "texto": "A defesa pediu liberdade provisória sem fiança e medidas cautelares.",
+     "base": "CNN Brasil"
+    },
+    {
+     "texto": "A lancha foi alugada por R$ 7,5 mil.",
+     "base": "g1"
+    },
+    {
+     "texto": "Diógenes, a mãe e o filho foram sepultados em Santos na sexta (1º).",
+     "base": "3 fontes independentes (CNN Brasil, Jovem Pan, A Tarde)"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2026-12-31",
+    "id": "caso-diogenes-policia-diz-que-ninguem-usava-colete-na-lancha",
+    "titulo": "Caso Diógenes: polícia diz que nenhum passageiro usava colete, e viúva acusa condutor de não prestar socorro"
+   },
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Piloto da lancha envolvida no acidente que causou morte do goleiro Diógenes e mais três pessoas tem prisão preventiva decretada",
+     "url": "https://oglobo.globo.com/rio/noticia/2027/01/01/piloto-da-lancha-envolvida-no-acidente-que-causou-morte-do-goleiro-diogenes-e-mais-tres-pessoas-tem-prisao-preventiva-decretada.ghtml",
+     "angulo": "A decisão da audiência de custódia.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "brasil247",
+     "titulo": "Justiça mantém prisão de piloto por tragédia que matou Diógenes e família em Búzios",
+     "url": "https://www.brasil247.com/brasil/justica-mantem-prisao-de-piloto-por-tragedia-que-matou-diogenes-e-familia-em-buzios/",
+     "angulo": "Crimes investigados.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "jovempan",
+     "titulo": "Justiça mantém prisão do piloto de lancha envolvida em acidente que matou goleiro Diógenes",
+     "url": "https://jovempan.com.br/brasil/justica-mantem-prisao-do-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-diogenes/",
+     "angulo": "Explica a omissão imprópria.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "cnnbrasil",
+     "titulo": "Justiça mantém prisão de piloto de lancha após acidente que matou goleiro Diógenes e outras três pessoas em Búzios (RJ)",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-mantem-prisao-de-piloto-de-lancha-apos-acidente-que-matou-goleiro-diogenes-e-outras-tres-pessoas-em-buzios-rj/",
+     "angulo": "Pedido da defesa.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "g1",
+     "titulo": "Lancha em que goleiro Diógenes estava com família foi alugada por R$ 7,5 mil; entenda",
+     "url": "https://g1.globo.com/sp/santos-regiao/noticia/2027/01/02/lancha-em-que-goleiro-diogenes-estava-com-familia-foi-alugada-por-r-75-mil-entenda.ghtml",
+     "angulo": "Detalhes do aluguel e do depoimento da viúva.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "band",
+     "titulo": "Justiça mantém preso piloto de lancha de acidente com goleiro Diógenes",
+     "url": "https://www.band.com.br/nacional/rj/justica-mantem-preso-piloto-de-lancha-de-acidente-com-goleiro-diogenes",
+     "angulo": "Registro factual.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "atarde",
+     "titulo": "Diógenes e família são sepultados em cerimônia marcada por homenagens",
+     "url": "https://atarde.com.br/esportes/diogenes-e-familia-sao-sepultados-em-cerimonia-marcada-por-homenagens-1414623",
+     "angulo": "O sepultamento.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "secretaria-da-mulher-de-sp-tera-menos-de-0-01-do-orcamento-de-2027",
+   "editoria": "Segurança",
+   "escopo": "brasil",
+   "titulo": "Secretaria da Mulher de SP terá menos de 0,01% do orçamento estadual de 2027, num ano de alta de feminicídios",
+   "lide": "A pasta receberá R$ 36 milhões dos R$ 411,2 bilhões do orçamento do estado, a menor verba entre as secretarias. O estado termina 2026 com mais feminicídios, embora na capital eles tenham caído 17,8% de janeiro a novembro.",
+   "fatos": [
+    {
+     "texto": "A Secretaria de Políticas para a Mulher de SP receberá R$ 36 milhões em 2027, 0,0087% dos R$ 411,2 bilhões do orçamento estadual.",
+     "base": "3 fontes independentes (g1, Revista Fórum, DCM)"
+    },
+    {
+     "texto": "A verba é a menor entre todas as pastas do governo paulista.",
+     "base": "Revista Fórum"
+    },
+    {
+     "texto": "O estado de São Paulo termina o ano com mais casos de feminicídio.",
+     "base": "g1"
+    },
+    {
+     "texto": "Na capital paulista, os feminicídios caíram 17,8% de janeiro a novembro de 2026, e as prisões por violência doméstica subiram 40,4%.",
+     "base": "Poder360"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "O orçamento mostra descaso do governo Tarcísio com as mulheres.",
+     "quem": "Andréia Sadi, citada pelo DCM"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": "Direita: não encontrado nos feeds nem na busca em Gazeta do Povo, Revista Oeste, Jovem Pan, Terra Brasil Notícias, Diário do Poder, O Antagonista e SBT News. Quem deixa de cobrir não mostra o contraste entre a verba da pasta e a alta de feminicídios no estado.",
+   "materias": [
+    {
+     "fonte": "g1",
+     "titulo": "Secretaria da Mulher do estado de SP receberá menos de 0,01% do orçamento de 2027",
+     "url": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/01/secretaria-da-mulher-do-estado-de-sp-recebera-menos-de-001percent-do-orcamento-de-2027.ghtml",
+     "angulo": "Dados do orçamento e dos feminicídios.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Com recorde de feminicídios, Tarcísio dispõe para a Secretaria da Mulher menos de 0,01% do orçamento de 2027",
+     "url": "https://revistaforum.com.br/politica/com-recorde-de-feminicidios-tarcisio-dispoe-para-a-secretaria-da-mulher-menos-de-001-do-orcamento-de-2027/",
+     "angulo": "Responsabiliza Tarcísio no título.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Sadi detona orçamento de Tarcísio: recorde de feminicídios e menos de 0,01% para a Mulher",
+     "url": "https://www.diariodocentrodomundo.com.br/sadi-detona-orcamento-de-tarcisio-recorde-de-feminicidios-e-menos-de-001-para-a-mulher/",
+     "angulo": "Repercute comentário crítico.",
+     "tipo": "opiniao",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Feminicídios na capital paulista caem 17,8% em 2026",
+     "url": "https://www.poder360.com.br/poder-seguranca-publica/feminicidios-na-capital-paulista-caem-178-em-2026/",
+     "angulo": "Dado que contrasta com o do estado.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "inmet-alerta-para-tempestades-e-calor-comeca-a-ceder-no-sudeste",
+   "editoria": "Clima",
+   "escopo": "brasil",
+   "titulo": "Inmet alerta para tempestades em 21 estados, e calor começa a ceder em São Paulo",
+   "lide": "O aviso de perigo vale para este sábado (2), e o Inmet emitiu novo alerta de tempestade para domingo em SP, MG, Goiás e mais nove estados. Após dias de recorde, São Paulo deve ter máximas abaixo de 30 °C, mas a onda de calor segue em dez estados na primeira semana do ano.",
+   "fatos": [
+    {
+     "texto": "O Inmet emitiu aviso de perigo para tempestade em 21 estados neste sábado (2).",
+     "base": "2 fontes independentes (Agência Brasil, SBT News)"
+    },
+    {
+     "texto": "Há alerta de tempestade para domingo (3) em SP, MG, Goiás e outros nove estados.",
+     "base": "O Globo"
+    },
+    {
+     "texto": "São Paulo deve ter temperaturas abaixo de 30 °C nos próximos dias, após recordes de calor.",
+     "base": "2 fontes independentes (Folha, Veja)"
+    },
+    {
+     "texto": "A onda de calor segue em dez estados na primeira semana de 2027.",
+     "base": "DCM"
+    }
+   ],
+   "inferencias": [],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "continua": {
+    "data": "2027-01-01",
+    "id": "mortes-constatadas-pelo-samu-no-rio-sobem-168-na-onda-de-calor",
+    "titulo": "Mortes constatadas pelo Samu no Rio sobem 168% na onda de calor; 87% das vítimas tinham mais de 60 anos"
+   },
+   "materias": [
+    {
+     "fonte": "agenciabrasil",
+     "titulo": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados",
+     "angulo": "Aviso do Inmet.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "Após recordes de calor, São Paulo deve ter temperatura abaixo de 30°C nos próximos dias",
+     "url": "https://www1.folha.uol.com.br/cotidiano/2027/01/apos-recordes-de-calor-sao-paulo-deve-ter-temperatura-abaixo-de-30c-nos-proximos-dias.shtml",
+     "angulo": "Alívio em SP.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "oglobo",
+     "titulo": "Inmet emite alerta de tempestade para o próximo domingo nos estados de SP, MG, Goiás e outros nove estados",
+     "url": "https://oglobo.globo.com/brasil/noticia/2027/01/01/inmet-emite-alerta-de-tempestade-para-o-proximo-domingo-nos-estados-de-sp-mg-goias-e-outros-nove-estados.ghtml",
+     "angulo": "Alerta para domingo.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "Onda de calor segue em 10 estados na primeira semana de 2027",
+     "url": "https://www.diariodocentrodomundo.com.br/onda-de-calor-primeira-semana-2027/",
+     "angulo": "Calor persistente.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Inmet emite alerta de tempestade para 21 estados neste sábado (2)",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-de-tempestade-para-21-estados-neste-sabado-2",
+     "angulo": "Registro do alerta.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "veja",
+     "titulo": "São Paulo terá mudança no tempo neste sábado, 2, após onda de calor; veja a previsão",
+     "url": "https://veja.abril.com.br/agenda-verde/sao-paulo-tera-mudanca-no-tempo-neste-sabado-2-apos-onda-de-calor-veja-a-previsao/",
+     "angulo": "Previsão para SP.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "forum",
+     "titulo": "Inmet emite alerta laranja de acumulado de chuva para Florianópolis e Joinville neste sábado (2)",
+     "url": "https://revistaforum.com.br/clima/alerta-acumulado-de-chuva-florianopolis-02-01-2027/",
+     "angulo": "Alerta em SC.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "eua-preparam-nova-rodada-de-ataques-a-cuba-e-havana-exibe-drones",
+   "editoria": "Internacional",
+   "escopo": "mundo",
+   "titulo": "EUA se preparam para possível segunda rodada de ataques a Cuba, e Havana diz que drones eram para defesa",
+   "lide": "Segundo o Wall Street Journal, os EUA posicionaram armas e Trump avalia novos ataques. Cuba abriu a jornalistas o estaleiro bombardeado e admitiu que fabricava drones ali, mas disse que eram defensivos; espiões americanos dizem que o programa cresceu após a captura de Maduro.",
+   "fatos": [
+    {
+     "texto": "O Wall Street Journal informou que os EUA posicionaram armas e se preparam para uma possível segunda rodada de ataques a Cuba.",
+     "base": "4 fontes independentes (Estadão, CNN Brasil, g1, InfoMoney)"
+    },
+    {
+     "texto": "Cuba abriu a visita à instalação bombardeada e confirmou que fabricava drones no local, dizendo que eram para defesa.",
+     "base": "4 fontes independentes (BBC News Brasil, Veja, Revista Oeste, DW Brasil)"
+    },
+    {
+     "texto": "A inteligência dos EUA disse que Cuba expandiu o programa de drones após a captura de Maduro.",
+     "base": "2 fontes independentes (Gazeta do Povo, Financial Times)"
+    },
+    {
+     "texto": "Os EUA querem Delcy Rodríguez como mediadora de um diálogo com Cuba.",
+     "base": "Folha"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Cuba não representa ameaça aos EUA.",
+     "quem": "Especialista ouvido pelo Poder360"
+    },
+    {
+     "texto": "A avaliação da inteligência americana sobre o programa cubano é cautelosa.",
+     "quem": "NPR"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": "A BBC News Brasil mostra como a América Latina volta a se dividir por causa dos EUA e de Cuba.",
+   "ponto_cego": null,
+   "continua": {
+    "data": "2027-01-01",
+    "id": "trump-aciona-lei-anticomunista-de-1954-contra-apoiadores-de-cuba",
+    "titulo": "Trump aciona lei anticomunista de 1954 contra apoiadores de Cuba nos EUA e diz que 'todas as opções estão abertas'"
+   },
+   "materias": [
+    {
+     "fonte": "estadao",
+     "titulo": "EUA posicionam armas e Trump avalia novos ataques contra Cuba, diz ‘Wall Street Journal’",
+     "url": "https://www.estadao.com.br/internacional/eua-posicionam-armas-e-trump-avalia-novos-ataques-contra-cuba-diz-wall-street-journal-npr/",
+     "angulo": "Repercute o WSJ.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "bbcbrasil",
+     "titulo": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
+     "url": "https://www.bbc.com/portuguese/articles/c6wyywx505jgo?at_medium=RSS&at_campaign=rss",
+     "angulo": "A versão de Havana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "gazetadopovo",
+     "titulo": "Cuba expandiu o programa de drones após captura de Maduro, afirmam espiões dos EUA",
+     "url": "https://www.gazetadopovo.com.br/mundo/cuba-expandiu-o-programa-de-drones-apos-captura-de-maduro-afirmam-espioes-dos-eua/",
+     "angulo": "A versão da inteligência americana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "dcm",
+     "titulo": "EUA preparam novo ataque contra Cuba e ampliam exigências a Havana",
+     "url": "https://www.diariodocentrodomundo.com.br/eua-preparam-possivel-nova-ofensiva-contra-cuba/",
+     "angulo": "Destaca as exigências dos EUA.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "oeste",
+     "titulo": "Cuba admite que fabricava drones em local bombardeado pelos EUA",
+     "url": "https://revistaoeste.com/mundo/cuba-admite-que-fabricava-drones-em-local-bombardeado-pelos-eua/",
+     "angulo": "Enfatiza a admissão cubana.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "What I Saw at the Cuban Site Bombed by the U.S.",
+     "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+     "angulo": "Em inglês: relato de repórter no local bombardeado.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "ft",
+     "titulo": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+     "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+     "angulo": "Em inglês: pressão para justificar os ataques.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "folha",
+     "titulo": "EUA querem Delcy Rodríguez como mediadora em diálogo com Cuba",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2027/01/eua-querem-delcy-rodriguez-como-mediadora-em-dialogo-com-cuba.shtml",
+     "angulo": "Via diplomática.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "poder360",
+     "titulo": "Especialista explica por que Cuba não representa ameaça aos EUA",
+     "url": "https://www.poder360.com.br/poder-internacional/especialista-explica-por-que-cuba-nao-representa-ameaca-aos-eua/",
+     "angulo": "Contraponto ao argumento da ameaça.",
+     "tipo": "analise",
+     "enquadramento": null,
+     "data": "2027-01-02"
+    },
+    {
+     "fonte": "npr",
+     "titulo": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+     "angulo": "Em inglês: avaliação cautelosa da inteligência.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "avalanches-matam-ao-menos-72-na-caxemira-indiana",
+   "editoria": "Clima",
+   "escopo": "mundo",
+   "titulo": "Avalanches matam ao menos 72 pessoas na Caxemira indiana, as mais letais em 20 anos",
+   "lide": "Duas avalanches soterraram um vilarejo no Himalaia após nevasca recorde e só foram detectadas dias depois; a neve funda atrapalha o resgate, e ao menos dez pessoas seguem desaparecidas.",
+   "fatos": [
+    {
+     "texto": "Avalanches na Caxemira administrada pela Índia deixaram ao menos 72 mortos e 10 desaparecidos.",
+     "base": "3 fontes independentes (O Globo, Al Jazeera, AFP)"
+    },
+    {
+     "texto": "A avalanche passou dias sem ser detectada.",
+     "base": "2 fontes independentes (AFP, BBC)"
+    },
+    {
+     "texto": "A neve funda dificulta os resgates.",
+     "base": "The Guardian"
+    },
+    {
+     "texto": "A Força Aérea da Índia retirou 96 pessoas de áreas de risco.",
+     "base": "SBT News"
+    }
+   ],
+   "inferencias": [
+    {
+     "texto": "Moradores haviam alertado para o perigo antes da avalanche.",
+     "quem": "The New York Times"
+    },
+    {
+     "texto": "São as avalanches mais letais na Caxemira indiana em 20 anos.",
+     "quem": "Le Monde"
+    }
+   ],
+   "em_disputa": [],
+   "enquadramentos": null,
+   "visao_de_fora": null,
+   "ponto_cego": null,
+   "materias": [
+    {
+     "fonte": "oglobo",
+     "titulo": "Avalanches na Caxemira deixam ao menos 72 mortos e 10 desaparecidos",
+     "url": "https://oglobo.globo.com/mundo/noticia/2027/01/01/avalanches-na-caxemira-deixam-ao-menos-72-mortos-e-10-desaparecidos.ghtml",
+     "angulo": "Balanço de mortos.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "aljazeera",
+     "titulo": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+     "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+     "angulo": "Em inglês: resgates continuam.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "afp",
+     "titulo": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+     "angulo": "Em inglês: avalanche passou dias sem detecção.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "nyt",
+     "titulo": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+     "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+     "angulo": "Em inglês: alertas ignorados.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "bbc",
+     "titulo": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "angulo": "Em inglês: relatos de moradores.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "lemonde",
+     "titulo": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+     "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+     "angulo": "Em francês: as avalanches mais letais em 20 anos.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "sbt",
+     "titulo": "Força Aérea da Índia tira 96 pessoas de áreas de risco após avalanche",
+     "url": "https://sbtnews.sbt.com.br/noticia/mundo/forca-aerea-da-india-evacua-96-pessoas-de-areas-de-risco-apos-avalanche",
+     "angulo": "Retiradas.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    },
+    {
+     "fonte": "guardian",
+     "titulo": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+     "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+     "angulo": "Em inglês: neve atrapalha resgates.",
+     "tipo": "noticia",
+     "enquadramento": null,
+     "data": "2027-01-01"
+    }
+   ]
+  }
+ ]
+}
